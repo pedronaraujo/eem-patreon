@@ -4,6 +4,9 @@
 .eem-patreon .hint { font-size: 0.85em; opacity: 0.75; margin: 0.25em 0; }
 .eem-patreon h2, .eem-patreon h3, .eem-patreon h4 { border: none; margin: 0.6em 0 0.3em; font-family: var(--font-primary); }
 .eem-patreon h3 { color: var(--eem-verde); }
+.eem-patreon h2, .eem-patreon h4, .eem-patreon label, .eem-patreon p, .eem-patreon li { color: var(--eem-texto); }
+.eem-patreon .eem-passos, .eem-patreon .eem-passos * { color: #e8dcc0; }
+.eem-patreon .eem-passo.ativo, .eem-patreon .eem-passo.ativo * { color: #1d1a12; }
 
 /* Criação: layout */
 .eem-criacao .window-content { display: grid; grid-template-columns: 190px 1fr; grid-template-rows: 1fr auto; height: 100%; overflow: hidden; }
