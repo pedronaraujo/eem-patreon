@@ -4,6 +4,7 @@ import { usarItem, aoClicarBotao, autoDe, usosRestantes, LIMITE, ROTULO_USO, zer
 import { CriacaoPersonagem } from './criacao.mjs'
 import { SubirNivel } from './nivel.mjs'
 import { PainelMestre, novaSessao, rolarRunas } from './mestre.mjs'
+import { gerarCovil, pungeonSala, pungeonChave, registrarConfigGeradores } from './geradores.mjs'
 
 const hooks = []
 const cfg = (k, def) => (game.settings.settings.has(`${ID}.${k}`) ? game.settings.get(ID, k) : def)
@@ -16,6 +17,9 @@ const api = {
   rolarRunas,
   novaSessao,
   zerarUsos,
+  gerarCovil,
+  pungeonSala,
+  pungeonChave,
   abrirCriacao: (actor) => new CriacaoPersonagem({ actor }).render(true),
   abrirSubirNivel: (actor) => new SubirNivel({ actor }).render(true),
   abrirPainelMestre: () => new PainelMestre().render(true),
@@ -42,6 +46,7 @@ Hooks.once('init', () => {
     name: 'Limpar efeitos ao fim do Combate', hint: 'Remove os efeitos temporários criados pelas habilidades quando o Combate termina.',
     scope: 'world', config: true, type: Boolean, default: true,
   })
+  registrarConfigGeradores()
   patchAtor()
 })
 
@@ -201,6 +206,7 @@ export async function devBoot(base) {
   estado.base = base
   estado.dev = true
   if (game.modules.get(ID)) game.modules.get(ID).api = api
+  try { registrarConfigGeradores() } catch (err) { console.warn(ID, err) }
   patchAtor()
   for (const n of TEMPLATES) {
     const txt = await (await fetch(`${base}/templates/${n}`)).text()

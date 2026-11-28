@@ -1,0 +1,779 @@
+{
+ "_id": "ieAbUP4xnFsIrayU",
+ "name": "Covil: Chefe, Início da Alcunha",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "58EKHY0rEc9EZnjT",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Gunk",
+   "weight": 1,
+   "range": [
+    1,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ieAbUP4xnFsIrayU.58EKHY0rEc9EZnjT"
+  },
+  {
+   "_id": "MVxGBUZNCE53op6J",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Gutter",
+   "weight": 1,
+   "range": [
+    3,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ieAbUP4xnFsIrayU.MVxGBUZNCE53op6J"
+  },
+  {
+   "_id": "WETgKydD32612DGA",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Slime",
+   "weight": 1,
+   "range": [
+    5,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ieAbUP4xnFsIrayU.WETgKydD32612DGA"
+  },
+  {
+   "_id": "SwtHLUuyrHE7Fden",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Rot",
+   "weight": 1,
+   "range": [
+    7,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ieAbUP4xnFsIrayU.SwtHLUuyrHE7Fden"
+  },
+  {
+   "_id": "9BA9169YWbfq3iPF",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Death",
+   "weight": 1,
+   "range": [
+    9,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ieAbUP4xnFsIrayU.9BA9169YWbfq3iPF"
+  },
+  {
+   "_id": "lkJed5znQy63QdQS",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Thunder",
+   "weight": 1,
+   "range": [
+    11,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ieAbUP4xnFsIrayU.lkJed5znQy63QdQS"
+  },
+  {
+   "_id": "0sSz2OsIJdSaewPR",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Flame",
+   "weight": 1,
+   "range": [
+    13,
+    14
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ieAbUP4xnFsIrayU.0sSz2OsIJdSaewPR"
+  },
+  {
+   "_id": "4CmMzn8ydSMFzhEJ",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Ice",
+   "weight": 1,
+   "range": [
+    15,
+    16
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ieAbUP4xnFsIrayU.4CmMzn8ydSMFzhEJ"
+  },
+  {
+   "_id": "GyhNJhDDmdJkQhCh",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Pitch",
+   "weight": 1,
+   "range": [
+    17,
+    18
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ieAbUP4xnFsIrayU.GyhNJhDDmdJkQhCh"
+  },
+  {
+   "_id": "QqyTAkG50VSi1XBw",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Bone",
+   "weight": 1,
+   "range": [
+    19,
+    20
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ieAbUP4xnFsIrayU.QqyTAkG50VSi1XBw"
+  },
+  {
+   "_id": "LmF2a9gpEED0fUqU",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Canker",
+   "weight": 1,
+   "range": [
+    21,
+    22
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ieAbUP4xnFsIrayU.LmF2a9gpEED0fUqU"
+  },
+  {
+   "_id": "DM9OlK7oPcuYJ3SU",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Warp",
+   "weight": 1,
+   "range": [
+    23,
+    24
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ieAbUP4xnFsIrayU.DM9OlK7oPcuYJ3SU"
+  },
+  {
+   "_id": "FDH6DVhyiDLxoGeB",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Wither",
+   "weight": 1,
+   "range": [
+    25,
+    26
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ieAbUP4xnFsIrayU.FDH6DVhyiDLxoGeB"
+  },
+  {
+   "_id": "NoR6EBtVaHZrNHDY",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Vorpal",
+   "weight": 1,
+   "range": [
+    27,
+    28
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ieAbUP4xnFsIrayU.NoR6EBtVaHZrNHDY"
+  },
+  {
+   "_id": "qEAZhIMqv27NH2zC",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Blood",
+   "weight": 1,
+   "range": [
+    29,
+    30
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ieAbUP4xnFsIrayU.qEAZhIMqv27NH2zC"
+  },
+  {
+   "_id": "hdzEjLxADBD2GGXt",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Ooze",
+   "weight": 1,
+   "range": [
+    31,
+    32
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ieAbUP4xnFsIrayU.hdzEjLxADBD2GGXt"
+  },
+  {
+   "_id": "tLXUpacOQKSkgpr0",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Scratch",
+   "weight": 1,
+   "range": [
+    33,
+    34
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ieAbUP4xnFsIrayU.tLXUpacOQKSkgpr0"
+  },
+  {
+   "_id": "1ORkTcNTOFdZr1lZ",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Rag",
+   "weight": 1,
+   "range": [
+    35,
+    36
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ieAbUP4xnFsIrayU.1ORkTcNTOFdZr1lZ"
+  },
+  {
+   "_id": "BsoFHjKSkh0KTxat",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Nag",
+   "weight": 1,
+   "range": [
+    37,
+    38
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ieAbUP4xnFsIrayU.BsoFHjKSkh0KTxat"
+  },
+  {
+   "_id": "ZFycDrwwu6p9j9sy",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Hag",
+   "weight": 1,
+   "range": [
+    39,
+    40
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ieAbUP4xnFsIrayU.ZFycDrwwu6p9j9sy"
+  },
+  {
+   "_id": "FxyAEPsCG1jPXF9N",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Slag",
+   "weight": 1,
+   "range": [
+    41,
+    42
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ieAbUP4xnFsIrayU.FxyAEPsCG1jPXF9N"
+  },
+  {
+   "_id": "CXK2twH1339bntTH",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Gnash",
+   "weight": 1,
+   "range": [
+    43,
+    44
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ieAbUP4xnFsIrayU.CXK2twH1339bntTH"
+  },
+  {
+   "_id": "BgnTq77HF9xwnNlG",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Dread",
+   "weight": 1,
+   "range": [
+    45,
+    46
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ieAbUP4xnFsIrayU.BgnTq77HF9xwnNlG"
+  },
+  {
+   "_id": "ykjBW6Jc6JBkdeBh",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Skitter",
+   "weight": 1,
+   "range": [
+    47,
+    48
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ieAbUP4xnFsIrayU.ykjBW6Jc6JBkdeBh"
+  },
+  {
+   "_id": "pNZkpXAq8QY9PtpZ",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Chitter",
+   "weight": 1,
+   "range": [
+    49,
+    50
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ieAbUP4xnFsIrayU.pNZkpXAq8QY9PtpZ"
+  },
+  {
+   "_id": "Y9yDx0qS64cd3n5f",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Whistle",
+   "weight": 1,
+   "range": [
+    51,
+    52
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ieAbUP4xnFsIrayU.Y9yDx0qS64cd3n5f"
+  },
+  {
+   "_id": "KgLhXXQ2U2TWE0B4",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Scramble",
+   "weight": 1,
+   "range": [
+    53,
+    54
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ieAbUP4xnFsIrayU.KgLhXXQ2U2TWE0B4"
+  },
+  {
+   "_id": "IoZlqkFspyKjaBDF",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Quiver",
+   "weight": 1,
+   "range": [
+    55,
+    56
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ieAbUP4xnFsIrayU.IoZlqkFspyKjaBDF"
+  },
+  {
+   "_id": "vckzzGnJQ4n3SuqV",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Wriggle",
+   "weight": 1,
+   "range": [
+    57,
+    58
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ieAbUP4xnFsIrayU.vckzzGnJQ4n3SuqV"
+  },
+  {
+   "_id": "FZBVUMVfFUREe5wy",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Wiggle",
+   "weight": 1,
+   "range": [
+    59,
+    60
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ieAbUP4xnFsIrayU.FZBVUMVfFUREe5wy"
+  },
+  {
+   "_id": "eAuSccUTTCjJpvcN",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Howl",
+   "weight": 1,
+   "range": [
+    61,
+    62
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ieAbUP4xnFsIrayU.eAuSccUTTCjJpvcN"
+  },
+  {
+   "_id": "wDdawItoiMdvijYF",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Snag",
+   "weight": 1,
+   "range": [
+    63,
+    64
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ieAbUP4xnFsIrayU.wDdawItoiMdvijYF"
+  },
+  {
+   "_id": "nwnLE1aMk1EffgNV",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Crag",
+   "weight": 1,
+   "range": [
+    65,
+    66
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ieAbUP4xnFsIrayU.nwnLE1aMk1EffgNV"
+  },
+  {
+   "_id": "6yWXowwuPHpRNDN4",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Rumble",
+   "weight": 1,
+   "range": [
+    67,
+    68
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ieAbUP4xnFsIrayU.6yWXowwuPHpRNDN4"
+  },
+  {
+   "_id": "7OEs572SQoa5eCLj",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Crumble",
+   "weight": 1,
+   "range": [
+    69,
+    70
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ieAbUP4xnFsIrayU.7OEs572SQoa5eCLj"
+  },
+  {
+   "_id": "fGnhVoq2wpjT8ztE",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Bite",
+   "weight": 1,
+   "range": [
+    71,
+    72
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ieAbUP4xnFsIrayU.fGnhVoq2wpjT8ztE"
+  },
+  {
+   "_id": "oyjj0QCEgbza9yiP",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Stink",
+   "weight": 1,
+   "range": [
+    73,
+    74
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ieAbUP4xnFsIrayU.oyjj0QCEgbza9yiP"
+  },
+  {
+   "_id": "GRT2567DhZMNaR0M",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Blight",
+   "weight": 1,
+   "range": [
+    75,
+    76
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ieAbUP4xnFsIrayU.GRT2567DhZMNaR0M"
+  },
+  {
+   "_id": "1BZCGswcFEfXxYIy",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Gut",
+   "weight": 1,
+   "range": [
+    77,
+    78
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ieAbUP4xnFsIrayU.1BZCGswcFEfXxYIy"
+  },
+  {
+   "_id": "V5ouwUYdEQtXUPMd",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Venom",
+   "weight": 1,
+   "range": [
+    79,
+    80
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ieAbUP4xnFsIrayU.V5ouwUYdEQtXUPMd"
+  },
+  {
+   "_id": "WYW2VdqVD6YfuCHP",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Crud",
+   "weight": 1,
+   "range": [
+    81,
+    82
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ieAbUP4xnFsIrayU.WYW2VdqVD6YfuCHP"
+  },
+  {
+   "_id": "21IqBfvTjezVjfiu",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Man",
+   "weight": 1,
+   "range": [
+    83,
+    84
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ieAbUP4xnFsIrayU.21IqBfvTjezVjfiu"
+  },
+  {
+   "_id": "W6z690ILORprwdqx",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "King",
+   "weight": 1,
+   "range": [
+    85,
+    86
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ieAbUP4xnFsIrayU.W6z690ILORprwdqx"
+  },
+  {
+   "_id": "gCdWIwZoINseCwoI",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Snaggle",
+   "weight": 1,
+   "range": [
+    87,
+    88
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ieAbUP4xnFsIrayU.gCdWIwZoINseCwoI"
+  },
+  {
+   "_id": "5sxzusiTKD3Ql7Vk",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Grave",
+   "weight": 1,
+   "range": [
+    89,
+    90
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ieAbUP4xnFsIrayU.5sxzusiTKD3Ql7Vk"
+  },
+  {
+   "_id": "TPTzzPAvD1Mh1XfH",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Tomb",
+   "weight": 1,
+   "range": [
+    91,
+    92
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ieAbUP4xnFsIrayU.TPTzzPAvD1Mh1XfH"
+  },
+  {
+   "_id": "QWyVKKjS5jW0RbDv",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Mean",
+   "weight": 1,
+   "range": [
+    93,
+    94
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ieAbUP4xnFsIrayU.QWyVKKjS5jW0RbDv"
+  },
+  {
+   "_id": "cekiUiYDPdT4MQXL",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Vile",
+   "weight": 1,
+   "range": [
+    95,
+    96
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ieAbUP4xnFsIrayU.cekiUiYDPdT4MQXL"
+  },
+  {
+   "_id": "DJV0be6JwRkpmQfA",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Sour",
+   "weight": 1,
+   "range": [
+    97,
+    98
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ieAbUP4xnFsIrayU.DJV0be6JwRkpmQfA"
+  },
+  {
+   "_id": "AJpEXEkglL7OMIMC",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Murk",
+   "weight": 1,
+   "range": [
+    99,
+    100
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ieAbUP4xnFsIrayU.AJpEXEkglL7OMIMC"
+  }
+ ],
+ "formula": "1d100",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "kuR9TbGJ6P5fEzwm",
+ "sort": 9,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!ieAbUP4xnFsIrayU"
+}

@@ -1,0 +1,209 @@
+{
+ "_id": "f4hDN0V9T3pIGRX5",
+ "name": "Pungeon: Enigmas",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "KcCWU4ZDLP7tAYog",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Tricky Stairs: a escada que sempre leva de volta ao começo.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!f4hDN0V9T3pIGRX5.KcCWU4ZDLP7tAYog"
+  },
+  {
+   "_id": "4dTuKBFLhrZzcAF5",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "The Lying Ghost: o fantasma mentiroso e a porta \"Left\".",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!f4hDN0V9T3pIGRX5.4dTuKBFLhrZzcAF5"
+  },
+  {
+   "_id": "00If6wn2UI1Nx2WU",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "The Wearwolf: o lobisomem que não sabe o que vestir.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!f4hDN0V9T3pIGRX5.00If6wn2UI1Nx2WU"
+  },
+  {
+   "_id": "YYJDNo3EodH5o0zN",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Time Consuming: a sala dos relógios.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!f4hDN0V9T3pIGRX5.YYJDNo3EodH5o0zN"
+  },
+  {
+   "_id": "q15nvyubNNZNsgXj",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Tales That Drag On: o dragão das histórias intermináveis.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!f4hDN0V9T3pIGRX5.q15nvyubNNZNsgXj"
+  },
+  {
+   "_id": "RIZxZ35zb1VB0X6z",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "The Scare Crows: os corvos do espantalho.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!f4hDN0V9T3pIGRX5.RIZxZ35zb1VB0X6z"
+  },
+  {
+   "_id": "nrXrcLYxJCUmj6j1",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Seasoned Adventurers: os autômatos cozinheiros.",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!f4hDN0V9T3pIGRX5.nrXrcLYxJCUmj6j1"
+  },
+  {
+   "_id": "ZhAaLCSVrzyPxZS5",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "A Nice Jester: o bobo da corte na cela.",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!f4hDN0V9T3pIGRX5.ZhAaLCSVrzyPxZS5"
+  },
+  {
+   "_id": "6S6lhqGPOxnWYTTi",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Aye of the Bee Holder: o pirata com o pote de abelhas.",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!f4hDN0V9T3pIGRX5.6S6lhqGPOxnWYTTi"
+  },
+  {
+   "_id": "SkQOKzbO5dTCaQQG",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "The Burning Question: o diabrete com a tocha.",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!f4hDN0V9T3pIGRX5.SkQOKzbO5dTCaQQG"
+  },
+  {
+   "_id": "6TNRadO4ZrzrlGCi",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Literal Thieves: os ratos batedores de carteira.",
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!f4hDN0V9T3pIGRX5.6TNRadO4ZrzrlGCi"
+  },
+  {
+   "_id": "uDxPN71jTHGGMS4F",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Broom-Mates: as bruxas gêmeas e a vassoura.",
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!f4hDN0V9T3pIGRX5.uDxPN71jTHGGMS4F"
+  }
+ ],
+ "formula": "1d12",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "lrIiWCyHehvhpEdc",
+ "sort": 7,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!f4hDN0V9T3pIGRX5"
+}

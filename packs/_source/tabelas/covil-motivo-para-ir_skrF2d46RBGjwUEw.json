@@ -1,0 +1,779 @@
+{
+ "_id": "skrF2d46RBGjwUEw",
+ "name": "Covil: Motivo para Ir",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "cyXgsXz3GWKBzDg5",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Vocês receberam a dica de que uns bandidos esconderam um saque aqui.",
+   "weight": 1,
+   "range": [
+    1,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!skrF2d46RBGjwUEw.cyXgsXz3GWKBzDg5"
+  },
+  {
+   "_id": "BfMUrzwMn8nfUpby",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Os Bogril Bulwarks nomearam vocês delegados para verificar uma perturbação.",
+   "weight": 1,
+   "range": [
+    3,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!skrF2d46RBGjwUEw.BfMUrzwMn8nfUpby"
+  },
+  {
+   "_id": "Bt0lS60yiLFi7hnN",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Vocês trocaram fiapos do bolso por um mapa do tesouro com um junkmonger bogril.",
+   "weight": 1,
+   "range": [
+    5,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!skrF2d46RBGjwUEw.Bt0lS60yiLFi7hnN"
+  },
+  {
+   "_id": "6KSLIXz2zDpGwph6",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Fazendeiros da região imploraram por ajuda para achar o gado desaparecido.",
+   "weight": 1,
+   "range": [
+    7,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!skrF2d46RBGjwUEw.6KSLIXz2zDpGwph6"
+  },
+  {
+   "_id": "0wI7rLamWwAiuO4P",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Vocês ouviram o boato de que um tycoon goblin perdeu um carregamento aqui.",
+   "weight": 1,
+   "range": [
+    9,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!skrF2d46RBGjwUEw.0wI7rLamWwAiuO4P"
+  },
+  {
+   "_id": "WhVpvJmbUK9Kev8o",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Aldeões assustados pediram que vocês investigassem uma possível assombração.",
+   "weight": 1,
+   "range": [
+    11,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!skrF2d46RBGjwUEw.WhVpvJmbUK9Kev8o"
+  },
+  {
+   "_id": "MyRE0BCLmgjfK778",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um tycoon contratou vocês para recuperar a escritura do lugar.",
+   "weight": 1,
+   "range": [
+    13,
+    14
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!skrF2d46RBGjwUEw.MyRE0BCLmgjfK778"
+  },
+  {
+   "_id": "zMRUzJT7MtKzDAmG",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "As fadas deram um ultimato: achem o tesouro roubado delas ou serão amaldiçoados. Então aqui estão vocês.",
+   "weight": 1,
+   "range": [
+    15,
+    16
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!skrF2d46RBGjwUEw.zMRUzJT7MtKzDAmG"
+  },
+  {
+   "_id": "alNLdlIRwYxh4YhN",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um Green Gallivanter quer que vocês recuperem uma semente de wurlwood ameaçada de extinção.",
+   "weight": 1,
+   "range": [
+    17,
+    18
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!skrF2d46RBGjwUEw.alNLdlIRwYxh4YhN"
+  },
+  {
+   "_id": "jUOM7nrjiYFnPDo7",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Irmãs bruxas estão preocupadas com o irmão, que veio aqui procurar ervas e sumiu.",
+   "weight": 1,
+   "range": [
+    19,
+    20
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!skrF2d46RBGjwUEw.jUOM7nrjiYFnPDo7"
+  },
+  {
+   "_id": "dRjTe4qO3umw6Dbi",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Duas crianças boggart perderam o fiel doggart da família e pediram ajuda com toda a educação.",
+   "weight": 1,
+   "range": [
+    21,
+    22
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!skrF2d46RBGjwUEw.dRjTe4qO3umw6Dbi"
+  },
+  {
+   "_id": "me5kRvoRRwhMI8ik",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um viajante empoeirado avisou que o lugar era perigoso para os moradores.",
+   "weight": 1,
+   "range": [
+    23,
+    24
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!skrF2d46RBGjwUEw.me5kRvoRRwhMI8ik"
+  },
+  {
+   "_id": "U9ohdepmk8qseIZj",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "O tempo está horrível, e este parecia o melhor lugar para passar a noite.",
+   "weight": 1,
+   "range": [
+    25,
+    26
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!skrF2d46RBGjwUEw.U9ohdepmk8qseIZj"
+  },
+  {
+   "_id": "xCQPD4SX18tTYBPO",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Alguém (ou alguma coisa) roubou todas as suas rações ontem à noite, e o rastro leva até aqui.",
+   "weight": 1,
+   "range": [
+    27,
+    28
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!skrF2d46RBGjwUEw.xCQPD4SX18tTYBPO"
+  },
+  {
+   "_id": "DS6cG40zVACLth5e",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Dizem que este lugar era ligado a uma mina de ouro.",
+   "weight": 1,
+   "range": [
+    29,
+    30
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!skrF2d46RBGjwUEw.DS6cG40zVACLth5e"
+  },
+  {
+   "_id": "feCQ0Xu5LrorP9ze",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um estranho encapuzado disse que aqui tinha o melhor macarrão da região.",
+   "weight": 1,
+   "range": [
+    31,
+    32
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!skrF2d46RBGjwUEw.feCQ0Xu5LrorP9ze"
+  },
+  {
+   "_id": "lonV9NZ8hBVnMCwY",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um taverneiro local contratou vocês para arranjar um barril de rascal cider envelhecido.",
+   "weight": 1,
+   "range": [
+    33,
+    34
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!skrF2d46RBGjwUEw.lonV9NZ8hBVnMCwY"
+  },
+  {
+   "_id": "vNUN1sPzn1URrLal",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Contaram a vocês a lenda de que um objeto mágico foi escondido aqui.",
+   "weight": 1,
+   "range": [
+    35,
+    36
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!skrF2d46RBGjwUEw.vNUN1sPzn1URrLal"
+  },
+  {
+   "_id": "qEmivCPso1kJTyMA",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Vocês sonharam com este lugar e se sentiram compelidos a explorá-lo.",
+   "weight": 1,
+   "range": [
+    37,
+    38
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!skrF2d46RBGjwUEw.qEmivCPso1kJTyMA"
+  },
+  {
+   "_id": "nvcrH8epqefXnUWT",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Weorgs rondam a área, e este parecia um bom lugar para se esconder.",
+   "weight": 1,
+   "range": [
+    39,
+    40
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!skrF2d46RBGjwUEw.nvcrH8epqefXnUWT"
+  },
+  {
+   "_id": "cRLAE1cBlFKTQUqw",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Vocês rastrearam um fugitivo até aqui na esperança de receber uma recompensa da River Watch.",
+   "weight": 1,
+   "range": [
+    41,
+    42
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!skrF2d46RBGjwUEw.cRLAE1cBlFKTQUqw"
+  },
+  {
+   "_id": "pecVDZhyvs8E2DSu",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Rancheiros reclamaram de um ladrão de pássaros zozo escondido aqui e ofereceram recompensa pela devolução das aves.",
+   "weight": 1,
+   "range": [
+    43,
+    44
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!skrF2d46RBGjwUEw.pecVDZhyvs8E2DSu"
+  },
+  {
+   "_id": "9l8Na69dIUggLaD0",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Seja glamour de fada ou mariscos estragados, vocês acordaram aqui meio zonzos.",
+   "weight": 1,
+   "range": [
+    45,
+    46
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!skrF2d46RBGjwUEw.9l8Na69dIUggLaD0"
+  },
+  {
+   "_id": "VLfoLcsZIpwLuHMU",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Gritos de socorro atraíram vocês até a entrada deste lugar.",
+   "weight": 1,
+   "range": [
+    47,
+    48
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!skrF2d46RBGjwUEw.VLfoLcsZIpwLuHMU"
+  },
+  {
+   "_id": "6wBZdOvC9Cf49ToR",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Uma equipe de dungeoneers sumiu aqui há alguns dias, e a empresa quer respostas.",
+   "weight": 1,
+   "range": [
+    49,
+    50
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!skrF2d46RBGjwUEw.6wBZdOvC9Cf49ToR"
+  },
+  {
+   "_id": "49altGMDWoFPtFv7",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um de vocês ouviu falar deste lugar na infância e nunca achou que fosse real.",
+   "weight": 1,
+   "range": [
+    51,
+    52
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!skrF2d46RBGjwUEw.49altGMDWoFPtFv7"
+  },
+  {
+   "_id": "jc8JPNutSq2yA1xm",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um monge andarilho pediu que vocês descobrissem uma relíquia perdida importante para a ordem dele.",
+   "weight": 1,
+   "range": [
+    53,
+    54
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!skrF2d46RBGjwUEw.jc8JPNutSq2yA1xm"
+  },
+  {
+   "_id": "io3E91vrOJ4FMGu9",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Uma tempestade de poeira deixou vocês ilhados, e este parecia um bom lugar para esperar passar.",
+   "weight": 1,
+   "range": [
+    55,
+    56
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!skrF2d46RBGjwUEw.io3E91vrOJ4FMGu9"
+  },
+  {
+   "_id": "spDMjhUafEFA9B1E",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Placas prometendo uma fonte natural que renova a Coragem trouxeram vocês até aqui.",
+   "weight": 1,
+   "range": [
+    57,
+    58
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!skrF2d46RBGjwUEw.spDMjhUafEFA9B1E"
+  },
+  {
+   "_id": "boXcvByoeBbpLVu3",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Os bolsos andam leves, e boatos locais falam de um tesouro escondido de moedas de prata.",
+   "weight": 1,
+   "range": [
+    59,
+    60
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!skrF2d46RBGjwUEw.boXcvByoeBbpLVu3"
+  },
+  {
+   "_id": "JUKi7vh5oTJ56U02",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um lobisomem perseguiu vocês na neblina, e este era o único lugar para se esconder.",
+   "weight": 1,
+   "range": [
+    61,
+    62
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!skrF2d46RBGjwUEw.JUKi7vh5oTJ56U02"
+  },
+  {
+   "_id": "XvJ0xg105wXXwhNC",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um simpático casal gnome pediu ajuda para explorar a área e torná-la segura para outros viajantes.",
+   "weight": 1,
+   "range": [
+    63,
+    64
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!skrF2d46RBGjwUEw.XvJ0xg105wXXwhNC"
+  },
+  {
+   "_id": "6rrDdnFLCRnW9sN5",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um ferreiro local contratou vocês para achar um pedaço de minério starfell.",
+   "weight": 1,
+   "range": [
+    65,
+    66
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!skrF2d46RBGjwUEw.6rrDdnFLCRnW9sN5"
+  },
+  {
+   "_id": "A806CSdeou7uVwCD",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Vocês ouviram histórias de fantasmas inquietos e quiseram ver com os próprios olhos se eram verdade.",
+   "weight": 1,
+   "range": [
+    67,
+    68
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!skrF2d46RBGjwUEw.A806CSdeou7uVwCD"
+  },
+  {
+   "_id": "zDyJGsEKM6mKrX9y",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um menino de rua de uma aldeia próxima disse que este lugar era um antro de ladrões. E ladrões têm saque.",
+   "weight": 1,
+   "range": [
+    69,
+    70
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!skrF2d46RBGjwUEw.zDyJGsEKM6mKrX9y"
+  },
+  {
+   "_id": "TZrYexvYYhOsajke",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Vocês vieram procurar plantas e ervas viçosas para trocar com um alquimista.",
+   "weight": 1,
+   "range": [
+    71,
+    72
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!skrF2d46RBGjwUEw.TZrYexvYYhOsajke"
+  },
+  {
+   "_id": "fWnDsKSzkhZ94G8K",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Vocês ouviram uns piratas se gabando de que enterraram um tesouro aqui.",
+   "weight": 1,
+   "range": [
+    73,
+    74
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!skrF2d46RBGjwUEw.fWnDsKSzkhZ94G8K"
+  },
+  {
+   "_id": "mJxq4mPvswwk840v",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um bandido derrotado entregou a localização do antigo esconderijo, e vocês vieram procurar os bens roubados.",
+   "weight": 1,
+   "range": [
+    75,
+    76
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!skrF2d46RBGjwUEw.mJxq4mPvswwk840v"
+  },
+  {
+   "_id": "JngnRBbXeIiDkTEE",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Vocês ouviram a lenda de que aqui mora um porco falante que cura doenças e maldições.",
+   "weight": 1,
+   "range": [
+    77,
+    78
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!skrF2d46RBGjwUEw.JngnRBbXeIiDkTEE"
+  },
+  {
+   "_id": "ZjiyGAoVNByznhDA",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Vocês estão com fome e foram atraídos pelo cheiro inconfundível de pão fresco e linguiça.",
+   "weight": 1,
+   "range": [
+    79,
+    80
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!skrF2d46RBGjwUEw.ZjiyGAoVNByznhDA"
+  },
+  {
+   "_id": "xbZfQiNKq1gz40nk",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um rascal implorou por ajuda para achar o parceiro, que sumiu depois de explorar a área.",
+   "weight": 1,
+   "range": [
+    81,
+    82
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!skrF2d46RBGjwUEw.xbZfQiNKq1gz40nk"
+  },
+  {
+   "_id": "GeZJsgMenXSQ2xSw",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Vocês receberam a dica de que uma pessoa desaparecida pode ter sido sequestrada e precisa de ajuda lá dentro.",
+   "weight": 1,
+   "range": [
+    83,
+    84
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!skrF2d46RBGjwUEw.GeZJsgMenXSQ2xSw"
+  },
+  {
+   "_id": "T0Z4S2Ukzz6aLcoQ",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Vocês vieram buscar a sorte com um antigo vidente kobold.",
+   "weight": 1,
+   "range": [
+    85,
+    86
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!skrF2d46RBGjwUEw.T0Z4S2Ukzz6aLcoQ"
+  },
+  {
+   "_id": "kqjt9Gyt9DzDQuQE",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Uma doença estranha atingiu uma aldeia próxima, e dizem que a cura pode estar aqui.",
+   "weight": 1,
+   "range": [
+    87,
+    88
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!skrF2d46RBGjwUEw.kqjt9Gyt9DzDQuQE"
+  },
+  {
+   "_id": "JcGNSBc4sDTYgg2x",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um inventor shrym contratou vocês para recolher um experimento que \"fugiu\" para cá.",
+   "weight": 1,
+   "range": [
+    89,
+    90
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!skrF2d46RBGjwUEw.JcGNSBc4sDTYgg2x"
+  },
+  {
+   "_id": "GSovaIKjERHn7hio",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um bard viajante cantou uma canção envolvente sobre o misterioso guardião deste lugar e como ele concede desejos.",
+   "weight": 1,
+   "range": [
+    91,
+    92
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!skrF2d46RBGjwUEw.GSovaIKjERHn7hio"
+  },
+  {
+   "_id": "6nFtPnID0qao2N2u",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Contos populares falam de uma criatura que mora aqui e guarda um segredo estranho.",
+   "weight": 1,
+   "range": [
+    93,
+    94
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!skrF2d46RBGjwUEw.6nFtPnID0qao2N2u"
+  },
+  {
+   "_id": "j9vpdbMQ8qxWMBay",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Gângsteres da Tricky Toe montaram um antro de apostas aqui e estão extorquindo os moradores.",
+   "weight": 1,
+   "range": [
+    95,
+    96
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!skrF2d46RBGjwUEw.j9vpdbMQ8qxWMBay"
+  },
+  {
+   "_id": "yR3TxPSVeyrinY6O",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um grande amigo desapareceu, e acredita-se que esteja perdido neste lugar.",
+   "weight": 1,
+   "range": [
+    97,
+    98
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!skrF2d46RBGjwUEw.yR3TxPSVeyrinY6O"
+  },
+  {
+   "_id": "cz2EcmbSoTtPbklB",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Isto já foi o covil de um dragão, muito tempo atrás. E dragões significam pilhas de tesouro.",
+   "weight": 1,
+   "range": [
+    99,
+    100
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!skrF2d46RBGjwUEw.cz2EcmbSoTtPbklB"
+  }
+ ],
+ "formula": "1d100",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "kuR9TbGJ6P5fEzwm",
+ "sort": 4,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!skrF2d46RBGjwUEw"
+}

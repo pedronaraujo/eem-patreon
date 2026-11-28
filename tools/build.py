@@ -844,6 +844,7 @@ def build_diarios_md(P_jr, P_tab, criacao):
             for r, (_, _, t) in zip(tb['results'], rows):
                 r['description'] = inline(t)
             P_tab.add(tb)
+            criacao['tabelas'][f'{_b}/{nome}'] = uuid('tabelas', 'RollTable', tb['_id'])
             return uuid('tabelas', 'RollTable', tb['_id'])
         r = Md(tabela)
         pages = []
@@ -855,6 +856,12 @@ def build_diarios_md(P_jr, P_tab, criacao):
             pages.append(jpage(jid, f.stem, nome, r.render(corpo), i))
         P_jr.add(journal(jid, meta['nome'], pages, raiz['_id'], n))
         criacao['diarios'].append({'nome': meta['nome'], 'uuid': uuid('diarios', 'JournalEntry', jid)})
+    criacao['ferramentas'] = [
+        {'acao': 'gerarCovil', 'nome': 'Gerar Covil', 'icone': 'fa-dungeon'},
+        {'acao': 'pungeonSala', 'nome': 'Pungeon: Nova Sala', 'icone': 'fa-door-open'},
+        {'acao': 'pungeonChave', 'nome': 'Pungeon: Chaves', 'icone': 'fa-key'},
+    ] + [{'acao': 'abrirDiario', 'nome': d['nome'], 'icone': 'fa-book-open', 'uuid': d['uuid']}
+         for d in criacao['diarios'] if d['nome'] in ('Pungeon Quest', 'Gerador de Covis')]
 
 
 CENAS = [

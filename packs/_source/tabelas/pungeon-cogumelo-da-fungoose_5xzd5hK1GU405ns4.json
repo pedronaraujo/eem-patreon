@@ -1,0 +1,119 @@
+{
+ "_id": "5xzd5hK1GU405ns4",
+ "name": "Pungeon: Cogumelo da Fungoose",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "g9INuor9yXU4NXrk",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Você vira um peixinho dourado falante num aquário pelos próximos dois encontros.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!5xzd5hK1GU405ns4.g9INuor9yXU4NXrk"
+  },
+  {
+   "_id": "WnGehDyBDBpAQ1lF",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Seu cabelo vira macarrão, e o cheiro atrai as criaturas da Pungeon.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!5xzd5hK1GU405ns4.WnGehDyBDBpAQ1lF"
+  },
+  {
+   "_id": "tcadlocKEHP7hpIo",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Você flutua alguns centímetros acima do chão, como se não houvesse gravidade. –1 em todas as ações de destreza ou atletismo pelos próximos dois encontros.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!5xzd5hK1GU405ns4.tcadlocKEHP7hpIo"
+  },
+  {
+   "_id": "MBpcFxJDH0Qs5qR4",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Você fica etéreo pelos próximos dois encontros.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!5xzd5hK1GU405ns4.MBpcFxJDH0Qs5qR4"
+  },
+  {
+   "_id": "CYWy6DLvmFaNMFnd",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Todos os seus companheiros parecem fungeese para você dentro da Pungeon.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!5xzd5hK1GU405ns4.CYWy6DLvmFaNMFnd"
+  },
+  {
+   "_id": "48Z2QlztXYtXYscd",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Você arrota chamas e pode cuspir fogo uma vez na Pungeon.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!5xzd5hK1GU405ns4.48Z2QlztXYtXYscd"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "lrIiWCyHehvhpEdc",
+ "sort": 4,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!5xzd5hK1GU405ns4"
+}

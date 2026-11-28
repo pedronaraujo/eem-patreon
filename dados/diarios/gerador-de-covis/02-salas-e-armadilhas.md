@@ -1,0 +1,111 @@
+# Salas e Armadilhas
+
+## Descrições de Sala
+
+::: tabela Covil: Descrição de Sala | 1d100
+- [1-2] Um lampião a óleo pende do teto, tremeluzindo. O chão está cheio de pregos enferrujados e tábuas descartadas. Gorgulhos mastigam serragem.
+- [3-4] Um banquete fedido e estragado está sobre uma mesa de jantar vazia. Mariposas voam num facho de luz que ilumina uma lareira forrada de ossos.
+- [5-6] Sombras se estendem de centenas de velas nas paredes. Ratos guincham ao pé de uma estante. Um deles folheia um livro de receitas.
+- [7-8] Mariposas voam em volta de uma estante empoeirada. Uma estátua despedaçada, que montada forma uma cobra, está espalhada pelo chão.
+- [9-10] Uma fogueira arde no centro da sala. Camas de pele de animal parecem ter sido usadas.
+- [11-12] Paredes de pedra piscam com vermes luminosos. Ossos de animais meio enterrados seguem por uma passagem estreita sem saída.
+- [13-14] Um poço de pedra com um balde rangendo. Lagartos correm em volta, bebendo com avidez.
+- [15-16] Uma caverna mofada com estalagmites. Morcegos pendem do teto, piscando preguiçosos.
+- [17-18] O aroma de caldo de osso fervendo toma uma cozinha bagunçada. Panelas empilhadas até o teto. Cascas de batata e de cebola cobrem o chão.
+- [19-20] Uma espécie de biblioteca antiga. Teias cobrem tudo, e ovos de aranha pendem em cachos de um lustre de latão.
+- [21-22] Um sofá velho com almofadas empoeiradas mas coloridas. Um cabideiro com cartola, chapéu de pirata, chapéu de palha e chapéu de bobo da corte.
+- [23-24] Um arsenal abandonado com suportes de armas e armaduras enferrujadas. Uma bomba d'água pinga num canto. Duas rãs coaxam sem parar.
+- [25-26] Um corredor longo e estreito com molduras tortas e vazias. Uma delas, porém, tem o retrato de um goblin ricamente vestido que parece seguir vocês com os olhos.
+- [27-28] Tábuas do chão rangem e parecem instáveis. Um barril gorduroso vaza um óleo pungente com cheiro de peixe.
+- [29-30] Uma espécie de mausoléu com túmulos marcados por runas engraçadas. Moscas zumbem sobre um naco de queijo mofado deixado ao pé de uma sepultura.
+- [31-32] Pilhas de gravetos amarrados com barbante. Ao lado, uma pilha de pedras de rio marcadas com letras forma: "Oi, tudo bem?"
+- [33-34] Uma mesa com quatro cadeiras, um baralho de Rascal Rummy e um ioiô largado. Uma placa na parede diz: "Sala de Descanso."
+- [35-36] Câmara de pedra abobadada, quase como o interior de um forno enorme. Espetos de ferro do tamanho de lanças encostados na parede.
+- [37-38] Um depósito cheio de caixas de mantimentos empoeirados, fervilhando de ratos que comem caixas de Nork's Noodles secos.
+- [39-40] Entulho e destroços cobrem o chão de uma sala desabada. Um rolo de corda pende de um gancho na parede.
+- [41-42] Celas com grades de ferro nas paredes. Palha no chão. Um par de sapatos do tamanho de troll largado. Um dos sapatos tem uma moeda dentro.
+- [43-44] Um palco com cortinas xadrez mofadas. Banquinhos enfileirados para uma plateia. Um livro de canções de musical repousa no palco.
+- [45-46] Cheiro apimentado esmagador. Caixas de especiarias e ervas enchem as prateleiras das paredes.
+- [47-48] Cestos com sementes empilhados de qualquer jeito pela sala. Um sino de vento pendurado toca suavemente, apesar de não haver vento.
+- [49-50] Um esqueleto inerte com um cachimbo repousa numa cadeira de balanço diante de uma lareira apagada. Ele usa tapa-olho e parece ter estado lendo um livro chamado Tall Tales.
+- [51-52] Dezenas de chaves pendem de argolas numa parede de pedra, perto de um balde de madeira cheio de água vermelho-escura e uma escova.
+- [53-54] Uma coruja pia de dentro de um relógio de pêndulo oco e quebrado. Uma poltrona fofa com remendos nas almofadas.
+- [55-56] Minhocas se contorcem num chão de terra úmida. Um crânio grande de craglizard tem flores brotando das órbitas. Um bloco de notas em branco largado.
+- [57-58] Uma fonte natural borbulha numa rachadura da parede. Musgo cresce em tudo. Um dedal de prata brilhante reluz na água.
+- [59-60] Ar quente e úmido, sufocante. Um cano grande sibila vapor ao longo do teto; é quente ao toque.
+- [61-62] Milhares de grilos cobrem as paredes, cantando tão alto que é difícil pensar. Um esqueleto enorme de peixe fervilha de insetos famintos.
+- [63-64] Um labirinto de Dungeoneer Magazines empilhadas até o teto. Embalagens de comida vazias e latas de Fizzy Wiz.
+- [65-66] Uma sala vazia, exceto por uma teia de aranha gigantesca com uma aranha minúscula. A aranha espera que todos tomem cuidado: ela está trabalhando nessa teia há dezenove anos.
+- [67-68] Um tapete vermelho atravessa o centro de uma sala empoeirada. Cadeiras e sofás juntam poeira. Besouros sobem desajeitados num piano, tocando teclas ao acaso.
+- [69-70] Areia cai de vez em quando de um teto de pedra baixo. Não há eco e a sala é apertada. Uma tocha queima fraca do outro lado.
+- [71-72] Pedras escuras e molhadas sob os pés. Guttersnails do tamanho de abóboras se arrastam devagar pelo chão.
+- [73-74] Gosma verde escorre de uma grade de esgoto na parede até um ralo. A gosma divide a sala como um rio de lodo, onde uma barata navega numa caixa de fósforos.
+- [75-76] Um poço de mina instável, sustentado por vigas de madeira. O ar empoeirado é abafado. Tochas ou lampiões revelam veios reluzentes de prata.
+- [77-78] Uma câmara larga cheia de galinheiros. Um raio de sol ilumina o centro da sala. Um alimentador mecânico cospe sementes de vez em quando. Uma galinha enorme e superalimentada bica as sementes.
+- [79-80] Uma grande roda d'água gira devagar. A água respingada molhou o chão. Salamandras pálidas sobem as paredes, lânguidas.
+- [81-82] Montes de brinquedos e jogos de tabuleiro descartados. Um cattypillar dorme sobre um wungalope de pelúcia enorme.
+- [83-84] Sala de jogos abandonada com personagens sputter-bot de bronze enferrujado: um goblin almofadinha, um welkin atleta, um shrym simpático e um bugbear caipira.
+- [85-86] Uma câmara de pedra com eco. Tochas nas paredes. Uma bolsa largada cheia de cobras não venenosas se contorcendo.
+- [87-88] Centopeias correm sobre pedras molhadas. O chão é mole com o que parecem cascas de ovos apodrecendo. Uma lança quebrada está meio afundada na lama.
+- [89-90] Um lampião do tamanho de troll ilumina uma câmara de teto alto. Correntes pendem e chacoalham do teto. Um owligator encara vocês, pendurado de lado numa das correntes.
+- [91-92] Fria e ventosa, uma sala de pedra com estátuas sarpathi de obsidiana espreitando dos cantos escuros. Uma pilha de tijolos. Um lampião a óleo espatifado.
+- [93-94] Tapetes de cores vivas com padrões geométricos cobrem as paredes. Todo som é abafado. Uma cesta de frutas repousa numa mesinha.
+- [95-96] Trepadeiras brotam das rachaduras e das tábuas soltas. O ar tem cheiro doce. Uma pá jaz ao lado de terra solta. Há um baú vazio enterrado ali.
+- [97-98] A luz do sol rasga a penumbra de um porão de terra. Uma colmeia zumbe presa a uma parede. Abelhas entram e saem da sala, atarefadas.
+- [99-100] Uma câmara decorada com máscaras de animais, iluminada por um braseiro de ferro. Uma fonte em forma de urso borbulha água fresca.
+:::
+
+## Armadilhas do Covil
+
+::: tabela Covil: Armadilha | 1d100
+- [1-2] Uma lajota solta no chão dispara uma armadilha de machado pendular.
+- [3-4] Gosma pegajosa jorra das frestas entre as pedras do calçamento (ENREDADO).
+- [5-6] Dardos envenenados voam em quem passa pelo quadro na parede (ENVENENADO).
+- [7-8] No centro da área, as tábuas do chão racham e cedem para um fosso cheio de leechlings.
+- [9-10] Abrir a porta para a próxima sala inunda a sala com água pelos tornozelos e barbecudas.
+- [11-12] O chão inteiro é uma placa de pressão que libera gás tóxico (ENVENENADO).
+- [13-14] As portas se trancam e as paredes começam a se fechar.
+- [15-16] Uma grade levadiça despenca, dividindo os PJs em dois grupos.
+- [17-18] O portal no centro da sala teletransporta vocês de volta ao começo da masmorra.
+- [19-20] Uma boca de peixe inunda a sala.
+- [21-22] Espetos descem devagar do teto.
+- [23-24] Uma cabeça de dragão de pedra cospe fogo (QUEIMANDO).
+- [25-26] Dardos disparam de buracos nas paredes.
+- [27-28] Uma rede cai de um alçapão no teto (ENREDADO).
+- [29-30] Um teto desabando ameaça esmagar os PJs.
+- [31-32] Um alçapão se abre para uma rampa oleosa que leva a uma cela de prisão.
+- [33-34] O chão desta sala é magnético.
+- [35-36] Jatos de fogo explodem quando qualquer som é feito (QUEIMANDO).
+- [37-38] Um lustre feito de espadas despenca.
+- [39-40] Uma armadilha agarradora prende os pés e segura os aventureiros no lugar (ENREDADO).
+- [41-42] A sala congela de repente, deixando o chão escorregadio.
+- [43-44] A sala se inclina violentamente, derrubando os PJs num triturador de lixo escondido na parede.
+- [45-46] O chão está eletrificado.
+- [47-48] Um sputter-bot em forma de marinheiro arremessa arpões.
+- [49-50] Dois troncos balançam e se chocam para esmagar intrusos.
+- [51-52] Vapor escaldante sibila de canos expostos.
+- [53-54] A escada desmorona e vira um escorregador para uma piscina cheia de jacarés.
+- [55-56] A sala se fecha e a única saída é uma corda impossivelmente escorregadia e engordurada para cima.
+- [57-58] Serras circulares mecânicas rolam pela sala num padrão aleatório.
+- [59-60] Uma bola de ferro gigante rola de uma câmara escondida para esmagar os aventureiros.
+- [61-62] Uma série de placas avisa: "Não continuem!", "Voltem!", "Morte Certa!" Mas não há armadilha nenhuma.
+- [63-64] Um canteiro de funghouls vorazes morde e rosna sob os pés.
+- [65-66] Uma bigorna de ferro despenca de um compartimento escondido no teto.
+- [67-68] Um canhão que dispara teias prende os PJs (ENREDADO).
+- [69-70] Pedras de travessia falsas afundam num poço de areia movediça.
+- [71-72] Um vento sobrenatural tão feroz que é quase impossível ficar de pé, quanto mais evitar ser jogado contra as paredes.
+- [73-74] Centenas de escorpiões venenosos saem das rachaduras nas paredes (ENVENENADO).
+- [75-76] Uma placa de pressão no chão aciona uma máquina que sacode uma colmeia.
+- [77-78] Se tocada, uma esfera de esmeralda explode numa nuvem de gás hilariante verde.
+- [79-80] Um kobold gargalhando corta a corda que sustenta uma ponte de cordas.
+- [81-82] Todas as maçanetas grudam nas mãos como supercola.
+- [83-84] Areia enche a sala rapidamente até o teto.
+- [85-86] O teto é uma lupa translúcida que queima (QUEIMANDO).
+- [87-88] Uma chave está na fechadura da porta de saída; se for tirada, lava derretida escorre da fechadura.
+- [89-90] Lodo jorra de uma grade de esgoto, enchendo a sala.
+- [91-92] Uma câmara de eco amplifica as vozes, alertando os adversários próximos da presença dos PJs.
+- [93-94] Um chão quadriculado como um tabuleiro é marcado com X e O. Pisar num X dispara um canhão.
+- [95-96] Um cavaleiro mecânico investe com uma lança do alto de um velocípede.
+- [97-98] A saída é um túnel que se estreita até a boca de uma minhoca gigante (a menos que se ache uma porta secreta).
+- [99-100] O chão é coberto de engenhocas que giram manguais, sem deixar espaço para andar com conforto.
+:::

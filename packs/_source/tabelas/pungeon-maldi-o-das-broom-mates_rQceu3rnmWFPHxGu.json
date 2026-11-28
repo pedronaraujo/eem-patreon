@@ -1,0 +1,119 @@
+{
+ "_id": "rQceu3rnmWFPHxGu",
+ "name": "Pungeon: Maldição das Broom-Mates",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "dXXEooZZXUGyvgiQ",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Fibber's Collar: você não consegue mentir.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!rQceu3rnmWFPHxGu.dXXEooZZXUGyvgiQ"
+  },
+  {
+   "_id": "xCoSo2mhx445Z0Bw",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Iron Feet: você não consegue correr rápido nem pular.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!rQceu3rnmWFPHxGu.xCoSo2mhx445Z0Bw"
+  },
+  {
+   "_id": "m7RDAejdLk062KNu",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Cowardice: você tem medo do escuro.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!rQceu3rnmWFPHxGu.m7RDAejdLk062KNu"
+  },
+  {
+   "_id": "HncQQI5U5Uu0wSJr",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Bray of the Beast: agora você tem cabeça de bode.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!rQceu3rnmWFPHxGu.HncQQI5U5Uu0wSJr"
+  },
+  {
+   "_id": "cQdDjDBKFGs3gMF7",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Jingle Jangle: a cada movimento seu soa um tilintar. É impossível se esgueirar.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!rQceu3rnmWFPHxGu.cQdDjDBKFGs3gMF7"
+  },
+  {
+   "_id": "TI1a88ZBQiVY8kJh",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Scent of Prey: você tem um cheiro delicioso para feras predadoras.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!rQceu3rnmWFPHxGu.TI1a88ZBQiVY8kJh"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "lrIiWCyHehvhpEdc",
+ "sort": 8,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!rQceu3rnmWFPHxGu"
+}

@@ -1,0 +1,104 @@
+{
+ "_id": "CrXw1hFLnO62Brwu",
+ "name": "Pungeon: Nova Sala",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "avZ5kCck79tPF67a",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Encontro! E vocês perdem uma Chave.",
+   "weight": 1,
+   "range": [
+    1,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!CrXw1hFLnO62Brwu.avZ5kCck79tPF67a"
+  },
+  {
+   "_id": "ZcITr3imP08tqdcm",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Encontro!",
+   "weight": 1,
+   "range": [
+    3,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!CrXw1hFLnO62Brwu.ZcITr3imP08tqdcm"
+  },
+  {
+   "_id": "fGudIBtYoAM6J311",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Encontro! E vocês ganham uma Chave.",
+   "weight": 1,
+   "range": [
+    6,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!CrXw1hFLnO62Brwu.fGudIBtYoAM6J311"
+  },
+  {
+   "_id": "uEsrBLplOYbYG3H5",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Vocês ganham uma Chave.",
+   "weight": 1,
+   "range": [
+    9,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!CrXw1hFLnO62Brwu.uEsrBLplOYbYG3H5"
+  },
+  {
+   "_id": "3TEcypdGeQ8Vq7sb",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Vocês ganham 2 Chaves.",
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!CrXw1hFLnO62Brwu.3TEcypdGeQ8Vq7sb"
+  }
+ ],
+ "formula": "1d12",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "lrIiWCyHehvhpEdc",
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!CrXw1hFLnO62Brwu"
+}

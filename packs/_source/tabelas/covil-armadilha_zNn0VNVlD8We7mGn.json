@@ -1,0 +1,779 @@
+{
+ "_id": "zNn0VNVlD8We7mGn",
+ "name": "Covil: Armadilha",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "BlItMXJXIN7s9gVb",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Uma lajota solta no chão dispara uma armadilha de machado pendular.",
+   "weight": 1,
+   "range": [
+    1,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zNn0VNVlD8We7mGn.BlItMXJXIN7s9gVb"
+  },
+  {
+   "_id": "yCh8KjYNxTFKK7jg",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Gosma pegajosa jorra das frestas entre as pedras do calçamento (<a class=\"eem-cond\" data-eem-condicao=\"entangled\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> ENREDADO</a>).",
+   "weight": 1,
+   "range": [
+    3,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zNn0VNVlD8We7mGn.yCh8KjYNxTFKK7jg"
+  },
+  {
+   "_id": "ykrhSzuWvQjsDvKf",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Dardos envenenados voam em quem passa pelo quadro na parede (<a class=\"eem-cond\" data-eem-condicao=\"poisoned\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> ENVENENADO</a>).",
+   "weight": 1,
+   "range": [
+    5,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zNn0VNVlD8We7mGn.ykrhSzuWvQjsDvKf"
+  },
+  {
+   "_id": "38yC197qqrq267dR",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "No centro da área, as tábuas do chão racham e cedem para um fosso cheio de leechlings.",
+   "weight": 1,
+   "range": [
+    7,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zNn0VNVlD8We7mGn.38yC197qqrq267dR"
+  },
+  {
+   "_id": "SoyMX0nMm0HxylWP",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Abrir a porta para a próxima sala inunda a sala com água pelos tornozelos e barbecudas.",
+   "weight": 1,
+   "range": [
+    9,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zNn0VNVlD8We7mGn.SoyMX0nMm0HxylWP"
+  },
+  {
+   "_id": "bF418cvULUJKNJ4Q",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "O chão inteiro é uma placa de pressão que libera gás tóxico (<a class=\"eem-cond\" data-eem-condicao=\"poisoned\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> ENVENENADO</a>).",
+   "weight": 1,
+   "range": [
+    11,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zNn0VNVlD8We7mGn.bF418cvULUJKNJ4Q"
+  },
+  {
+   "_id": "0oyxsApzJUjtW970",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "As portas se trancam e as paredes começam a se fechar.",
+   "weight": 1,
+   "range": [
+    13,
+    14
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zNn0VNVlD8We7mGn.0oyxsApzJUjtW970"
+  },
+  {
+   "_id": "Lm5fntUYxQv3u0zb",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Uma grade levadiça despenca, dividindo os PJs em dois grupos.",
+   "weight": 1,
+   "range": [
+    15,
+    16
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zNn0VNVlD8We7mGn.Lm5fntUYxQv3u0zb"
+  },
+  {
+   "_id": "52MNRuEQp5F05gA9",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "O portal no centro da sala teletransporta vocês de volta ao começo da masmorra.",
+   "weight": 1,
+   "range": [
+    17,
+    18
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zNn0VNVlD8We7mGn.52MNRuEQp5F05gA9"
+  },
+  {
+   "_id": "zUhKwx5OdN0UOvZ5",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Uma boca de peixe inunda a sala.",
+   "weight": 1,
+   "range": [
+    19,
+    20
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zNn0VNVlD8We7mGn.zUhKwx5OdN0UOvZ5"
+  },
+  {
+   "_id": "9NV0bz3Dpkfz0sJK",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Espetos descem devagar do teto.",
+   "weight": 1,
+   "range": [
+    21,
+    22
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zNn0VNVlD8We7mGn.9NV0bz3Dpkfz0sJK"
+  },
+  {
+   "_id": "BURd9vg5BNCIfepg",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Uma cabeça de dragão de pedra cospe fogo (<a class=\"eem-cond\" data-eem-condicao=\"burning\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> QUEIMANDO</a>).",
+   "weight": 1,
+   "range": [
+    23,
+    24
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zNn0VNVlD8We7mGn.BURd9vg5BNCIfepg"
+  },
+  {
+   "_id": "Yj6dAYQOenufx0wb",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Dardos disparam de buracos nas paredes.",
+   "weight": 1,
+   "range": [
+    25,
+    26
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zNn0VNVlD8We7mGn.Yj6dAYQOenufx0wb"
+  },
+  {
+   "_id": "Rc0uMRBoqW9EY8i3",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Uma rede cai de um alçapão no teto (<a class=\"eem-cond\" data-eem-condicao=\"entangled\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> ENREDADO</a>).",
+   "weight": 1,
+   "range": [
+    27,
+    28
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zNn0VNVlD8We7mGn.Rc0uMRBoqW9EY8i3"
+  },
+  {
+   "_id": "Ka080BG0xExvD2C2",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um teto desabando ameaça esmagar os PJs.",
+   "weight": 1,
+   "range": [
+    29,
+    30
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zNn0VNVlD8We7mGn.Ka080BG0xExvD2C2"
+  },
+  {
+   "_id": "2WIGBfLB3GSM7h5p",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um alçapão se abre para uma rampa oleosa que leva a uma cela de prisão.",
+   "weight": 1,
+   "range": [
+    31,
+    32
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zNn0VNVlD8We7mGn.2WIGBfLB3GSM7h5p"
+  },
+  {
+   "_id": "SpvEe2vfPQScYovq",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "O chão desta sala é magnético.",
+   "weight": 1,
+   "range": [
+    33,
+    34
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zNn0VNVlD8We7mGn.SpvEe2vfPQScYovq"
+  },
+  {
+   "_id": "4l1c5E5p8Cfy97xI",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Jatos de fogo explodem quando qualquer som é feito (<a class=\"eem-cond\" data-eem-condicao=\"burning\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> QUEIMANDO</a>).",
+   "weight": 1,
+   "range": [
+    35,
+    36
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zNn0VNVlD8We7mGn.4l1c5E5p8Cfy97xI"
+  },
+  {
+   "_id": "nEmB2AUBskwQ7stU",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um lustre feito de espadas despenca.",
+   "weight": 1,
+   "range": [
+    37,
+    38
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zNn0VNVlD8We7mGn.nEmB2AUBskwQ7stU"
+  },
+  {
+   "_id": "dbuzSoRxFQOzHpjr",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Uma armadilha agarradora prende os pés e segura os aventureiros no lugar (<a class=\"eem-cond\" data-eem-condicao=\"entangled\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> ENREDADO</a>).",
+   "weight": 1,
+   "range": [
+    39,
+    40
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zNn0VNVlD8We7mGn.dbuzSoRxFQOzHpjr"
+  },
+  {
+   "_id": "2Vfdp6c2JYk9Nw2T",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "A sala congela de repente, deixando o chão escorregadio.",
+   "weight": 1,
+   "range": [
+    41,
+    42
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zNn0VNVlD8We7mGn.2Vfdp6c2JYk9Nw2T"
+  },
+  {
+   "_id": "1WV7oLksNaMVBIn4",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "A sala se inclina violentamente, derrubando os PJs num triturador de lixo escondido na parede.",
+   "weight": 1,
+   "range": [
+    43,
+    44
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zNn0VNVlD8We7mGn.1WV7oLksNaMVBIn4"
+  },
+  {
+   "_id": "WypuZHmN7sC4QHCK",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "O chão está eletrificado.",
+   "weight": 1,
+   "range": [
+    45,
+    46
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zNn0VNVlD8We7mGn.WypuZHmN7sC4QHCK"
+  },
+  {
+   "_id": "FIja2SehW1PrMSqe",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um sputter-bot em forma de marinheiro arremessa arpões.",
+   "weight": 1,
+   "range": [
+    47,
+    48
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zNn0VNVlD8We7mGn.FIja2SehW1PrMSqe"
+  },
+  {
+   "_id": "u9DiisuF7GEFo1MB",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Dois troncos balançam e se chocam para esmagar intrusos.",
+   "weight": 1,
+   "range": [
+    49,
+    50
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zNn0VNVlD8We7mGn.u9DiisuF7GEFo1MB"
+  },
+  {
+   "_id": "7t1QNtgUQuamOTUv",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Vapor escaldante sibila de canos expostos.",
+   "weight": 1,
+   "range": [
+    51,
+    52
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zNn0VNVlD8We7mGn.7t1QNtgUQuamOTUv"
+  },
+  {
+   "_id": "tXaN5lfZuLu08EA4",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "A escada desmorona e vira um escorregador para uma piscina cheia de jacarés.",
+   "weight": 1,
+   "range": [
+    53,
+    54
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zNn0VNVlD8We7mGn.tXaN5lfZuLu08EA4"
+  },
+  {
+   "_id": "03KuF8RLjYox23WW",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "A sala se fecha e a única saída é uma corda impossivelmente escorregadia e engordurada para cima.",
+   "weight": 1,
+   "range": [
+    55,
+    56
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zNn0VNVlD8We7mGn.03KuF8RLjYox23WW"
+  },
+  {
+   "_id": "HnoM3gDmwNW3KILw",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Serras circulares mecânicas rolam pela sala num padrão aleatório.",
+   "weight": 1,
+   "range": [
+    57,
+    58
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zNn0VNVlD8We7mGn.HnoM3gDmwNW3KILw"
+  },
+  {
+   "_id": "zqiYa1fdKVZ578D7",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Uma bola de ferro gigante rola de uma câmara escondida para esmagar os aventureiros.",
+   "weight": 1,
+   "range": [
+    59,
+    60
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zNn0VNVlD8We7mGn.zqiYa1fdKVZ578D7"
+  },
+  {
+   "_id": "GPXprApsQ12Xq9qI",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Uma série de placas avisa: \"Não continuem!\", \"Voltem!\", \"Morte Certa!\" Mas não há armadilha nenhuma.",
+   "weight": 1,
+   "range": [
+    61,
+    62
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zNn0VNVlD8We7mGn.GPXprApsQ12Xq9qI"
+  },
+  {
+   "_id": "wIUsQVjzYfHRhk9l",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um canteiro de funghouls vorazes morde e rosna sob os pés.",
+   "weight": 1,
+   "range": [
+    63,
+    64
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zNn0VNVlD8We7mGn.wIUsQVjzYfHRhk9l"
+  },
+  {
+   "_id": "Moj57KVFbLuvZjJB",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Uma bigorna de ferro despenca de um compartimento escondido no teto.",
+   "weight": 1,
+   "range": [
+    65,
+    66
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zNn0VNVlD8We7mGn.Moj57KVFbLuvZjJB"
+  },
+  {
+   "_id": "toKMYGUHZXCAN0JA",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um canhão que dispara teias prende os PJs (<a class=\"eem-cond\" data-eem-condicao=\"entangled\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> ENREDADO</a>).",
+   "weight": 1,
+   "range": [
+    67,
+    68
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zNn0VNVlD8We7mGn.toKMYGUHZXCAN0JA"
+  },
+  {
+   "_id": "xiKFpfgBFCj7P5K6",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Pedras de travessia falsas afundam num poço de areia movediça.",
+   "weight": 1,
+   "range": [
+    69,
+    70
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zNn0VNVlD8We7mGn.xiKFpfgBFCj7P5K6"
+  },
+  {
+   "_id": "25UGQwyNKhmXmySR",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um vento sobrenatural tão feroz que é quase impossível ficar de pé, quanto mais evitar ser jogado contra as paredes.",
+   "weight": 1,
+   "range": [
+    71,
+    72
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zNn0VNVlD8We7mGn.25UGQwyNKhmXmySR"
+  },
+  {
+   "_id": "PnqMR4kuV6etZpnw",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Centenas de escorpiões venenosos saem das rachaduras nas paredes (<a class=\"eem-cond\" data-eem-condicao=\"poisoned\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> ENVENENADO</a>).",
+   "weight": 1,
+   "range": [
+    73,
+    74
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zNn0VNVlD8We7mGn.PnqMR4kuV6etZpnw"
+  },
+  {
+   "_id": "qBc9CV9YWx6b3vGX",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Uma placa de pressão no chão aciona uma máquina que sacode uma colmeia.",
+   "weight": 1,
+   "range": [
+    75,
+    76
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zNn0VNVlD8We7mGn.qBc9CV9YWx6b3vGX"
+  },
+  {
+   "_id": "QB5iXUKLAGRFAD8F",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Se tocada, uma esfera de esmeralda explode numa nuvem de gás hilariante verde.",
+   "weight": 1,
+   "range": [
+    77,
+    78
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zNn0VNVlD8We7mGn.QB5iXUKLAGRFAD8F"
+  },
+  {
+   "_id": "8vlyq84ZbjPDuq7c",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um kobold gargalhando corta a corda que sustenta uma ponte de cordas.",
+   "weight": 1,
+   "range": [
+    79,
+    80
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zNn0VNVlD8We7mGn.8vlyq84ZbjPDuq7c"
+  },
+  {
+   "_id": "rTOExN6QcKrb530Y",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Todas as maçanetas grudam nas mãos como supercola.",
+   "weight": 1,
+   "range": [
+    81,
+    82
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zNn0VNVlD8We7mGn.rTOExN6QcKrb530Y"
+  },
+  {
+   "_id": "O2yvR1n3B8bra9XZ",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Areia enche a sala rapidamente até o teto.",
+   "weight": 1,
+   "range": [
+    83,
+    84
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zNn0VNVlD8We7mGn.O2yvR1n3B8bra9XZ"
+  },
+  {
+   "_id": "HpDvWu0UgHlQNawT",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "O teto é uma lupa translúcida que queima (<a class=\"eem-cond\" data-eem-condicao=\"burning\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> QUEIMANDO</a>).",
+   "weight": 1,
+   "range": [
+    85,
+    86
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zNn0VNVlD8We7mGn.HpDvWu0UgHlQNawT"
+  },
+  {
+   "_id": "a11pcsfz7G94xG1q",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Uma chave está na fechadura da porta de saída; se for tirada, lava derretida escorre da fechadura.",
+   "weight": 1,
+   "range": [
+    87,
+    88
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zNn0VNVlD8We7mGn.a11pcsfz7G94xG1q"
+  },
+  {
+   "_id": "BlisixStZEQyxCui",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Lodo jorra de uma grade de esgoto, enchendo a sala.",
+   "weight": 1,
+   "range": [
+    89,
+    90
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zNn0VNVlD8We7mGn.BlisixStZEQyxCui"
+  },
+  {
+   "_id": "BLKJRYc8HJEhfjDv",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Uma câmara de eco amplifica as vozes, alertando os adversários próximos da presença dos PJs.",
+   "weight": 1,
+   "range": [
+    91,
+    92
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zNn0VNVlD8We7mGn.BLKJRYc8HJEhfjDv"
+  },
+  {
+   "_id": "gtxSibkpgZW3wyx6",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um chão quadriculado como um tabuleiro é marcado com X e O. Pisar num X dispara um canhão.",
+   "weight": 1,
+   "range": [
+    93,
+    94
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zNn0VNVlD8We7mGn.gtxSibkpgZW3wyx6"
+  },
+  {
+   "_id": "4g9kCtAzb6FndSbX",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um cavaleiro mecânico investe com uma lança do alto de um velocípede.",
+   "weight": 1,
+   "range": [
+    95,
+    96
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zNn0VNVlD8We7mGn.4g9kCtAzb6FndSbX"
+  },
+  {
+   "_id": "iA78BuaUOpL2AKU7",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "A saída é um túnel que se estreita até a boca de uma minhoca gigante (a menos que se ache uma porta secreta).",
+   "weight": 1,
+   "range": [
+    97,
+    98
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zNn0VNVlD8We7mGn.iA78BuaUOpL2AKU7"
+  },
+  {
+   "_id": "d3bzGhGOFHAUcid6",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "O chão é coberto de engenhocas que giram manguais, sem deixar espaço para andar com conforto.",
+   "weight": 1,
+   "range": [
+    99,
+    100
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zNn0VNVlD8We7mGn.d3bzGhGOFHAUcid6"
+  }
+ ],
+ "formula": "1d100",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "kuR9TbGJ6P5fEzwm",
+ "sort": 6,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!zNn0VNVlD8We7mGn"
+}

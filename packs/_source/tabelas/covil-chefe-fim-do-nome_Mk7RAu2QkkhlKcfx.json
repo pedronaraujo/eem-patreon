@@ -1,0 +1,779 @@
+{
+ "_id": "Mk7RAu2QkkhlKcfx",
+ "name": "Covil: Chefe, Fim do Nome",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "gIwCaAnnEstbD2Fk",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "gir",
+   "weight": 1,
+   "range": [
+    1,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mk7RAu2QkkhlKcfx.gIwCaAnnEstbD2Fk"
+  },
+  {
+   "_id": "DWeVD26I0vdIQ7Pe",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "frex",
+   "weight": 1,
+   "range": [
+    3,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mk7RAu2QkkhlKcfx.DWeVD26I0vdIQ7Pe"
+  },
+  {
+   "_id": "PRuc7lpDr9IQE5lB",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "gor",
+   "weight": 1,
+   "range": [
+    5,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mk7RAu2QkkhlKcfx.PRuc7lpDr9IQE5lB"
+  },
+  {
+   "_id": "aUfHia2ZvHWYGoxN",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "gar",
+   "weight": 1,
+   "range": [
+    7,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mk7RAu2QkkhlKcfx.aUfHia2ZvHWYGoxN"
+  },
+  {
+   "_id": "2LvfDTIAWfpTQ9VZ",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "dar",
+   "weight": 1,
+   "range": [
+    9,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mk7RAu2QkkhlKcfx.2LvfDTIAWfpTQ9VZ"
+  },
+  {
+   "_id": "0EQKhZSVcoLRLpjj",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "dor",
+   "weight": 1,
+   "range": [
+    11,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mk7RAu2QkkhlKcfx.0EQKhZSVcoLRLpjj"
+  },
+  {
+   "_id": "R1TJcaP3oQPT5CsL",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "frang",
+   "weight": 1,
+   "range": [
+    13,
+    14
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mk7RAu2QkkhlKcfx.R1TJcaP3oQPT5CsL"
+  },
+  {
+   "_id": "tTGYxf4xetWThonQ",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "zil",
+   "weight": 1,
+   "range": [
+    15,
+    16
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mk7RAu2QkkhlKcfx.tTGYxf4xetWThonQ"
+  },
+  {
+   "_id": "yNp8ZckZqEO4l5xh",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "zorn",
+   "weight": 1,
+   "range": [
+    17,
+    18
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mk7RAu2QkkhlKcfx.yNp8ZckZqEO4l5xh"
+  },
+  {
+   "_id": "9nRJSHapI3D5Q7pL",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "kar",
+   "weight": 1,
+   "range": [
+    19,
+    20
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mk7RAu2QkkhlKcfx.9nRJSHapI3D5Q7pL"
+  },
+  {
+   "_id": "JXV84lOk38YxeLVP",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "kra",
+   "weight": 1,
+   "range": [
+    21,
+    22
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mk7RAu2QkkhlKcfx.JXV84lOk38YxeLVP"
+  },
+  {
+   "_id": "LsVo6OkWHv6Qba1s",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "tos",
+   "weight": 1,
+   "range": [
+    23,
+    24
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mk7RAu2QkkhlKcfx.LsVo6OkWHv6Qba1s"
+  },
+  {
+   "_id": "lEfCVe3uJWYmXsjx",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "tan",
+   "weight": 1,
+   "range": [
+    25,
+    26
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mk7RAu2QkkhlKcfx.lEfCVe3uJWYmXsjx"
+  },
+  {
+   "_id": "KfxpWqvB68cLvaps",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "gra",
+   "weight": 1,
+   "range": [
+    27,
+    28
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mk7RAu2QkkhlKcfx.KfxpWqvB68cLvaps"
+  },
+  {
+   "_id": "d3q0gXHXsDCIeQS8",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "thra",
+   "weight": 1,
+   "range": [
+    29,
+    30
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mk7RAu2QkkhlKcfx.d3q0gXHXsDCIeQS8"
+  },
+  {
+   "_id": "1XNX1xtKwVAmxoqj",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "drina",
+   "weight": 1,
+   "range": [
+    31,
+    32
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mk7RAu2QkkhlKcfx.1XNX1xtKwVAmxoqj"
+  },
+  {
+   "_id": "RgJaMSmuK9Ad4jrJ",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "toth",
+   "weight": 1,
+   "range": [
+    33,
+    34
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mk7RAu2QkkhlKcfx.RgJaMSmuK9Ad4jrJ"
+  },
+  {
+   "_id": "aEzkNetaIccLavqr",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "goth",
+   "weight": 1,
+   "range": [
+    35,
+    36
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mk7RAu2QkkhlKcfx.aEzkNetaIccLavqr"
+  },
+  {
+   "_id": "h4v1oPNQm9dm7aV3",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "tros",
+   "weight": 1,
+   "range": [
+    37,
+    38
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mk7RAu2QkkhlKcfx.h4v1oPNQm9dm7aV3"
+  },
+  {
+   "_id": "OAaijsqKcPVFiajN",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "thon",
+   "weight": 1,
+   "range": [
+    39,
+    40
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mk7RAu2QkkhlKcfx.OAaijsqKcPVFiajN"
+  },
+  {
+   "_id": "24NhI8gZAH9OUNlN",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "thron",
+   "weight": 1,
+   "range": [
+    41,
+    42
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mk7RAu2QkkhlKcfx.24NhI8gZAH9OUNlN"
+  },
+  {
+   "_id": "DDJRPCx1xXWNQQAW",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "thar",
+   "weight": 1,
+   "range": [
+    43,
+    44
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mk7RAu2QkkhlKcfx.DDJRPCx1xXWNQQAW"
+  },
+  {
+   "_id": "kDIYVIZhpD8YyPey",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "hoozle",
+   "weight": 1,
+   "range": [
+    45,
+    46
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mk7RAu2QkkhlKcfx.kDIYVIZhpD8YyPey"
+  },
+  {
+   "_id": "cmxvm6dZL6Nd3wco",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "whizzle",
+   "weight": 1,
+   "range": [
+    47,
+    48
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mk7RAu2QkkhlKcfx.cmxvm6dZL6Nd3wco"
+  },
+  {
+   "_id": "rmiOT6cbJvtMfUZi",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "mund",
+   "weight": 1,
+   "range": [
+    49,
+    50
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mk7RAu2QkkhlKcfx.rmiOT6cbJvtMfUZi"
+  },
+  {
+   "_id": "EEXfEkpCjSzYJ9TZ",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "datch",
+   "weight": 1,
+   "range": [
+    51,
+    52
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mk7RAu2QkkhlKcfx.EEXfEkpCjSzYJ9TZ"
+  },
+  {
+   "_id": "Hi8vnOOGlTTFQnP8",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "donk",
+   "weight": 1,
+   "range": [
+    53,
+    54
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mk7RAu2QkkhlKcfx.Hi8vnOOGlTTFQnP8"
+  },
+  {
+   "_id": "5A3B1dLx6kx2kh0s",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "zar",
+   "weight": 1,
+   "range": [
+    55,
+    56
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mk7RAu2QkkhlKcfx.5A3B1dLx6kx2kh0s"
+  },
+  {
+   "_id": "FeypGNpsFzAe8D3A",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "grak",
+   "weight": 1,
+   "range": [
+    57,
+    58
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mk7RAu2QkkhlKcfx.FeypGNpsFzAe8D3A"
+  },
+  {
+   "_id": "WShncr79dyaGnzSi",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "zak",
+   "weight": 1,
+   "range": [
+    59,
+    60
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mk7RAu2QkkhlKcfx.WShncr79dyaGnzSi"
+  },
+  {
+   "_id": "rwAhH4xatnlwSv3C",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "thul",
+   "weight": 1,
+   "range": [
+    61,
+    62
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mk7RAu2QkkhlKcfx.rwAhH4xatnlwSv3C"
+  },
+  {
+   "_id": "J1onSfRM1uMObEGZ",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "nath",
+   "weight": 1,
+   "range": [
+    63,
+    64
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mk7RAu2QkkhlKcfx.J1onSfRM1uMObEGZ"
+  },
+  {
+   "_id": "nruLeP7BT8atlEHV",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "rath",
+   "weight": 1,
+   "range": [
+    65,
+    66
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mk7RAu2QkkhlKcfx.nruLeP7BT8atlEHV"
+  },
+  {
+   "_id": "2qycZEYb6dJYnYKb",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "zog",
+   "weight": 1,
+   "range": [
+    67,
+    68
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mk7RAu2QkkhlKcfx.2qycZEYb6dJYnYKb"
+  },
+  {
+   "_id": "9dZz6FANV0qfiO8p",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "mander",
+   "weight": 1,
+   "range": [
+    69,
+    70
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mk7RAu2QkkhlKcfx.9dZz6FANV0qfiO8p"
+  },
+  {
+   "_id": "6Y6RoMTYurzRH5q9",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "dack",
+   "weight": 1,
+   "range": [
+    71,
+    72
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mk7RAu2QkkhlKcfx.6Y6RoMTYurzRH5q9"
+  },
+  {
+   "_id": "vX8BnwoLkUZq3AES",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "hammer",
+   "weight": 1,
+   "range": [
+    73,
+    74
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mk7RAu2QkkhlKcfx.vX8BnwoLkUZq3AES"
+  },
+  {
+   "_id": "CvJnALftQOeWJWPX",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "snarf",
+   "weight": 1,
+   "range": [
+    75,
+    76
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mk7RAu2QkkhlKcfx.CvJnALftQOeWJWPX"
+  },
+  {
+   "_id": "CSlHnErHzfB2gIRo",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "tor",
+   "weight": 1,
+   "range": [
+    77,
+    78
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mk7RAu2QkkhlKcfx.CSlHnErHzfB2gIRo"
+  },
+  {
+   "_id": "nhVG9yu3chNGF3Aj",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "rat",
+   "weight": 1,
+   "range": [
+    79,
+    80
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mk7RAu2QkkhlKcfx.nhVG9yu3chNGF3Aj"
+  },
+  {
+   "_id": "AJ2A27Hi769LAdsR",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "bag",
+   "weight": 1,
+   "range": [
+    81,
+    82
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mk7RAu2QkkhlKcfx.AJ2A27Hi769LAdsR"
+  },
+  {
+   "_id": "hPswZgCpXAk01zpN",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "bul",
+   "weight": 1,
+   "range": [
+    83,
+    84
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mk7RAu2QkkhlKcfx.hPswZgCpXAk01zpN"
+  },
+  {
+   "_id": "xr3HeHkue9QLfHBi",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "gash",
+   "weight": 1,
+   "range": [
+    85,
+    86
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mk7RAu2QkkhlKcfx.xr3HeHkue9QLfHBi"
+  },
+  {
+   "_id": "DEr3pDUSCimHPyCJ",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "bug",
+   "weight": 1,
+   "range": [
+    87,
+    88
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mk7RAu2QkkhlKcfx.DEr3pDUSCimHPyCJ"
+  },
+  {
+   "_id": "8uKtBpgpiuml74vT",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "luk",
+   "weight": 1,
+   "range": [
+    89,
+    90
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mk7RAu2QkkhlKcfx.8uKtBpgpiuml74vT"
+  },
+  {
+   "_id": "GwBacyAqdmbsXZdk",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "thuk",
+   "weight": 1,
+   "range": [
+    91,
+    92
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mk7RAu2QkkhlKcfx.GwBacyAqdmbsXZdk"
+  },
+  {
+   "_id": "UscDRwJIaQOTmpHi",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "dingle",
+   "weight": 1,
+   "range": [
+    93,
+    94
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mk7RAu2QkkhlKcfx.UscDRwJIaQOTmpHi"
+  },
+  {
+   "_id": "R1zIE7o0TNAiopTd",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "runt",
+   "weight": 1,
+   "range": [
+    95,
+    96
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mk7RAu2QkkhlKcfx.R1zIE7o0TNAiopTd"
+  },
+  {
+   "_id": "tg9GVZIK1RaiH2qv",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "zama",
+   "weight": 1,
+   "range": [
+    97,
+    98
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mk7RAu2QkkhlKcfx.tg9GVZIK1RaiH2qv"
+  },
+  {
+   "_id": "6Bn5OYN35EnZMeqm",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "kull",
+   "weight": 1,
+   "range": [
+    99,
+    100
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mk7RAu2QkkhlKcfx.6Bn5OYN35EnZMeqm"
+  }
+ ],
+ "formula": "1d100",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "kuR9TbGJ6P5fEzwm",
+ "sort": 8,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!Mk7RAu2QkkhlKcfx"
+}

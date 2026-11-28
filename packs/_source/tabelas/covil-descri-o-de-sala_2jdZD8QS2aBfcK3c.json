@@ -1,0 +1,779 @@
+{
+ "_id": "2jdZD8QS2aBfcK3c",
+ "name": "Covil: Descrição de Sala",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "ILOr9lI5wEXHgV79",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um lampião a óleo pende do teto, tremeluzindo. O chão está cheio de pregos enferrujados e tábuas descartadas. Gorgulhos mastigam serragem.",
+   "weight": 1,
+   "range": [
+    1,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!2jdZD8QS2aBfcK3c.ILOr9lI5wEXHgV79"
+  },
+  {
+   "_id": "ehy2lEHT65IhFB1Z",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um banquete fedido e estragado está sobre uma mesa de jantar vazia. Mariposas voam num facho de luz que ilumina uma lareira forrada de ossos.",
+   "weight": 1,
+   "range": [
+    3,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!2jdZD8QS2aBfcK3c.ehy2lEHT65IhFB1Z"
+  },
+  {
+   "_id": "VxS6RJiUFMn9QwRa",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Sombras se estendem de centenas de velas nas paredes. Ratos guincham ao pé de uma estante. Um deles folheia um livro de receitas.",
+   "weight": 1,
+   "range": [
+    5,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!2jdZD8QS2aBfcK3c.VxS6RJiUFMn9QwRa"
+  },
+  {
+   "_id": "bA1jXvCHOx1IrqUI",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Mariposas voam em volta de uma estante empoeirada. Uma estátua despedaçada, que montada forma uma cobra, está espalhada pelo chão.",
+   "weight": 1,
+   "range": [
+    7,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!2jdZD8QS2aBfcK3c.bA1jXvCHOx1IrqUI"
+  },
+  {
+   "_id": "RlmiZ7Jd8h45KiZ0",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Uma fogueira arde no centro da sala. Camas de pele de animal parecem ter sido usadas.",
+   "weight": 1,
+   "range": [
+    9,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!2jdZD8QS2aBfcK3c.RlmiZ7Jd8h45KiZ0"
+  },
+  {
+   "_id": "AVvindDnKx3UtHDa",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Paredes de pedra piscam com vermes luminosos. Ossos de animais meio enterrados seguem por uma passagem estreita sem saída.",
+   "weight": 1,
+   "range": [
+    11,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!2jdZD8QS2aBfcK3c.AVvindDnKx3UtHDa"
+  },
+  {
+   "_id": "PkabGNylCAgpEeYG",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um poço de pedra com um balde rangendo. Lagartos correm em volta, bebendo com avidez.",
+   "weight": 1,
+   "range": [
+    13,
+    14
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!2jdZD8QS2aBfcK3c.PkabGNylCAgpEeYG"
+  },
+  {
+   "_id": "bBpiyFRXabVldtMl",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Uma caverna mofada com estalagmites. Morcegos pendem do teto, piscando preguiçosos.",
+   "weight": 1,
+   "range": [
+    15,
+    16
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!2jdZD8QS2aBfcK3c.bBpiyFRXabVldtMl"
+  },
+  {
+   "_id": "oqfLRDFq2UcjTmLX",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "O aroma de caldo de osso fervendo toma uma cozinha bagunçada. Panelas empilhadas até o teto. Cascas de batata e de cebola cobrem o chão.",
+   "weight": 1,
+   "range": [
+    17,
+    18
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!2jdZD8QS2aBfcK3c.oqfLRDFq2UcjTmLX"
+  },
+  {
+   "_id": "wrHfDjON7Dd19sR0",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Uma espécie de biblioteca antiga. Teias cobrem tudo, e ovos de aranha pendem em cachos de um lustre de latão.",
+   "weight": 1,
+   "range": [
+    19,
+    20
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!2jdZD8QS2aBfcK3c.wrHfDjON7Dd19sR0"
+  },
+  {
+   "_id": "xT1nhifq0rsmNwGH",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um sofá velho com almofadas empoeiradas mas coloridas. Um cabideiro com cartola, chapéu de pirata, chapéu de palha e chapéu de bobo da corte.",
+   "weight": 1,
+   "range": [
+    21,
+    22
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!2jdZD8QS2aBfcK3c.xT1nhifq0rsmNwGH"
+  },
+  {
+   "_id": "E1cmoqeEOsZ8St4z",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um arsenal abandonado com suportes de armas e armaduras enferrujadas. Uma bomba d'água pinga num canto. Duas rãs coaxam sem parar.",
+   "weight": 1,
+   "range": [
+    23,
+    24
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!2jdZD8QS2aBfcK3c.E1cmoqeEOsZ8St4z"
+  },
+  {
+   "_id": "WEW8Rg9Qu6Y1xjki",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um corredor longo e estreito com molduras tortas e vazias. Uma delas, porém, tem o retrato de um goblin ricamente vestido que parece seguir vocês com os olhos.",
+   "weight": 1,
+   "range": [
+    25,
+    26
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!2jdZD8QS2aBfcK3c.WEW8Rg9Qu6Y1xjki"
+  },
+  {
+   "_id": "ngTzBcIKAy9VOakv",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Tábuas do chão rangem e parecem instáveis. Um barril gorduroso vaza um óleo pungente com cheiro de peixe.",
+   "weight": 1,
+   "range": [
+    27,
+    28
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!2jdZD8QS2aBfcK3c.ngTzBcIKAy9VOakv"
+  },
+  {
+   "_id": "ZLLbgHxRqa03XDV8",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Uma espécie de mausoléu com túmulos marcados por runas engraçadas. Moscas zumbem sobre um naco de queijo mofado deixado ao pé de uma sepultura.",
+   "weight": 1,
+   "range": [
+    29,
+    30
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!2jdZD8QS2aBfcK3c.ZLLbgHxRqa03XDV8"
+  },
+  {
+   "_id": "K6Ybd0HE5q683R3M",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Pilhas de gravetos amarrados com barbante. Ao lado, uma pilha de pedras de rio marcadas com letras forma: \"Oi, tudo bem?\"",
+   "weight": 1,
+   "range": [
+    31,
+    32
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!2jdZD8QS2aBfcK3c.K6Ybd0HE5q683R3M"
+  },
+  {
+   "_id": "kEuVGYDEhoz6BYa5",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Uma mesa com quatro cadeiras, um baralho de Rascal Rummy e um ioiô largado. Uma placa na parede diz: \"Sala de Descanso.\"",
+   "weight": 1,
+   "range": [
+    33,
+    34
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!2jdZD8QS2aBfcK3c.kEuVGYDEhoz6BYa5"
+  },
+  {
+   "_id": "ViwgRsQdQOuL0AW6",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Câmara de pedra abobadada, quase como o interior de um forno enorme. Espetos de ferro do tamanho de lanças encostados na parede.",
+   "weight": 1,
+   "range": [
+    35,
+    36
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!2jdZD8QS2aBfcK3c.ViwgRsQdQOuL0AW6"
+  },
+  {
+   "_id": "tNfLSKZnJjYhHlgX",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um depósito cheio de caixas de mantimentos empoeirados, fervilhando de ratos que comem caixas de Nork's Noodles secos.",
+   "weight": 1,
+   "range": [
+    37,
+    38
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!2jdZD8QS2aBfcK3c.tNfLSKZnJjYhHlgX"
+  },
+  {
+   "_id": "XmTJU3wisWIwAtJB",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Entulho e destroços cobrem o chão de uma sala desabada. Um rolo de corda pende de um gancho na parede.",
+   "weight": 1,
+   "range": [
+    39,
+    40
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!2jdZD8QS2aBfcK3c.XmTJU3wisWIwAtJB"
+  },
+  {
+   "_id": "ZZoajK0CrVvGN5zs",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Celas com grades de ferro nas paredes. Palha no chão. Um par de sapatos do tamanho de troll largado. Um dos sapatos tem uma moeda dentro.",
+   "weight": 1,
+   "range": [
+    41,
+    42
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!2jdZD8QS2aBfcK3c.ZZoajK0CrVvGN5zs"
+  },
+  {
+   "_id": "EGk2GtcuLcIW07Cm",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um palco com cortinas xadrez mofadas. Banquinhos enfileirados para uma plateia. Um livro de canções de musical repousa no palco.",
+   "weight": 1,
+   "range": [
+    43,
+    44
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!2jdZD8QS2aBfcK3c.EGk2GtcuLcIW07Cm"
+  },
+  {
+   "_id": "y7WHORl11dRqwZit",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Cheiro apimentado esmagador. Caixas de especiarias e ervas enchem as prateleiras das paredes.",
+   "weight": 1,
+   "range": [
+    45,
+    46
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!2jdZD8QS2aBfcK3c.y7WHORl11dRqwZit"
+  },
+  {
+   "_id": "dh1u1OFuUS9ihRtP",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Cestos com sementes empilhados de qualquer jeito pela sala. Um sino de vento pendurado toca suavemente, apesar de não haver vento.",
+   "weight": 1,
+   "range": [
+    47,
+    48
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!2jdZD8QS2aBfcK3c.dh1u1OFuUS9ihRtP"
+  },
+  {
+   "_id": "dzj16fzovVaUf00b",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um esqueleto inerte com um cachimbo repousa numa cadeira de balanço diante de uma lareira apagada. Ele usa tapa-olho e parece ter estado lendo um livro chamado Tall Tales.",
+   "weight": 1,
+   "range": [
+    49,
+    50
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!2jdZD8QS2aBfcK3c.dzj16fzovVaUf00b"
+  },
+  {
+   "_id": "acFh7i7FabLZgt16",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Dezenas de chaves pendem de argolas numa parede de pedra, perto de um balde de madeira cheio de água vermelho-escura e uma escova.",
+   "weight": 1,
+   "range": [
+    51,
+    52
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!2jdZD8QS2aBfcK3c.acFh7i7FabLZgt16"
+  },
+  {
+   "_id": "luUvY5tW3b39y4I6",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Uma coruja pia de dentro de um relógio de pêndulo oco e quebrado. Uma poltrona fofa com remendos nas almofadas.",
+   "weight": 1,
+   "range": [
+    53,
+    54
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!2jdZD8QS2aBfcK3c.luUvY5tW3b39y4I6"
+  },
+  {
+   "_id": "8wDjOZF4cXBagPih",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Minhocas se contorcem num chão de terra úmida. Um crânio grande de craglizard tem flores brotando das órbitas. Um bloco de notas em branco largado.",
+   "weight": 1,
+   "range": [
+    55,
+    56
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!2jdZD8QS2aBfcK3c.8wDjOZF4cXBagPih"
+  },
+  {
+   "_id": "Zu7muDapgYzl9mGS",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Uma fonte natural borbulha numa rachadura da parede. Musgo cresce em tudo. Um dedal de prata brilhante reluz na água.",
+   "weight": 1,
+   "range": [
+    57,
+    58
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!2jdZD8QS2aBfcK3c.Zu7muDapgYzl9mGS"
+  },
+  {
+   "_id": "A2CliLMmXCuvF8LA",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Ar quente e úmido, sufocante. Um cano grande sibila vapor ao longo do teto; é quente ao toque.",
+   "weight": 1,
+   "range": [
+    59,
+    60
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!2jdZD8QS2aBfcK3c.A2CliLMmXCuvF8LA"
+  },
+  {
+   "_id": "vbeCbFq3KKl9YZ65",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Milhares de grilos cobrem as paredes, cantando tão alto que é difícil pensar. Um esqueleto enorme de peixe fervilha de insetos famintos.",
+   "weight": 1,
+   "range": [
+    61,
+    62
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!2jdZD8QS2aBfcK3c.vbeCbFq3KKl9YZ65"
+  },
+  {
+   "_id": "ksA0Q2vI3zgGYDCd",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um labirinto de Dungeoneer Magazines empilhadas até o teto. Embalagens de comida vazias e latas de Fizzy Wiz.",
+   "weight": 1,
+   "range": [
+    63,
+    64
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!2jdZD8QS2aBfcK3c.ksA0Q2vI3zgGYDCd"
+  },
+  {
+   "_id": "EBsdQWv2NwEqFn97",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Uma sala vazia, exceto por uma teia de aranha gigantesca com uma aranha minúscula. A aranha espera que todos tomem cuidado: ela está trabalhando nessa teia há dezenove anos.",
+   "weight": 1,
+   "range": [
+    65,
+    66
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!2jdZD8QS2aBfcK3c.EBsdQWv2NwEqFn97"
+  },
+  {
+   "_id": "DQvevAMaP9WzH2ib",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um tapete vermelho atravessa o centro de uma sala empoeirada. Cadeiras e sofás juntam poeira. Besouros sobem desajeitados num piano, tocando teclas ao acaso.",
+   "weight": 1,
+   "range": [
+    67,
+    68
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!2jdZD8QS2aBfcK3c.DQvevAMaP9WzH2ib"
+  },
+  {
+   "_id": "uCbvMTMFCXPDS7iY",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Areia cai de vez em quando de um teto de pedra baixo. Não há eco e a sala é apertada. Uma tocha queima fraca do outro lado.",
+   "weight": 1,
+   "range": [
+    69,
+    70
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!2jdZD8QS2aBfcK3c.uCbvMTMFCXPDS7iY"
+  },
+  {
+   "_id": "kmlaeyIx0oN81iY3",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Pedras escuras e molhadas sob os pés. Guttersnails do tamanho de abóboras se arrastam devagar pelo chão.",
+   "weight": 1,
+   "range": [
+    71,
+    72
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!2jdZD8QS2aBfcK3c.kmlaeyIx0oN81iY3"
+  },
+  {
+   "_id": "Drml4hspGZp6RAVv",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Gosma verde escorre de uma grade de esgoto na parede até um ralo. A gosma divide a sala como um rio de lodo, onde uma barata navega numa caixa de fósforos.",
+   "weight": 1,
+   "range": [
+    73,
+    74
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!2jdZD8QS2aBfcK3c.Drml4hspGZp6RAVv"
+  },
+  {
+   "_id": "iVqQNImX8LR0KA03",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um poço de mina instável, sustentado por vigas de madeira. O ar empoeirado é abafado. Tochas ou lampiões revelam veios reluzentes de prata.",
+   "weight": 1,
+   "range": [
+    75,
+    76
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!2jdZD8QS2aBfcK3c.iVqQNImX8LR0KA03"
+  },
+  {
+   "_id": "Wqn7jcCdFhjsPRbh",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Uma câmara larga cheia de galinheiros. Um raio de sol ilumina o centro da sala. Um alimentador mecânico cospe sementes de vez em quando. Uma galinha enorme e superalimentada bica as sementes.",
+   "weight": 1,
+   "range": [
+    77,
+    78
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!2jdZD8QS2aBfcK3c.Wqn7jcCdFhjsPRbh"
+  },
+  {
+   "_id": "2ffhAnXcxWXSjKIt",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Uma grande roda d'água gira devagar. A água respingada molhou o chão. Salamandras pálidas sobem as paredes, lânguidas.",
+   "weight": 1,
+   "range": [
+    79,
+    80
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!2jdZD8QS2aBfcK3c.2ffhAnXcxWXSjKIt"
+  },
+  {
+   "_id": "aVuLwRS1UxhxZIEG",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Montes de brinquedos e jogos de tabuleiro descartados. Um cattypillar dorme sobre um wungalope de pelúcia enorme.",
+   "weight": 1,
+   "range": [
+    81,
+    82
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!2jdZD8QS2aBfcK3c.aVuLwRS1UxhxZIEG"
+  },
+  {
+   "_id": "Z7qtIaSqdXwq3grJ",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Sala de jogos abandonada com personagens sputter-bot de bronze enferrujado: um goblin almofadinha, um welkin atleta, um shrym simpático e um bugbear caipira.",
+   "weight": 1,
+   "range": [
+    83,
+    84
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!2jdZD8QS2aBfcK3c.Z7qtIaSqdXwq3grJ"
+  },
+  {
+   "_id": "Mk29fGEIwUnhE5BG",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Uma câmara de pedra com eco. Tochas nas paredes. Uma bolsa largada cheia de cobras não venenosas se contorcendo.",
+   "weight": 1,
+   "range": [
+    85,
+    86
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!2jdZD8QS2aBfcK3c.Mk29fGEIwUnhE5BG"
+  },
+  {
+   "_id": "LtehKDw0XnBHZUox",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Centopeias correm sobre pedras molhadas. O chão é mole com o que parecem cascas de ovos apodrecendo. Uma lança quebrada está meio afundada na lama.",
+   "weight": 1,
+   "range": [
+    87,
+    88
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!2jdZD8QS2aBfcK3c.LtehKDw0XnBHZUox"
+  },
+  {
+   "_id": "yHpLhSRwmUfE3XHb",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um lampião do tamanho de troll ilumina uma câmara de teto alto. Correntes pendem e chacoalham do teto. Um owligator encara vocês, pendurado de lado numa das correntes.",
+   "weight": 1,
+   "range": [
+    89,
+    90
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!2jdZD8QS2aBfcK3c.yHpLhSRwmUfE3XHb"
+  },
+  {
+   "_id": "zLFsuVcSc5afcnUO",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Fria e ventosa, uma sala de pedra com estátuas sarpathi de obsidiana espreitando dos cantos escuros. Uma pilha de tijolos. Um lampião a óleo espatifado.",
+   "weight": 1,
+   "range": [
+    91,
+    92
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!2jdZD8QS2aBfcK3c.zLFsuVcSc5afcnUO"
+  },
+  {
+   "_id": "sUtQD6AhE5Lk3sIs",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Tapetes de cores vivas com padrões geométricos cobrem as paredes. Todo som é abafado. Uma cesta de frutas repousa numa mesinha.",
+   "weight": 1,
+   "range": [
+    93,
+    94
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!2jdZD8QS2aBfcK3c.sUtQD6AhE5Lk3sIs"
+  },
+  {
+   "_id": "MjCrxRccQhh5c93r",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Trepadeiras brotam das rachaduras e das tábuas soltas. O ar tem cheiro doce. Uma pá jaz ao lado de terra solta. Há um baú vazio enterrado ali.",
+   "weight": 1,
+   "range": [
+    95,
+    96
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!2jdZD8QS2aBfcK3c.MjCrxRccQhh5c93r"
+  },
+  {
+   "_id": "2j6nb6t2XvK73wFw",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "A luz do sol rasga a penumbra de um porão de terra. Uma colmeia zumbe presa a uma parede. Abelhas entram e saem da sala, atarefadas.",
+   "weight": 1,
+   "range": [
+    97,
+    98
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!2jdZD8QS2aBfcK3c.2j6nb6t2XvK73wFw"
+  },
+  {
+   "_id": "nLVBBx284lFSeRJe",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Uma câmara decorada com máscaras de animais, iluminada por um braseiro de ferro. Uma fonte em forma de urso borbulha água fresca.",
+   "weight": 1,
+   "range": [
+    99,
+    100
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!2jdZD8QS2aBfcK3c.nLVBBx284lFSeRJe"
+  }
+ ],
+ "formula": "1d100",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "kuR9TbGJ6P5fEzwm",
+ "sort": 5,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!2jdZD8QS2aBfcK3c"
+}

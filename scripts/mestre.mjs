@@ -1,6 +1,7 @@
 // Ferramentas do Mestre: nova sessão, tabelas rápidas, palavras rúnicas do Wizard.
 import { ID, tpl, estado, tabelaPorChave, lerFlag, gravarFlag } from './util.mjs'
 import { zerarUsos, autoDe, usarItem, rolarTabela } from './automacao.mjs'
+import { gerarCovil, pungeonSala, pungeonChave } from './geradores.mjs'
 
 const { ApplicationV2, HandlebarsApplicationMixin, DialogV2 } = foundry.applications.api
 const { renderTemplate } = foundry.applications.handlebars
@@ -42,6 +43,9 @@ export class PainelMestre extends HandlebarsApplicationMixin(ApplicationV2) {
       rolarRapida: (_e, el) => rolarTabela(el.dataset.chave),
       abrirTabela: (_e, el) => tabelaPorChave(el.dataset.chave).then((t) => t?.sheet.render(true)),
       criacao: PainelMestre.#criacao,
+      gerarCovil: () => gerarCovil(),
+      pungeonSala: () => pungeonSala(),
+      pungeonChave: () => pungeonChave(),
       abrirDiario: (_e, el) => fromUuid(el.dataset.uuid).then((d) => d?.sheet.render(true)),
     },
   }

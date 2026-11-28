@@ -10,6 +10,13 @@ Módulo de Foundry VTT (v14) para o sistema **Land of Eem (Unofficial)** 2.2+. U
 - **Profissões**: as 56 Profissões (168 Habilidades), com as regras.
 - **Tabelas**: Bênçãos, Receitas Alquímicas, palavras rúnicas do Wizard e as tabelas de História (Biografia, Ideais, Defeitos, Missão Pessoal, Relacionamentos) de cada Classe.
 - **Diários** de cada Classe, dos Povos, das Terras Natais e das Profissões.
+- **Adversários**: os 26 do Under Mucklands Adversaries e os de Heroes and Fiends, com ataques, Condições clicáveis e tokens.
+- **Cenários e Aventuras** (diários com tabelas roláveis):
+  - **Under Mucklands** e **Fungal Jungle**: assentamentos, locais, pontos de interesse, zonas, masmorras e covis do gazetteer, com as tabelas de encontros e descobertas.
+  - **Pontos de Interesse do Patreon**: The Peregrine Shipwreck, Raldar's Reliquary e Undertower of the Fallen Fang, com os mapas numerados do Mestre.
+  - **Pungeon Quest**: a aventura completa, com os trocadilhos explicados em português, as 20 Criaturas, os 12 Enigmas, os PNJs prisioneiros, os itens mágicos e o confronto com o Punderlord.
+  - **Gerador de Covis**: nomes, motivos, salas, armadilhas e chefes.
+- **Mapas e Cenas**: o mapa hexagonal do Underlands (com e sem a Fungal Jungle) e os mapas em branco dos 3 Pontos de Interesse, prontos para importar como Cenas.
 
 Os nomes (classes, povos, habilidades, lugares, criaturas) ficam no original em inglês. As regras usam os termos do Livro Básico em português.
 
@@ -19,6 +26,8 @@ Os nomes (classes, povos, habilidades, lugares, criaturas) ficam no original em 
 - **Subir de Nível**: botão com a seta no cabeçalho da ficha. Desconta o XP, traz as duas Habilidades do novo Nível (uma pode virar Profissão) e pede qual Habilidade Aprimorar. As que não estão Aprimoradas saem da ficha. No Nível 10, compra Habilidades extras por 40 XP.
 - **Usar**: cada Habilidade, Benefício e Profissão com automação ganha o botão **Usar** e marcadores de uso na ficha. O cartão no chat rola o Teste (com Vantagem, Desvantagem ou Perícia Superior), mostra o resultado e traz botões para rolar cura e Pavor, aplicar nos alvos, pôr ou curar Condições, aplicar efeitos temporários e rolar nas tabelas. Usos "Uma vez por sessão" esgotados podem ser repetidos gastando 1 Ponto de Missão.
 - **Ferramentas do Mestre**: botão do chapéu de mago na barra de tokens (ou a macro). Inicia uma nova sessão (zera os usos e lista as habilidades de início de sessão) e rola Bênçãos, Receitas Alquímicas, Feitiços, Maldições, Mutações, itens Mundanos, PNJs e o Intruso Errante. Feitiços, Maldições e Mutações vêm do Bestiário PT-BR, se estiver no mundo.
+- **Gerar Covil** (no painel do Mestre): pergunta o número de salas e manda para o Mestre, no chat, um covil completo com nome, motivo, o conteúdo de cada sala, armadilhas e o Chefe.
+- **Pungeon: Nova Sala** e **Pungeon: Chaves** (no painel do Mestre): rolam cada sala, contam as Chaves do grupo, sorteiam Criaturas e Enigmas sem repetir e gastam Chaves em PNJs, itens mágicos, avanço ou no Punderlord. O Nível de Punição (5, 7 ou 10 Chaves) fica nas configurações do módulo.
 - Usos de Combate voltam ao começar e ao terminar um Combate. Efeitos temporários de Combate somem no fim.
 
 ## Instalação

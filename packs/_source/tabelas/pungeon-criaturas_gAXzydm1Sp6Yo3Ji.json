@@ -1,0 +1,329 @@
+{
+ "_id": "gAXzydm1Sp6Yo3Ji",
+ "name": "Pungeon: Criaturas",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "GcVCYgqK13bvyVaL",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Lion, Shellfish, Cheetah: quimera trapaceira que desafia o grupo nas cartas.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!gAXzydm1Sp6Yo3Ji.GcVCYgqK13bvyVaL"
+  },
+  {
+   "_id": "NDqPAtUhuEuhA8AF",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "The Fungoose: gansa festeira que oferece cogumelos mágicos para lamber.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!gAXzydm1Sp6Yo3Ji.NDqPAtUhuEuhA8AF"
+  },
+  {
+   "_id": "MHWbnxLvWL7Ir240",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "The Spelling Bee: abelha bruxa que exige soletrar palavras difíceis.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!gAXzydm1Sp6Yo3Ji.MHWbnxLvWL7Ir240"
+  },
+  {
+   "_id": "vLycnMv3FEIFab7u",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "The Piethon: serpente de massa de torta; se não dá para vencer, coma.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!gAXzydm1Sp6Yo3Ji.vLycnMv3FEIFab7u"
+  },
+  {
+   "_id": "AO36HfoqsGhkC3av",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "The Lichenthrope: arbusto faminto que espalha esporos.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!gAXzydm1Sp6Yo3Ji.AO36HfoqsGhkC3av"
+  },
+  {
+   "_id": "EQADueFFAc69PaoM",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "The Magic Seal: a \"foca mágica\" que guarda a porta dourada.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!gAXzydm1Sp6Yo3Ji.EQADueFFAc69PaoM"
+  },
+  {
+   "_id": "20CMhI8BKwDGnXkG",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Go for the Juggler: trupe de circo yowljack num carro de palhaço.",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!gAXzydm1Sp6Yo3Ji.20CMhI8BKwDGnXkG"
+  },
+  {
+   "_id": "DFR6xuwYyWtj8z2R",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "The Neck Romancer: vampiro com barraca do beijo.",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!gAXzydm1Sp6Yo3Ji.DFR6xuwYyWtj8z2R"
+  },
+  {
+   "_id": "gVZqsdsN2R2b05aq",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "The Bastard Sword: espada falante à procura do pai.",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!gAXzydm1Sp6Yo3Ji.gVZqsdsN2R2b05aq"
+  },
+  {
+   "_id": "86SX7OvPkZoLWs1m",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Poltergeese: gansos fantasmas que arremessam a mobília.",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!gAXzydm1Sp6Yo3Ji.86SX7OvPkZoLWs1m"
+  },
+  {
+   "_id": "dQCiF9uCTOovpqaO",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Flying Carp Pit: fosso de carpas voadoras e um tapete voador encharcado.",
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!gAXzydm1Sp6Yo3Ji.dQCiF9uCTOovpqaO"
+  },
+  {
+   "_id": "ZieDsfhnQidrUvH1",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "The Cackletrice: comediante péssima com plateia cativa.",
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!gAXzydm1Sp6Yo3Ji.ZieDsfhnQidrUvH1"
+  },
+  {
+   "_id": "eAqZJfMOdoKKbNWF",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Anticores: cinco formigas-leão aladas e um labirinto.",
+   "weight": 1,
+   "range": [
+    13,
+    13
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!gAXzydm1Sp6Yo3Ji.eAqZJfMOdoKKbNWF"
+  },
+  {
+   "_id": "c5nfXVK50TnjcAvA",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Skele-ton: esqueleto gigante que pesa uma tonelada.",
+   "weight": 1,
+   "range": [
+    14,
+    14
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!gAXzydm1Sp6Yo3Ji.c5nfXVK50TnjcAvA"
+  },
+  {
+   "_id": "U77xsfHupVrasFMX",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Palligator: jacaré \"amigão\" que quer pegar Chaves emprestadas.",
+   "weight": 1,
+   "range": [
+    15,
+    15
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!gAXzydm1Sp6Yo3Ji.U77xsfHupVrasFMX"
+  },
+  {
+   "_id": "ai3jKG05oURZhFtG",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "The Kaleidoscorpion: escorpião hipnótico numa sala de espelhos.",
+   "weight": 1,
+   "range": [
+    16,
+    16
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!gAXzydm1Sp6Yo3Ji.ai3jKG05oURZhFtG"
+  },
+  {
+   "_id": "5fVV9ZKCz3CWlUUg",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "The Pegagoose: cavalo-ganso que é o único jeito de cruzar o abismo.",
+   "weight": 1,
+   "range": [
+    17,
+    17
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!gAXzydm1Sp6Yo3Ji.5fVV9ZKCz3CWlUUg"
+  },
+  {
+   "_id": "FEbOIi7mbnE9Cbkw",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Human Resourcerer: o feiticeiro do RH e suas advertências.",
+   "weight": 1,
+   "range": [
+    18,
+    18
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!gAXzydm1Sp6Yo3Ji.FEbOIi7mbnE9Cbkw"
+  },
+  {
+   "_id": "uBwyhr0KLCHWgFKX",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "The Asparagoose: justa contra um ganso de aspargo sobre um fosso de espetos.",
+   "weight": 1,
+   "range": [
+    19,
+    19
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!gAXzydm1Sp6Yo3Ji.uBwyhr0KLCHWgFKX"
+  },
+  {
+   "_id": "bSn34WqAReLwvHzm",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "The Hedge Wizard: mago-arbusto, topiarias falantes e um porco-espinho no poço.",
+   "weight": 1,
+   "range": [
+    20,
+    20
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!gAXzydm1Sp6Yo3Ji.bSn34WqAReLwvHzm"
+  }
+ ],
+ "formula": "1d20",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "lrIiWCyHehvhpEdc",
+ "sort": 3,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!gAXzydm1Sp6Yo3Ji"
+}

@@ -1,0 +1,271 @@
+# Chefe do Covil
+
+Role em cada coluna para criar um chefe, como uma Manticore chamada Pelgar the Boneclaw: o primeiro nome junta Início e Fim, e a alcunha junta Início e Fim depois de "the".
+
+
+::: tabela Covil: Chefe, Início do Nome | 1d100
+- [1-2] Vol
+- [3-4] Mar
+- [5-6] Gala
+- [7-8] Rang
+- [9-10] Shan
+- [11-12] Zar
+- [13-14] Xol
+- [15-16] Zun
+- [17-18] Pel
+- [19-20] Danna
+- [21-22] Raxa
+- [23-24] Mal
+- [25-26] Ulda
+- [27-28] Ran
+- [29-30] Mog
+- [31-32] Saga
+- [33-34] Elga
+- [35-36] Zula
+- [37-38] Qual
+- [39-40] Or
+- [41-42] Kala
+- [43-44] Zam
+- [45-46] Zan
+- [47-48] Gormo
+- [49-50] Rona
+- [51-52] Zora
+- [53-54] Xina
+- [55-56] Morga
+- [57-58] Oom
+- [59-60] Sinn
+- [61-62] Weldo
+- [63-64] Kel
+- [65-66] Rez
+- [67-68] Jor
+- [69-70] Jadu
+- [71-72] Dawa
+- [73-74] Snarfle
+- [75-76] Chunken
+- [77-78] Lorga
+- [79-80] Quag
+- [81-82] Iza
+- [83-84] Raka
+- [85-86] Drak
+- [87-88] Mor
+- [89-90] Varn
+- [91-92] Darwig
+- [93-94] War
+- [95-96] Rogo
+- [97-98] Kang
+- [99-100] Jun
+:::
+
+::: tabela Covil: Chefe, Fim do Nome | 1d100
+- [1-2] gir
+- [3-4] frex
+- [5-6] gor
+- [7-8] gar
+- [9-10] dar
+- [11-12] dor
+- [13-14] frang
+- [15-16] zil
+- [17-18] zorn
+- [19-20] kar
+- [21-22] kra
+- [23-24] tos
+- [25-26] tan
+- [27-28] gra
+- [29-30] thra
+- [31-32] drina
+- [33-34] toth
+- [35-36] goth
+- [37-38] tros
+- [39-40] thon
+- [41-42] thron
+- [43-44] thar
+- [45-46] hoozle
+- [47-48] whizzle
+- [49-50] mund
+- [51-52] datch
+- [53-54] donk
+- [55-56] zar
+- [57-58] grak
+- [59-60] zak
+- [61-62] thul
+- [63-64] nath
+- [65-66] rath
+- [67-68] zog
+- [69-70] mander
+- [71-72] dack
+- [73-74] hammer
+- [75-76] snarf
+- [77-78] tor
+- [79-80] rat
+- [81-82] bag
+- [83-84] bul
+- [85-86] gash
+- [87-88] bug
+- [89-90] luk
+- [91-92] thuk
+- [93-94] dingle
+- [95-96] runt
+- [97-98] zama
+- [99-100] kull
+:::
+
+::: tabela Covil: Chefe, Início da Alcunha | 1d100
+- [1-2] Gunk
+- [3-4] Gutter
+- [5-6] Slime
+- [7-8] Rot
+- [9-10] Death
+- [11-12] Thunder
+- [13-14] Flame
+- [15-16] Ice
+- [17-18] Pitch
+- [19-20] Bone
+- [21-22] Canker
+- [23-24] Warp
+- [25-26] Wither
+- [27-28] Vorpal
+- [29-30] Blood
+- [31-32] Ooze
+- [33-34] Scratch
+- [35-36] Rag
+- [37-38] Nag
+- [39-40] Hag
+- [41-42] Slag
+- [43-44] Gnash
+- [45-46] Dread
+- [47-48] Skitter
+- [49-50] Chitter
+- [51-52] Whistle
+- [53-54] Scramble
+- [55-56] Quiver
+- [57-58] Wriggle
+- [59-60] Wiggle
+- [61-62] Howl
+- [63-64] Snag
+- [65-66] Crag
+- [67-68] Rumble
+- [69-70] Crumble
+- [71-72] Bite
+- [73-74] Stink
+- [75-76] Blight
+- [77-78] Gut
+- [79-80] Venom
+- [81-82] Crud
+- [83-84] Man
+- [85-86] King
+- [87-88] Snaggle
+- [89-90] Grave
+- [91-92] Tomb
+- [93-94] Mean
+- [95-96] Vile
+- [97-98] Sour
+- [99-100] Murk
+:::
+
+::: tabela Covil: Chefe, Fim da Alcunha | 1d100
+- [1-2] rot
+- [3-4] gut
+- [5-6] foot
+- [7-8] tooth
+- [9-10] finger
+- [11-12] toes
+- [13-14] maw
+- [15-16] eyes
+- [17-18] tongue
+- [19-20] mouth
+- [21-22] claw
+- [23-24] belly
+- [25-26] rattle
+- [27-28] thumper
+- [29-30] blight
+- [31-32] gnasher
+- [33-34] render
+- [35-36] bite
+- [37-38] muncher
+- [39-40] bones
+- [41-42] stepper
+- [43-44] bad
+- [45-46] talon
+- [47-48] fang
+- [49-50] hook
+- [51-52] barb
+- [53-54] whip
+- [55-56] stain
+- [57-58] reaver
+- [59-60] weaver
+- [61-62] breath
+- [63-64] kill
+- [65-66] pincher
+- [67-68] maker
+- [69-70] shaker
+- [71-72] paw
+- [73-74] ripper
+- [75-76] killer
+- [77-78] lurker
+- [79-80] face
+- [81-82] slayer
+- [83-84] screamer
+- [85-86] yowler
+- [87-88] runner
+- [89-90] blade
+- [91-92] scrapper
+- [93-94] mugger
+- [95-96] horn
+- [97-98] skin
+- [99-100] dagger
+:::
+
+::: tabela Covil: Chefe, Criatura | 1d100
+- [1-2] Bandit
+- [3-4] Chimera
+- [5-6] Clunch Dragon
+- [7-8] Crawlbad
+- [9-10] Cultist
+- [11-12] Dragon
+- [13-14] Drake
+- [15-16] Dratch
+- [17-18] Dweorg
+- [19-20] Ettin
+- [21-22] Felmog Knight
+- [23-24] Gangster
+- [25-26] Gator
+- [27-28] Giant
+- [29-30] Giant Inkpot Spider
+- [31-32] Gwarglebeast
+- [33-34] Humongoose
+- [35-36] Hydreel
+- [37-38] Kobold
+- [39-40] Krabrak
+- [41-42] Kraken
+- [43-44] Manticore
+- [45-46] Mercenary
+- [47-48] Mung
+- [49-50] Orch
+- [51-52] Phantasm
+- [53-54] Pirate
+- [55-56] Punkin
+- [57-58] Reef Nyad
+- [59-60] Rival Dungeoneer
+- [61-62] Riversaur
+- [63-64] Sargog
+- [65-66] Sarpathi Hierophant
+- [67-68] Sarpathi Reaver
+- [69-70] Scumseer
+- [71-72] Sharkuni
+- [73-74] Skrokwing
+- [75-76] Sorcerer
+- [77-78] Terrorsaur
+- [79-80] Thoad
+- [81-82] Tommyknacker
+- [83-84] Troggle
+- [85-86] Troll
+- [87-88] Vampire
+- [89-90] Warrior
+- [91-92] Warsp
+- [93-94] Weorg
+- [95-96] Werewolf
+- [97-98] Witch
+- [99-100] Yowljack
+:::
+
+A criatura indica o tipo de adversário; use as estatísticas do Livro Básico, do Bestiário ou dos adversários do Patreon e ajuste o Nível ao grupo.
