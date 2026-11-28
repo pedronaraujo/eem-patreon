@@ -1,0 +1,302 @@
+id: unicorn
+nome: Unicorn
+fonte: "The Unicorn Class Playtest V1 (Patreon)"
+arte: unicorn
+classe_e_povo: unicorn
+descricao: >-
+  Unicorns podem ter fama de criaturas brilhantes e majestosas (o que é totalmente verdade), mas também são, de fato,
+  alguns dos seres mais poderosos e firmes que existem. Guardiões dos ermos, ajudam as coisas a crescer e defendem a terra
+  da corrupção. Como os Gnomos, a Classe Unicorn também é o Povo do personagem.
+jogue: Jogue de Unicorn se quiser ser um aliado resistente e poderoso da natureza, capaz de curar e manejar magia.
+coragem: {base: 13, atributo: vim}
+pavor: d10
+
+beneficios:
+  - grupo: Equine Body
+    escolha: todos
+    intro: Todo Unicorn compartilha as três características a seguir.
+    itens:
+      - id: item-restrictions
+        nome: Item Restrictions
+        texto: >-
+          Unicorns não usam armas e não podem vestir equipamentos que não poderiam ser usados por um cavalo. Eles não
+          sofrem Desvantagem em rolagens de Pavor por estarem desarmados.
+        auto: {passivo: true}
+      - id: mount
+        nome: Mount
+        texto: Unicorns carregam confortavelmente 1 passageiro e ficam Sobrecarregados com mais passageiros.
+        auto: {passivo: true}
+      - id: pure-heart
+        nome: Pure Heart
+        texto: Unicorns ganham +1 de Coragem por Nível.
+        auto: {efeitos: [{key: system.courage.max, type: add, value: "@level"}]}
+  - grupo: Choose a Hair Color
+    escolha: 1
+    intro: A crina de um Unicorn é um reflexo de seu espírito interior.
+    itens:
+      - id: hair-pastel
+        nome: Pastel
+        texto: O Unicorn pode perder a quantidade desejada de Coragem para curar um aliado em Curta distância na mesma quantidade (uma vez por aliado a cada sessão).
+        auto: {transferir_coragem: cura}
+      - id: hair-neon
+        nome: Neon
+        texto: O Unicorn pode gastar 5 de Coragem para fazer uma Ação ou Movimento adicional numa rodada de Conflito (uma vez por rodada).
+        auto: {rolar: [{rotulo: "Gastar 5 de Coragem", formula: "5", tipo: gasto_coragem}]}
+      - id: hair-dark
+        nome: Dark
+        texto: O Unicorn pode perder a quantidade desejada de Coragem para somar a mesma quantidade a uma rolagem de Pavor.
+        auto: {transferir_coragem: pavor}
+  - grupo: Choose a Favored Terrain
+    escolha: 1
+    intro: Unicorns são os guardiões da natureza e se sentem mais à vontade num certo tipo de terreno.
+    itens:
+      - id: terrain-forests
+        nome: Forests & Meadows
+        texto: Ganhe +3 de Coragem Temporária em florestas e campinas. O grupo do Unicorn viaja normalmente em florestas.
+        auto: {coragem_temporaria: 3}
+      - id: terrain-mountains
+        nome: Mountains & Hills
+        texto: Ganhe +3 de Coragem Temporária em montanhas e colinas. O grupo do Unicorn viaja normalmente por montanhas.
+        auto: {coragem_temporaria: 3}
+      - id: terrain-swamps
+        nome: Swamps & Marshes
+        texto: Ganhe +3 de Coragem Temporária em pântanos e brejos. O grupo do Unicorn viaja normalmente em pântanos.
+        auto: {coragem_temporaria: 3}
+
+habilidades:
+  1:
+    - id: swifthoof
+      nome: Swifthoof
+      texto: "Teste de Atletismo: Uma vez por sessão, realize uma façanha atlética além das capacidades de um aventureiro comum."
+      exemplo:
+        cenario: Um ladrão está fugindo, disparando pela esquina através de uma multidão.
+        solucao: "“Vou saltar para os telhados e tentar pular de volta para a rua para cortar o caminho dele!”"
+      auto: {uso: sessao, teste: athletics}
+    - id: healing-flowers
+      nome: Healing Flowers
+      texto: >-
+        Lindas flores mágicas brotam aos pés do Unicorn. Uma vez por sessão, fora de Conflito, cure todos os aliados em
+        1d6 de Coragem. Quando o Unicorn acampa, ele e todos os aliados curam +2 de Coragem após comida e descanso.
+      auto: {uso: sessao, rolar: [{rotulo: Curar todos os aliados, formula: 1d6, tipo: cura_grupo}]}
+  2:
+    - id: calming-presence
+      nome: Calming Presence
+      texto: >-
+        Jovens se acalmam instantaneamente na presença do Unicorn. Teste de Charme: Uma vez por sessão, acalme o temperamento
+        ou o humor de alguém com uma palavra tranquilizadora. Num Conflito, isso precisa ser feito antes de o Combate
+        começar; sofre Desvantagem contra Campeões e não funciona em mortos-vivos.
+      auto: {uso: sessao, teste: charm}
+    - id: friend-to-many
+      nome: Friend to Many
+      texto: "Teste de Sobrevivência: Uma vez por sessão, crie um contato amigável nos ermos, seja do povo ou um animal, para ajuda ou conselho."
+      exemplo:
+        cenario: A pessoa que o grupo devia encontrar na floresta sumiu, e não há sinal do que aconteceu.
+        solucao: "“Vou perguntar ao esquilo que mora nesta árvore aqui perto se ele viu ou ouviu algo estranho.”"
+      auto: {uso: sessao, teste: wilderness}
+  3:
+    - id: dazzling-aura
+      nome: Dazzling Aura
+      texto: >-
+        Teste de Vitalidade: Uma vez por sessão, fora de Conflito, deslumbre, distraia ou impressione um PNJ, ou espante um
+        grupo de Capangas. Ataque: Uma vez por Combate, em um 6+, Atordoe um alvo.
+      auto: {uso: sessao, teste: vitality, extra: {uso: combate, ataque: true, alvo_min: 6, condicao_alvo: {6: stunned, 9: stunned, 12: stunned}}}
+    - id: penetrating-gaze
+      nome: Penetrating Gaze
+      texto: >-
+        Unicorns são excelentes juízes de caráter e têm forte intuição. Teste de Percepção: Uma vez por sessão, descubra
+        ou invente a motivação ou os desejos de um PNJ. Ação Instantânea.
+      exemplo:
+        cenario: Uma figura suspeita de manto preto não para de encarar o grupo do outro lado da taverna.
+        solucao: "“Dá para ver que essa pessoa está nervosa em nos atacar e só quer ir embora antes de cometer o erro.”"
+      auto: {uso: sessao, teste: perception, instantanea: true}
+  4:
+    - id: hale-and-hearty
+      nome: Hale and Hearty
+      texto: Ganhe +1 de Bloqueio e imunidade a doenças, mutações e maldições. Uma vez por Combate, recupere 1d6 de Coragem.
+      auto: {uso: combate, efeitos: [{key: system.block, type: add, value: 1}], rolar: [{rotulo: Recuperar Coragem, formula: 1d6, tipo: cura_propria}]}
+    - id: warden-of-the-wilderness
+      nome: Warden of the Wilderness
+      texto: >-
+        Unicorns são rastreadores e desbravadores experientes. Teste de Sobrevivência: Uma vez por sessão, crie uma pista
+        para ajudar a rastrear um alvo, OU crie um marco ou característica num local selvagem. Ação Instantânea.
+      exemplo:
+        cenario: A herbalista do vilarejo desapareceu sem deixar rastro, e os outros aldeões acham que ela foi levada por fantasmas.
+        solucao: "“Olhem! Ali está a cesta da herbalista caída no chão, e pegadas indo para lá!”"
+      auto: {uso: sessao, teste: wilderness, instantanea: true}
+  5:
+    - id: nature-magic
+      nome: Nature Magic
+      texto: >-
+        Teste de Sobrevivência: Uma vez por sessão, o Unicorn pode realizar magia da natureza — como fazer plantas crescerem,
+        manipular a terra, influenciar animais comuns etc. O feitiço é aberto, mas deve se relacionar tematicamente com a natureza.
+      exemplo:
+        cenario: Uma horda de bandidos persegue o grupo floresta adentro.
+        solucao: "“Vou fazer uma parede de espinheiros crescer rapidamente do chão para bloqueá-los e prendê-los!”"
+      auto: {uso: sessao, teste: wilderness}
+    - id: mighty-steed
+      nome: Mighty Steed
+      texto: >-
+        Ganhe +6 de Inventário. O Unicorn nunca fica Cansado por viajar e pode carregar confortavelmente +1 passageiro.
+        Quando um aliado monta o Unicorn, o Unicorn pode escolher sofrer o Pavor físico do aliado.
+      auto: {passivo: true, efeitos: [{key: system.inventory.max, type: add, value: 6}]}
+  6:
+    - id: gnome-companion
+      nome: Gnome Companion
+      texto: >-
+        O Unicorn tem um gnomo companheiro corajoso que ainda não conquistou seu título gnomesco. Pode ser jovem ou velho,
+        mas é um aventureiro inexperiente aprendendo o ofício. Escolha uma Habilidade de Gnomo dos Níveis 1 a 4. O gnomo é
+        especialmente útil para usar itens e interagir com o ambiente pelo Unicorn. O gnomo pode atacar no lugar do Unicorn
+        em Combate (1d8 de Pavor). Todo Pavor do gnomo vai para o Unicorn, e ambos são Derrotados ao mesmo tempo.
+      auto: {rolar: [{rotulo: Ataque do gnomo, formula: 1d8, tipo: pavor}]}
+    - id: thunder-hooves
+      nome: Thunder Hooves
+      texto: "Ataque: Uma vez por Combate, mire em todos os Adversários em Curta distância. Num Acerto Crítico, eles ficam Prostrados."
+      auto: {uso: combate, ataque: true, condicao_alvo: {12: prone}}
+  7:
+    - id: beacon-of-hope
+      nome: Beacon of Hope
+      texto: >-
+        Teste de Inspirar: Uma vez por sessão, em um 6+, cure um aliado em 1d10 de Coragem ou cure APAVORADO, ENFRAQUECIDO
+        ou ENFEITIÇADO de um aliado. Além disso, o Unicorn não pode ficar Enfeitiçado. Mortos-vivos e Adversários malignos
+        sofrem –1 de Pavor em Longa distância do Unicorn, e o Unicorn causa +1 de Pavor contra esses inimigos.
+      auto: {uso: sessao, teste: inspire, alvo_min: 6, rolar: [{rotulo: Cura, formula: 1d10, tipo: cura}], curar_condicoes: {1: [frightened, weakened, ensorcelled]}}
+    - id: star-magic
+      nome: Star Magic
+      texto: >-
+        Teste de Brio: Uma vez por sessão, o Unicorn pode realizar magia estelar — qualquer coisa ligada a luz e calor.
+        O feitiço é aberto, mas deve se relacionar tematicamente com estrelas.
+      exemplo:
+        cenario: Uma parede de gelo bloqueia o caminho numa masmorra congelada.
+        solucao: "“Com uma explosão cintilante de luz escaldante, vou derreter a parede de gelo.”"
+      auto: {uso: sessao, teste: mettle}
+  8:
+    - id: dream-quest
+      nome: Dream Quest
+      texto: >-
+        Teste de Terras: Uma vez por sessão, o Unicorn pode contatar uma pessoa específica (se ela estiver dormindo) ou
+        visitar um local pelo reino dos sonhos. O ambiente onírico é nebuloso e imperfeito e dura apenas alguns minutos.
+      exemplo:
+        cenario: O grupo está numa missão para salvar sua amiga, uma knight-errant chamada Hada, das entranhas de uma masmorra de Felmog.
+        solucao: "“Vou tentar contatar Hada à noite. Quero perguntar se ela descobriu algo sobre os captores e também vou tentar reconhecer o lugar.”"
+      auto: {uso: sessao, teste: realms}
+    - id: horn-blast
+      nome: Horn Blast
+      texto: Uma vez por Combate, o Unicorn pode fazer um Ataque à distância ou corpo a corpo contra um alvo, disparando energia do chifre.
+      auto:
+        uso: combate
+        ataque: true
+        resultados:
+          1: "Um aliado no alcance sofre [[/r 1d6]] de Pavor."
+          3: "O alvo fica com +1 de Defesa por uma rodada."
+          6: "Cause [[/r 2d6]] de Pavor."
+          9: "Cause [[/r 3d6]] de Pavor."
+          12: "Cause [[/r 4d6]] de Pavor."
+  9:
+    - id: counsel-of-thalatos
+      nome: Counsel of Thalatos
+      texto: >-
+        O Unicorn pode buscar conselho para guiá-lo em sua missão, conjurando uma projeção astral de unicórnios sábios.
+        Teste de Conhecimento: Uma vez por sessão, em um 6+, escolha uma das opções:
+      opcoes:
+        - Invente um saber mítico na Land of Eem.
+        - Faça ao Mestre uma pergunta sobre qualquer coisa relacionada à aventura e receba a resposta que o mestre do saber mais sábio de Eem saberia.
+        - Tenha uma vaga impressão do futuro. Pergunte ao Mestre o que provavelmente acontecerá se uma certa escolha for feita.
+      exemplo:
+        cenario: O grupo está sendo perseguido por um bando de dracos voadores.
+        solucao: "“Dizem que este lugar foi pisoteado por ogros nos dias primordiais de Eem, e seus passos abriram trincheiras na terra. Devemos achar abrigo daqueles dracos.”"
+      auto: {uso: sessao, teste: lore, alvo_min: 6}
+    - id: rainbow-strider
+      nome: Rainbow Strider
+      texto: >-
+        Ganhe +1 de Velocidade. Uma vez por sessão, ganhe um breve momento de voo, ou crie uma ponte de arco-íris que pode
+        se conectar a algo até Longa distância. Teste de Viagem: A cada sessão, transporte o grupo por 2d6 Hexágonos ao
+        viajar em terreno normal ou no terreno favorito do Unicorn.
+      auto: {uso: sessao, rolar: [{rotulo: Hexágonos percorridos, formula: 2d6, tipo: generico}]}
+  10:
+    - id: vorpal-horn
+      nome: Vorpal Horn
+      texto: >-
+        Aumente o Pavor para 1d12. Num Acerto Crítico, o Unicorn pode causar uma Lesão Permanente. Teste de Potência:
+        Uma vez por sessão, corte qualquer material.
+      auto: {uso: sessao, teste: might, efeitos: [{key: system.dreadDie, type: override, value: d12}]}
+    - id: excelsior
+      nome: Excelsior!
+      texto: Todos no grupo, incluindo o Unicorn, podem aumentar qualquer Perícia para +3 e aprimorar uma Habilidade de um Nível anterior.
+      auto: {passivo: true}
+
+historia:
+  biografia_pergunta: O que levou você a se tornar um herói errante de Eem? Crie, role ou escolha uma resposta.
+  biografia:
+    - Desde jovem treinei corpo, mente e espírito, levando-me ao limite — pois sempre soube que era meu destino atravessar os Gates of Thalatos para proteger a Land of Eem.
+    - Fui expulso da Isle of Therafin por ser impetuoso, e agora sou um pária — mas vou provar meu valor.
+    - Passei cem anos protegendo meu pedaço de terra, mas um grande mal cresce além dele, e alguém precisa enfrentá-lo de frente.
+    - Falhei em proteger meu território das forças da escuridão e da corrupção, mas um dia voltarei e endireitarei as coisas.
+    - Fiz um voto sagrado de desafiar a maldade e derrubar os tiranos que oprimem a Land of Eem.
+    - Nunca pretendi sair da Isle of Therafin e estava contente em ficar entre suas belas fronteiras, mas acabei sentindo um forte chamado e a responsabilidade de ajudar o mundo lá fora.
+  aliado: Talvez um gnomo vigilante, um bicho amigável ou um knight-errant andarilho.
+  rival: Talvez um vilão maligno, um tycoon vil ou uma criatura poderosa.
+  ideais:
+    - Salvar alguém indefeso do perigo.
+    - Derrotar um Adversário ou vilão maligno.
+    - Arriscar tudo pela honra e pela justiça.
+    - Proteger a natureza do mal.
+    - Encorajar alguém a seguir seus sonhos.
+    - Fazer uma última resistência galante contra probabilidades desfavoráveis.
+  defeitos:
+    - Julgar alguém precipitadamente.
+    - Usar a força bruta numa situação delicada.
+    - Ameaçar alguém para fazer o que eu quero.
+    - Dizer a verdade quando é muito inconveniente.
+    - Recusar descanso mesmo quando é prudente.
+    - Recusar pagamento por um trabalho bem feito.
+  missoes:
+    - Derrubar o tirano ___, que ameaça o próprio equilíbrio do nosso mundo natural.
+    - Impedir que ___ seja corrompido(a) por ___.
+    - Seguir ___ rumo ao perigo e assumir sua Missão Pessoal.
+    - Recuperar ___ das garras de ___.
+    - Encontrar ___ e recuperar seus segredos perdidos.
+    - Forjar uma aliança com ___ para proteger a Land of Eem de ___.
+  relacionamentos:
+    - ___ não faria mal a uma mosca, então vou protegê-lo(a) até meu último suspiro.
+    - O mal e a escuridão vão consumir ___ se eu não o(a) guiar.
+    - Apesar de não concordarmos em tudo, respeito a profundidade das convicções de ___ e admiro sua coragem.
+    - ___ é bruto(a) e grosseiro(a), então darei conselhos quando puder.
+    - ___ me faz rir, trazendo alegria e leveza mesmo nos tempos mais sombrios.
+    - ___ e eu nos cruzamos nos ermos e criamos laços pelo amor à natureza.
+    - ___ precisa entender que eu não sou o cavalo dele(a)!
+    - Não se deve confiar em ___, não até provar seu valor.
+
+povo:
+  id: unicorn
+  nome: Unicorns
+  descricao: >-
+    Dizem que todos os unicorns vêm da lendária Land of Thalatos, que os jovens unicorns deixam para embarcar em missões
+    nobres pela Land of Eem. Só os unicorns anciões que se provaram por feitos heroicos se consagram guardiões de Eem.
+    Orgulhosos, poderosos e justos, os unicorns são protetores ferrenhos da natureza. Frequentemente recebem títulos como
+    Warden, Watcher ou Wayfinder, e essas criaturas majestosas inspiram esperança em quem ama a natureza e intimidam
+    todos que querem fazer-lhe mal.
+  nomes: Xorgana, Sunshara, Wistani, Kandessa, Paldar, Kreldar, Sterlonis, Thundorn
+  tamanho: [big]
+  pericias:
+    bonus: [mettle, vitality, wilderness]
+    penalidade: [trickery, tinker, nimbleness]
+  terras_natais: [Thalatos]
+  beneficios:
+    - {id: bulky-build, nome: Bulky Build, tipo: Ancestral, texto: O PJ pode carregar confortavelmente +1 passageiro.}
+    - {id: critterspeak, nome: Critterspeak, tipo: Ancestral, texto: "O PJ pode conversar e Negociar com bichos, animais e insetos."}
+    - {id: fast, nome: Fast, tipo: Ancestral, texto: "O PJ tem Velocidade 2 (pode se mover 2 faixas de distância por vez)."}
+  peculiaridades:
+    - {id: all-hooves, nome: All Hooves, tipo: Ancestral, texto: O PJ sofre Desvantagem em qualquer Teste que exija destreza manual.}
+    - {id: hunted, nome: Hunted, tipo: Ancestral, texto: "Personagens nefastos costumam caçar o PJ. A cada sessão, a critério do Mestre, um BOUNTY HUNTER ou algo do tipo pode aparecer para atacar o Unicorn."}
+  terra_natal_texto: >-
+    <h3>Thalatos</h3><p>A lenda conta que, há eras, uma estrela mágica despencou do céu e atingiu uma ilha na costa oeste
+    de Eem. A estrela partiu em dois a grande montanha de Thalatos, abrindo um vale tremendo e lançando a ilha para fora
+    do tempo e do espaço.</p><p>Dizem que o vale, conhecido como Gates of Thalatos, separa o lar de todos os unicorns da
+    Land of Eem como um desafio belo e mortal — uma maravilha natural de pedra antiga, terra rasgada, árvores majestosas e
+    poeira estelar cintilante. Atravessar os Gates até a Land of Eem é uma provação que só os pôneis mais firmes, os mais
+    puros de coração, conseguem cumprir.</p><p>Não existe estrada, canal ou mar para chegar a Thalatos a partir da Land of
+    Eem. É impossível sem magia, e por isso poucos têm a chance de ver a incrível beleza da terra natal dos unicorns.</p>
+  proficiencias: [Conhecimento Animal, Conhecimento Arcano, Resistência, Saltar, Correr]
+  equipamento: >-
+    Unicorns não começam com equipamento. Em vez disso, ganham 4 XP para aumentar suas Perícias (que devem ser gastos antes de jogar).
+  xp_inicial: 4

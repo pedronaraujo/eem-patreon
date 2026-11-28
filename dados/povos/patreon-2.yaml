@@ -1,0 +1,240 @@
+- id: finfolk
+  nome: Finfolk
+  descricao: >-
+    Espalhados pela Land of Eem em lagos, rios, canais e oceanos, os finfolk entram cada vez mais na sociedade em geral.
+    Especialmente nos Mucklands, os finfolk tendem a ficar juntos para alcançar seus objetivos e explorar os arredores em
+    segurança. Sendo um povo da água, alguns costumes e tradições de outros povos ainda são novidade para eles. Todos os
+    finfolk conseguem respirar debaixo d'água.
+  nomes: Panyo, Quish, Ooble, Finnbar, Blubli, Attem, Noey, Benthik
+  tamanho: [small, medium, big]
+  pericias: {bonus: [perception, vitality, athletics], penalidade: [realms, charm, lore]}
+  terras_natais: [Scalawag Strand, River Country, The Quagmash]
+  beneficios:
+    - {id: swim-like-a-fish-finfolk, nome: Swim Like A Fish, tipo: Ancestral, texto: O PJ tem Proficiência em Nadar e Velocidade 2 na água., auto: {proficiencia: Nadar}}
+    - {id: slippery-scales, nome: Slippery Scales, tipo: Ancestral, texto: O PJ ganha Vantagem para escapar de amarras e de ficar Enredado.}
+    - {id: school, nome: School, tipo: Cultural, texto: O PJ pode escolher uma Proficiência adicional da sua Terra Natal., auto: {proficiencia_extra: 1}}
+  peculiaridades:
+    - {id: stay-hydrated-finfolk, nome: Stay Hydrated, tipo: Ancestral, texto: "Viver fora d'água o tempo todo dá sede. O PJ precisa molhar a pele todo dia (pode usar uma Ração para isso). Se não fizer, fica Cansado até conseguir.", auto: {condicao_propria_botao: tired}}
+    - {id: stinky, nome: Stinky, tipo: Ancestral, texto: "Povos que não vivem perto da água não gostam do cheiro. O PJ sofre –1 de Charme ao interagir com povos que não vivem perto da água."}
+  extra: {respira_agua: true}
+
+- id: flitterfolk
+  nome: Flitterfolk
+  descricao: >-
+    Diminuto povo-morcego de narizes proeminentes e braços alados, os flitterfolk são quase como diabretes peludos. Têm um
+    ótimo senso de humor, e suas vozes estridentes ecoam pelas cavernas como canto de pássaros. Nativos dos Underlands, os
+    flitterfolk costumam viver em pequenas comunidades de cavernas, caçando crag oysters e pastoreando colônias de weevils.
+    Poucos flitterfolk já se aventuraram nos Overlands. Só de pensar nisso é como a pessoa comum desejar mergulhar no fundo
+    do mar. Todos os flitterfolk voam, mas voar para eles é como correr para humanos, então se cansam relativamente rápido.
+  nomes: Fluter, Keel, Tragg, Kalka, Gleaner, Volan, Skimmon, Swit
+  tamanho: [small]
+  pericias: {bonus: [perception, nimbleness, sneak], penalidade: [might, mettle, lore]}
+  terras_natais: [The Underlands, Grimly Wood]
+  beneficios:
+    - {id: echolocation, nome: Echolocation, tipo: Ancestral, texto: "Flitterfolk são navegadores experientes nos Underlands e à noite. Uma vez por sessão, ganhe Vantagem num Teste de Viagem em qualquer dessas circunstâncias.", auto: {uso: sessao}}
+    - {id: rock-jock, nome: Rock Jock, tipo: Ancestral, texto: "Flitterfolk são escaladores talentosos. O PJ ganha a Proficiência Escalar. Se houver apoios para os pés, pode andar de cabeça para baixo no teto.", auto: {proficiencia: Escalar}}
+    - {id: lifting-laughter, nome: Lifting Laughter, tipo: Cultural, texto: "A cada sessão, fora de Conflito, cure um aliado em 1d8 de Coragem.", auto: {uso: cada_sessao, rolar: [{rotulo: Cura, formula: 1d8, tipo: cura}]}}
+  peculiaridades:
+    - {id: risk-taker, nome: Risk Taker, tipo: Cultural, texto: "O PJ ganha o Defeito: Arriscar minha vida por uma recompensa rápida."}
+    - {id: sensitized, nome: Sensitized, tipo: Ancestral, texto: "Flitterfolk não estão acostumados com poluição luminosa e sonora. O PJ sofre –1 em Percepção e Busca em Povoados grandes e à luz do dia."}
+  extra: {voo: true}
+
+- id: flinderkin
+  nome: Flinderkin
+  descricao: >-
+    Povo-mariposa de mais de dois metros de altura, com seis membros e dois grandes olhos de lanterna capazes de enxergar em
+    qualquer nível de escuridão. Suas asas belamente estampadas, empoadas de branco, cinza ou azul, erguem com facilidade
+    seus corpos esguios até o topo das wurlwood trees mais antigas. O pó que cobre seus corpos é tão potente que cheirar
+    demais de perto faz um adulto dormir por horas e horas. Todos os flinderkin voam, mas voar para eles é como correr para
+    humanos, então se cansam relativamente rápido.
+  nomes: Thwin, Shooma, Weeth, Fwina, Tegu, Hish, Sloof, Larvel
+  tamanho: [medium, big]
+  pericias: {bonus: [nimbleness, perception, vitality], penalidade: [charm, trickery, mettle]}
+  terras_natais: [Grimly Wood, The Drippy Downs, The Quagmash]
+  beneficios:
+    - {id: double-strike, nome: Double Strike, tipo: Ancestral, texto: Uma vez por Combate, o PJ pode atacar duas vezes numa rodada., auto: {uso: combate}}
+    - {id: drowsy-dust, nome: Drowsy Dust, tipo: Ancestral, texto: "Teste de Vitalidade: Uma vez por sessão, fora de Conflito, faça um Capanga dormir Inconsciente.", auto: {uso: sessao, teste: vitality, condicao_alvo: {6: unconscious, 9: unconscious, 12: unconscious}}}
+    - {id: wing-cloak, nome: Wing Cloak, tipo: Ancestral, texto: "Uma vez por sessão, ganhe +1 num Teste de Furtividade, ou –1 de Defesa por uma rodada.", auto: {uso: sessao, efeito_proprio: {rotulo: "–1 Defesa (1 rodada)", changes: [{key: system.defense, type: add, value: -1}], duracao: {rounds: 1}}}}
+  peculiaridades:
+    - {id: aloof, nome: Aloof, tipo: Cultural, texto: O PJ sofre Desvantagem em Testes de Charme ao conhecer qualquer pessoa pela primeira vez.}
+    - {id: allure-of-flame, nome: Allure of Flame, tipo: Ancestral, texto: "Sempre que o PJ encontra fogo inesperado, precisa fazer um Teste de Brio para resistir a ficar Paralisado.", auto: {teste: mettle}}
+  extra: {voo: true}
+
+- id: forest-boggle
+  nome: Forest Boggle
+  descricao: >-
+    Os primos menores dos boggles, os forest boggles têm só duas maçãs de altura. Eles, claro, vivem em florestas, em ocos de
+    árvores, troncos caídos e, mais famosamente, casas de esterco petrificado. São excelentes caçadores de insetos e
+    conhecidos por suas personalidades travessas e agressivas, apesar do tamanho diminuto. Todos os forest boggles têm
+    Deficiência em Potência e só podem carregar itens em miniatura.
+  nomes: Twigs, Terry, Jeen, Pebbles, Cricks, Briar, Rhondi, Scat
+  tamanho: [tiny]
+  pericias: {bonus: [nimbleness, intimidate, wilderness], penalidade: [charm, might, lore]}
+  terras_natais: [Grimly Wood]
+  beneficios:
+    - {id: beetle-steed, nome: Beetle Steed, tipo: Ancestral, texto: Uma vez por sessão, o PJ pode voar por 5 minutos., auto: {uso: sessao}}
+    - {id: dung-architect, nome: Dung Architect, tipo: Ancestral, texto: "Boggles são mestres arquitetos de esterco. Ao acampar numa floresta ou área arborizada, o PJ pode curar 2d6 de Coragem após uma noite de descanso.", auto: {rolar: [{rotulo: Cura no acampamento, formula: 2d6, tipo: cura_propria}]}}
+    - {id: mischievous, nome: Mischievous, tipo: Cultural, texto: "Após um Teste de Trapaça 9+, a critério do Mestre, cure 1 de Coragem."}
+  peculiaridades:
+    - {id: squirrelly, nome: Squirrelly, tipo: Cultural, texto: O PJ sofre –1 em Testes de Brio.}
+    - {id: stubborn, nome: Stubborn, tipo: Cultural, texto: "Ganhe o Defeito “Nunca recuar diante de um desafio.”"}
+  extra: {deficiencia: Potência}
+
+- id: golem
+  nome: Golem
+  descricao: >-
+    Seres mágicos construídos por magos e feiticeiros como servos e protetores. Mantidos inteiros e animados por runas
+    poderosas, os golems são construídos de materiais variados que determinam suas capacidades. Porém, poucos golems foram
+    criados desde a era dos magos. E embora os que restam tenham resistido ao tempo e se mostrado incrivelmente resistentes,
+    muitas vezes estão perdidos e vagando sem propósito.
+  nomes: Atouk, Urlo, Brynk, Vortan, Cragma, Prism, Granitar, Flint
+  tamanho: [medium, big]
+  pericias: {bonus: [might, vitality, lore], penalidade: [trickery, nimbleness, tinker]}
+  terras_natais: [The Underlands]
+  beneficios:
+    - {id: ancient-directive, nome: Ancient Directive, tipo: Ancestral, texto: O PJ ganha +1 de bônus em ações que busquem diretamente sua Missão Pessoal.}
+    - id: magic-material
+      nome: Magic Material
+      tipo: Ancestral
+      texto: "Escolha uma das opções: Stone: ganhe +1 de Bloqueio. Bronze: uma vez por Conflito, ganhe uma Ação bônus. Obsidian: ganhe +1 de Pavor."
+      escolhas:
+        - {nome: Stone, efeitos: [{key: system.block, type: add, value: 1}]}
+        - {nome: Bronze, uso: combate}
+        - {nome: Obsidian, efeitos: [{key: system.dreadMod, type: add, value: 1}]}
+    - {id: wizard-wards, nome: Wizard Wards, tipo: Ancestral, texto: "Feitiços lançados contra o PJ sofrem Desvantagem, e o PJ ganha Vantagem para resistir a eles."}
+  peculiaridades:
+    - {id: luddite, nome: Luddite, tipo: Ancestral, texto: O PJ não consegue usar nem entender sputter-tech.}
+    - {id: amnesia, nome: Amnesia, tipo: Ancestral, texto: O PJ não se lembra do passado com clareza e tem –1 em todos os Testes de Conhecimento e Terras.}
+
+- id: gremlin
+  nome: Gremlin
+  descricao: >-
+    Geralmente encontrados em ninhos sob assoalhos e ruas da cidade, os gremlins já foram considerados um perigo raro. Mas
+    desde o boom tecnológico da Dungeon Era, a população de gremlins cresceu, tornando-os inimigos rápidos de inventores,
+    maquinistas, construtores, cientistas e engenheiros modernos. Um PJ gremlin é na verdade 2 gremlins que vivem
+    discutindo. Eles não têm 2 ações num Conflito, mas narrativamente podem trabalhar em conjunto desde que estejam em Curta
+    distância um do outro. Um PJ gremlin precisa comer 2 Materiais por dia em vez de comida.
+  nomes: Cruncher, Nibbler, Cogz, Nomz, Wizzler, Hee-haw, Rip, Gobbin
+  tamanho: [small]
+  pericias: {bonus: [nimbleness, search, tinker], penalidade: [inspire, lore, mettle]}
+  terras_natais: [Fleabag County, The Underlands, Shrym]
+  beneficios:
+    - {id: cog-nition, nome: Cog-nition, tipo: Ancestral, texto: "Teste de Busca: Uma vez por sessão, fareje uma peça ou dispositivo mecânico — uma armadilha, fechadura ou qualquer pequena engenhoca.", auto: {uso: sessao, teste: search}}
+    - {id: work-in-tandem, nome: Work In Tandem, tipo: Ancestral, texto: "Uma vez por sessão, tente uma ação que exija que os gremlins estejam em Média ou Longa distância um do outro.", auto: {uso: sessao}}
+    - {id: iron-stomach, nome: Iron Stomach, tipo: Ancestral, texto: "O PJ consegue comer praticamente qualquer coisa, até explosivos. Teste de Vitalidade: num 2–, sofra Pavor.", auto: {teste: vitality}}
+  peculiaridades:
+    - {id: compulsive-eater, nome: Compulsive Eater, tipo: Ancestral, texto: "Todo dia, o PJ precisa fazer um Teste de Brio. Num 5–, precisa comer um item próximo, de preferência uma peça de tecnologia.", auto: {teste: mettle}}
+    - {id: panic, nome: Panic, tipo: Cultural, texto: "Gremlins tendem a entrar em histeria. O PJ sempre falha em Testes de Brio para evitar ficar Apavorado."}
+
+- id: kobold
+  nome: Kobold
+  descricao: >-
+    De muitas formas, os kobolds são o oposto dos gnomos. São conhecidos por atormentar, enganar e pregar peças mórbidas em
+    outros habitantes dos bosques. Porém, alguns kobolds se libertam das amarras dessa tradição desprezada e seguem por
+    conta própria para viver na sociedade em geral.
+  nomes: Retch, Reefus, Garwick, Slyde, Miski, Ingrid, Magga, Zoodi
+  tamanho: [small]
+  pericias: {bonus: [sneak, trickery, wilderness], penalidade: [mettle, might, vitality]}
+  terras_natais: [Grimly Wood, The Drippy Downs, The Quagmash, The Underlands]
+  beneficios:
+    - {id: dwimmercrafty-kobold, nome: Dwimmercrafty, tipo: Ancestral, texto: "No Nível 5, o PJ pode pegar a Habilidade de Gnome Dwimmercrafty no lugar de uma de suas Habilidades de Classe."}
+    - {id: horticulture, nome: Horticulture, tipo: Cultural, texto: "Ao Colher Ervas, o PJ sempre pode escolher as Ervas em vez de rolar aleatoriamente."}
+    - {id: woodlander, nome: Woodlander, tipo: Cultural, texto: Florestas contam como terreno normal para o PJ e seu grupo.}
+  peculiaridades:
+    - {id: old-rivalry, nome: Old Rivalry, tipo: Cultural, texto: O PJ tem um Rival adicional que é um gnomo.}
+    - {id: sour-reputation, nome: Sour Reputation, tipo: Cultural, texto: O PJ sofre –1 em Testes Sociais com o povo das fadas e outros habitantes dos bosques.}
+
+- id: krabrak
+  nome: Krabrak
+  descricao: >-
+    Grandes crustáceos musculosos que vivem em restos de naufrágios, mariscos gigantes ou cidades escondidas em poças de
+    maré. Krabraks variam em cor e tipo, mas todos têm uma carapaça blindada resistente e oito membros, dois dos quais
+    terminam em pinças grandes e poderosas. Essas pinças não são só ferozes em batalha, mas úteis para cavar e construir suas
+    cidades, escavadas sob as poças de maré. Dungeoneers há muito tentam empregar krabraks como escavadores e mineradores,
+    mas poucos deixam a costa.
+  nomes: Klak, Vakra, Cleek, Qo'Rak, Bukko, Mumbo, Sookri, Krush
+  tamanho: [big]
+  pericias: {bonus: [vitality, intimidate, might], penalidade: [sneak, charm, nimbleness]}
+  terras_natais: [Scalawag Strand]
+  beneficios:
+    - {id: sturdy-shell, nome: Sturdy Shell, tipo: Ancestral, texto: Ganhe +2 de Bloqueio contra armas cortantes e bichos.}
+    - {id: crushing-pincers, nome: Crushing Pincers, tipo: Ancestral, texto: "Teste de Potência: Uma vez por sessão, destrua um item Mundano (3 Espaços ou menos).", auto: {uso: sessao, teste: might}}
+    - {id: digger-krabrak, nome: Digger, tipo: Ancestral, texto: "Teste de Atletismo: Cave rapidamente um buraco na areia ou no solo.", auto: {teste: athletics}}
+  peculiaridades:
+    - {id: crabby, nome: Crabby, tipo: Cultural, texto: "Ganhe o Defeito: Ser grosseiro com alguém importante."}
+    - {id: tasty, nome: Tasty, tipo: Cultural, texto: "Bichos miram no PJ primeiro num Conflito, a menos que haja outro motivo para não fazê-lo."}
+
+- id: mandra
+  nome: Mandra
+  descricao: >-
+    Uma espécie de povo-salamandra que vive em áreas alagadas de água doce por toda Eem. Os mandra são nadadores
+    experientes, capazes de prender a respiração por um dia inteiro, e têm cabeças enormes para o corpo, capazes de engolir
+    a comida inteira, como uma cobra. Raramente se afastam muito da água, pois ressecam gravemente ao sol. Então, quando se
+    afastam, costumam ir cobertos de bolsas d'água para se manterem molhados.
+  nomes: Wogg, Salamon, Pangee, Burplejack, Nootar, Olmo, Barbela, Tympi
+  tamanho: [small, medium]
+  pericias: {bonus: [charm, trickery, athletics], penalidade: [perception, mettle, might]}
+  terras_natais: [River Country, The Quagmash]
+  beneficios:
+    - {id: slippery-mandra, nome: Slippery, tipo: Ancestral, texto: "Uma vez por Combate, ganhe –1 de Defesa por uma rodada.", auto: {uso: combate, efeito_proprio: {rotulo: "–1 Defesa (1 rodada)", changes: [{key: system.defense, type: add, value: -1}], duracao: {rounds: 1}}}}
+    - {id: swallow-whole, nome: Swallow Whole, tipo: Ancestral, texto: "Teste de Vitalidade: Uma vez por Conflito, num 12+, derrote um rastejante Minúsculo.", auto: {uso: combate, teste: vitality, alvo_min: 12}}
+    - {id: gatherer, nome: Gatherer, tipo: Cultural, texto: O PJ ganha Vantagem ao Colher Ervas., auto: {proficiencia: Colher Ervas}}
+  peculiaridades:
+    - {id: river-dweller, nome: River Dweller, tipo: Ancestral, texto: "Viver fora d'água o tempo todo dá sede. O PJ precisa molhar a pele todo dia (pode usar uma Ração para isso). Se não fizer, fica Enfraquecido até conseguir.", auto: {condicao_propria_botao: weakened}}
+    - {id: reclusive, nome: Reclusive, tipo: Cultural, texto: O PJ sofre Desvantagem em Testes Sociais em Povoados grandes.}
+
+- id: moledwerp
+  nome: Moledwerp
+  descricao: >-
+    Vindos do Abyss, os moledwerps são tuneleiros e agricultores consumados dos Underlands profundos. Gostam de viajar
+    grandes distâncias para fazer turismo e já interagiram com goblins muitas vezes. Mas, em geral, embora seja difícil não
+    se dar maravilhosamente bem com um moledwerp, eles preferem suas propriedades remotas às cidades grandes.
+  nomes: Parnell, Delmer, Lauretta, Delila, Wilmer, Gemma, Eulice, Doc
+  tamanho: [small, medium]
+  pericias: {bonus: [charm, realms, tinker], penalidade: [intimidate, perception, nimbleness]}
+  terras_natais: [The Underlands]
+  beneficios:
+    - {id: digger-moledwerp, nome: Digger, tipo: Ancestral, texto: "Teste de Atletismo: Cave rapidamente um buraco ou túnel na terra.", auto: {teste: athletics}}
+    - {id: hospitality, nome: Hospitality, tipo: Cultural, texto: Os aliados do PJ curam +1 de Coragem após comer e uma noite de descanso.}
+    - {id: farming, nome: Farming, tipo: Cultural, texto: "Uma vez por sessão, ganhe Vantagem num Teste de Juntar Materiais ou Colher Ervas.", auto: {uso: sessao}}
+  peculiaridades:
+    - {id: myopic, nome: Myopic, tipo: Ancestral, texto: O PJ tem Deficiência em Visão a Longa Distância., auto: {deficiencia: Visão a Longa Distância}}
+    - {id: easy-mark, nome: Easy Mark, tipo: Cultural, texto: "Toda vez que o PJ entra num novo povoado, há 2 em 6 de chance de batedores de carteira roubarem uma bolsa de Moedas de Cobre ou um item Mundano.", auto: {rolar: [{rotulo: "Batedores de carteira (1–2 = roubo)", formula: 1d6, tipo: generico}]}}
+
+- id: mung
+  nome: Mung
+  descricao: >-
+    Uma espécie de gosma senciente dos Underlands de Eem com fama de perigosa e predadora. Os mung são infames por sua
+    rivalidade com as gelatinous goos, e as duas espécies vivem em conflito nos recantos mais profundos do mundo subterrâneo.
+    Os mung da City of Slime amenizaram seus modos belicosos e se esforçam para interagir pacificamente com outros povos.
+  nomes: Blarb, Oos, Slyck, Vysk, Bloblaw, Foog, Gloor, Splurf
+  tamanho: [small, medium, big]
+  pericias: {bonus: [vitality, sneak, intimidate], penalidade: [charm, trickery, lore]}
+  terras_natais: [The Underlands]
+  beneficios:
+    - {id: corrode, nome: Corrode, tipo: Ancestral, texto: "Teste de Vitalidade: Uma vez por sessão, destrua um item Mundano de 3 Espaços ou menos.", auto: {uso: sessao, teste: vitality}}
+    - {id: engulf, nome: Engulf, tipo: Ancestral, texto: "Uma vez por Combate, num Acerto 9+, deixe Enredado um alvo (tamanho Pequeno, Médio ou de Povo).", auto: {uso: combate, ataque: true, condicao_alvo: {9: entangled, 12: entangled}}}
+    - {id: ooze-walk, nome: Ooze Walk, tipo: Ancestral, texto: "Os corpos dos mung são muito maleáveis e grudentos. Teste de Atletismo: Espreme-se por frestas e aberturas apertadas, ou gruda em paredes ou tetos.", auto: {teste: athletics}}
+  peculiaridades:
+    - {id: mung-touch, nome: Mung Touch, tipo: Ancestral, texto: "A cada sessão, a critério do Mestre, o PJ corrói um item ou machuca uma pessoa sem querer."}
+    - {id: bad-reputation-mung, nome: Bad Reputation, tipo: Cultural, texto: "Por serem frequentemente agressivos na natureza, os mungs às vezes são vistos com desconfiança pelo povo comum e têm Deficiência em Parecer Confiável.", auto: {deficiencia: Parecer Confiável}}
+
+- id: mutant
+  nome: Mutant
+  descricao: >-
+    Criaturas infelizes que foram amaldiçoadas ou entraram em contato com uma substância mutagênica tóxica ou mágica, ficando
+    irrevogavelmente transformadas. Mutants são amálgamas de duas ou mais coisas combinadas de formas estranhas, com membros
+    e apêndices tortos. Costumam ser criaturas tímidas, que não gostam de holofotes nem de serem encaradas. Nada é pior para
+    um mutant do que ser tratado como monstro ou espetáculo. Preferem a companhia de outros mutants que entendem sua situação
+    e tendem a valorizar a paz e a compaixão, retribuindo gentilezas simples.
+  nomes: Shambler, Hangteeth, Tim, Whistler, Wretch, Shado, Dorothy
+  tamanho: [small, medium, big]
+  pericias: {bonus: [intimidate, athletics, sneak], penalidade: [charm, vitality, mettle]}
+  terras_natais: [The Underlands, Fleabag County, The Drippy Downs]
+  beneficios:
+    - {id: former-life, nome: Former Life, tipo: Ancestral, texto: "Escolha o povo do PJ antes de virar mutant. O PJ tem um Benefício de Povo do seu Povo original.", auto: {beneficio_outro_povo: true}}
+    - {id: mutation, nome: Mutation, tipo: Ancestral, texto: "Escolha duas das palavras-chave a seguir que descrevem a mutação do PJ: Strong, Quick, Ferocious, Flying, Resilient, Scary, Weird, Silent, Entangling. Duas vezes por sessão, o PJ ganha Vantagem num Teste que se enquadre nas palavras-chave.", auto: {uso: sessao2}}
+    - {id: scare, nome: Scare, tipo: Ancestral, texto: "Teste de Intimidação: Uma vez por sessão, espante um Capanga de Nível 4 ou menor.", auto: {uso: sessao, teste: intimidate}}
+  peculiaridades:
+    - {id: outcast, nome: Outcast, tipo: Cultural, texto: Os Testes Sociais do PJ sofrem Desvantagem em povoados.}
+    - {id: ailing-body, nome: Ailing Body, tipo: Ancestral, texto: O PJ tem –2 de Coragem., auto: {efeitos: [{key: system.courage.max, type: add, value: -2}]}}

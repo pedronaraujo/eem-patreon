@@ -1,0 +1,332 @@
+id: wizard
+nome: Wizard
+fonte: "The Wizard Class Playtest V1.1 (Patreon)"
+arte: wizard
+descricao: >-
+  Dizem que todos os Wizards de Eem estão mortos, mas isso não é inteiramente verdade. Ainda não. O Wizard é um herói
+  de origem humilde, cujos poderes nascentes são em grande parte desconhecidos até para ele mesmo. Ao contrário dos
+  feiticeiros, os Wizards não cobiçam nem acorrentam a magia ao seu comando; em vez disso, a consideram uma companheira
+  cujas grandes maravilhas podem ajudar, fortalecer e encorajar.
+jogue: Jogue de Wizard se quiser lançar feitiços criativos para resolver problemas e ser um combatente versátil.
+coragem: {base: 11, atributo: vim}
+pavor: d8
+
+beneficios:
+  - grupo: Wizard Magic
+    escolha: todos
+    intro: Todo Wizard compartilha os três Benefícios a seguir.
+    itens:
+      - id: starting-rune-words
+        nome: Starting Rune Words
+        texto: >-
+          Role 4, escolha 2, ou escolha 1 e role 2 palavras rúnicas da lista Inicial. Essas palavras rúnicas são Aprimoradas.
+        auto: {runas: inicial}
+      - id: dwimmercrafty
+        nome: Dwimmercrafty
+        texto: Wizards podem fazer ataques corpo a corpo ou à distância com raios cintilantes de magia.
+        auto: {passivo: true}
+      - id: force-of-will
+        nome: Force of Will
+        texto: >-
+          O Wizard pode gastar 2 de Coragem para adicionar uma palavra rúnica a um feitiço além do seu Combo Máximo,
+          ou para aumentar em +1 um Teste de feitiço de palavras rúnicas antes da rolagem (bônus máximo de +3).
+        auto: {rolar: [{rotulo: "Gastar 2 de Coragem", formula: "2", tipo: gasto_coragem}]}
+  - grupo: Choose an Origin
+    escolha: 1
+    intro: O potencial mágico está dentro de todos os Wizards, mas alguns têm mais ajuda do que outros para despertá-lo.
+    itens:
+      - id: origin-innate
+        nome: Innate
+        texto: >-
+          O Wizard descobriu sua habilidade mágica inteiramente por conta própria. Role 2 palavras rúnicas Iniciais.
+          Você pode rerrolar uma palavra rúnica a cada Nível.
+        auto: {runas: inicial_extra2}
+      - id: origin-relic
+        nome: Relic
+        texto: >-
+          O Wizard tem uma Relíquia que despertou seu poder mágico. Escolha uma palavra rúnica Inicial e torne-a
+          Duas vezes por sessão. Ganhe +1 de Pavor.
+        auto: {efeitos: [{key: system.dreadMod, type: add, value: 1}]}
+      - id: origin-mentor
+        nome: Mentor
+        texto: >-
+          O Wizard tem um Aliado mentor adicional que vive num lugar remoto. Escolha uma palavra rúnica Inicial.
+          Teste de Conhecimento: Uma vez por sessão, o Wizard pode se lembrar de um ensinamento do mentor para ajudá-lo no presente.
+        auto: {uso: sessao, teste: lore}
+  - grupo: Choose a Virtue
+    escolha: 1
+    intro: O poder de um Wizard de manejar magia vem de uma forte conexão com seu eu interior.
+    itens:
+      - id: virtue-heart
+        nome: Heart
+        texto: Ganhe +1 de Coragem. No Nível 5, ganhe de graça o Impulso de Estatística de +5 de Coragem.
+        auto: {efeitos: [{key: system.courage.max, type: add, value: 1}]}
+      - id: virtue-mind
+        nome: Mind
+        texto: Role uma palavra rúnica adicional a cada Nível.
+        auto: {passivo: true}
+      - id: virtue-willpower
+        nome: Willpower
+        texto: Ganhe +1 Ponto de Missão. A cada sessão, rerrole um Teste para lançar um feitiço.
+        auto: {uso: cada_sessao, rerrolar: true, efeitos: [{key: system.qp.max, type: add, value: 1}]}
+
+habilidades:
+  1:
+    - id: wizard-familiar
+      nome: Wizard Familiar
+      texto: >-
+        Um companheiro e ajudante leal que acompanha o Wizard. Uma vez por Combate, como Ação bônus, o familiar pode
+        Atacar um alvo em Curta ou Média distância, causando 1d8 de Pavor (Contra-ataques ferem o Wizard). Escolha um familiar:
+      opcoes:
+        - "Dorgon: Meio cão, meio dragão, famoso pelo faro poderoso. Teste de Percepção: Uma vez por sessão, sinta o cheiro de uma criatura, bicho ou rastejante dentro de um Aglomerado de Hexágonos."
+        - "Golem: Um constructo mágico feito de pedra, bronze ou starfell. Uma vez por sessão, ganhe Vantagem em um Teste de Potência. Uma vez por Combate, bloqueie 1d8 de Pavor."
+        - "Animated Object: Uma ferramenta Mundana como uma vassoura, uma panela ou um pedaço de corda. O objeto animado ganha Vantagem ao fazer tarefas simples adequadas ao seu propósito. Teste de Inspirar: Uma vez por sessão, anime outros objetos numa área para ajudar a completar uma tarefa."
+      auto: {uso: combate, ataque: true, rolar: [{rotulo: Pavor do familiar, formula: 1d8, tipo: pavor}, {rotulo: Bloqueio do Golem, formula: 1d8, tipo: bloqueio}]}
+    - id: cantrip
+      nome: Cantrip
+      texto: >-
+        Um feitiço versátil para truques simples de magia. Teste de Agilidade: Duas vezes por sessão, lance um truque
+        (apagar uma tocha, mover um objeto pequeno por telecinese, abaixar as calças de alguém, arrumar um quarto,
+        soltar um jato de cores etc.).
+      exemplo:
+        cenario: Há uma alavanca inalcançável do outro lado da grade levadiça.
+        solucao: "“Vou lançar um truque para puxar a alavanca!”"
+      auto: {uso: sessao2, teste: nimbleness}
+  2:
+    - id: rune-words-2
+      nome: Rune Words (Level 2)
+      texto: Role 4, escolha 2, ou escolha 1 e role 2 palavras rúnicas da lista de Nível 2.
+      auto: {runas: 2}
+    - id: arcane-texts
+      nome: Arcane Texts
+      texto: >-
+        Wizards se debruçam sobre livros e pergaminhos antigos e reuniram um vasto conhecimento. Teste de Conhecimento:
+        Uma vez por sessão, invente um fato sobre história antiga, arcanos ou a natureza da magia. Ação Instantânea.
+      exemplo:
+        cenario: O grupo encontra o estranho obelisco em forma de serpente que procurava; deveria ser algum tipo de portal, mas não funciona.
+        solucao: "“Já li sobre isso na literatura arcana. Só precisamos queimar a escama de uma víbora e o portal vai se ativar!”"
+      auto: {uso: sessao, teste: lore, instantanea: true}
+  3:
+    - id: rune-words-3
+      nome: Rune Words (Level 3)
+      texto: Role 4, escolha 2, ou escolha 1 e role 2 palavras rúnicas da lista de Nível 3.
+      auto: {runas: 3}
+    - id: lightning-bolts
+      nome: Lightning Bolts
+      texto: >-
+        Raios trovejam do alto para golpear um alvo, crepitando a partir do ponto de impacto numa teia de eletricidade.
+        Uma vez por Combate, cause 1d8 de Pavor a um alvo. Adversários em Curta distância do alvo sofrem 1d6 de Pavor;
+        Adversários em Média e Longa distância do alvo sofrem 1d4 de Pavor.
+      auto: {uso: combate, rolar: [{rotulo: Alvo, formula: 1d8, tipo: pavor}, {rotulo: Curta distância do alvo, formula: 1d6, tipo: pavor}, {rotulo: Média e Longa distância, formula: 1d4, tipo: pavor}]}
+  4:
+    - id: rune-words-4
+      nome: Rune Words (Level 4)
+      texto: Role 4, escolha 2, ou escolha 1 e role 2 palavras rúnicas da lista de Nível 4.
+      auto: {runas: 4}
+    - id: illusionist
+      nome: Illusionist
+      texto: >-
+        Teste de Trapaça: Uma vez por sessão, lance uma ilusão visual e auditiva; ilusões que imitam uma pessoa
+        específica sofrem Desvantagem. O Wizard também pode lançar qualquer feitiço de palavras rúnicas como ilusão.
+      exemplo:
+        cenario: O grupo está bisbilhotando o escritório do prefeito em busca de provas de corrupção quando um vigia noturno se aproxima pelo corredor.
+        solucao: "“Todo mundo se esconde! Lanço uma ilusão do prefeito sentado na cadeira. Quando o vigia entrar, o prefeito acena para ele ir embora.”"
+      auto: {uso: sessao, teste: trickery}
+  5:
+    - id: rune-words-5
+      nome: Rune Words (Level 5)
+      texto: Role 4, escolha 2, ou escolha 1 e role 2 palavras rúnicas da lista de Nível 5.
+      auto: {runas: 5}
+    - id: magic-meteor
+      nome: Magic Meteor
+      texto: "Ataque à distância: Uma vez por Combate, cause Pavor a um alvo em Média, Longa ou Remota distância."
+      auto:
+        uso: combate
+        ataque: true
+        distancia: true
+        resultados:
+          1: "O feitiço sai pela culatra e causa [[/r 1d4]] de Pavor ao Wizard."
+          3: "Erra, mas parte do ambiente pega fogo."
+          6: "Cause Pavor."
+          9: "Cause Pavor e QUEIMANDO."
+          12: "Cause o dobro de Pavor e QUEIMANDO e, se quiser, parte do ambiente pega fogo."
+        condicao_alvo: {9: burning, 12: burning}
+  6:
+    - id: rune-words-6
+      nome: Rune Words (Level 6)
+      texto: Role 4, escolha 2, ou escolha 1 e role 2 palavras rúnicas da lista de Nível 6.
+      auto: {runas: 6}
+    - id: flight
+      nome: Flight
+      texto: Uma vez por sessão, o Wizard ou um alvo escolhido pode voar por [Nível] minutos. Ação Instantânea.
+      auto: {uso: sessao, instantanea: true}
+  7:
+    - id: rune-words-7
+      nome: Rune Words (Level 7)
+      texto: Role 4, escolha 2, ou escolha 1 e role 2 palavras rúnicas da lista de Nível 7.
+      auto: {runas: 7}
+    - id: summoner
+      nome: Summoner
+      texto: >-
+        O Wizard invoca uma entidade de um lugar distante em Eem. Teste de Terras: Uma vez por sessão, invoque um PNJ
+        aleatório da tabela do Livro Básico, ou um Adversário criatura, bicho ou rastejante aleatório do Bestiário.
+        Em Combate, um Adversário invocado é hostil a alvos aleatórios, salvo indicação em contrário.
+      auto:
+        uso: sessao
+        teste: realms
+        resultados:
+          1: "A entidade é hostil aos PJs."
+          3: "Nada é invocado."
+          6: "A entidade desaparece após [[/r 1d4]] rodadas."
+          9: "A entidade desaparece após o encontro ou cena."
+          12: "A entidade desaparece após o encontro ou cena; porém um PNJ ou criatura invocado pode ficar por vontade própria (a critério do Mestre). Um Adversário invocado é hostil aos inimigos do Wizard."
+  8:
+    - id: rune-words-8
+      nome: Rune Words (Level 8)
+      texto: Role 4, escolha 2, ou escolha 1 e role 2 palavras rúnicas da lista de Nível 8.
+      auto: {runas: 8}
+    - id: dispellification
+      nome: Dispellification
+      texto: >-
+        Teste de Brio: Uma vez por sessão, desfaça um efeito mágico por [Nível] minutos, ou anule um feitiço lançado
+        por um Adversário. Ação Instantânea.
+      exemplo:
+        cenario: O grupo dá de cara com um campo de força mágico bloqueando a entrada de uma masmorra.
+        solucao: "“Vou tentar dissipar o campo de força tempo suficiente para a gente entrar.”"
+      auto: {uso: sessao, teste: mettle, instantanea: true}
+  9:
+    - id: rune-words-9
+      nome: Rune Words (Level 9)
+      texto: Role 4, escolha 2, ou escolha 1 e role 2 palavras rúnicas da lista de Nível 9.
+      auto: {runas: 9}
+    - id: dwimmerwild
+      nome: Dwimmerwild
+      texto: >-
+        Uma vez por sessão, lance um feitiço aleatório da tabela de Feitiços do Livro Básico. O alvo é escolhido depois
+        de rolar o feitiço, e um Teste de Brio pode ser necessário a critério do Mestre, conforme as regras da tabela de Feitiços.
+      auto: {uso: sessao, tabela: feiticos}
+  10:
+    - id: rune-words-10
+      nome: Rune Words (Level 10)
+      texto: Role 4, escolha 2, ou escolha 1 e role 2 palavras rúnicas da lista de Nível 10.
+      auto: {runas: 10}
+    - id: wizard-tower
+      nome: Wizard Tower
+      texto: "O Wizard possui uma torre num Hexágono escolhido. A torre é administrada por uma equipe de sparrow-sprites leais. Escolha 3 opções:"
+      opcoes:
+        - "Laboratory: No início da sessão, ganhe um item de Alquimia aleatório."
+        - "Library: Uma vez por sessão, pegue um livro sobre qualquer assunto e ganhe ou conceda Vantagem em um Teste relacionado a esse assunto."
+        - "Planetarium: No início da sessão, role 2d12 e anote os dois números. Para cada número do Planetário, o Wizard pode substituir o resultado do próprio dado, ou do Mestre, por um número anotado."
+        - "Scrying Chamber: Teste de Busca: Uma vez por sessão, descubra um rumor sobre uma pessoa ou lugar."
+        - "Sparrow-Sprite Post: Teste de Terras: Uma vez por sessão, envie uma mensagem a um contato conhecido, mesmo entre regiões e reinos."
+        - "Summoning Circle: A cada sessão, rerrole um resultado de entidade do Summoner. Três vezes por campanha, o Wizard pode se teletransportar, junto com aliados em Média distância, para a Wizard Tower."
+      auto: {rolar: [{rotulo: "Planetarium (2d12)", formula: 2d12, tipo: generico}], tabela: alquimia}
+
+regras_extra: |
+  <h2>Rune Words (palavras rúnicas)</h2>
+  <h3>Ganhando palavras rúnicas</h3>
+  <p>A cada Nível, o Wizard ganha acesso a novas palavras rúnicas. No Nível 1, ganha as Starting Rune Words, que são Aprimoradas. Do Nível 2 ao 10, ganha uma nova Habilidade Rune Words. Escolha um método para ganhar as novas palavras da lista do Nível correspondente (pode mudar de método a cada Nível): role 4 palavras; escolha 2 palavras; ou escolha 1 e role 2. Rerrole repetidas. Se as palavras rúnicas de um Nível não forem Aprimoradas, elas são esquecidas.</p>
+  <h3>Lançando feitiços de palavras rúnicas</h3>
+  <ol><li>Combine duas ou mais palavras rúnicas de forma criativa e declare suas intenções para o feitiço. Palavras isoladas não formam feitiços.</li><li>O Mestre dá sua opinião, se houver. Isso pode incluir um Resultado Limitado.</li><li>Faça um Teste de Perícia relevante (na dúvida, use Brio) e interprete o resultado como qualquer outro Teste.</li><li>Cada palavra rúnica é considerada uma Habilidade de Uma vez por sessão. Você pode usar um Ponto de Missão para lançar um feitiço que inclua uma ou mais palavras já usadas na sessão.</li></ol>
+  <h3>Feitiços de palavras rúnicas em Combate</h3>
+  <p>O uso principal dos feitiços é resolver problemas de forma criativa. Eles não causam Pavor diretamente por si só, mas podem afetar o ambiente e causar Pavor indiretamente, a critério do Mestre. Podem, porém, adicionar um efeito narrativo a um ataque: por exemplo, um ataque Dwimmercrafty com as palavras “ice” e “contain” para PARALISAR um alvo num bloco de gelo.</p>
+  <h3>Combo Máximo</h3>
+  <p>Conforme sobe de Nível, o Wizard combina mais palavras rúnicas num feitiço. Combinar 3+ palavras deve ampliar a capacidade e o poder do feitiço, e o Wizard ganha Vantagem no Teste ao fazer isso.</p>
+  <ul><li>Níveis 1–3: feitiços com 2 palavras rúnicas.</li><li>Níveis 4–7: feitiços com 3 palavras rúnicas.</li><li>Níveis 8–10: feitiços com 4 palavras rúnicas.</li></ul>
+  <h3>Arbitrando feitiços de palavras rúnicas</h3>
+  <p>Como os feitiços de palavras rúnicas são muito mais abertos que as Habilidades de Classe tradicionais, podem ser mais difíceis de arbitrar. Em geral, um Wizard deve conseguir afetar pessoas e coisas que percebe ao seu redor até Remota distância. Qualquer coisa mais poderosa deve ser tratada com cautela. Definir os efeitos é uma conversa entre jogador e Mestre, mas o Mestre tem a palavra final. Se necessário, use como exemplo a mecânica dos feitiços e itens Mágicos do Livro Básico.</p>
+  <h3>Exemplos de feitiços</h3>
+  <p>Apenas exemplos com palavras de Nível 1 e 2, não efeitos fixos. Use a imaginação!</p>
+  <ul>
+  <li><strong>Shadow + Story:</strong> conjurar um evento histórico encenado por sombras para aprender algo sobre o lugar; copiar o conteúdo de um livro; ocultar palavras/falas da visão ou audição de alguém.</li>
+  <li><strong>Ice + Fear:</strong> congelar um alvo de pavor petrificante; deixar um alvo com medo do frio.</li>
+  <li><strong>Metal + Wood:</strong> transformar metal em madeira ou vice-versa; criar uma porta reforçada de ferro para trancar uma casa; conjurar espadas para armar um grupo.</li>
+  <li><strong>Dream + Beast:</strong> fazer alguém sonhar ou pensar numa fera específica; criar a ilusão de uma criatura, bicho ou rastejante.</li>
+  <li><strong>Water + Ice + Wind:</strong> criar uma tempestade fria de granizo e neve; soprar inimigos para trás sobre uma camada de gelo escorregadio.</li>
+  <li><strong>Hope + Light + Bolster:</strong> conjurar uma lanterna radiante para guiar o caminho por uma escuridão densa e sinistra; inspirar pessoas assustadas a serem heroicas.</li>
+  <li><strong>Thunder + Metal + Gate:</strong> criar uma barreira que eletrifica metal; abrir com um soco trovejante um buraco numa grade levadiça.</li>
+  </ul>
+
+tabelas:
+  - id: runas-inicial
+    nome: "Wizard: Starting Rune Words"
+    formula: 1d20
+    itens: [Beast (Fera), Cloud (Nuvem), Dream (Sonho), Earth (Terra), Fate (Destino), Flame (Chama), Fear (Medo), Hope (Esperança), Ice (Gelo), Light (Luz), Love (Amor), Metal (Metal), Shadow (Sombra), Star (Estrela), Stone (Pedra), Story (História), Thunder (Trovão), Water (Água), Wind (Vento), Wood (Madeira)]
+  - id: runas-2
+    nome: "Wizard: Rune Words Level 2"
+    formula: 1d20
+    itens: [Beast (Fera), Bolster (Fortalecer), Connect (Conectar), Contain (Conter), Dream (Sonho), Flame (Chama), Gate (Portal), Growth (Crescimento), Ice (Gelo), Love (Amor), Meld (Fundir), Metal (Metal), Protect (Proteger), Shadow (Sombra), Star (Estrela), Stone (Pedra), Thunder (Trovão), Water (Água), Wind (Vento), Wood (Madeira)]
+  - id: runas-3
+    nome: "Wizard: Rune Words Level 3"
+    formula: 1d12
+    itens: [Animate (Animar), Bolster (Fortalecer), Connect (Conectar), Contain (Conter), Gate (Portal), Growth (Crescimento), Image (Imagem), Meld (Fundir), Protect (Proteger), Spark (Faísca), Sunder (Partir), Word (Palavra)]
+  - id: runas-4
+    nome: "Wizard: Rune Words Level 4"
+    formula: 1d12
+    itens: [Body (Corpo), Break (Quebrar), Enhance (Aprimorar), Hand (Mão), Heart (Coração), Luck (Sorte), Number (Número), Propel (Impelir), Seek (Buscar), Shape (Forma), Thought (Pensamento), Voice (Voz)]
+  - id: runas-5
+    nome: "Wizard: Rune Words Level 5"
+    formula: 1d12
+    itens: [Claw (Garra), Eye (Olho), Flora (Flora), Know (Saber), Mind (Mente), Name (Nome), Quake (Tremor), Rainbow (Arco-íris), Sense (Sentido), Strike (Golpe), Tongue (Língua), Wander (Vagar)]
+  - id: runas-6
+    nome: "Wizard: Rune Words Level 6"
+    formula: 1d12
+    itens: [Bind (Atar), Blaze (Labareda), Dazzle (Ofuscar), Enchant (Encantar), Image (Imagem), Moon (Lua), Pierce (Perfurar), Rain (Chuva), Road (Estrada), Sea (Mar), Squish (Esmagar), Sun (Sol)]
+  - id: runas-7
+    nome: "Wizard: Rune Words Level 7"
+    formula: 1d12
+    itens: [Bend (Curvar), Bloom (Florescer), Bounce (Quicar), Chase (Perseguir), Circle (Círculo), Cloak (Manto), Follow (Seguir), Steal (Roubar), Thorn (Espinho), Tinker (Engenhoca), Warp (Distorcer), Wither (Murchar)]
+  - id: runas-8
+    nome: "Wizard: Rune Words Level 8"
+    formula: 1d12
+    itens: [Accelerate (Acelerar), Blood (Sangue), Burn (Queimar), Echo (Eco), Erode (Erodir), Fade (Desvanecer), Float (Flutuar), Leech (Sugar), Lock (Trancar), Pass (Passar), Song (Canção), Teeth (Dentes)]
+  - id: runas-9
+    nome: "Wizard: Rune Words Level 9"
+    formula: 1d12
+    itens: [Acid (Ácido), Arrow (Flecha), Crystal (Cristal), Dragon (Dragão), Expand (Expandir), Hold (Segurar), Jump (Saltar), Mirror (Espelho), Reflect (Refletir), Repel (Repelir), Transform (Transformar), Weird (Esquisito)]
+  - id: runas-10
+    nome: "Wizard: Rune Words Level 10"
+    formula: 1d12
+    itens: [Chaos (Caos), Command (Comando), Gold (Ouro), Order (Ordem), Project (Projetar), Sonic (Sônico), Spear (Lança), Spirit (Espírito), Time (Tempo), Veil (Véu), Weave (Tecer), Wild (Selvagem)]
+
+historia:
+  biografia_pergunta: Como você descobriu seus dons mágicos? Crie, role ou escolha uma resposta.
+  biografia:
+    - Encontrei um velho livro de feitiços numa torre abandonada e descobri que seus encantamentos antigos vinham naturalmente para mim.
+    - Transformei um pão em ouro no meu vilarejo e, de repente, todo mundo queria um pedaço dos meus dons mágicos.
+    - Pesquei uma relíquia estranha que ganhou vida nas minhas mãos e falou de segredos mágicos perdidos escondidos pela Land of Eem.
+    - Antes de fugir, fui aprendiz de um feiticeiro cruel e dominador, obcecado pela busca de poder.
+    - Ajudei um velho hedge wizard a sair de uma enrascada e, em troca, ele me ensinou os caminhos perdidos do encantamento.
+    - Crescendo, sempre soube que havia algo estranho em mim, e minhas suspeitas se confirmaram quando sem querer transformei meu valentão num sapo.
+  aliado: Talvez um mágico andarilho, um gnomo amante do saber ou um sparrow-sprite amigável.
+  rival: Talvez um policial supersticioso, um feiticeiro invejoso ou uma bruxa vingativa.
+  ideais:
+    - Revelar uma verdade oculta ou uma magia perdida.
+    - Ensinar algo novo a alguém.
+    - Dobrar as leis da natureza sem quebrá-las.
+    - Fazer alguém sentir encanto e alegria.
+    - Ser mais esperto que um inimigo mais poderoso.
+    - Proteger a magia de Eem daqueles que abusariam dela.
+  defeitos:
+    - Desafiar alguém para um duelo de inteligência ou de magia.
+    - Exibir minha magia na hora errada.
+    - Usar magia para complicar demais a solução de um problema.
+    - Ir atrás de um item ou tesouro a qualquer custo.
+    - Priorizar o conhecimento acima da segurança.
+    - Ficar de braços cruzados quando alguém precisa de ajuda.
+  missoes:
+    - Aprender o suficiente sobre magia para abrir um(a) ___ e compartilhar minhas habilidades com o mundo.
+    - Descobrir o(a) ___ perdido(a) e restaurá-lo(a) para quem quiser aprender e crescer com o conhecimento dos antigos.
+    - Desafiar o(a) perverso(a) ___ e lembrá-lo(a) de que magia é para compartilhar, não para cobiçar.
+    - Resgatar meu mentor desaparecido há muito tempo, que foi em busca de ___ e nunca voltou.
+    - Escapar das garras de ___, que não descansará até me silenciar.
+    - Encontrar mais wizards como eu e construir um(a) ___ juntos.
+  relacionamentos:
+    - Provei a ___ que nada é impossível, e agora me tem em mais alta conta do que provavelmente deveria.
+    - ___ me ajudou a escapar por pouco de uns gângsteres que queriam me transformar no bobo da corte do chefe deles.
+    - Convenci ___ a me acompanhar numa expedição perigosa só para vê-lo(a) se machucar; agora me sinto responsável pela segurança dele(a).
+    - Quando eu estava fugindo, ___ me acolheu e cuidou de mim no meu pior momento, e farei o mesmo por ele(a).
+    - ___ tem um item misterioso em sua posse, e estou ansioso para entender seus segredos.
+    - ___ me trata como atração de circo, sempre pedindo que eu use magia para diversão e benefício dele(a).
+    - ___ desconfia de mim, achando que não passo de um charlatão.
+    - Percebo que ___ está escondendo algo do grupo, mas não vai encontrar julgamento da minha parte.

@@ -1,0 +1,123 @@
+- id: actor
+  nome: Actor
+  graus:
+    - {id: impersonations, nome: Impersonations, texto: "O Actor imita com perfeição a voz de qualquer pessoa que já ouviu. Um Teste de Trapaça pode ser necessário dependendo da situação ou do que o Actor diz durante a imitação.", auto: {teste: trickery}}
+    - {id: captivate, nome: Captivate, texto: "Teste de Charme: Uma vez por sessão, ganhe a atenção total de alguém, até de uma multidão enorme. Em Conflito, num 9+, isso funciona contra Capangas por 1d4 rodadas.", auto: {uso: sessao, teste: charm, rolar: [{rotulo: Rodadas, formula: 1d4, tipo: generico}]}}
+    - {id: playwright, nome: Playwright, texto: "O Actor é um ator talentoso com conhecimento enciclopédico de peças e literatura. Teste de Conhecimento: Uma vez por sessão, invente uma citação marcante de uma peça para influenciar a situação.", auto: {uso: sessao, teste: lore}}
+- id: alchemist
+  nome: Alchemist
+  graus:
+    - {id: efficient-mixture, nome: Efficient Mixture, texto: O Alchemist cria 2 consumíveis em vez de 1 ao fabricar uma receita de Alquimia.}
+    - {id: herbs-collector, nome: Herbs Collector, texto: "A cada sessão, escolha um Componente de Erva de qualquer região.", auto: {uso: cada_sessao}}
+    - {id: experimental-formula, nome: Experimental Formula, texto: "Teste de Gambiarra: Uma vez por sessão, crie uma poção personalizada de uso único com um efeito desejado. Poções mais poderosas são difíceis de fazer — sofra Desvantagem no Teste.", auto: {uso: sessao, teste: tinker}}
+- id: archaeologist
+  nome: Archaeologist
+  graus:
+    - {id: item-lore, nome: Item Lore, texto: "O Archaeologist identifica completamente qualquer item sem fazer Teste. Archaeologists não precisam gastar XP para aprimorar suas próprias Relíquias."}
+    - {id: significant-find, nome: Significant Find, texto: "Teste de Conhecimento: Uma vez por sessão, invente a história, o significado ou o uso esotérico de um item ou objeto encontrado.", auto: {uso: sessao, teste: lore}}
+    - {id: unearthed-treasures, nome: Unearthed Treasures, texto: "Ganhe +1 em Caça ao Tesouro. Quando o grupo encontra um tesouro, o Archaeologist pode rolar um Teste de Caça ao Tesouro adicional.", auto: {efeitos: [{key: system.treasureHunting, type: add, value: 1}]}}
+- id: artisan
+  nome: Artisan
+  graus:
+    - {id: fast-crafting, nome: Fast Crafting, texto: "Reduza toda manufatura em uma hora, dia ou semana, conforme o tipo do item (mínimo 1). Uma vez por sessão, fabrique ou conserte algo sem ter os Materiais à mão.", auto: {uso: sessao}}
+    - {id: artisanal-goods, nome: Artisanal Goods, texto: "O Artisan vende por fora produtos de pequena produção, um pouco caros, mas de qualidade, gerando uma boa renda. No início de cada sessão, ganhe uma bolsa de Moedas de Prata.", auto: {uso: inicio_sessao, moedas: silver}}
+    - {id: master-artisan, nome: Master Artisan, texto: "Num Teste de Manufatura 12+ de uma ferramenta, bugiganga ou recipiente, o Artisan cria um item [artisan], que concede o benefício a seguir além de quaisquer outros Traços Magníficos: Ferramenta: adicione um Traço de Ferramenta à escolha. Bugiganga: adicione um Traço de Bugiganga à escolha. Recipiente: adicione +1 Espaço de Inventário."}
+- id: artist
+  nome: Artist
+  graus:
+    - {id: artistic-eye, nome: Artistic Eye, texto: "Ganhe Proficiência em Arte, que abrange fazer e conhecer qualquer arte criativa. O Artist sempre tem ferramentas à mão para pintar, desenhar e escrever. Teste de Gambiarra: Uma vez por sessão, embeleze um objeto ou espaço (sem os itens necessários à mão).", auto: {uso: sessao, teste: tinker, proficiencia: Arte}}
+    - id: font-of-inspiration
+      nome: Font of Inspiration
+      texto: "Teste de Inspirar: Uma vez por sessão, em um 6+, escolha uma das opções:"
+      opcoes: [Conceda Vantagem no Teste de Perícia de um aliado antes da rolagem., Cure um aliado em 1d6 de Coragem., O Artist pode gastar um Ponto de Missão no Teste de Perícia de um aliado.]
+      auto: {uso: sessao, teste: inspire, alvo_min: 6, rolar: [{rotulo: Cura, formula: 1d6, tipo: cura}]}
+    - {id: muse, nome: Muse, texto: "Escolha um membro do grupo para ser a Musa. O Artist e a Musa ganham +1 Ponto de Missão cada. Uma vez por sessão, na presença da Musa, o Artist pode rerrolar uma rolagem.", auto: {uso: sessao, rerrolar: true, efeitos: [{key: system.qp.max, type: add, value: 1}]}}
+- id: bandit
+  nome: Bandit
+  graus:
+    - {id: outlaw, nome: Outlaw, texto: "O Bandit geralmente se enturma com criminosos se não tiverem motivo para hostilidade. Ganhe Vantagem em Testes de Intimidação contra Povos (exceto contra a lei). No início de todo Conflito, ganhe +1 de Coragem Temporária se estiver com pelo menos outro aliado.", auto: {coragem_temporaria: 1}}
+    - {id: ambush, nome: Ambush, texto: "O Bandit sempre ataca primeiro na primeira rodada de Combate. Teste de Furtividade: Uma vez por sessão, arme uma emboscada contra alvo(s) desavisado(s). Num Conflito, em um 6+, todo o grupo do Bandit também pode atacar primeiro na primeira rodada de Combate.", auto: {uso: sessao, teste: sneak, alvo_min: 6}}
+    - id: ransack
+      nome: Ransack
+      texto: "Teste de Busca: Uma vez por sessão, saqueie um Adversário derrotado."
+      auto:
+        uso: sessao
+        teste: search
+        resultados: {1: "Nada.", 3: "Moedas de Cobre.", 6: "Moedas de Cobre e um item Mundano.", 9: "Item Magnífico.", 12: "Moedas de Prata e um item Magnífico."}
+- id: barber-surgeon
+  nome: Barber Surgeon
+  graus:
+    - {id: leeches, nome: Leeches, texto: "Teste de Gambiarra: Uma vez por sessão, fora de Conflito, cure 1d4 de Coragem de um aliado ou do próprio Barber. Num 9+, também cure Envenenado.", auto: {uso: sessao, teste: tinker, rolar: [{rotulo: Cura, formula: 1d4, tipo: cura}], curar_condicoes: {9: [poisoned]}}}
+    - {id: spruce-up, nome: Spruce Up, texto: "Teste de Gambiarra: Uma vez por sessão, em um 6+, cure Enfraquecido, Paralisado, Lento ou Enredado de um aliado. E Teste de Gambiarra: Com uma combinação de cuidados pessoais, odontologia e chapelaria, o Barber pode deixar a si mesmo e todos os aliados com a melhor aparência.", auto: {uso: sessao, teste: tinker, alvo_min: 6, curar_condicoes: {6: [weakened, paralyzed, slowed, entangled]}}}
+    - {id: field-medic, nome: Field Medic, texto: "Uma vez por Combate, cure 2d6 de Coragem de um aliado. Teste de Gambiarra: A cada sessão, em um 6+, trate o Ferimento ou a Lesão Permanente de um aliado se ele acabou de sofrê-la nesta rodada ou na anterior. O Ferimento cura após uma noite de descanso, ou a Lesão Permanente não é permanente — cura em 1d6 dias.", auto: {uso: combate, teste: tinker, rolar: [{rotulo: Cura, formula: 2d6, tipo: cura}, {rotulo: Dias para curar a lesão, formula: 1d6, tipo: generico}]}}
+- id: barrister
+  nome: Barrister
+  graus:
+    - {id: legal-verdict, nome: Legal Verdict, texto: "Ganhe a Proficiência Leis. Teste de Conhecimento: Uma vez por sessão, resolva uma disputa apresentando provas para sustentar um argumento ou oferecendo dinheiro para fazer um problema sumir.", auto: {uso: sessao, teste: lore, proficiencia: Leis}}
+    - {id: objection, nome: Objection!, texto: "A cada sessão, declare “protesto!” para reduzir um resultado de dado do Mestre em um nível: um Sucesso vira Sucesso com uma Reviravolta, uma Falha com um A Mais vira Falha Total etc.", auto: {uso: cada_sessao}}
+    - {id: cease-and-desist, nome: Cease and Desist, texto: "Teste de Conhecimento: Uma vez por sessão, faça um PNJ parar o que está fazendo citando uma violação da lei. Em Combate, em um 6+, o alvo fica Atordoado.", auto: {uso: sessao, teste: lore, alvo_min: 6, condicao_alvo: {6: stunned, 9: stunned, 12: stunned}}}
+- id: beastmaster
+  nome: Beastmaster
+  graus:
+    - id: loyal-beast
+      nome: Loyal Beast
+      texto: "Escolha um animal mundano (não aquático) ou um bicho do Bestiário de tamanho Grande ou menor. Depois escolha um Tipo e 2 Palavras-chave abaixo que façam mais sentido. Teste de Sobrevivência: A fera pode tentar ações fora de Combate que se enquadrem nas suas Palavras-chave."
+      opcoes: ["Tipo Fighter: Uma vez por Combate, a fera leal pode atacar como Ação bônus.", "Tipo Scout: Vantagem para se esgueirar e espionar.", "Tipo Worker: +10 de Inventário. Vantagem ao ajudar em trabalho braçal.", "Palavras-chave: Strong, Quick, Ferocious, Cute, Flying, Burrowing, Scary, Weird, Silent, Loud."]
+      auto: {teste: wilderness}
+    - {id: critter-tongue, nome: Critter Tongue, texto: "O Beastmaster pode falar e Negociar com animais e bichos. Se também for um Gnome, uma vez por sessão, ganhe Vantagem nessa Negociação.", auto: {uso: sessao}}
+    - id: tame-critter
+      nome: Tame Critter
+      texto: "Teste de Sobrevivência (Desvantagem num Conflito): Uma vez por sessão, o Beastmaster pode domar um bicho que encontrar para acompanhá-lo pelo resto da sessão."
+      auto:
+        uso: sessao
+        teste: wilderness
+        resultados: {1: "O bicho ataca!", 3: "O bicho fica desconfiado e na defensiva.", 6: "Dome um Capanga.", 9: "Dome um Bruto ou Capanga.", 12: "Dome um Campeão, Bruto ou Capanga."}
+- id: blacksmith
+  nome: Blacksmith
+  graus:
+    - {id: expert-tinker, nome: Expert Tinker, texto: "Ganhe Vantagem ao Fabricar e Consertar Armas, Ferramentas e Armaduras."}
+    - {id: trusty-forge, nome: Trusty Forge, texto: "O Blacksmith tem uma forja móvel, como na Habilidade do Loyal Chum. Se um Loyal Chum pegar esta Habilidade e Mobile Forge, a forja ganha +10 Espaços de Inventário para Materiais, e ele pode reduzir em uma hora o tempo de fabricação de um item para cada Turno de Viagem que passar viajando."}
+    - {id: master-smith, nome: Master Smith, texto: "Num Teste de Manufatura 12+ de uma arma, ferramenta ou armadura, o Blacksmith cria um item [master smith], que concede o benefício a seguir além de quaisquer outros Traços Magníficos: Arma: +1 de Pavor. Armadura: sem Desvantagem em Testes de Furtividade. Ferramenta: adicione um Traço de Ferramenta à escolha."}
+- id: bodyguard
+  nome: Bodyguard
+  graus:
+    - {id: protector, nome: Protector, texto: "Uma vez por sessão, escolha um aliado para ser protegido. Se ele estiver em Curta ou Média distância em combate, o Bodyguard pode sofrer o Pavor no lugar dele.", auto: {uso: sessao}}
+    - {id: meat-shield, nome: Meat Shield, texto: "Uma vez por sessão, Bloqueie 1d8 de Pavor contra um aliado em Curta ou Média distância.", auto: {uso: sessao, rolar: [{rotulo: Bloqueio, formula: 1d8, tipo: bloqueio}]}}
+    - {id: strike-back, nome: Strike Back, texto: "Requer Protector. Duas vezes por Combate, quando o aliado protegido do Bodyguard for Acertado, Contra-ataque o atacante.", auto: {uso: combate2, ataque: true}}
+- id: bounty-hunter
+  nome: Bounty Hunter
+  graus:
+    - {id: spill-the-beans, nome: Spill the Beans, texto: "Ganhe Vantagem ao tentar fazer um PNJ revelar informações. Teste Social: Uma vez por sessão, num 9+, crie uma informação adicional que o PNJ revela.", auto: {uso: sessao, teste: [charm, intimidate, trickery, inspire], alvo_min: 9}}
+    - {id: cuff-em, nome: "Cuff 'Em", texto: "Teste de Potência: Uma vez por sessão, algeme e contenha um PNJ ou Capanga, OU deixe Enredado um Bruto ou Campeão que já sofreu Pavor. O Teste sofre Desvantagem contra qualquer um maior que tamanho de Povo e –3 contra alvos Enormes.", auto: {uso: sessao, teste: might, modificadores: [{rotulo: Alvo Enorme, valor: -3}], condicao_alvo: {6: entangled, 9: entangled, 12: entangled}}}
+    - {id: marked-target, nome: Marked Target, texto: "Uma vez por Conflito, escolha um Adversário. Contra esse alvo, o Bounty Hunter ganha +1 de Bloqueio, causa +2 de Pavor e pode rerrolar um Ataque.", auto: {uso: combate, efeito_proprio: {rotulo: "Marked Target: +1 Bloqueio, +2 Pavor", changes: [{key: system.block, type: add, value: 1}, {key: system.dreadMod, type: add, value: 2}], duracao: combate}}}
+- id: brawler
+  nome: Brawler
+  graus:
+    - id: haymaker
+      nome: Haymaker
+      texto: "Ataque: Uma vez por sessão, fora de Combate, solte um Haymaker. Em um 6+, um PNJ Capanga ou Bruto é nocauteado. Ataque: Uma vez por Combate, solte um Haymaker e use a tabela:"
+      auto:
+        uso: combate
+        ataque: true
+        resultados: {1: "O PJ tropeça e cai Prostrado.", 3: "Acerto com um Contra-ataque.", 6: "Acerto.", 9: "Pavor x2.", 12: "Pavor x2 ou nocauteie um Capanga ou Bruto."}
+        condicao_propria: {1: prone}
+    - {id: bar-fight, nome: Bar Fight!, texto: "Teste de Intimidação: Uma vez por sessão, no meio de uma multidão, faça estourar uma briga caótica.", auto: {uso: sessao, teste: intimidate}}
+    - {id: improvised-combat, nome: Improvised Combat, texto: "O Brawler nunca rola Desvantagem no Pavor ao atacar desarmado ou com objetos que não são armas. Teste de Percepção: Uma vez por Conflito, invente um objeto ou característica do campo de batalha.", auto: {uso: combate, teste: perception}}
+- id: bulwark
+  nome: Bulwark
+  graus:
+    - {id: local-authority, nome: Local Authority, texto: "O povo comum e os criminosos reconhecem a autoridade do Bulwark, para o bem ou para o mal. Teste de Inspirar ou Intimidação: Uma vez por sessão, o Bulwark pode usar sua autoridade para dar ordens às pessoas (Desvantagem contra Campeões).", auto: {uso: sessao, teste: [inspire, intimidate]}}
+    - {id: tortoise-mount, nome: Tortoise Mount, texto: "Ganhe uma montaria Bogrillian Tortoise. Se o Bulwark for um Knight-Errant, ganhe a Habilidade de Montaria de Nível 5."}
+    - {id: law-enforcer, nome: Law Enforcer, texto: "Teste de Conhecimento: Uma vez por sessão, acuse um PNJ de violar uma lei local.", auto: {uso: sessao, teste: lore}}
+- id: cavalier
+  nome: Cavalier
+  graus:
+    - {id: flair-for-the-dramatic, nome: Flair For the Dramatic, texto: "Teste de Charme: Uma vez por sessão, faça uma entrada dramática e espalhafatosa num lugar, ou uma fuga ousada (se houver uma possível).", auto: {uso: sessao, teste: charm}}
+    - {id: loyal-pony, nome: Loyal Pony, texto: "Ganhe uma montaria Mucklands Pony idêntica ao Benefício do Knight-Errant. Se o Cavalier também for um Knight-Errant, a montaria ganha +6 de Inventário adicional, e as Habilidades de montaria passam a ser duas vezes por sessão."}
+    - {id: chivalrous, nome: Chivalrous, texto: "Teste de Charme ou Inspirar: Uma vez por sessão, o Cavalier pode impressionar profundamente alguém com sua destreza, honra ou palavras românticas, comovendo o PNJ (mais do que um Teste comum faria).", auto: {uso: sessao, teste: [charm, inspire]}}
+- id: charlatan
+  nome: Charlatan
+  graus:
+    - {id: fake-it-til-you-make-it, nome: Fake It Til You Make It, texto: "Duas vezes por sessão, ganhe Vantagem num Teste de Perícia com modificador negativo.", auto: {uso: sessao2}}
+    - {id: dupe, nome: Dupe, texto: "Uma vez por sessão, quando o Charlatan engana um PNJ, esse PNJ passa a considerar o Charlatan um amigo de confiança.", auto: {uso: sessao}}
+    - {id: forgery, nome: Forgery, texto: "Teste de Trapaça: Uma vez por sessão, crie uma cópia falsa de qualquer documento ou de um item de 0 Espaços, mesmo sem as ferramentas adequadas à mão.", auto: {uso: sessao, teste: trickery}}

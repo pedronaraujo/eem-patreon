@@ -1,0 +1,158 @@
+- id: beamkin
+  nome: Beamkin
+  descricao: >-
+    Povo-árvore senciente encontrado em florestas por toda Eem — isto é, se você procurar bem. Dizem que nasceram da luz
+    de uma antiga estrela caída; não se sabe se os beamkin se reproduzem ou se todos foram criados num único momento.
+    De dia parecem árvores comuns, mas quando cai o crepúsculo os beamkin se revelam e caminham pelos bosques, cuidando
+    das outras árvores e convivendo com o povo das fadas. Também são conhecidos por suas canções comunitárias graves e
+    zumbidas, que ecoam pela floresta.
+  nomes: Rootsetter, Leafwyn, Bramblebeard, Verda, Arboran, Bloombough, Gnarlfoot, Creakeye
+  tamanho: [big]
+  pericias: {bonus: [wilderness, lore, mettle], penalidade: [sneak, nimbleness, trickery]}
+  terras_natais: [The Drippy Downs, River Country, The Quagmash, Grimly Wood, The Dingledell]
+  beneficios:
+    - {id: resident-animal, nome: Resident Animal, tipo: Cultural, texto: "Um animal companheiro vive entre os galhos do beamkin e dá conselhos. Uma vez por sessão, rerrole um Teste de Sobrevivência ou Percepção.", auto: {uso: sessao, rerrolar: true}}
+    - {id: tree-song, nome: Tree Song, tipo: Ancestral, texto: "Brio: Uma vez por sessão, peça a ajuda de árvores ou outras plantas para auxiliar numa tarefa.", auto: {uso: sessao, teste: mettle}}
+    - {id: strong-roots, nome: Strong Roots, tipo: Ancestral, texto: "Após um Sono Longo, o PJ cura +1d6 de Coragem. O PJ não pode ser derrubado (Prostrado).", auto: {rolar: [{rotulo: Cura após Sono Longo, formula: 1d6, tipo: cura_propria}], imune: [prone]}}
+  peculiaridades:
+    - {id: dry-bark, nome: Dry Bark, tipo: Ancestral, texto: O PJ sofre o dobro de Pavor de fogo e calor.}
+    - {id: slow-footed-beamkin, nome: Slow-Footed, tipo: Cultural, texto: "Beamkin não são conhecidos por serem velocistas. O PJ tem Deficiência em Fugir.", auto: {deficiencia: Fugir}}
+
+- id: beevil
+  nome: Beevil
+  descricao: >-
+    Originários do reino de Shrym, os beevils são uma espécie resistente de insetoides subterrâneos que aos poucos, um a um,
+    se espalharam pelos Mucklands através dos Underlands. Curiosamente, todo beevil acredita ser de linhagem real. Beevils
+    costumam enxertar gemas e armaduras em suas carapaças cintilantes, vestir capas e até usar coroas ornamentadas de vidro.
+    Embora não exista uma sociedade formal entre eles, frequentemente negociam, dividem recursos e travam pequenas
+    escaramuças e justas para reivindicar a supremacia.
+  nomes: King Kez, Queen Alzabez, Emperor Zarl, Empress Orelleaz, Princess Mandibella, Prince Carapan, Lady Thoraxa, Duke Dungsworth
+  tamanho: [medium, big]
+  pericias: {bonus: [inspire, intimidate, tinker], penalidade: [perception, sneak, lore]}
+  terras_natais: [The Underlands, Shrym]
+  beneficios:
+    - {id: loyal-subjects, nome: Loyal Subjects, tipo: Ancestral, texto: "Teste de Inspirar: Uma vez por sessão, convoque uma colônia de insetos para ajudar a completar uma tarefa.", auto: {uso: sessao, teste: inspire}}
+    - {id: royal-air, nome: Royal Air, tipo: Cultural, texto: "Charme: Uma vez por sessão, consiga uma audiência com nobres ou a realeza.", auto: {uso: sessao, teste: charm}}
+    - {id: multidextrous, nome: Multidextrous, tipo: Ancestral, texto: "Uma vez por Conflito, o PJ tem 2 Ações numa rodada.", auto: {uso: combate}}
+  peculiaridades:
+    - {id: lonely-is-the-crown, nome: Lonely is the Crown, tipo: Cultural, texto: "O PJ não pode aceitar ajuda, rerrolagens ou bônus em rolagens de outros PJs."}
+    - {id: royal-pain, nome: Royal Pain, tipo: Cultural, texto: O PJ sofre 1d4 de Pavor quando um PNJ não atende às suas ordens., auto: {rolar: [{rotulo: Pavor, formula: 1d4, tipo: pavor_proprio}]}}
+
+- id: centaur
+  nome: Centaur
+  descricao: >-
+    Uma espécie de povo das fadas meio cervo que historicamente vive reclusa em pequenos clãs, no fundo de ravinas escondidas
+    e clareiras secretas da floresta. Hoje em dia, os centaurs têm fama de belicosos, mas isso é só resultado de uma pequena
+    minoria de clãs agressivos que interagem com viajantes. Na verdade, a maioria dos centaurs são festeiros acolhedores que
+    não amam nada mais do que cantar e dançar até altas horas da noite.
+  nomes: Ruella, Trodder, Shandrina, Gartag, Callup, Marshel, Roe, Trimble
+  tamanho: [medium, big]
+  pericias: {bonus: [athletics, wilderness, charm], penalidade: [sneak, tinker, realms]}
+  terras_natais: [Grimly Wood, The Dingledell, The Drippy Downs]
+  beneficios:
+    - {id: gallop, nome: Gallop, tipo: Ancestral, texto: O PJ tem Velocidade 2.}
+    - {id: centaur-charge, nome: Centaur Charge, tipo: Ancestral, texto: "Uma vez por Combate, o PJ pode investir e atacar um alvo em Longa distância, ganhando +1 de Ataque e Vantagem no Pavor.", auto: {uso: combate, ataque: true, bonus_ataque: 1, vantagem_pavor: true}}
+    - {id: dance-battle, nome: Dance Battle, tipo: Cultural, texto: "Teste de Charme: A cada sessão, em um 9+, o PJ pode iniciar uma batalha de dança para resolver uma disputa não violenta em que esteja envolvido.", auto: {uso: cada_sessao, teste: charm, alvo_min: 9}}
+  peculiaridades:
+    - {id: merrymaker, nome: Merrymaker, tipo: Cultural, texto: "O PJ aproveita toda oportunidade de fazer a Ação de Recesso Festança e não pode escolher nenhuma outra opção."}
+    - {id: warmonger, nome: Warmonger, tipo: Cultural, texto: "O PJ tem o Defeito: Arrumar briga com alguém maior ou mais imponente que você."}
+
+- id: centiperson
+  nome: Centiperson
+  descricao: >-
+    Centipeople são insetoides de muitas pernas com corpos rechonchudos parecidos com minhocas. Se não adaptados à vida
+    urbana, costumam viver em colônias parecidas com enormes cupinzeiros. Conhecidos como excelentes colecionadores,
+    trabalhadores braçais e negociadores, muitos centipeople trabalham em diversas funções para os Big Three durante a
+    Dungeon Era. Zeladores, gerentes intermediários e contadores são considerados de alto status entre os centipeople.
+  nomes: Telly, Oodrin, Wemby, Bup, Pilly, Kelly, Guppa, Smanch
+  tamanho: [medium, big]
+  pericias: {bonus: [nimbleness, vitality, lore], penalidade: [tinker, athletics, sneak]}
+  terras_natais: [The Underlands, Shrym]
+  beneficios:
+    - {id: wiggly, nome: Wiggly, tipo: Ancestral, texto: "O PJ não pode ficar Enredado por cordas, cipós e afins.", auto: {imune: [entangled]}}
+    - {id: collector, nome: Collector, tipo: Cultural, texto: "A cada sessão, encontre um item Mundano aleatório ao viajar ou explorar um local.", auto: {uso: cada_sessao, tabela: mundano}}
+    - {id: chitterspeak, nome: Chitterspeak, tipo: Cultural, texto: O PJ pode falar e Negociar com insetos e insetoides.}
+  peculiaridades:
+    - {id: clumsy, nome: Clumsy, tipo: Ancestral, texto: O PJ tem Deficiência em Nadar e Fugir., auto: {deficiencia: [Nadar, Fugir]}}
+    - {id: unintelligible-centiperson, nome: Unintelligible, tipo: Cultural, texto: O PJ sofre –1 em Testes Sociais em Povoados.}
+
+- id: chromadyte
+  nome: Chromadyte
+  descricao: >-
+    Criaturas coloridas e espinhosas feitas de cristal duro, os chromadytes vivem nos Underlands protegendo os minerais da
+    terra. Em geral são uma espécie pacífica, interessada apenas na preservação de cristais, rochas e gemas preciosas.
+    Mas quem cava, polui ou destrói seu território com certeza vai conhecer sua ira.
+  nomes: Krkk, Rak, Koom, Pok, Urrbio, Saphryk, Quar, Krstar
+  tamanho: [medium, big]
+  pericias: {bonus: [vitality, intimidate, wilderness], penalidade: [nimbleness, charm, athletics]}
+  terras_natais: [The Underlands]
+  beneficios:
+    - {id: hard-crystal, nome: Hard Crystal, tipo: Ancestral, texto: "Ganhe +1 de Bloqueio. O PJ tem Proficiência em Esconder-se entre Cristais.", auto: {efeitos: [{key: system.block, type: add, value: 1}], proficiencia: Esconder-se entre Cristais}}
+    - {id: sharp-appendages, nome: Sharp Appendages, tipo: Ancestral, texto: "Os membros do PJ têm o traço de arma Magnífica [corte]."}
+    - {id: crystal-magic, nome: Crystal Magic, tipo: Ancestral, texto: "A cada sessão, o PJ pode curar 1d6 de Coragem, fazer crescer um fragmento de chromadyte ou consertar um cristal.", auto: {uso: cada_sessao, rolar: [{rotulo: Cura, formula: 1d6, tipo: cura}]}}
+  peculiaridades:
+    - {id: recluse, nome: Recluse, tipo: Cultural, texto: O PJ sofre –1 em Testes de Charme.}
+    - {id: chipped, nome: Chipped, tipo: Ancestral, texto: "Lascas no corpo do chromadyte racham com facilidade. O PJ sofre +2 de Pavor de armas contundentes e de Acertos Críticos."}
+
+- id: dratch
+  nome: Dratch
+  descricao: >-
+    Nômades reptilianos do deserto de Shrym que vivem em grupos chamados “droves”. São seres grandes e musculosos de pele
+    resistente e caudas poderosas, que valorizam a astúcia, a coragem e a emoção da caçada. Na verdade, suas droves são
+    compostas de caçadores guerreiros cujo único propósito na vida é desafiar a si mesmos e conquistar grandes troféus.
+    Entre os caçadores guerreiros há uma seita chamada Draad, que segue um código mortal que leva suas habilidades de caça
+    ao extremo. Membros da Draad viajam pelos reinos sozinhos, competindo para encontrar e matar as presas mais perigosas
+    e pegar troféus, ou morrer tentando.
+  nomes: Axel, Gromm, Skortch, Orl, Yala, Eetch, Grinnar, Skalshi
+  tamanho: [big]
+  pericias: {bonus: [might, vitality, search], penalidade: [charm, nimbleness, tinker]}
+  terras_natais: [Fleabag County, The Used T'Be Forest, Shrym]
+  beneficios:
+    - {id: thick-skin-dratch, nome: Thick Skin, tipo: Ancestral, texto: O PJ tem +1 de Bloqueio., auto: {efeitos: [{key: system.block, type: add, value: 1}]}}
+    - {id: tail-whip, nome: Tail Whip, tipo: Ancestral, texto: "Uma vez por Combate, faça um alvo Grande ou menor cair Prostrado.", auto: {uso: combate, condicao_alvo: {1: prone}}}
+    - {id: hunter, nome: Hunter, tipo: Cultural, texto: O PJ ganha Vantagem em Testes de Caça., auto: {proficiencia: Caça}}
+  peculiaridades:
+    - {id: cold-blooded, nome: Cold-Blooded, tipo: Ancestral, texto: O PJ fica Enfraquecido em ambientes frios., auto: {condicao_propria_botao: weakened}}
+    - {id: cold-hearted, nome: Cold-Hearted, tipo: Cultural, texto: "O PJ ganha o Defeito: Dizer ou fazer algo insensível no momento errado."}
+
+- id: dweorg
+  nome: Dweorg
+  descricao: >-
+    Conhecidos por suas caravanas mercantes que percorrem tanto os Underlands quanto os Overlands, muitos dweorgs procuram
+    criaturas raras para suas coleções de animais. Embora alguns falem a Língua do Povo, os dweorgs se comunicam entre si
+    com assobios guturais e berros de barriga, que outros povos têm dificuldade de traduzir. Mas pouca conversa é necessária
+    ao encontrar dweorgs nos ermos: ou você fica deslumbrado com sua exibição de riquezas, ou é capturado e adicionado à
+    sua bizarra coleção de infelizes subterrâneos.
+  nomes: Hrg, Furgen, Arjog, Darrn, Nalga, Wyrgis, Eesar, Hlki
+  tamanho: [small]
+  pericias: {bonus: [search, realms, wilderness], penalidade: [inspire, mettle, nimbleness]}
+  terras_natais: [The Underlands, The Drippy Downs, Grimly Wood]
+  beneficios:
+    - {id: hoot-and-holler, nome: Hoot and Holler, tipo: Cultural, texto: "A cada sessão, ganhe Vantagem para Amansar um bicho.", auto: {uso: cada_sessao}}
+    - {id: nomad, nome: Nomad, tipo: Cultural, texto: Uma vez por sessão, ganhe +2 num Teste de Viagem., auto: {uso: sessao}}
+    - {id: beast-of-burden, nome: Beast of Burden, tipo: Cultural, texto: "O PJ começa com um quob ou rootersnoop de estimação com +10 de Inventário. O bicho deve ser alimentado com Ração Animal."}
+  peculiaridades:
+    - {id: unintelligible-dweorg, nome: Unintelligible, tipo: Cultural, texto: O PJ sofre –1 em Testes Sociais em Povoados.}
+    - {id: restless, nome: Restless, tipo: Cultural, texto: "Se o PJ não viajar pelo menos 5 Hexágonos numa sessão, começa a próxima sessão com –1 Ponto de Missão."}
+
+- id: faerie
+  nome: Faerie
+  descricao: >-
+    Vivendo em florestas e campinas, são tema de mitos e lendas por toda Eem. Embora o termo “povo das fadas” se aplique a
+    muitas criaturas mágicas com laços profundos com a natureza, as faeries propriamente ditas são seres minúsculos, do
+    tamanho de um polegar, com asas diáfanas e traços finos e delicados. Faeries costumam ser travessas, mas em geral não
+    são maldosas. Gostam de ajudar as florestas e os ermos remotos com feitiços cintilantes que fazem as flores crescer, ou
+    de trazer azar a quem atrapalha seu trabalho. Todas as faeries voam, mas têm Deficiência em Potência e só podem carregar
+    itens em miniatura.
+  nomes: Twilla, Herona, Melodus, Fwizzel, Ooni, Poonda, Glitz, Winky
+  tamanho: [tiny]
+  pericias: {bonus: [trickery, wilderness, sneak], penalidade: [realms, intimidate, vitality]}
+  terras_natais: [The Drippy Downs, Grimly Wood, The Dingledell, The Quagmash]
+  beneficios:
+    - {id: boon, nome: Boon, tipo: Ancestral, texto: "A cada sessão, lance uma Bênção aleatória em alguém.", auto: {uso: cada_sessao, tabela: bencaos}}
+    - {id: pocket-sized, nome: Pocket-Sized, tipo: Ancestral, texto: "O PJ ganha –1 de Defesa contra adversários Grandes e Enormes e tem Proficiência em Esconder-se.", auto: {proficiencia: Esconder-se}}
+    - {id: faerie-magic, nome: Faerie Magic, tipo: Ancestral, texto: "Uma vez por sessão, faça uma planta crescer. Uma vez por Combate, atordoe um alvo Capanga ou Bruto.", auto: {uso: sessao, uso_extra: combate, condicao_alvo: {1: stunned}}}
+  peculiaridades:
+    - {id: fragile, nome: Fragile, tipo: Ancestral, texto: O PJ tem –3 de Coragem., auto: {efeitos: [{key: system.courage.max, type: add, value: -3}]}}
+    - {id: pesky-bug, nome: Pesky Bug, tipo: Ancestral, texto: "Outros povos às vezes acham as faeries um incômodo. A cada sessão, a critério do Mestre, um PNJ pode confundir o PJ com um inseto que precisa ser esmagado."}
+  extra: {deficiencia: Potência, voo: true}

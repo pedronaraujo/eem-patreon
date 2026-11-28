@@ -1,0 +1,254 @@
+id: tycoon
+nome: Tycoon
+fonte: "The Tycoon Class Playtest V1 (Patreon)"
+arte: tycoon
+descricao: >-
+  Um empreendedor com influência social e os melhores contratados que o dinheiro pode comprar. Carregados de itens e muitas
+  moedas, os Tycoons querem fazer fortuna e um nome para si.
+jogue: Jogue de Tycoon se quiser ser um negociador empreendedor com riqueza, itens e uma comitiva de PNJs.
+coragem: {base: 11, atributo: vim}
+pavor: d4
+
+beneficios:
+  - grupo: Choose a Career Path
+    escolha: 1
+    itens:
+      - id: career-noble
+        nome: Noble
+        texto: "Teste de Charme: Uma vez por sessão, invente algo impressionante que um PNJ ouviu falar sobre o Tycoon."
+        auto: {uso: sessao, teste: charm}
+      - id: career-merchant
+        nome: Merchant
+        texto: Ganhe +10 de Inventário.
+        auto: {efeitos: [{key: system.inventory.max, type: add, value: 10}]}
+      - id: career-magnate
+        nome: Magnate
+        texto: Duas vezes por sessão, pague em Moedas de Cobre sem de fato usar as Moedas que tem em mãos.
+        auto: {uso: sessao2}
+  - grupo: Choose a Wardrobe
+    escolha: 1
+    itens:
+      - id: wardrobe-fancy
+        nome: Fancy
+        texto: Uma vez por sessão, rerrole um Teste de Charme ou Inspirar.
+        auto: {uso: sessao, rerrolar: true}
+      - id: wardrobe-functional
+        nome: Functional
+        texto: Ganhe +10 de Inventário.
+        auto: {efeitos: [{key: system.inventory.max, type: add, value: 10}]}
+      - id: wardrobe-formal
+        nome: Formal
+        texto: Capangas atacam outros PJs antes do Tycoon, se possível.
+        auto: {passivo: true}
+
+habilidades:
+  1:
+    - id: handler
+      nome: Handler
+      texto: >-
+        O assistente do Tycoon é ótimo em buscar coisas e cumprir tarefas mundanas. Ele também mantém o Tycoon bem alimentado
+        todos os dias e impede que PNJs não hostis invadam o espaço pessoal do Tycoon. Teste de Charme: Uma vez por sessão,
+        o assistente pode realizar uma tarefa “fora de cena”.
+      exemplo:
+        cenario: O grupo precisa voltar à cidade e entregar uma mensagem a um PNJ, mas não tem tempo.
+        solucao: "“Vou mandar meu assistente fazer a viagem e entregar a mensagem enquanto voltamos para a masmorra.”"
+      auto: {uso: sessao, teste: charm}
+    - id: items-in-stock
+      nome: Items in Stock
+      texto: >-
+        No início da sessão, role dois Itens Mundanos. Teste de Gambiarra: Uma vez por sessão, o Tycoon pode verificar se um
+        item Mundano desejado está “em estoque” e tirá-lo do inventário.
+      exemplo:
+        cenario: O caminho adiante está bloqueado por um túnel desmoronado. Levaria horas e horas para limpá-lo.
+        solucao: "“Vamos ver se tenho um pouco de pó explosivo em estoque!”"
+      auto: {uso: sessao, teste: tinker, inicio_sessao: true, tabela: mundano, tabela_qtd: 2}
+  2:
+    - id: guards
+      nome: Guards
+      texto: >-
+        Uma dupla de guarda-costas pessoais que protege o Tycoon do perigo. A Defesa do Tycoon é substituída pela Defesa dos
+        guardas (–1). Duas vezes por sessão, os guardas podem Bloquear 1d6 de Pavor. Os guardas são Derrotados quando o Tycoon é Derrotado.
+      auto: {uso: sessao2, efeitos: [{key: system.defense, type: override, value: -1}], rolar: [{rotulo: Bloqueio dos guardas, formula: 1d6, tipo: bloqueio}]}
+    - id: well-connected
+      nome: Well Connected
+      texto: "Teste de Charme: Uma vez por sessão, crie um contato PNJ da alta sociedade para ajuda ou conselho."
+      exemplo:
+        cenario: O Baron é extremamente reservado. Ninguém sabe nem onde fica a propriedade dele, muito menos onde guarda sua coleção de relíquias.
+        solucao: "“Conheço uma River Baroness chamada Petunia Perimor. Ela convive com muitos figurões e pode saber mais sobre o Baron.”"
+      auto: {uso: sessao, teste: charm}
+  3:
+    - id: wheel-and-deal
+      nome: Wheel and Deal
+      texto: >-
+        A cada sessão, o Tycoon pode vender um item a um vendedor pelo seu custo em Moedas. Teste de Charme ou Trapaça: Uma vez
+        por sessão, faça uma troca ou negociação favorável que um PNJ normalmente não consideraria.
+      exemplo:
+        cenario: O Tycoon pergunta por aí sobre um assassino procurado, mas o troll capanga não abre a boca.
+        solucao: "“Olha, posso fazer valer a pena. Eu não queria me desfazer dela, mas dá uma olhada nesta linda espada antiga. Olha só a ferrugem. Antiquíssima.”"
+      auto: {uso: sessao, teste: [charm, trickery]}
+    - id: hire-and-fire
+      nome: Hire and Fire
+      texto: >-
+        Uma vez por sessão, contrate um PNJ para fazer um trabalho, mesmo quando ele normalmente não estaria inclinado a ajudar.
+        O Tycoon não precisa pagar, mas adoçar o acordo ajuda. OU Teste de Intimidação ou Trapaça: Uma vez por sessão,
+        demita PNJ(s) de seu trabalho ou posto.
+      exemplo:
+        cenario: "(Contratar) Explorando cavernas escuras, o Dungeoneer dá de cara com uma inkpot spider desconfiada espreitando nas sombras, faminta. (Demitir) Os PJs precisam passar pelo portão de uma torre, mas dois guardas bloqueiam o caminho."
+        solucao: "(Contratar) “Ei, que tal nos guiar por essas cavernas? Tudo que a gente encontrar é carne grátis pra você!” (Demitir) “Chega! Vocês dois estão demitidos. Cansei desses almoços longos! Me deem as lanças e podem ir andando. O pagamento vai pelo correio!”"
+      auto: {uso: sessao, teste: [intimidate, trickery]}
+  4:
+    - id: management-techniques
+      nome: Management Techniques
+      texto: >-
+        O Tycoon costuma alternar entre microgerenciar e delegar. Teste de Intimidação: Uma vez por sessão, em um 6+, faça um
+        aliado rerrolar uma rolagem. Teste de Charme: Uma vez por sessão, o Tycoon pode fazer um aliado próximo realizar um Teste no lugar dele.
+      auto: {uso: sessao, teste: [intimidate, charm], alvo_min: 6}
+    - id: sellsword
+      nome: Sellsword
+      texto: >-
+        Um mercenário contratado que acompanha a comitiva do Tycoon. O Ataque e o Pavor do Tycoon são substituídos pelo
+        Ataque (+1) e Pavor (1d6) do mercenário. O mercenário é Derrotado quando o Tycoon é Derrotado.
+      auto: {efeitos: [{key: system.attack, type: override, value: 1}, {key: system.dreadDie, type: override, value: d6}, {key: system.dreadMod, type: override, value: 0}]}
+  5:
+    - id: have-words
+      nome: Have Words!
+      texto: "O Tycoon sabe ser bem intimidador quando precisa. Teste de Intimidação: Uma vez por sessão ou uma vez por Combate, tenha uma conversinha com PNJ(s) ou um Adversário:"
+      auto:
+        uso: sessao
+        uso_extra: combate
+        teste: intimidate
+        resultados:
+          1: "As palavras saem pela culatra e agora o alvo ataca o Tycoon."
+          3: "As palavras não funcionam e o alvo ri do Tycoon."
+          6: "Fora de Conflito, espante um grupo de Capangas. Em Combate, cause [[/r 1d12]] de Pavor a um Capanga ou Bruto."
+          9: "Fora de Conflito, espante um grupo de Capangas ou um Bruto. Em Combate, cause [[/r 1d12]] de Pavor a um Capanga, Bruto ou Campeão."
+          12: "Fora de Conflito, espante um grupo de Capangas ou um Bruto. Em Combate, cause [[/r 1d12]] de Pavor a um Capanga, Bruto ou Campeão."
+    - id: transportation
+      nome: Transportation
+      texto: >-
+        O Tycoon tem planos de contingência para viagens e fugas. Teste de Terras: Uma vez por sessão, chame um transporte:
+        cavaleiros em pôneis, uma carroça de caravana ou uma máquina voadora de três lugares. O transporte, que sempre tem
+        um motorista, pode ser usado por um dia.
+      auto: {uso: sessao, teste: realms}
+  6:
+    - id: hired-help
+      nome: Hired Help
+      texto: "Teste de Charme ou Intimidação: Uma vez por sessão, chame uma equipe de profissionais e trabalhadores para ajudar a completar uma tarefa."
+      exemplo:
+        cenario: Depois de uma briga com um ladrão rival, o escritório do magistrado virou um desastre. Se alguém descobrir, o grupo pode ser pego pelo roubo dos documentos secretos.
+        solucao: "“Relaxa, vou trazer meus rapazes para limpar este lugar rapidinho. O magistrado nem vai perceber.”"
+      auto: {uso: sessao, teste: [charm, intimidate]}
+    - id: vip
+      nome: VIP
+      texto: "Teste de Charme: Uma vez por sessão, consiga uma audiência com alguém importante ou acesso a lugares fechados."
+      exemplo:
+        cenario: Ninguém pode ver a Countess, muito menos vagabundos quaisquer.
+        solucao: "“Deixa eu falar com os guardas. A Countess vai praticamente implorar para falar com a gente!”"
+      auto: {uso: sessao, teste: charm}
+  7:
+    - id: high-powered-lawyer
+      nome: High-Powered Lawyer
+      texto: >-
+        Tycoons vivem ameaçando processar com a melhor equipe jurídica que o dinheiro pode comprar. Teste de Intimidação:
+        Uma vez por sessão, consiga o que quer ameaçando processar alguém por uma transgressão.
+      exemplo:
+        cenario: Policiais corruptos tentam extorquir o grupo, ameaçando jogá-los na cadeia se não pagarem.
+        solucao: "“É melhor recuar, porque eu poderia processar vocês daqui até Junktown por todas as violações que cometeram nos últimos sessenta segundos.”"
+      auto: {uso: sessao, teste: intimidate}
+    - id: plan-of-action
+      nome: Plan of Action
+      texto: >-
+        Tycoons têm visão e sabem executá-la. Uma vez por sessão, crie um plano de ação com várias etapas e a ajuda dos
+        aliados. Ao executar esse plano, o Tycoon e cada aliado podem rerrolar um Teste.
+      exemplo:
+        cenario: O grupo precisa passar escondido pelos guardas, desativar o sistema de segurança, arrombar o cofre e fugir sem deixar rastro.
+        solucao: "“É simples! O Loyal Chum distrai os guardas enquanto passamos, o Dungeoneer desativa as armadilhas, o Rascal abre as fechaduras e o Bard nos leva para casa sãos e salvos!”"
+      auto: {uso: sessao, rerrolar: true}
+  8:
+    - id: black-market-deal
+      nome: Black Market Deal
+      texto: "Teste de Conhecimento: Uma vez por sessão, consiga algo raro ou um item personalizado de um vendedor. Pode ser Mágico, mas é um item de uso único."
+      auto: {uso: sessao, teste: lore}
+    - id: pull-some-strings
+      nome: Pull Some Strings
+      texto: >-
+        Teste de Inspirar: Uma vez por sessão, consiga um favor substancial de um PNJ ou facção. Dependendo da magnitude do
+        favor, o PNJ ou facção pode esperar um favor em troca mais adiante.
+      exemplo:
+        cenario: O grupo quer forjar uma aliança com a gangue rival da Tricky Toe Gang para se unir contra os Tricky Toes.
+        solucao: "Digo ao líder da gangue que, se ele mandar a gangue causar um tumulto do outro lado da cidade, a gente cuida do resto."
+      auto: {uso: sessao, teste: inspire}
+  9:
+    - id: cache-of-items
+      nome: Cache of Items
+      texto: No início da sessão, role um item Magnífico e três itens Mundanos.
+      auto: {uso: inicio_sessao, tabela: mundano, tabela_qtd: 3}
+    - id: mercenaries
+      nome: Mercenaries
+      texto: >-
+        Uma vez por sessão, chame um grupo de mercenários armados para completar uma tarefa ou até entrar num Combate, depois
+        do qual vão embora. Em Combate, os mercenários agem como uma unidade e têm uma Ação (Ataque: +2, Defesa: –1, Coragem: 15, Pavor: 1d10).
+      auto: {uso: sessao, invocar: {nome: Mercenaries, ataque: 2, defesa: -1, coragem: 15, pavor: d10}}
+  10:
+    - id: politico
+      nome: Politico
+      texto: "A influência do Tycoon chegou à esfera política. Teste de Conhecimento: Uma vez por sessão, crie e invoque uma lei ou portaria local."
+      exemplo:
+        cenario: O grupo foi avisado de um posto de controle rigoroso na entrada da cidade grande.
+        solucao: "“Na verdade, uma lei recente cortou a verba da segurança. Agora os guardas mal acenam com a cabeça quando você passa.”"
+      auto: {uso: sessao, teste: lore}
+    - id: headquarters
+      nome: Headquarters
+      texto: >-
+        O Tycoon possui uma instalação em algum lugar do mapa que serve como sua sede regional. A sede pode empregar 5 PNJs
+        que o Tycoon fez amizade ao longo da carreira. Escolha 3 benefícios da lista:
+      opcoes:
+        - "Accounting Department: Ganhe uma bolsa de Moedas de Prata a cada sessão."
+        - "Business Forecasting Department: Role 2d12 e anote os dois resultados. Antes de um Teste ou Ataque ser rolado pelo Tycoon ou pelo Mestre, use um dos resultados da Previsão no lugar."
+        - "Corporate Retreats: A cada sessão, o grupo pode fazer um Recesso enquanto viaja (mas não numa masmorra ou lugar do tipo)."
+        - "Factory: Produza em massa um item Mundano de 0 ou 1 Espaço, mas não para ganho financeiro."
+        - "Research and Development: Os membros do grupo ganham +1 XP a cada sessão."
+        - "Shipping and Receiving: Uma vez por sessão, o Tycoon pode receber um item Mundano entregue em sua localização, ou enviar algo em segurança para a sede."
+      auto: {rolar: [{rotulo: "Business Forecasting (2d12)", formula: 2d12, tipo: generico}]}
+
+historia:
+  biografia_pergunta: O que despertou sua ambição de se tornar um aventureiro? Crie, role ou escolha uma resposta.
+  biografia:
+    - Troquei um fiapo de bolso com um sucateiro e, no ano seguinte, já tinha negociado meu caminho até minha primeira fortuna.
+    - Venho de uma casa nobre rica, mas saí da sombra dos meus pais dominadores para seguir meu próprio caminho.
+    - Aprendi a negociar nas ruas duras da cidade grande. Eu venderia um copo d'água para uma nyad se afogando!
+    - Venho de uma família trabalhadora, mas labutar sob as ordens de outro tycoon está fora de cogitação. Vou subir na vida por esforço próprio e construir meu próprio negócio.
+    - Sou um ex-canalha com ficha suja, mas agora vou andar na linha para finalmente ser alguém.
+    - Fui injustamente culpado por uma catástrofe pelo meu antigo chefe, um tycoon figurão, mas agora estou numa missão de vingança empresarial!
+  aliado: Talvez um colega mercador, um condutor de caravana ou um lojista amigável.
+  rival: Talvez um tycoon rival, um antigo sócio ou um oficial corrupto.
+  ideais:
+    - Vender algo a um comprador relutante.
+    - Fazer as pazes entre dois lados.
+    - Orquestrar um plano mirabolante.
+    - Mandar em alguém que está no poder.
+    - Comprar algo caro para outra pessoa.
+    - Conquistar o respeito de alguém.
+  defeitos:
+    - Deixar a ganância falar mais alto.
+    - Passar a perna em alguém.
+    - Fazer um negócio dar errado.
+    - Ostentar minha riqueza na frente dos menos afortunados.
+    - Criticar alguém poderoso.
+    - Esconder segredos ou espólios de um PNJ.
+  missoes:
+    - Não vou parar até juntar dinheiro suficiente para comprar uma casa para meu(minha) ___ e mimá-lo(a) pela vida toda.
+    - Tenho grandes aspirações de me candidatar a um cargo em ___ e realmente fazer a diferença.
+    - Vou construir meu próprio império de ___ e pagar salários justos a quem me ajudar.
+    - Minha grande ideia para ___ vai mudar a Land of Eem para sempre.
+    - Tirar ___ do mercado e do poder.
+    - Encontrar o tesouro perdido de ___.
+  relacionamentos:
+    - Convenci ___ a investir numa grande ideia que não deu certo, e agora não confia em mim.
+    - ___ salvou minha vida quando bandidos cercaram minha caravana, e estou em dívida.
+    - ___ tem bom faro para negócios; poderíamos ir longe juntos se relaxasse um pouco!
+    - ___ não tem nem duas moedas de cobre, então talvez eu possa ajudá-lo(a) a se reerguer.
+    - Contratei ___ para me proteger durante os negócios, e viramos grandes amigos.
+    - Paguei a conta de ___ quando faltou dinheiro; agora me deve um favor.
+    - O que ___ precisar, estarei lá para dar — dinheiro não é problema!
+    - ___ não gosta de receber ordens de ninguém, mas não tenho culpa se tenho as melhores ideias.
