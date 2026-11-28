@@ -15,15 +15,14 @@
     {{/if}}
   </div>
   <div class="eem-nivel">
-    Nv {{#if editable}}<input type="number" name="system.level" value="{{system.level}}" min="1" max="10" class="eem-num pequeno">{{else}}<span class="grande">{{system.level}}</span>{{/if}}
+    Nv {{#if editable}}<input type="number" name="system.level" value="{{system.level}}" min="1" max="10" class="eem-num pequeno">{{else}}<span class="grande">{{#if eem.nivel0}}0{{else}}{{system.level}}{{/if}}</span>{{/if}}
     · XP {{#if editable}}<input type="number" name="system.xp" value="{{system.xp}}" min="0" class="eem-num pequeno">{{else}}{{system.xp}}{{/if}}
     {{#if isOwner}}<a class="eem-mini" data-action="addXP" data-tooltip="Ganhar XP"><i class="fas fa-plus-circle"></i></a>{{/if}}
   </div>
   <div class="eem-espaco"></div>
   {{#if eem.botoes}}
   <div class="eem-linha-botoes">
-    <button type="button" class="eem-btn claro grande" data-action="eemCriacao"><i class="fas fa-wand-magic-sparkles"></i> Criação de Personagem</button>
-    <button type="button" class="eem-btn marrom grande" data-action="eemNivel"><i class="fas fa-arrow-up-right-dots"></i> Subir de Nível</button>
+    <button type="button" class="eem-btn marrom grande" data-action="eemNivel"><i class="fas fa-arrow-up-right-dots"></i> {{#if eem.nivel0}}Subir para o Nível 1{{else}}Subir de Nível{{/if}}</button>
   </div>
   {{/if}}
 </header>

@@ -45,8 +45,8 @@
   </div>
   {{else}}
     <div class="eem-vazio-ficha">
-      <p>Nenhuma Habilidade ainda.</p>
-      {{#if eem.botoes}}<button type="button" class="eem-btn marrom grande" data-action="eemCriacao"><i class="fas fa-wand-magic-sparkles"></i> Começar a Criação de Personagem</button>{{/if}}
+      <p>{{#if eem.nivel0}}Personagem no nível 0. Suba para o Nível 1 para escolher classe, povo e o resto.{{else}}Nenhuma Habilidade ainda.{{/if}}</p>
+      {{#if eem.botoes}}<button type="button" class="eem-btn marrom grande" data-action="eemNivel"><i class="fas fa-arrow-up-right-dots"></i> Subir para o Nível 1</button>{{/if}}
     </div>
   {{/if}}
 </section>

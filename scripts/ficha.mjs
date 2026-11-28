@@ -1,5 +1,6 @@
 // Ficha ilustrada do personagem: estende a ficha do sistema e troca o visual (pergaminho, cartas com botão Usar).
 import { ID, ATRIBUTOS, SKILLS, CONDICOES, estado, tpl } from './util.mjs'
+import { classeDoAtor } from './nivel.mjs'
 import { autoDe, usosRestantes, LIMITE, ROTULO_USO, usarItem } from './automacao.mjs'
 
 export const CLASSE_FICHA = 'eem-ilustrada'
@@ -103,8 +104,7 @@ function criarClasse(Base) {
         eemAbrir: FichaIlustrada.#abrir,
         eemTexto: FichaIlustrada.#texto,
         eemPM: FichaIlustrada.#ganharPM,
-        eemCriacao: function () { estado.api.abrirCriacao(this.document) },
-        eemNivel: function () { estado.api.abrirSubirNivel(this.document) },
+        eemNivel: function () { estado.api.subirNivel(this.document) },
       },
     }
 
@@ -167,6 +167,7 @@ function criarClasse(Base) {
           pericias: at.pericias.map((p) => ({ id: p, nome: SKILLS[p], valor: sinal(s.skills?.[p]), fonte: ctx.source?.skills?.[p] ?? 0 })),
         })),
         linha: [s.class, s.folk, s.homeland].filter(Boolean).join(' · '),
+        nivel0: !classeDoAtor(this.document),
         botoes: this.document.isOwner,
       }
       return ctx

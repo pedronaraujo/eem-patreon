@@ -2,7 +2,7 @@
 import { ID, registrarSocket, limparEfeitos, CONDICOES, estado, tpl, TEMPLATES, aplicarComoGM } from './util.mjs'
 import { usarItem, aoClicarBotao, autoDe, usosRestantes, LIMITE, ROTULO_USO, zerarUsos, rolarTabela } from './automacao.mjs'
 import { CriacaoPersonagem } from './criacao.mjs'
-import { SubirNivel } from './nivel.mjs'
+import { SubirNivel, classeDoAtor } from './nivel.mjs'
 import { PainelMestre, novaSessao, rolarRunas } from './mestre.mjs'
 import { registrarFicha, CLASSE_FICHA } from './ficha.mjs'
 import { gerarCovil, pungeonSala, pungeonChave, registrarConfigGeradores } from './geradores.mjs'
@@ -23,6 +23,8 @@ const api = {
   pungeonChave,
   abrirCriacao: (actor) => new CriacaoPersonagem({ actor }).render(true),
   abrirSubirNivel: (actor) => new SubirNivel({ actor }).render(true),
+  /** Personagem sem classe está no nível 0: subir de nível abre a criação; depois, o Subir de Nível normal. */
+  subirNivel: (actor) => (classeDoAtor(actor) ? new SubirNivel({ actor }) : new CriacaoPersonagem({ actor })).render(true),
   abrirPainelMestre: () => new PainelMestre().render(true),
   registrarFicha,
   _hooks: hooks,
@@ -170,8 +172,7 @@ function decorarFicha(app, element) {
       return b
     }
     const ref = header.querySelector('[data-action="close"]')
-    header.insertBefore(mk('fa-wand-magic-sparkles', 'Criação de Personagem', () => api.abrirCriacao(actor)), ref)
-    header.insertBefore(mk('fa-arrow-up-right-dots', 'Subir de Nível', () => api.abrirSubirNivel(actor)), ref)
+    header.insertBefore(mk('fa-arrow-up-right-dots', 'Subir de Nível', () => api.subirNivel(actor)), ref)
   }
   // Itens com automação: botão Usar + marcadores de uso
   root.querySelectorAll('.item[data-item-id]').forEach((el) => {
