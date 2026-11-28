@@ -1,5 +1,5 @@
 // Automação das Habilidades, Benefícios e Profissões: usos, testes, cartões de chat e botões.
-import { ID, SKILLS, CONDICOES, tabelaPorChave, aplicarComoGM, t, tpl, estado } from './util.mjs'
+import { ID, SKILLS, CONDICOES, tabelaPorChave, aplicarComoGM, t, tpl, estado, lerFlag, gravarFlag } from './util.mjs'
 
 const { DialogV2 } = foundry.applications.api
 const { renderTemplate } = foundry.applications.handlebars
@@ -18,7 +18,7 @@ const RESULTADO_ATAQUE = {
   1: 'Erro Total', 3: 'Erro com um A Mais', 6: 'Acerto com Contra-ataque', 9: 'Acerto', 12: 'Acerto Crítico',
 }
 
-export const autoDe = (item) => item?.getFlag?.(ID, 'auto') ?? null
+export const autoDe = (item) => lerFlag(item, 'auto') ?? null
 const escopo = (uso) => (uso?.startsWith('combate') ? 'combate' : 'sessao')
 const faixa = (total) => FAIXAS.find((f) => total >= f) ?? 1
 
@@ -26,16 +26,16 @@ const faixa = (total) => FAIXAS.find((f) => total >= f) ?? 1
 export function usosRestantes(item) {
   const a = autoDe(item)
   if (!a?.uso || !LIMITE[a.uso]) return null
-  const u = item.getFlag(ID, 'usos') ?? {}
+  const u = lerFlag(item, 'usos') ?? {}
   return Math.max(0, LIMITE[a.uso] - (u[escopo(a.uso)] ?? 0))
 }
 
 async function marcarUso(item, a) {
-  const u = foundry.utils.deepClone(item.getFlag(ID, 'usos') ?? {})
+  const u = foundry.utils.deepClone(lerFlag(item, 'usos') ?? {})
   const k = escopo(a.uso)
   u[k] = (u[k] ?? 0) + 1
   if (a.uso_extra) u.extra = (u.extra ?? 0) + 1
-  await item.setFlag(ID, 'usos', u)
+  await gravarFlag(item, 'usos', u)
 }
 
 /** Zera os usos de sessão (e de combate) de todos os PJs. */
@@ -43,7 +43,7 @@ export async function zerarUsos(actors, { sessao = true, combate = true } = {}) 
   for (const actor of actors) {
     const updates = []
     for (const item of actor.items) {
-      const u = item.getFlag(ID, 'usos')
+      const u = lerFlag(item, 'usos')
       if (!u) continue
       const novo = { ...u }
       if (sessao) { novo.sessao = 0; novo.extra = 0 }
@@ -256,7 +256,7 @@ async function postarCartao(item, a, teste, { gastouPM = false } = {}) {
 // ------------------------------------------------------------------ botões do chat
 function alvos(quem, msg) {
   if (quem === 'proprio') {
-    const actor = fromUuidSync(msg.getFlag(ID, 'item'))?.actor ?? ChatMessage.getSpeakerActor(msg.speaker)
+    const actor = fromUuidSync(lerFlag(msg, 'item') ?? '')?.actor ?? ChatMessage.getSpeakerActor(msg.speaker)
     return actor ? [actor] : []
   }
   if (quem === 'grupo') {
@@ -289,7 +289,7 @@ export async function aoClicarBotao(ev, msg) {
         rot, html: await roll.render(), total: roll.total,
         botao: aplicar ? { acao: 'aplicar', rotulo: `Aplicar ${roll.total} (${tipoAplicar === 'cura' ? 'curar' : 'Pavor'})`, dados: JSON.stringify({ tipo: tipoAplicar, valor: roll.total, quem }) } : null,
       })
-      return ChatMessage.create({ speaker: msg.speaker, content, rolls: [roll], flags: { [ID]: { item: msg.getFlag(ID, 'item') } } })
+      return ChatMessage.create({ speaker: msg.speaker, content, rolls: [roll], flags: { [ID]: { item: lerFlag(msg, 'item') } } })
     }
     case 'aplicar': {
       for (const actor of alvos(d.quem ?? 'alvo', msg)) await aplicarRecurso(actor, d.tipo, d.valor)
@@ -302,7 +302,7 @@ export async function aoClicarBotao(ev, msg) {
       for (const actor of alvos('alvo', msg)) await aplicarComoGM(actor, 'status', { status: d.status, ativo: false })
       return
     case 'efeito':
-      for (const actor of alvos(d.quem, msg)) await aplicarComoGM(actor, 'efeito', { efeito: d.efeito, origem: msg.getFlag(ID, 'item') })
+      for (const actor of alvos(d.quem, msg)) await aplicarComoGM(actor, 'efeito', { efeito: d.efeito, origem: lerFlag(msg, 'item') })
       return
     case 'tabela':
       return rolarTabela(d.tabela, d.qtd ?? 1)

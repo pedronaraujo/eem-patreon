@@ -105,9 +105,13 @@ async function executar(actor, op, dados) {
 export async function limparEfeitos(actors, duracao) {
   for (const actor of actors) {
     const ids = actor.effects.filter((e) => {
-      const d = e.getFlag(ID, 'duracao')
+      const d = lerFlag(e, 'duracao')
       return duracao === 'combate' ? (d === 'combate' || e.duration?.rounds) : d === duracao
     }).map((e) => e.id)
     if (ids.length) await actor.deleteEmbeddedDocuments('ActiveEffect', ids)
   }
 }
+
+/** Flags deste módulo sem exigir que o módulo esteja ativo (modo de teste). */
+export const lerFlag = (doc, k) => doc?.flags?.[ID]?.[k]
+export const gravarFlag = (doc, k, v) => doc.update({ [`flags.${ID}.${k}`]: v })

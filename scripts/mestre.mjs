@@ -1,5 +1,5 @@
 // Ferramentas do Mestre: nova sessão, tabelas rápidas, palavras rúnicas do Wizard.
-import { ID, tpl, estado, tabelaPorChave } from './util.mjs'
+import { ID, tpl, estado, tabelaPorChave, lerFlag, gravarFlag } from './util.mjs'
 import { zerarUsos, autoDe, usarItem, rolarTabela } from './automacao.mjs'
 
 const { ApplicationV2, HandlebarsApplicationMixin, DialogV2 } = foundry.applications.api
@@ -71,7 +71,7 @@ export class PainelMestre extends HandlebarsApplicationMixin(ApplicationV2) {
 
 /** Palavras rúnicas do Wizard: rolar 4, escolher 2 ou escolher 1 e rolar 2. */
 export async function rolarRunas(chave, msg) {
-  const item = await fromUuid(msg?.getFlag?.(ID, 'item') ?? '')
+  const item = await fromUuid(lerFlag(msg, 'item') ?? '')
   const tabs = estado.api.dados?.classes.find((c) => c.id === 'wizard')?.tabelas ?? {}
   const extra2 = chave === 'inicial_extra2'
   const tabela = await fromUuid(tabs[`runas-${extra2 ? 'inicial' : chave}`] ?? '')
@@ -98,8 +98,8 @@ export async function rolarRunas(chave, msg) {
     else escolhidas = [...marcadas.slice(0, 1), ...sortear(2, marcadas.slice(0, 1))]
   }
   if (item?.isOwner) {
-    const antigas = item.getFlag(ID, 'palavras') ?? []
-    await item.setFlag(ID, 'palavras', [...new Set([...antigas, ...escolhidas])])
+    const antigas = lerFlag(item, 'palavras') ?? []
+    await gravarFlag(item, 'palavras', [...new Set([...antigas, ...escolhidas])])
   }
   return ChatMessage.create({
     speaker: msg?.speaker,

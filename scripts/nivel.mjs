@@ -1,12 +1,12 @@
 // Subir de Nível: novas Habilidades, Aprimorar uma Habilidade anterior, Profissões e custo de XP.
-import { ID, tpl, estado, dadosItem } from './util.mjs'
+import { ID, tpl, estado, dadosItem, lerFlag, gravarFlag } from './util.mjs'
 
 const { ApplicationV2, HandlebarsApplicationMixin } = foundry.applications.api
 export const CUSTO_XP = { 2: 4, 3: 8, 4: 12, 5: 16, 6: 20, 7: 25, 8: 35, 9: 45, 10: 60 }
 
 export function classeDoAtor(actor) {
   const dados = estado.api.dados
-  const id = actor.getFlag(ID, 'criacao')?.classe
+  const id = lerFlag(actor, 'criacao')?.classe
   const nome = (actor.system.class ?? '').trim().toLowerCase()
   return dados.classes.find((c) => c.id === id) ?? dados.classes.find((c) => [c.nome, c.nome_pt].some((n) => n?.toLowerCase() === nome))
 }
@@ -33,8 +33,8 @@ export class SubirNivel extends HandlebarsApplicationMixin(ApplicationV2) {
   get title() { return `Subir de Nível: ${this.actor.name}` }
 
   profissoesDoAtor() {
-    const hist = this.actor.getFlag(ID, 'profissoes') ?? {}
-    for (const p of this.actor.getFlag(ID, 'criacao')?.profissoes ?? []) hist[p.id] = Math.max(hist[p.id] ?? 0, p.grau)
+    const hist = lerFlag(this.actor, 'profissoes') ?? {}
+    for (const p of lerFlag(this.actor, 'criacao')?.profissoes ?? []) hist[p.id] = Math.max(hist[p.id] ?? 0, p.grau)
     for (const i of this.actor.items) {
       const f = i.flags?.[ID]
       if (f?.tipo === 'profissao') hist[f.profissao] = Math.max(hist[f.profissao] ?? 0, f.grau)
@@ -130,7 +130,7 @@ export class SubirNivel extends HandlebarsApplicationMixin(ApplicationV2) {
     }
     if (remover.length) await actor.deleteEmbeddedDocuments('Item', remover)
     const criar = []
-    if (aprNaFicha) await aprNaFicha.setFlag(ID, 'aprimorada', true)
+    if (aprNaFicha) await gravarFlag(aprNaFicha, 'aprimorada', true)
     else {
       const d = await dadosItem(this.s.aprimorar)
       if (d) { delete d._id; d._stats = { ...(d._stats ?? {}), compendiumSource: this.s.aprimorar }; d.flags[ID].aprimorada = true; criar.push(d) }
@@ -153,7 +153,7 @@ export class SubirNivel extends HandlebarsApplicationMixin(ApplicationV2) {
     const upd = { 'system.level': novo }
     if (this.s.descontar) upd['system.xp'] = xp - custo
     if (profGanha) {
-      const hist = { ...(actor.getFlag(ID, 'profissoes') ?? {}) }
+      const hist = { ...(lerFlag(actor, 'profissoes') ?? {}) }
       hist[profGanha.id] = profGanha.grau
       upd[`flags.${ID}.profissoes`] = hist
     }
@@ -185,7 +185,7 @@ export class SubirNivel extends HandlebarsApplicationMixin(ApplicationV2) {
     d.flags[ID].aprimorada = true
     await actor.createEmbeddedDocuments('Item', [d])
     const upd = { 'system.xp': xp - 40 }
-    if (profGanha) upd[`flags.${ID}.profissoes`] = { ...(actor.getFlag(ID, 'profissoes') ?? {}), [profGanha.id]: profGanha.grau }
+    if (profGanha) upd[`flags.${ID}.profissoes`] = { ...(lerFlag(actor, 'profissoes') ?? {}), [profGanha.id]: profGanha.grau }
     await actor.update(upd)
     ui.notifications.info(`${actor.name} ganhou ${d.name}.`)
     this.close()
