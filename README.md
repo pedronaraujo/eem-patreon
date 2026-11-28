@@ -20,6 +20,10 @@ Módulo de Foundry VTT (v14) para o sistema **Land of Eem (Unofficial)** 2.2+. U
 
 O que vem do Livro Básico usa a tradução oficial em português (classes, povos, habilidades, terras natais, lugares e adversários). Os nomes que só existem no Patreon ficam no original em inglês, porque ainda não têm tradução oficial.
 
+## Ficha ilustrada
+
+Ficha de personagem opcional em pergaminho, no estilo do livro: retrato, barra de Coragem com Perder e Curar, Dado de Pavor, Bloqueio, Defesa e Ataque desenhados, Pontos de Missão em moedas, condições com os ícones do sistema e as Habilidades, Benefícios e Peculiaridades em cartas com o botão **Usar** e os marcadores de uso. Para ativar, abra a ficha do personagem, clique no ícone de configuração da ficha no topo da janela e escolha **Ficha ilustrada (Eem)**. A chave de edição do sistema continua no canto das abas. A arte das cartas é a da classe ou do povo de origem (do livro ou deste módulo). A faixa do acampamento no rodapé é arte original feita para esta mesa. Fontes Alegreya (SIL Open Font License, `assets/fontes/OFL.txt`).
+
 ## Ferramentas
 
 - **Criação de Personagem**: botão com a varinha no cabeçalho da ficha. Passo a passo: Classe, Povo (bônus, penalidade, Benefícios e Peculiaridade), Atributos (+2/+1/0/–1 e os ajustes de Perícia), Terra Natal (2 Proficiências, equipamento e 2 itens Mundanos aleatórios), Benefícios da Classe (com a troca por Profissão), História (rolar ou escolher) e Resumo.

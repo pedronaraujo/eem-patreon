@@ -1,0 +1,29 @@
+<header class="eem-cabecalho">
+  <div class="eem-nome-bloco">
+    {{#if editable}}
+      <input type="text" name="name" value="{{name}}" class="eem-nome-input" placeholder="Nome">
+      <div class="eem-linha-form">
+        <input type="text" name="system.class" value="{{system.class}}" placeholder="Classe">
+        <input type="text" name="system.folk" value="{{system.folk}}" placeholder="Povo">
+        <input type="text" name="system.homeland" value="{{system.homeland}}" placeholder="Terra Natal">
+        <input type="text" name="system.pronouns" value="{{system.pronouns}}" placeholder="Pronomes">
+        <select name="system.size">{{selectOptions config.sizeOptions selected=system.size localize=true}}</select>
+      </div>
+    {{else}}
+      <div class="eem-nome">{{name}}</div>
+      <div class="eem-linha">{{eem.linha}}{{#if system.pronouns}} <span class="eem-apagado">({{system.pronouns}})</span>{{/if}}</div>
+    {{/if}}
+  </div>
+  <div class="eem-nivel">
+    Nv {{#if editable}}<input type="number" name="system.level" value="{{system.level}}" min="1" max="10" class="eem-num pequeno">{{else}}<span class="grande">{{system.level}}</span>{{/if}}
+    · XP {{#if editable}}<input type="number" name="system.xp" value="{{system.xp}}" min="0" class="eem-num pequeno">{{else}}{{system.xp}}{{/if}}
+    {{#if isOwner}}<a class="eem-mini" data-action="addXP" data-tooltip="Ganhar XP"><i class="fas fa-plus-circle"></i></a>{{/if}}
+  </div>
+  <div class="eem-espaco"></div>
+  {{#if eem.botoes}}
+  <div class="eem-linha-botoes">
+    <button type="button" class="eem-btn claro grande" data-action="eemCriacao"><i class="fas fa-wand-magic-sparkles"></i> Criação de Personagem</button>
+    <button type="button" class="eem-btn marrom grande" data-action="eemNivel"><i class="fas fa-arrow-up-right-dots"></i> Subir de Nível</button>
+  </div>
+  {{/if}}
+</header>

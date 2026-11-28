@@ -4,6 +4,7 @@ import { usarItem, aoClicarBotao, autoDe, usosRestantes, LIMITE, ROTULO_USO, zer
 import { CriacaoPersonagem } from './criacao.mjs'
 import { SubirNivel } from './nivel.mjs'
 import { PainelMestre, novaSessao, rolarRunas } from './mestre.mjs'
+import { registrarFicha, CLASSE_FICHA } from './ficha.mjs'
 import { gerarCovil, pungeonSala, pungeonChave, registrarConfigGeradores } from './geradores.mjs'
 
 const hooks = []
@@ -23,6 +24,7 @@ const api = {
   abrirCriacao: (actor) => new CriacaoPersonagem({ actor }).render(true),
   abrirSubirNivel: (actor) => new SubirNivel({ actor }).render(true),
   abrirPainelMestre: () => new PainelMestre().render(true),
+  registrarFicha,
   _hooks: hooks,
 }
 
@@ -48,6 +50,7 @@ Hooks.once('init', () => {
   })
   registrarConfigGeradores()
   patchAtor()
+  registrarFicha()
 })
 
 Hooks.once('ready', async () => {
@@ -153,8 +156,9 @@ function decorarFicha(app, element) {
   const root = element instanceof HTMLElement ? element : element[0]
   if (!root || !actor?.isOwner) return
   // Cabeçalho: Criação e Subir de Nível
+  const ilustrada = root.classList.contains(CLASSE_FICHA)
   const header = root.querySelector('.window-header')
-  if (header && !header.querySelector('.eem-hdr')) {
+  if (header && !ilustrada && !header.querySelector('.eem-hdr')) {
     const mk = (icone, titulo, fn) => {
       const b = document.createElement('button')
       b.type = 'button'
@@ -207,13 +211,15 @@ export async function devBoot(base) {
   estado.dev = true
   if (game.modules.get(ID)) game.modules.get(ID).api = api
   try { registrarConfigGeradores() } catch (err) { console.warn(ID, err) }
+  try { registrarFicha() } catch (err) { console.warn(ID, err) }
   patchAtor()
   for (const n of TEMPLATES) {
     const txt = await (await fetch(`${base}/templates/${n}`)).text()
     Handlebars.registerPartial(tpl(n), Handlebars.compile(txt))
   }
-  if (!document.querySelector('#eem-patreon-css')) {
-    const l = document.createElement('link'); l.id = 'eem-patreon-css'; l.rel = 'stylesheet'; l.href = `${base}/styles/eem-patreon.css`
+  for (const css of ['eem-patreon', 'ficha']) {
+    if (document.querySelector(`#eem-patreon-css-${css}`)) continue
+    const l = document.createElement('link'); l.id = `eem-patreon-css-${css}`; l.rel = 'stylesheet'; l.href = `${base}/styles/${css}.css`
     document.head.append(l)
   }
   await carregarDados()
