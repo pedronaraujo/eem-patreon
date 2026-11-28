@@ -1,0 +1,89 @@
+{
+ "_id": "ZXnigF8kndu9l9Gs",
+ "name": "Perigos do Dripping Cesspit",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "TlQ7b0Wbp4Lh3cIX",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Slagmunchers</strong>",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ZXnigF8kndu9l9Gs.TlQ7b0Wbp4Lh3cIX"
+  },
+  {
+   "_id": "5OTvDFwgbYlkivcl",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "@UUID[Compendium.eem-patreon.adversarios.Actor.AimwSj47bzKWy6fq]{Winky spoilers}",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ZXnigF8kndu9l9Gs.5OTvDFwgbYlkivcl"
+  },
+  {
+   "_id": "UgOq1PRBBJzT7EG6",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Muckman",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ZXnigF8kndu9l9Gs.UgOq1PRBBJzT7EG6"
+  },
+  {
+   "_id": "LK7UHyEfxr0SUw55",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Clunch dragon",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ZXnigF8kndu9l9Gs.LK7UHyEfxr0SUw55"
+  }
+ ],
+ "formula": "1d4",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "WQ3VkKCZBBedPxZS",
+ "sort": 5,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!ZXnigF8kndu9l9Gs"
+}

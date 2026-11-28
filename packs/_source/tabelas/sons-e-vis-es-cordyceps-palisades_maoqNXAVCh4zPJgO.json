@@ -1,0 +1,119 @@
+{
+ "_id": "maoqNXAVCh4zPJgO",
+ "name": "Sons e Visões: Cordyceps Palisades",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "sToSl9x7RBgIcqsS",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um jardineiro <strong>mushrum</strong> desconfiado apara as pontas de cogumelos cordyceps em forma de salsicha que parecem paliçadas defensivas.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!maoqNXAVCh4zPJgO.sToSl9x7RBgIcqsS"
+  },
+  {
+   "_id": "bI8qhtmDvYadGLpR",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um guarda mushrum lasca com uma pedra a ponta de um tridente de cristal, deixando-a afiada como navalha.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!maoqNXAVCh4zPJgO.bI8qhtmDvYadGLpR"
+  },
+  {
+   "_id": "cynZGTqMMuxnCbh6",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um mushrum com uma pá tira com todo o cuidado um <strong>funghoul</strong> rosnando do meio da rua.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!maoqNXAVCh4zPJgO.cynZGTqMMuxnCbh6"
+  },
+  {
+   "_id": "X6RgqGWpTOx7zzOl",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um mushrum toca uma flauta em saca-rolhas, ninando os funghouls à beira do caminho.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!maoqNXAVCh4zPJgO.X6RgqGWpTOx7zzOl"
+  },
+  {
+   "_id": "aMf7Tz0TPpeYg5wI",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Dois moradores mushrum carregando sacos enormes de esporos fúngicos enxugam o suor da testa.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!maoqNXAVCh4zPJgO.aMf7Tz0TPpeYg5wI"
+  },
+  {
+   "_id": "JtFCr0RxgZKn4NZs",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um mercador mushrum repinta uma placa que diz: \"Toadstool Market agora aberto sob o Great Parasol!\"",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!maoqNXAVCh4zPJgO.JtFCr0RxgZKn4NZs"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "WQ3VkKCZBBedPxZS",
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!maoqNXAVCh4zPJgO"
+}

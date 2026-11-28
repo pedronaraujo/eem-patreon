@@ -1,0 +1,59 @@
+{
+ "_id": "RASRdEbQp8sGemhJ",
+ "name": "Navios Shrym do Endless River",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "Zr9rfj5rqKCf80iQ",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "The Bolt: lar de uma horda de <strong>stygobiters</strong> hibernando.",
+   "weight": 1,
+   "range": [
+    1,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!RASRdEbQp8sGemhJ.Zr9rfj5rqKCf80iQ"
+  },
+  {
+   "_id": "VqIKqozfhqq2ZPTw",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "The Sprocket: fervilhando de sputter-beasts selvagens e enferrujadas.",
+   "weight": 1,
+   "range": [
+    3,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!RASRdEbQp8sGemhJ.VqIKqozfhqq2ZPTw"
+  }
+ ],
+ "formula": "1d4",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "WQ3VkKCZBBedPxZS",
+ "sort": 3,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!RASRdEbQp8sGemhJ"
+}
