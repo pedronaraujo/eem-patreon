@@ -664,6 +664,13 @@ class Md:
         while i < len(linhas):
             l = linhas[i]
             st = l.strip()
+            mi = re.match(r'^!\[([^\]]*)\]\(([^)]+)\)$', st)
+            if mi:
+                flush()
+                src = mi.group(2) if mi.group(2).startswith('modules/') else f'modules/eem-patreon/assets/{mi.group(2)}'
+                out.append(f'<p class="eem-mapa"><img src="{src}" alt="{mi.group(1)}" style="max-width:100%;border:none"></p>')
+                i += 1
+                continue
             m = re.match(r'^:::\s*tabela\s+(.+?)(?:\s*\|\s*(\S+))?\s*$', st)
             if m:
                 flush()
@@ -850,6 +857,26 @@ def build_diarios_md(P_jr, P_tab, criacao):
         criacao['diarios'].append({'nome': meta['nome'], 'uuid': uuid('diarios', 'JournalEntry', jid)})
 
 
+CENAS = [
+    ('underlands', 'Underlands: mapa hexagonal', 'underlands.webp', 3000, 2588),
+    ('underlands-sem-fungal', 'Underlands: mapa hexagonal (versão sem a Fungal Jungle)', 'underlands-sem-fungal.webp', 3000, 2588),
+    ('peregrine-shipwreck', 'The Peregrine Shipwreck', 'peregrine-shipwreck.webp', 3300, 2550),
+    ('raldars-reliquary', "Raldar's Reliquary", 'raldars-reliquary.webp', 2550, 3300),
+    ('undertower-fallen-fang', 'Undertower of the Fallen Fang', 'undertower-fallen-fang.webp', 2550, 3300),
+]
+
+
+def build_cenas(P_cen):
+    for i, (k, nome, arq, w, h) in enumerate(CENAS):
+        sid = gid('cenas', k)
+        src = f'modules/{MOD}/assets/mapas/{arq}'
+        P_cen.add({'_id': sid, 'name': nome, 'active': False, 'navigation': False, 'navOrder': i,
+                   'background': {'src': src}, 'width': w, 'height': h, 'padding': 0.05,
+                   'grid': {'type': 0, 'size': 100}, 'tokenVision': False, 'fog': {'exploration': False},
+                   'thumb': src, 'folder': None, 'sort': i, 'ownership': {'default': 0}, 'flags': {},
+                   '_stats': STATS, '_key': f'!scenes!{sid}'})
+
+
 MACROS = [
     ('painel', 'Ferramentas do Mestre (Eem)', 'icons/sundries/books/book-red-exclamation.webp', 'EemPatreon.abrirPainelMestre()'),
     ('sessao', 'Iniciar nova sessão', 'icons/magic/time/clock-stopwatch-white-blue.webp', 'EemPatreon.novaSessao()'),
@@ -881,7 +908,7 @@ def dev_bundle(packs):
 
 def main():
     criacao = {'classes': [], 'povos': [], 'terras': [], 'profissoes': [], 'tabelas': {}}
-    P = {n: Pack(n) for n in ('classes', 'povos', 'profissoes', 'tabelas', 'diarios', 'macros', 'adversarios')}
+    P = {n: Pack(n) for n in ('classes', 'povos', 'profissoes', 'tabelas', 'diarios', 'macros', 'adversarios', 'cenas')}
     build_macros(P['macros'])
     build_tabelas(P['tabelas'], criacao)
     build_classes(P['classes'], P['tabelas'], P['diarios'], criacao)
@@ -890,6 +917,7 @@ def main():
     build_profissoes(P['profissoes'], P['diarios'], criacao)
     build_adversarios(P['adversarios'], criacao)
     build_diarios_md(P['diarios'], P['tabelas'], criacao)
+    build_cenas(P['cenas'])
     for p in P.values():
         p.write()
         print(p.name, len(p.docs))

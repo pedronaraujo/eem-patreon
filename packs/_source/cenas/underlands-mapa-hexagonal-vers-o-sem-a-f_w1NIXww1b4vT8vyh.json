@@ -1,0 +1,40 @@
+{
+ "_id": "w1NIXww1b4vT8vyh",
+ "name": "Underlands: mapa hexagonal (versão sem a Fungal Jungle)",
+ "active": false,
+ "navigation": false,
+ "navOrder": 1,
+ "background": {
+  "src": "modules/eem-patreon/assets/mapas/underlands-sem-fungal.webp"
+ },
+ "width": 3000,
+ "height": 2588,
+ "padding": 0.05,
+ "grid": {
+  "type": 0,
+  "size": 100
+ },
+ "tokenVision": false,
+ "fog": {
+  "exploration": false
+ },
+ "thumb": "modules/eem-patreon/assets/mapas/underlands-sem-fungal.webp",
+ "folder": null,
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!scenes!w1NIXww1b4vT8vyh"
+}

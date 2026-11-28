@@ -48,7 +48,8 @@
         "tabelas",
         "diarios",
         "macros",
-        "adversarios"
+        "adversarios",
+        "cenas"
       ]
     }
   ],
@@ -122,6 +123,16 @@
       "path": "packs/adversarios",
       "type": "Actor",
       "system": "land-of-eem-rpg",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "cenas",
+      "label": "Patreon: Mapas e Cenas",
+      "path": "packs/cenas",
+      "type": "Scene",
       "ownership": {
         "PLAYER": "NONE",
         "ASSISTANT": "OWNER"

@@ -1,0 +1,40 @@
+{
+ "_id": "exfqyCHqE4BrqdaV",
+ "name": "Raldar's Reliquary",
+ "active": false,
+ "navigation": false,
+ "navOrder": 3,
+ "background": {
+  "src": "modules/eem-patreon/assets/mapas/raldars-reliquary.webp"
+ },
+ "width": 2550,
+ "height": 3300,
+ "padding": 0.05,
+ "grid": {
+  "type": 0,
+  "size": 100
+ },
+ "tokenVision": false,
+ "fog": {
+  "exploration": false
+ },
+ "thumb": "modules/eem-patreon/assets/mapas/raldars-reliquary.webp",
+ "folder": null,
+ "sort": 3,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!scenes!exfqyCHqE4BrqdaV"
+}
