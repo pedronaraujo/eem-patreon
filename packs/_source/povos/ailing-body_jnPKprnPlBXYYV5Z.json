@@ -1,0 +1,91 @@
+{
+ "_id": "jnPKprnPlBXYYV5Z",
+ "name": "Ailing Body",
+ "type": "quirk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/quirk.webp",
+ "folder": "3vGEet0JAe5EH1Q6",
+ "system": {
+  "description": "<p>O PJ tem –2 de Coragem.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [
+  {
+   "_id": "5GjpDwmwjHVvZIEv",
+   "name": "Ailing Body",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.courage.max",
+      "type": "add",
+      "value": "-2",
+      "priority": null,
+      "phase": "initial"
+     }
+    ]
+   },
+   "disabled": false,
+   "start": null,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "transfer": true,
+   "statuses": [],
+   "showIcon": 1,
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!items.effects!jnPKprnPlBXYYV5Z.5GjpDwmwjHVvZIEv"
+  }
+ ],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "peculiaridade",
+   "povo": "mutant",
+   "nome_pt": null,
+   "auto": {
+    "efeitos": [
+     {
+      "key": "system.courage.max",
+      "type": "add",
+      "value": -2
+     }
+    ]
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!jnPKprnPlBXYYV5Z"
+}

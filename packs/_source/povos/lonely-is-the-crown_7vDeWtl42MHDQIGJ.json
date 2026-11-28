@@ -1,0 +1,36 @@
+{
+ "_id": "7vDeWtl42MHDQIGJ",
+ "name": "Lonely is the Crown",
+ "type": "quirk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/quirk.webp",
+ "folder": "JpsKqh4wK2evJUTb",
+ "system": {
+  "description": "<p>O PJ não pode aceitar ajuda, rerrolagens ou bônus em rolagens de outros PJs.</p>",
+  "collapsed": true,
+  "source": "Cultural"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "peculiaridade",
+   "povo": "beevil",
+   "nome_pt": null
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!7vDeWtl42MHDQIGJ"
+}

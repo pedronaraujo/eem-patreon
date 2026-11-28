@@ -1,0 +1,43 @@
+{
+ "_id": "4iOuZPs7W4gXSddL",
+ "name": "Shady Contact",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "vanX67BxaHSzU3Sh",
+ "system": {
+  "description": "<p>O Malandro tem conexões com criminosos e elementos de má índole. @SkillCheck[realms]{Teste de Terras}: Uma vez por sessão, crie um contato de reputação duvidosa ou questionável, que possa oferecer ajuda ou conselho.</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> Os PJs arrumam briga com o chefão da gangue local e precisam de um contato com uma facção rival.</p><p><strong>Solução do PJ.</strong> — Conheço um cara que consegue marcar uma reunião para a gente. O nome dele é Skrag Dente-de-Feijão. Ele é uma espécie de “despachante” por aqui.</p></blockquote>",
+  "collapsed": true,
+  "level": 6,
+  "source": "Rascal",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "rascal",
+   "nivel": 6,
+   "nome_pt": "Contato Escuso",
+   "auto": {
+    "uso": "sessao",
+    "teste": "realms"
+   }
+  }
+ },
+ "sort": 160,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!4iOuZPs7W4gXSddL"
+}

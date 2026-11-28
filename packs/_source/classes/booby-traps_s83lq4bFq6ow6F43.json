@@ -1,0 +1,43 @@
+{
+ "_id": "s83lq4bFq6ow6F43",
+ "name": "Booby Traps",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "0yxRtP7naZDELFu6",
+ "system": {
+  "description": "<p>Para evitar armadilhas, um Masmorreiro precisa conhecê-las de cabeça. @SkillCheck[tinker]{Teste de Gambiarra}: Uma vez por sessão, monte um laço ou armadilha sem os materiais necessários. O Masmorreiro sofre apenas metade do Pavor causado por armadilhas.</p>",
+  "collapsed": true,
+  "level": 6,
+  "source": "Dungeoneer",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "dungeoneer",
+   "nivel": 6,
+   "nome_pt": "Arapucas",
+   "auto": {
+    "uso": "sessao",
+    "teste": "tinker"
+   }
+  }
+ },
+ "sort": 160,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!s83lq4bFq6ow6F43"
+}

@@ -1,0 +1,43 @@
+{
+ "_id": "VoYmQQJm3pw8JS0X",
+ "name": "Premonition",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "PtOHmzOHmfgFiPrK",
+ "system": {
+  "description": "<p>@SkillCheck[perception]{Teste de Percepção}: Uma vez por sessão, num 9+, o Mystic pode declarar que o último momento, ou seja, a última ação específica e seu resultado, foi tudo uma premonição onírica do Mystic. Todos os envolvidos precisam tomar outro curso de ação, apagando o resultado anterior.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Mystic (Profissão 3)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "mystic",
+   "grau": 3,
+   "auto": {
+    "uso": "sessao",
+    "teste": "perception",
+    "alvo_min": 9
+   }
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!VoYmQQJm3pw8JS0X"
+}

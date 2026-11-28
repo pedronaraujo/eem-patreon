@@ -1,0 +1,49 @@
+{
+ "_id": "mIcfBU6ajj1Kaw0n",
+ "name": "To Arms!",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "4hxR48KFcJu0LIUA",
+ "system": {
+  "description": "<p>Fortaleça os aliados com um chamado ardente à ação. Uma vez por Combate, todos os aliados causam +[[/r 1d6]] de Pavor por 2 rodadas.</p>",
+  "collapsed": true,
+  "level": 8,
+  "source": "Loyal Chum",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "loyal-chum",
+   "nivel": 8,
+   "nome_pt": "Às Armas!",
+   "auto": {
+    "uso": "combate",
+    "rolar": [
+     {
+      "rotulo": "Pavor",
+      "formula": "1d6",
+      "tipo": "pavor"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 181,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!mIcfBU6ajj1Kaw0n"
+}

@@ -1,0 +1,209 @@
+{
+ "_id": "lfCdimSIdj5okRtn",
+ "name": "Pungeon: Itens Mágicos",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "4TsVd1UBhFhBXpt3",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Thunder Steel (<em>thunder</em> + <em>steal</em>, roubar): uma vez por sessão, quando você golpeia um adversário, rouba e guarda um dos poderes ou habilidades dele para usar uma vez.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!lfCdimSIdj5okRtn.4TsVd1UBhFhBXpt3"
+  },
+  {
+   "_id": "goE1QXT2SbVXhJ42",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "The Grate Sword (<em>grate</em>, ralar, soa como <em>great</em>, grande): num acerto crítico, esta espada rala a armadura do adversário, destruindo-a. Se ele não usa armadura, sua defesa cai em 1. Ótima para queijo também.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!lfCdimSIdj5okRtn.goE1QXT2SbVXhJ42"
+  },
+  {
+   "_id": "JnSeZHMqfFwUthCB",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Ground-Breaking Technology (tecnologia revolucionária, e literalmente \"que quebra o chão\"): uma pá mágica que permite cavar com a força e a velocidade de dez pessoas.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!lfCdimSIdj5okRtn.JnSeZHMqfFwUthCB"
+  },
+  {
+   "_id": "adtfK9WHP5G4XQvn",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Critical Flail (<em>flail</em>, mangual, soa como <em>fail</em>, falha): sempre que você rola 1, é um acerto crítico.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!lfCdimSIdj5okRtn.adtfK9WHP5G4XQvn"
+  },
+  {
+   "_id": "Owlw4aKq3Hbx9ZsN",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Hugh Jass's Pair O' Chute Pants (<em>parachute</em>, paraquedas): desça em segurança, de paraquedas, de qualquer altura.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!lfCdimSIdj5okRtn.Owlw4aKq3Hbx9ZsN"
+  },
+  {
+   "_id": "XLzhe1Z8og6vqd3o",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Upton O. Goode's Penny for a Thought (<em>a penny for your thoughts</em>, \"um tostão pelos seus pensamentos\"): jogue esta moeda para um PNJ ou adversário e ele compartilha na hora o que está pensando.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!lfCdimSIdj5okRtn.XLzhe1Z8og6vqd3o"
+  },
+  {
+   "_id": "GvNDkH1MNE8Toskp",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "The Once in a Blue Spoon (<em>once in a blue moon</em>, \"uma vez na vida\"): uma vez por sessão, você pode fazer sua ação ter sucesso automático.",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!lfCdimSIdj5okRtn.GvNDkH1MNE8Toskp"
+  },
+  {
+   "_id": "ZrcHrKjJg0LUAIRG",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Skeleton Quiche (<em>skeleton key</em>, chave-mestra): o caminho para o coração de uma criatura passa pelo estômago. Esta quiche acalma qualquer criatura que a coma.",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!lfCdimSIdj5okRtn.ZrcHrKjJg0LUAIRG"
+  },
+  {
+   "_id": "J9kh34m6upWlDwe7",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Jo King's Barrel of Laughs (<em>joking</em>; <em>barrel of laughs</em>, \"um barril de risadas\"): uma vez por sessão, provoque um acesso de riso que derruba de joelhos todos que puderem ouvir.",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!lfCdimSIdj5okRtn.J9kh34m6upWlDwe7"
+  },
+  {
+   "_id": "IOnXiA5RmBIF4WOa",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Wild Goos Vase (<em>wild goose chase</em>, \"caça ao ganso selvagem\", busca inútil): quebre este vaso para soltar um par de gosmas gelatinosas selvagens, que um adversário vai perseguir em vão.",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!lfCdimSIdj5okRtn.IOnXiA5RmBIF4WOa"
+  },
+  {
+   "_id": "heJUF3VSu7JhtP3h",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Peace of Cake (<em>piece of cake</em>, \"moleza\"): este bolo dá uma sensação de calma, fazendo as tarefas parecerem muito mais fáceis. Comer um pedaço dá Vantagem num Teste (3 mordidas).",
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!lfCdimSIdj5okRtn.heJUF3VSu7JhtP3h"
+  },
+  {
+   "_id": "kfr6l4BoKap89GQD",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "The Last Strawberry (<em>the last straw</em>, \"a gota d'água\"): dê este morango a um adversário e ele sempre age por último no combate.",
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!lfCdimSIdj5okRtn.kfr6l4BoKap89GQD"
+  }
+ ],
+ "formula": "1d12",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "lrIiWCyHehvhpEdc",
+ "sort": 10,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!lfCdimSIdj5okRtn"
+}

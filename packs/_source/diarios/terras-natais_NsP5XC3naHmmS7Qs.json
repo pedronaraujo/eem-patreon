@@ -1,0 +1,443 @@
+{
+ "_id": "NsP5XC3naHmmS7Qs",
+ "name": "Terras Natais",
+ "pages": [
+  {
+   "_id": "witwklToVeUXp1tp",
+   "name": "The Drippy Downs (As Colinas Pingantes)",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>PJs daqui cresceram perto das colinas onduladas e nebulosas e das pradarias que fazem fronteira com o Bosque Denso. Provavelmente amam a natureza e a liberdade de vagar pelos ermos onde o povo das fadas ainda habita.</p><p><strong>Proficiências:</strong> Conhecimento de Fadas, Caça, Escalar, Saltar, Culinária, Luta Corporal</p><h3>Equipamento</h3><ul><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.5HO4W1T8MiVBIaqb]{Armadilha de Urso} (2)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.jbd5b6eODrJkTO73]{Saco de Dormir} (1)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.7TO59SLlkrOP1bWW]{Cantil} (1)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.ObEClNO3nx8Sz1mM]{Faca} (1)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.s8OFbo4rydzfWwbF]{Rações Normais} (1)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.gkVcp8HzdzoGDGlC]{Guarda-chuva} (2)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.OmOZr1Q9Qh7zzicD]{Bengala} (2)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.Q00resp94JdTM1Am]{Utensílios de Cozinha} (2)</li></ul>"
+   },
+   "sort": 0,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!NsP5XC3naHmmS7Qs.witwklToVeUXp1tp",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "3itfmH5WVsM2CQiH",
+   "name": "Fleabag County (Condado Pulguento)",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>PJs daqui são moradores de cidades ou vilas, vindos da região mais populosa das Terras Cacas. Estão acostumados a lidar com multidões, chaminés enegrecidas e a vida urbana agitada.</p><p><strong>Proficiências:</strong> Conhecimento de Cidade, Misturar-se à Multidão, Esportes, Burocracia, Equitação, Escrita</p><h3>Equipamento</h3><ul><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.B5w2Ubm0te3vfBf9]{Revista em Quadrinhos [valiosa]} (0)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.SdQ5bYaiAorkfleF]{Papel e Caneta} (0)</li><li>Bolsa de Moedas de Cobre (0)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.ubojn2jAG9TFiooR]{Abridor de Latas} (1)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.7TO59SLlkrOP1bWW]{Cantil} (1)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.ixnZK7Hn03ufIrhL]{Muda de Roupas Finas} (1)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.M0Aa8hm2xwaQ9b5h]{Espelho} (1)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.nlWL4wK3dfZFWGhY]{Rações de Qualidade} (1)</li></ul>"
+   },
+   "sort": 100000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!NsP5XC3naHmmS7Qs.3itfmH5WVsM2CQiH",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "Xxh09FZ9jZnluXec",
+   "name": "The Quagmash (O Lamaçal)",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>PJs daqui cresceram em algum lugar no vasto e selvagem pântano, repleto de todos os tipos de flora e fauna. Provavelmente foram criados num pequeno povoado isolado, vivendo uma infância bastante solitária, longe de toda a agitação da vida na cidade ou na vila.</p><p><strong>Proficiências:</strong> Conhecimento de Pântano, Nadar, Pescar, Domar Jacaré, Coletar Ervas</p><h3>Equipamento</h3><ul><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.IpzFQFSJ6yenGL9e]{Repelente de Insetos} (0)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.7TO59SLlkrOP1bWW]{Cantil} (1)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.aFQN98G0sqLtAdyO]{Balde de Isca} (2)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.s8OFbo4rydzfWwbF]{Rações Normais} (1)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.3qSzvsqF6EqkD7py]{Tocha} (1)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.V0z2Fzd3nukdYmmO]{Vara de Pescar} (2)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.nEXt7ouShPAQoBze]{Rede} (2)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.4Szwz9Rv1QNYFtp4]{Kit de Alquimia} (2)</li></ul>"
+   },
+   "sort": 200000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!NsP5XC3naHmmS7Qs.Xxh09FZ9jZnluXec",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "9c0itYbZDc63K8cC",
+   "name": "River Country (Terras Fluviais)",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>PJs daqui cresceram perto da água, em meio a uma imensa rede de rios, lagos, riachos e córregos. Se queriam visitar um amigo ou ir ao mercado, pegavam um barco fluvial. Também tinham que lidar com a presença onipotente da Patrulha Fluvial, e provavelmente aprenderam a escapar de sua vigília sempre atenta.</p><p><strong>Proficiências:</strong> Conhecimento dos Rios, Nadar, Canoagem, Jogo de Azar, Contrabandear, Pescar</p><h3>Equipamento</h3><ul><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.ME4MCr6hp0I9TJFP]{Baralho} (0)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.Ik3jWyvftKQugfBz]{Isca e Anzol} (1)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.Bl4bAIc6IwGdQIcA]{Berrante} (1)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.s8OFbo4rydzfWwbF]{Rações Normais} (1)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.V98WGZUbEw0CBt1h]{Sobretudo com Bolsos Ocultos} (1)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.SxPoIRdN08XFwT1q]{Odre d'Água} (1)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.uX2edB0ATc7PWEUq]{Corda de 15 m} (2)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.V0z2Fzd3nukdYmmO]{Vara de Pescar} (2)</li></ul>"
+   },
+   "sort": 300000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!NsP5XC3naHmmS7Qs.9c0itYbZDc63K8cC",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "kByrreDSLbRPeIm2",
+   "name": "Scalawag Strand (Costa Dos Velhacos)",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>PJs daqui cresceram nas costas selvagens entre pescadores, marinheiros, piratas e todo tipo de povo do mar. Provavelmente se sentem mais em casa na água do que na terra, preferindo o ar fresco e cortante e os céus abertos.</p><p><strong>Proficiências:</strong> Conhecimento Oceânico, Cantigas de Marinheiro, Pescar, Navegar, Nadar, Conhecimento de Tesouros</p><h3>Equipamento</h3><ul><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.rQPbv5q9MZNg2egp]{Bússola} (0)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.lcn2nVZNMnBvSlFN]{Arpéu} (1)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.ObEClNO3nx8Sz1mM]{Faca} (1)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.s8OFbo4rydzfWwbF]{Rações Normais} (1)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.w0DwYzZrfZFW6OZA]{Velho Mapa [valioso]} (0)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.SxPoIRdN08XFwT1q]{Odre d'Água} (1)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.uX2edB0ATc7PWEUq]{Corda de 15 m} (2)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.V0z2Fzd3nukdYmmO]{Vara de Pescar} (2)</li></ul>"
+   },
+   "sort": 400000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!NsP5XC3naHmmS7Qs.kByrreDSLbRPeIm2",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "sCe2CthqKufwWG50",
+   "name": "The Used T'Be Forest (Já Foiresta)",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>PJs daqui cresceram num terreno baldio desolado de terra rachada e tocos de árvores. O som constante de perfuratrizes e serras elétricas provavelmente os acordava cada manhã e os embalava cada noite. São de origem trabalhadora, gente que labuta em serrarias, pedreiras e minas.</p><p><strong>Proficiências:</strong> Mineração, Carpintaria, Reparos, Caça, Burocracia</p><h3>Equipamento</h3><ul><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.zlvwL6uelic39VPi]{Isqueiro} (0)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.jbd5b6eODrJkTO73]{Saco de Dormir} (1)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.7TO59SLlkrOP1bWW]{Cantil} (1)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.CZY6n6CODAWhxCw2]{Lamparina} (1)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.s8OFbo4rydzfWwbF]{Rações Normais} (1)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.mQ00aWfrFjuzarqx]{Serra} (1)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.A2uZUHDWafdnKw8k]{Cartucho de Dinamite} (1)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.b11na1rUiA3GOuyZ]{Ferramentas de Manufatura} (2)</li></ul>"
+   },
+   "sort": 500000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!NsP5XC3naHmmS7Qs.sCe2CthqKufwWG50",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "Ipw06GRICyEXHaEj",
+   "name": "The Dingledell (O Tilin-Vale)",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>PJs daqui são moradores da floresta, dos bosques orvalhados, verdes e salpicados de luz de Tilin-Vale, localizados a oeste das Terras Cacas. Estão acostumados ao suspiro silencioso das árvores ao vento e ao piar e chilrear dos animais.</p><p><strong>Proficiências:</strong> História Antiga, Coletar Ervas, Trato com Animais, Culinária, Escrita</p><h3>Equipamento</h3><ul><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.lAwU53zq7yLwfLw1]{Apito} (0)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.8CjiX26x7hwouoHi]{Ração Animal} (1)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.jbd5b6eODrJkTO73]{Saco de Dormir} (1)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.oCKsYizV5jFWsIJ7]{Rações Gourmet} (1)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.qyCV2EkCIIlJjGd5]{Caneta e Diário} (1)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.SxPoIRdN08XFwT1q]{Odre d'Água} (1)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.Q00resp94JdTM1Am]{Utensílios de Cozinha} (2)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.OmOZr1Q9Qh7zzicD]{Bengala} (2)</li></ul>"
+   },
+   "sort": 600000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!NsP5XC3naHmmS7Qs.Ipw06GRICyEXHaEj",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "pV0SmutWeNxfxxAQ",
+   "name": "The Underlands (As Subterras)",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>PJs daqui são moradores subterrâneos, acostumados à pouca luz, cavernas ecoantes e o zumbido constante da indústria das masmorras. Provavelmente viviam numa cidade goblin subterrânea ou em cavernas e grutas.</p><p><strong>Proficiências:</strong> Conhecimento das Subterras, Mineração, Visão no Escuro, Escutar, Esconder</p><h3>Equipamento</h3><ul><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.7TO59SLlkrOP1bWW]{Cantil} (1)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.iN0gm1JAU67C9c4l]{Pé de Cabra} (1)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.kp9sW1X5dooACHyV]{Capacete} (1)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.CZY6n6CODAWhxCw2]{Lamparina} (1)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.s8OFbo4rydzfWwbF]{Rações Normais} (1)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.z6BJpjiIR8C1KQic]{Cadeirinha de Rapel} (2)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.uX2edB0ATc7PWEUq]{Corda de 15 m} (2)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.sod8BtzItWSAa6YV]{Picareta} (2)</li></ul>"
+   },
+   "sort": 700000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!NsP5XC3naHmmS7Qs.pV0SmutWeNxfxxAQ",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "sDbbFqFFHu0y1vzQ",
+   "name": "Grimly Wood",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p><strong>Proficiências:</strong> Conhecimento de Fadas, Conhecimento de Fantasmas, Esconder-se, Colher Ervas, Escalar Árvores</p><h3>Equipamento</h3><ul><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.7TO59SLlkrOP1bWW]{Cantil} (1)</li><li>Machadinha (1)</li><li>Rede de Borboleta (1)</li><li>Lanterna (1)</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.s8OFbo4rydzfWwbF]{Rações Normais} (1)</li><li>Repelente de Pixies (0)</li><li>Corda (2)</li><li>Barraca (2)</li></ul>"
+   },
+   "sort": 800000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!NsP5XC3naHmmS7Qs.sDbbFqFFHu0y1vzQ",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "cj1ZGp8Id5DFiBHn",
+   "name": "Shrym",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p><strong>Proficiências:</strong> Sobrevivência ao Ar Livre, Mecânica, Conhecimento Tecnológico, Avaliação de Sucata, Conserto</p><h3>Equipamento</h3><ul><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.7TO59SLlkrOP1bWW]{Cantil}</li><li>Manto</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.s8OFbo4rydzfWwbF]{Rações Normais}</li><li>Óculos de Proteção</li><li>@UUID[Compendium.land-of-eem-rpg.mundane-items.Item.b11na1rUiA3GOuyZ]{Ferramentas de Manufatura}</li><li>Bolsa de Moedas de Cobre</li><li>Eletrochoque</li><li>Isqueiro (Dado de Uso 1d20)</li></ul>"
+   },
+   "sort": 900000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!NsP5XC3naHmmS7Qs.cj1ZGp8Id5DFiBHn",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "MoMUULTibffcfiLv",
+   "name": "Thalatos",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h3>Thalatos</h3><p>A lenda conta que, há eras, uma estrela mágica despencou do céu e atingiu uma ilha na costa oeste de Eem. A estrela partiu em dois a grande montanha de Thalatos, abrindo um vale tremendo e lançando a ilha para fora do tempo e do espaço.</p><p>Dizem que o vale, conhecido como Gates of Thalatos, separa o lar de todos os unicorns da Land of Eem como um desafio belo e mortal — uma maravilha natural de pedra antiga, terra rasgada, árvores majestosas e poeira estelar cintilante. Atravessar os Gates até a Land of Eem é uma provação que só os pôneis mais firmes, os mais puros de coração, conseguem cumprir.</p><p>Não existe estrada, canal ou mar para chegar a Thalatos a partir da Land of Eem. É impossível sem magia, e por isso poucos têm a chance de ver a incrível beleza da terra natal dos unicorns.</p><p>Unicorns não começam com equipamento. Em vez disso, ganham 4 XP para aumentar Perícias (gastos antes de jogar).</p><p><strong>Proficiências:</strong> Conhecimento Animal, Conhecimento Arcano, Resistência, Saltar, Correr</p>"
+   },
+   "sort": 1000000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!NsP5XC3naHmmS7Qs.MoMUULTibffcfiLv",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  }
+ ],
+ "folder": "64ZPgTsIgBpJBiZr",
+ "sort": 9,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!journal!NsP5XC3naHmmS7Qs",
+ "categories": []
+}

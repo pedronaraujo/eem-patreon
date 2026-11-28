@@ -1,0 +1,119 @@
+{
+ "_id": "Sh4cDzDdfyWebTke",
+ "name": "Rascal: Missão Pessoal",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "YRRFmIkJGbuR3tfO",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Roubar do desprezível ________ e dar aos oprimidos.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Sh4cDzDdfyWebTke.YRRFmIkJGbuR3tfO"
+  },
+  {
+   "_id": "b2Rk42HMEPbQh6Zr",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Tornar-me meu próprio chefe e construir um império ________.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Sh4cDzDdfyWebTke.b2Rk42HMEPbQh6Zr"
+  },
+  {
+   "_id": "NoN6LbD5uDoQoHQp",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Pagar minha dívida gigantesca com ________.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Sh4cDzDdfyWebTke.NoN6LbD5uDoQoHQp"
+  },
+  {
+   "_id": "An0FQhghOXS6VpqZ",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Prover ________ com o necessário para sobreviver.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Sh4cDzDdfyWebTke.An0FQhghOXS6VpqZ"
+  },
+  {
+   "_id": "I88nPpF12Cqv0pIP",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Impedir que ________ fique poderoso demais e oprima os fracos.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Sh4cDzDdfyWebTke.I88nPpF12Cqv0pIP"
+  },
+  {
+   "_id": "aUorKLPKtHpaFCKh",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Ganhar uma fortuna roubando o valioso e fortemente guardado ________.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Sh4cDzDdfyWebTke.aUorKLPKtHpaFCKh"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "LKaHsuEatPsNgQ0V",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!Sh4cDzDdfyWebTke"
+}

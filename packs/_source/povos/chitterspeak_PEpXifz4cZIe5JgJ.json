@@ -1,0 +1,36 @@
+{
+ "_id": "PEpXifz4cZIe5JgJ",
+ "name": "Chitterspeak",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "8TpebzZ04MkzYiIN",
+ "system": {
+  "description": "<p>O PJ pode falar e Negociar com insetos e insetoides.</p>",
+  "collapsed": true,
+  "source": "Cultural"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "centiperson",
+   "nome_pt": null
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!PEpXifz4cZIe5JgJ"
+}

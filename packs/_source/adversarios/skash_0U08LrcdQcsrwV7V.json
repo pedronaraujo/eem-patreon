@@ -1,0 +1,84 @@
+{
+ "_id": "0U08LrcdQcsrwV7V",
+ "name": "Skash",
+ "type": "adversary",
+ "img": "systems/land-of-eem-rpg/assets/tokens/adversary.webp",
+ "folder": "JY7t69dAkVhMb2qf",
+ "system": {
+  "actions": 1,
+  "attack": 0,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": 0,
+  "description": "<p class=\"eem-fonte\"><em>Under Mucklands Adversaries</em> · Criatura · <strong>Nível</strong> 1–10 · <strong>Classes</strong> Cp, B, Cm</p><p>Curiosos e pouco conhecidos, os povos chamados skash vivem nas profundezas mais distantes do Shimmering Shar e do Abyss. Sua civilização fica escondida, em grande parte, em labirintos de rocha vulcânica antiga. Sobreviventes resistentes e reclusos, os skash têm um entendimento magistral do ciclo sísmico de Eem e da natureza vulcânica implacável de seus domínios.</p><p><strong>Nomes:</strong> Skael, Nef, Eya, Octari</p><h3>Social</h3><p>Os skash são comunicadores tímidos e cuidadosos, mesmo entre si. Preferem entender por completo uma situação e uma pessoa antes de confiar. Com estranhos, ficam desconfiados, esperando que provem seu valor com atos, e não com palavras, por mais eloquentes que sejam.</p><h3>Combate</h3><p>Os skash preferem lutar de longe, com arcos e fundas, de poleiros escondidos. No corpo a corpo, preferem tridentes e cimitarras. Recuam estrategicamente para suas fortificações escondidas e atiram nos perseguidores das muralhas.</p><h3>Derrota</h3><p>A não ser que estejam lutando por algo precioso, os skash aceitam a derrota com elegância e procuram um acordo. Mas, como mostra sua famosa rixa com os goblins, lutam com unhas e dentes para defender seus lares.</p><h3>Vitória</h3><p>Os skash não são vingativos e geralmente só querem ser deixados em paz. Banem qualquer um que considerem uma ameaça constante.</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Povo",
+   "Qualquer Número"
+  ],
+  "level": 1,
+  "parley": "2",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Skash",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/land-of-eem-rpg/assets/tokens/adversary.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 18,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-patreon": {
+   "fonte": "Under Mucklands Adversaries",
+   "nivel": "1–10",
+   "classes": [
+    "G",
+    "B",
+    "C"
+   ],
+   "auto": []
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!0U08LrcdQcsrwV7V"
+}

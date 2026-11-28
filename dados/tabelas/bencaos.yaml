@@ -1,0 +1,257 @@
+id: bencaos
+nome: Bênçãos
+formula: 1d100
+descricao: Bênçãos são efeitos mágicos de uso único que podem ser ativados instantaneamente como uma reação.
+fonte: Livro Básico
+itens:
+- faixa:
+  - 1
+  - 2
+  nome: Amigo das Fadas
+  texto: Remove uma Maldição.
+- faixa:
+  - 3
+  - 4
+  nome: Assovio do Guerreiro
+  texto: Assobia para invocar a ajuda de um PNJ aleatório em uma luta.
+- faixa:
+  - 5
+  - 6
+  nome: Audaz e Valente
+  texto: Resista a ficar Apavorado.
+- faixa:
+  - 7
+  - 8
+  nome: Auréola de Hado
+  texto: Imune aos efeitos do Miasma por um encontro.
+- faixa:
+  - 9
+  - 10
+  nome: Barriga Cheia
+  texto: Não necessite de comida ou bebida por 3 Dias.
+- faixa:
+  - 11
+  - 12
+  nome: Bufar de Bravura
+  texto: Segure a respiração por até 1 hora.
+- faixa:
+  - 13
+  - 14
+  nome: Caçador de Espíritos
+  texto: Encontre e fale com um fantasma.
+- faixa:
+  - 15
+  - 16
+  nome: Caçador de Tesouros
+  texto: Ganhe +3 em um Teste de Caça ao Tesouro.
+- faixa:
+  - 17
+  - 18
+  nome: Chave Sortilégica
+  texto: Abre qualquer porta.
+- faixa:
+  - 19
+  - 20
+  nome: Como o Vento
+  texto: Corra incrivelmente rápido (Velocidade 3) por um encontro.
+- faixa:
+  - 21
+  - 22
+  nome: Como um Peixe
+  texto: Nade tão rápida e agilmente quanto um peixe por 1 hora.
+- faixa:
+  - 23
+  - 24
+  nome: Concentração Vitoriosa
+  texto: Obtenha um Sucesso Total em uma Habilidade de Classe.
+- faixa:
+  - 25
+  - 26
+  nome: Coração de Grifo
+  texto: Ganha +10 de Coragem máxima pela sessão.
+- faixa:
+  - 27
+  - 28
+  nome: Coração Vaporoso
+  texto: Obtenha um Sucesso Total em um Teste de Gambiarra.
+- faixa:
+  - 29
+  - 30
+  nome: Curvador de Sombras
+  texto: Desaparece nas sombras e permanece indetectável até se revelar ou atacar.
+- faixa:
+  - 31
+  - 32
+  nome: Desembaraço
+  texto: Manufature um item sem os Materiais necessários.
+- faixa:
+  - 33
+  - 34
+  nome: Despercebido
+  texto: Inimigos não o reconhecerão por 10 minutos.
+- faixa:
+  - 35
+  - 36
+  nome: Escalada de Aranha
+  texto: Grude em qualquer superfície por 10 minutos.
+- faixa:
+  - 37
+  - 38
+  nome: Escamas de Dragão
+  texto: Imune a fogo por 10 minutos.
+- faixa:
+  - 39
+  - 40
+  nome: Ficar Forte
+  texto: Ganhe +3 em Potência por um encontro.
+- faixa:
+  - 41
+  - 42
+  nome: Fique Firme e Seja Leal
+  texto: Bloqueie 1d10+10 de Pavor.
+- faixa:
+  - 43
+  - 44
+  nome: Galante
+  texto: Ganhe Vantagem ao arriscar sua vida por outro.
+- faixa:
+  - 45
+  - 46
+  nome: Galanteador
+  texto: Encanta alguém para seguir uma sugestão.
+- faixa:
+  - 47
+  - 48
+  nome: Golpe Trovão
+  texto: Causa um Acerto Crítico em um Ataque corpo a corpo.
+- faixa:
+  - 49
+  - 50
+  nome: Graça da Imperatriz
+  texto: Se você fosse morrer, em vez disso sobreviva com uma Lesão Permanente e desperte de um sonho no qual a antiga Imperatriz de Epoli o encorajou
+    a continuar sua jornada.
+- faixa:
+  - 51
+  - 52
+  nome: Guiado pela Luz Estelar
+  texto: Encontra uma Descoberta em um Teste de Viagem.
+- faixa:
+  - 53
+  - 54
+  nome: Mais Fortes Juntos
+  texto: Todos os PJs ganham +2 de XP no final da sessão.
+- faixa:
+  - 55
+  - 56
+  nome: Mão Firme
+  texto: Evita deixar cair algo ou se atrapalhar ao manusear isso por 10 minutos.
+- faixa:
+  - 57
+  - 58
+  nome: Marca do Pardal
+  texto: Envie uma mensagem rápida com um pardal-sprite para qualquer lugar do mundo.
+- faixa:
+  - 59
+  - 60
+  nome: Mestre das Feras
+  texto: Pode Negociar com qualquer bicho.
+- faixa:
+  - 61
+  - 62
+  nome: Olhos de Águia, Ouvidos de Lebre
+  texto: Resista a ficar Cego ou Surdo.
+- faixa:
+  - 63
+  - 64
+  nome: Pé Firme
+  texto: Evita escorregar ou cair por 10 minutos.
+- faixa:
+  - 65
+  - 66
+  nome: Pele de Ferro
+  texto: Ignora um Ferimento.
+- faixa:
+  - 67
+  - 68
+  nome: Polegar Verde
+  texto: Encontra qualquer Componente de Erva de sua escolha.
+- faixa:
+  - 69
+  - 70
+  nome: Presente da Abundância
+  texto: Encontre comida para todo o grupo de aventureiros.
+- faixa:
+  - 71
+  - 72
+  nome: Prospector
+  texto: Encontra um Componente Elemental de sua escolha.
+- faixa:
+  - 73
+  - 74
+  nome: Quebra-Maldição
+  texto: Destrói completamente um item amaldiçoado.
+- faixa:
+  - 75
+  - 76
+  nome: Saltador
+  texto: Salte até 30 metros.
+- faixa:
+  - 77
+  - 78
+  nome: Santo Cantor
+  texto: Executa uma balada perfeita e bela para mudar a disposição de alguém.
+- faixa:
+  - 79
+  - 80
+  nome: Sonhos Reveladores
+  texto: Sonhe com uma pista, obstáculo ou pessoa que traga esclarecimentos sobre sua Missão.
+- faixa:
+  - 81
+  - 82
+  nome: Sorte com Dinheiro
+  texto: Ganhe 3 bolsas de Moedas de Ouro.
+- faixa:
+  - 83
+  - 84
+  nome: Surfista das Nuvens
+  texto: Deslize magicamente para evitar qualquer queda.
+- faixa:
+  - 85
+  - 86
+  nome: Tiro Certo
+  texto: Acerta automaticamente com um Ataque à distância.
+- faixa:
+  - 87
+  - 88
+  nome: Toque Curativo
+  texto: Cura um Ferimento com um toque.
+- faixa:
+  - 89
+  - 90
+  nome: Toque da Dríade
+  texto: Cura 10 de Coragem de si mesmo ou de um aliado.
+- faixa:
+  - 91
+  - 92
+  nome: Toque Purificador
+  texto: Cura veneno com um toque.
+- faixa:
+  - 93
+  - 94
+  nome: Uma Grande Bênção
+  texto: Escolha uma Bênção. Pode ser escolhida instantaneamente como reação a algo.
+- faixa:
+  - 95
+  - 96
+  nome: Vidente da Verdade
+  texto: Detecta automaticamente a próxima mentira que ouvir ou ler.
+- faixa:
+  - 97
+  - 98
+  nome: Visão Além da Visão
+  texto: Prevê se determinada ação terá um desfecho positivo ou negativo.
+- faixa:
+  - 99
+  - 100
+  nome: Voz do Arauto
+  texto: Negocia com um Adversário em uma situação impossível.

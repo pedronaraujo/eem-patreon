@@ -1,0 +1,48 @@
+{
+ "_id": "b3Po3jekwUFPgMyl",
+ "name": "Spill the Beans",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "nfMqjfuDGPHmRh5I",
+ "system": {
+  "description": "<p>Ganhe Vantagem ao tentar fazer um PNJ revelar informações. Teste Social: Uma vez por sessão, num 9+, crie uma informação adicional que o PNJ revela.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Bounty Hunter (Profissão 1)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "bounty-hunter",
+   "grau": 1,
+   "auto": {
+    "uso": "sessao",
+    "teste": [
+     "charm",
+     "intimidate",
+     "trickery",
+     "inspire"
+    ],
+    "alvo_min": 9
+   }
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!b3Po3jekwUFPgMyl"
+}

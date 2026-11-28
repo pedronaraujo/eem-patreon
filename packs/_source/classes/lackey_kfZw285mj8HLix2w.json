@@ -1,0 +1,48 @@
+{
+ "_id": "kfZw285mj8HLix2w",
+ "name": "Lackey",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "0yxRtP7naZDELFu6",
+ "system": {
+  "description": "<p>Um lacaio com nome (também conhecido como capanga ou mordomo) se junta à equipe do Masmorreiro. O lacaio tem +0 em todos os Atributos e suas Perícias associadas. O lacaio participa em Combate, tem +0 de Ataque e Defesa, 10 de Coragem e causa [[/r 1d6]] de Pavor. Quando o Masmorreiro sofre um Acerto, o lacaio pode sofrer o Pavor se estiver em Média distância. Se for reduzido a 0 de Coragem, ele é substituído na próxima sessão por um novo lacaio.</p>",
+  "collapsed": true,
+  "level": 5,
+  "source": "Dungeoneer",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "dungeoneer",
+   "nivel": 5,
+   "nome_pt": "Lacaio",
+   "auto": {
+    "rolar": [
+     {
+      "rotulo": "Pavor",
+      "formula": "1d6",
+      "tipo": "pavor"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 151,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!kfZw285mj8HLix2w"
+}

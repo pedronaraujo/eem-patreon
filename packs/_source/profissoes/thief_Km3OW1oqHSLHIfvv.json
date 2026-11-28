@@ -1,0 +1,23 @@
+{
+ "_id": "Km3OW1oqHSLHIfvv",
+ "name": "Thief",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 53,
+ "color": null,
+ "description": "",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!folders!Km3OW1oqHSLHIfvv"
+}

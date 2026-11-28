@@ -1,0 +1,119 @@
+{
+ "_id": "Q05iMzyez8mlQiD3",
+ "name": "Unicorn: Ideais",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "4rXDCUvYRpCHCs4o",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Salvar alguém indefeso do perigo.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Q05iMzyez8mlQiD3.4rXDCUvYRpCHCs4o"
+  },
+  {
+   "_id": "ZNSuTLFYlhdKexz2",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Derrotar um Adversário ou vilão maligno.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Q05iMzyez8mlQiD3.ZNSuTLFYlhdKexz2"
+  },
+  {
+   "_id": "lVN7oZOpCG0s8TNg",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Arriscar tudo pela honra e pela justiça.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Q05iMzyez8mlQiD3.lVN7oZOpCG0s8TNg"
+  },
+  {
+   "_id": "2IIyy3wIbJJ1DMNN",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Proteger a natureza do mal.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Q05iMzyez8mlQiD3.2IIyy3wIbJJ1DMNN"
+  },
+  {
+   "_id": "HBbtZSNsmfzhetne",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Encorajar alguém a seguir seus sonhos.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Q05iMzyez8mlQiD3.HBbtZSNsmfzhetne"
+  },
+  {
+   "_id": "DBM32THTjBc8s9we",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Fazer uma última resistência galante contra probabilidades desfavoráveis.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Q05iMzyez8mlQiD3.DBM32THTjBc8s9we"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "1mqGfo4oo0CpPzFa",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!Q05iMzyez8mlQiD3"
+}

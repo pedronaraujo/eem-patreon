@@ -1,0 +1,50 @@
+{
+ "_id": "hNWFCIKBAo8CGEat",
+ "name": "Horn Blast",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "chtIeKLAsfI5UOGu",
+ "system": {
+  "description": "<p>Uma vez por Combate, o Unicorn pode fazer um Ataque à distância ou corpo a corpo contra um alvo, disparando energia do chifre.</p>",
+  "collapsed": true,
+  "level": 8,
+  "source": "Unicorn",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "unicorn",
+   "nivel": 8,
+   "nome_pt": null,
+   "auto": {
+    "uso": "combate",
+    "ataque": true,
+    "resultados": {
+     "1": "Um aliado no alcance sofre [[/r 1d6]] de Pavor.",
+     "3": "O alvo fica com +1 de Defesa por uma rodada.",
+     "6": "Cause [[/r 2d6]] de Pavor.",
+     "9": "Cause [[/r 3d6]] de Pavor.",
+     "12": "Cause [[/r 4d6]] de Pavor."
+    }
+   }
+  }
+ },
+ "sort": 181,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!hNWFCIKBAo8CGEat"
+}

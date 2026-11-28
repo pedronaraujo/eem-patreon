@@ -1,0 +1,88 @@
+{
+ "_id": "j8mVTPPbsXJ7Q8ls",
+ "name": "Tocsin Bug Queen",
+ "type": "adversary",
+ "img": "systems/land-of-eem-rpg/assets/tokens/adversary.webp",
+ "folder": "JY7t69dAkVhMb2qf",
+ "system": {
+  "actions": 2,
+  "attack": 2,
+  "block": 1,
+  "class": "bruiser",
+  "courage": {
+   "max": 11,
+   "value": 11
+  },
+  "defense": -1,
+  "description": "<p class=\"eem-fonte\"><em>Under Mucklands Adversaries</em> · Bicho · <strong>Nível</strong> 3–8 · <strong>Classes</strong> B</p><p>A rainha da colônia de tocsin bugs, convocada pelo Warning Bell das operárias. É a única reprodutora e a principal protetora da colônia.</p><h3>Habilidades</h3><p><strong class=\"ability\">Pincer Tail</strong> Em um Acerto 9+, o alvo fica <a class=\"eem-cond\" data-eem-condicao=\"poisoned\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> ENVENENADO</a> pela cauda em pinça da rainha.</p>",
+  "dread": "1d10",
+  "dreadDie": "d10",
+  "dreadMod": 0,
+  "keywords": [
+   "Enorme"
+  ],
+  "level": 3,
+  "parley": "",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Tocsin Bug Queen",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 3,
+  "height": 3,
+  "texture": {
+   "src": "systems/land-of-eem-rpg/assets/tokens/adversary.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 23,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-patreon": {
+   "fonte": "Under Mucklands Adversaries",
+   "nivel": "3–8",
+   "classes": [
+    "B"
+   ],
+   "auto": [
+    {
+     "nome": "Pincer Tail",
+     "condicoes": [
+      "poisoned"
+     ]
+    }
+   ]
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!j8mVTPPbsXJ7Q8ls"
+}

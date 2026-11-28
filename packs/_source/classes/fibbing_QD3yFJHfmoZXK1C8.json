@@ -1,0 +1,40 @@
+{
+ "_id": "QD3yFJHfmoZXK1C8",
+ "name": "Fibbing",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "vanX67BxaHSzU3Sh",
+ "system": {
+  "description": "<p><em>Choose a Hustle</em></p><p>Uma vez por sessão, ganhe Vantagem em um @SkillCheck[trickery]{Teste de Trapaça}.</p>",
+  "collapsed": true,
+  "source": "Rascal"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio",
+   "classe": "rascal",
+   "grupo": "Choose a Hustle",
+   "auto": {
+    "uso": "sessao",
+    "teste": "trickery"
+   }
+  }
+ },
+ "sort": 3,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!QD3yFJHfmoZXK1C8"
+}

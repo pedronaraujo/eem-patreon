@@ -1,0 +1,119 @@
+{
+ "_id": "ModewVRCL4HfJYif",
+ "name": "Intrusos Errantes: Great Undermountain",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "NIsdHZwVXj8vD5bw",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "O vampiro Eater of Kings",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ModewVRCL4HfJYif.NIsdHZwVXj8vD5bw"
+  },
+  {
+   "_id": "gLcfU20EOy9SFLsS",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "@UUID[Compendium.eem-patreon.adversarios.Actor.7ES7Md8JWMs2rfIB]{Eyebats}",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ModewVRCL4HfJYif.gLcfU20EOy9SFLsS"
+  },
+  {
+   "_id": "lvIGgyAlUwm6ZRUX",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "@UUID[Compendium.eem-patreon.adversarios.Actor.ssX8pZP5Kmg0Ix84]{Fearbolg}",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ModewVRCL4HfJYif.lvIGgyAlUwm6ZRUX"
+  },
+  {
+   "_id": "ZEbTzH9pp4niQKR9",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Fantasma",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ModewVRCL4HfJYif.ZEbTzH9pp4niQKR9"
+  },
+  {
+   "_id": "mM1mT7TsQOsSbvW0",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Nether Bhargs",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ModewVRCL4HfJYif.mM1mT7TsQOsSbvW0"
+  },
+  {
+   "_id": "iMYjsuFDKiSKdAFE",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Esqueletos",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ModewVRCL4HfJYif.iMYjsuFDKiSKdAFE"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "WQ3VkKCZBBedPxZS",
+ "sort": 11,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!ModewVRCL4HfJYif"
+}

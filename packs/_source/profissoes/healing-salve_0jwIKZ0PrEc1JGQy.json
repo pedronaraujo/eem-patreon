@@ -1,0 +1,43 @@
+{
+ "_id": "0jwIKZ0PrEc1JGQy",
+ "name": "Healing Salve",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "8ussHLGMnw4lJvk6",
+ "system": {
+  "description": "<p>@SkillCheck[tinker]{Teste de Gambiarra}: Uma vez por sessão, fora de Conflito, cure um aliado numa quantidade de Coragem igual ao resultado. Num 12+, também cure uma Condição.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Healer (Profissão 2)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "healer",
+   "grau": 2,
+   "auto": {
+    "uso": "sessao",
+    "teste": "tinker",
+    "cura_resultado": true
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!0jwIKZ0PrEc1JGQy"
+}

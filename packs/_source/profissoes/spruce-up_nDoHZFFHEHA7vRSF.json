@@ -1,0 +1,51 @@
+{
+ "_id": "nDoHZFFHEHA7vRSF",
+ "name": "Spruce Up",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "m7zL23Pgzc6eyFQX",
+ "system": {
+  "description": "<p>@SkillCheck[tinker]{Teste de Gambiarra}: Uma vez por sessão, em um 6+, cure Enfraquecido, Paralisado, Lento ou Enredado de um aliado. E @SkillCheck[tinker]{Teste de Gambiarra}: Com uma combinação de cuidados pessoais, odontologia e chapelaria, o Barber pode deixar a si mesmo e todos os aliados com a melhor aparência.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Barber Surgeon (Profissão 2)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "barber-surgeon",
+   "grau": 2,
+   "auto": {
+    "uso": "sessao",
+    "teste": "tinker",
+    "alvo_min": 6,
+    "curar_condicoes": {
+     "6": [
+      "weakened",
+      "paralyzed",
+      "slowed",
+      "entangled"
+     ]
+    }
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!nDoHZFFHEHA7vRSF"
+}

@@ -1,0 +1,85 @@
+{
+ "_id": "bnDg1LoUYwmDmUEB",
+ "name": "Servo Power",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "hlHIqADZgS5j9ZbZ",
+ "system": {
+  "description": "<p>Ganhe a Proficiência Resistência. O PJ não fica Cansado ao viajar um 3º Turno de Viagem no dia.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [
+  {
+   "_id": "ZUkdYjm0g613M3kq",
+   "name": "Servo Power: Proficiência",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.proficiencies",
+      "type": "add",
+      "value": "Resistência",
+      "priority": null,
+      "phase": "initial"
+     }
+    ]
+   },
+   "disabled": false,
+   "start": null,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "transfer": true,
+   "statuses": [],
+   "showIcon": 1,
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!items.effects!bnDg1LoUYwmDmUEB.ZUkdYjm0g613M3kq"
+  }
+ ],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "sputter-person",
+   "nome_pt": null,
+   "auto": {
+    "proficiencia": "Resistência"
+   }
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!bnDg1LoUYwmDmUEB"
+}

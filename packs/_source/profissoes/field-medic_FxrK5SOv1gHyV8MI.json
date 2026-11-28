@@ -1,0 +1,54 @@
+{
+ "_id": "FxrK5SOv1gHyV8MI",
+ "name": "Field Medic",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "m7zL23Pgzc6eyFQX",
+ "system": {
+  "description": "<p>Uma vez por Combate, cure [[/r 2d6]] de Coragem de um aliado. @SkillCheck[tinker]{Teste de Gambiarra}: A cada sessão, em um 6+, trate o Ferimento ou a Lesão Permanente de um aliado se ele acabou de sofrê-la nesta rodada ou na anterior. O Ferimento cura após uma noite de descanso, ou a Lesão Permanente não é permanente — cura em [[/r 1d6]] dias.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Barber Surgeon (Profissão 3)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "barber-surgeon",
+   "grau": 3,
+   "auto": {
+    "uso": "combate",
+    "teste": "tinker",
+    "rolar": [
+     {
+      "rotulo": "Cura",
+      "formula": "2d6",
+      "tipo": "cura"
+     },
+     {
+      "rotulo": "Dias para curar a lesão",
+      "formula": "1d6",
+      "tipo": "generico"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!FxrK5SOv1gHyV8MI"
+}

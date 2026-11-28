@@ -1,0 +1,38 @@
+{
+ "_id": "ypUnEOgfMNP5NAvB",
+ "name": "Various Sprays and Repellents",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "0eegSlyo4i9XdN8H",
+ "system": {
+  "description": "<p>O Exterminator pode causar Pavor a qualquer Rastejante insetoide, aracnoide ou praga (trate como Brutos de Nível 5–10). Cause o dobro de Pavor em todos os Acertos contra Adversários desses tipos (até Criaturas e Bichos), incluindo os que vivem na lama e na sujeira.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Exterminator (Profissão 1)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "exterminator",
+   "grau": 1
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!ypUnEOgfMNP5NAvB"
+}

@@ -1,0 +1,91 @@
+{
+ "_id": "CAx99JUoSXKSifuC",
+ "name": "Sharwhale",
+ "type": "adversary",
+ "img": "systems/land-of-eem-rpg/assets/tokens/adversary.webp",
+ "folder": "JY7t69dAkVhMb2qf",
+ "system": {
+  "actions": 1,
+  "attack": 2,
+  "block": 2,
+  "class": "bruiser",
+  "courage": {
+   "max": 11,
+   "value": 11
+  },
+  "defense": -1,
+  "description": "<p class=\"eem-fonte\"><em>Under Mucklands Adversaries</em> · Bicho · <strong>Nível</strong> 3–8 · <strong>Classes</strong> B, Cm</p><p>O sharwhale é um escavador raramente visto que rasga as Underlands sem nenhum cuidado. Armado com um par de chifres de cristal no nariz, ele avança como um touro em disparada, sacudindo a cabeça para cima e para baixo para perfurar a terra. Por isso seus túneis são muito instáveis e desabam logo depois que o bicho passa.</p><h3>Habilidades</h3><p><strong class=\"ability\">Bucking Charge</strong> Pode investir e atacar um alvo em Média ou Longa distância e todos os outros em Curta distância desse alvo.</p><p><strong class=\"ability\">Horn Gore</strong> Num Acerto Crítico, o alvo fica <a class=\"eem-cond\" data-eem-condicao=\"bleeding\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> SANGRANDO</a>.</p><h3>Vulnerabilidades</h3><p>Sharwhales são tão imparáveis quanto um sputter-train. Já houve casos em que suas rotas foram desviadas e as feras perfuraram rocha vulcânica sólida direto para dentro de um lago de lava, sendo vaporizadas. Esse comportamento aparece nos provérbios dweorg: \"Certeiro como um Sharwhale\", para alguém que nunca perde o foco, e o mais crítico \"Reto como um Sharwhale, morto como diamante\".</p><h3>Combate</h3><p>Sharwhales raramente param suas migrações de locomotiva pelas profundezas da terra. Movem-se sem parar, implacáveis como um rio, e atravessam paredes com facilidade. Mas, quando a rota é bloqueada ou são obrigados a parar a investida, tendem a pulverizar os agressores com os chifres de cristal.</p><h3>Criação</h3><p><strong>Sharwhale Pickaxe.</strong> Chifre de Sharwhale + 4 Materiais. Efeito: dobra a eficiência da escavação.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Grande",
+   "Solo/Grupo",
+   "Rápido"
+  ],
+  "level": 3,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Sharwhale",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "systems/land-of-eem-rpg/assets/tokens/adversary.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 17,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-patreon": {
+   "fonte": "Under Mucklands Adversaries",
+   "nivel": "3–8",
+   "classes": [
+    "B",
+    "C"
+   ],
+   "auto": [
+    {
+     "nome": "Horn Gore",
+     "condicoes": [
+      "bleeding"
+     ]
+    }
+   ]
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!CAx99JUoSXKSifuC"
+}

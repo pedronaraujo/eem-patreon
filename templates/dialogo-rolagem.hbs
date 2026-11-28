@@ -1,0 +1,36 @@
+<div class="eem-dialogo">
+  {{#if pericias.length}}
+  <div class="form-group">
+    <label>Perícia</label>
+    <select name="pericia">
+      {{#each pericias}}<option value="{{id}}">{{nome}} ({{valor}})</option>{{/each}}
+    </select>
+  </div>
+  {{/if}}
+  {{#if ataque}}
+  <div class="form-group">
+    <label>Defesa do alvo{{#if alvoNome}} ({{alvoNome}}){{/if}}</label>
+    <input type="number" name="defesa" value="{{defesaAlvo}}">
+  </div>
+  {{#if bonusAtaque}}<p class="hint">Bônus da habilidade: +{{bonusAtaque}}</p>{{/if}}
+  {{/if}}
+  <div class="form-group">
+    <label>Rolagem</label>
+    <select name="modo">
+      <option value="normal" {{#unless desvantagem}}selected{{/unless}}>Normal</option>
+      <option value="vantagem">Vantagem</option>
+      <option value="desvantagem" {{#if desvantagem}}selected{{/if}}>Desvantagem</option>
+      <option value="superior">Perícia Superior (3 dados)</option>
+    </select>
+  </div>
+  {{#each modificadores}}
+  <div class="form-group">
+    <label><input type="checkbox" name="mod{{@index}}"> {{rotulo}} ({{#if (gt valor 0)}}+{{/if}}{{valor}})</label>
+  </div>
+  {{/each}}
+  <div class="form-group">
+    <label>Modificador</label>
+    <input type="number" name="modificador" value="0">
+  </div>
+  <p class="hint">O bônus total fica entre –3 e +3.</p>
+</div>

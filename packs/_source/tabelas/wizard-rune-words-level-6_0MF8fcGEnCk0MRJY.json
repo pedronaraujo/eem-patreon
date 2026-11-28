@@ -1,0 +1,209 @@
+{
+ "_id": "0MF8fcGEnCk0MRJY",
+ "name": "Wizard: Rune Words Level 6",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "1sNUQH1wqtWNv1eb",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Bind (Atar)",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!0MF8fcGEnCk0MRJY.1sNUQH1wqtWNv1eb"
+  },
+  {
+   "_id": "Jq1xGhlXZIFbcOYA",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Blaze (Labareda)",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!0MF8fcGEnCk0MRJY.Jq1xGhlXZIFbcOYA"
+  },
+  {
+   "_id": "k5bqbZh9YcM31WAN",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Dazzle (Ofuscar)",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!0MF8fcGEnCk0MRJY.k5bqbZh9YcM31WAN"
+  },
+  {
+   "_id": "sj497SxgOsKJGuPZ",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Enchant (Encantar)",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!0MF8fcGEnCk0MRJY.sj497SxgOsKJGuPZ"
+  },
+  {
+   "_id": "jvujmRHYkApMnDkn",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Image (Imagem)",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!0MF8fcGEnCk0MRJY.jvujmRHYkApMnDkn"
+  },
+  {
+   "_id": "4nOLyi3weGsDKb4t",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Moon (Lua)",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!0MF8fcGEnCk0MRJY.4nOLyi3weGsDKb4t"
+  },
+  {
+   "_id": "uZaJ0DRdyn5QWfkG",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Pierce (Perfurar)",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!0MF8fcGEnCk0MRJY.uZaJ0DRdyn5QWfkG"
+  },
+  {
+   "_id": "80IWR960qxkHae04",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Rain (Chuva)",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!0MF8fcGEnCk0MRJY.80IWR960qxkHae04"
+  },
+  {
+   "_id": "vLoyHgddn9m5A4Tr",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Road (Estrada)",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!0MF8fcGEnCk0MRJY.vLoyHgddn9m5A4Tr"
+  },
+  {
+   "_id": "pmKvJaHNth14i74h",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Sea (Mar)",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!0MF8fcGEnCk0MRJY.pmKvJaHNth14i74h"
+  },
+  {
+   "_id": "xHbw3z78RoscjCsq",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Squish (Esmagar)",
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!0MF8fcGEnCk0MRJY.xHbw3z78RoscjCsq"
+  },
+  {
+   "_id": "6Ca1MeJYgNnppyDX",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Sun (Sol)",
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!0MF8fcGEnCk0MRJY.6Ca1MeJYgNnppyDX"
+  }
+ ],
+ "formula": "1d12",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "aZWW3TzrnSzoNu7E",
+ "sort": 5,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!0MF8fcGEnCk0MRJY"
+}

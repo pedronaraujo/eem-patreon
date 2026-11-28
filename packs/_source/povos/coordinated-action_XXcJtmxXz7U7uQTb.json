@@ -1,0 +1,39 @@
+{
+ "_id": "XXcJtmxXz7U7uQTb",
+ "name": "Coordinated Action",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "zCJUDtD7khVm1SFt",
+ "system": {
+  "description": "<p>Uma vez por Conflito, o PJ e até dois aliados podem combinar suas Ações para dar Vantagem a um único Teste ou Ataque.</p>",
+  "collapsed": true,
+  "source": "Cultural"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "warsp",
+   "nome_pt": null,
+   "auto": {
+    "uso": "combate"
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!XXcJtmxXz7U7uQTb"
+}

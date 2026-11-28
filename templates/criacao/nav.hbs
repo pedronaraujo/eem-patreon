@@ -1,0 +1,8 @@
+<nav class="eem-passos">
+  {{#each passos}}
+  <a class="eem-passo {{#if ativo}}ativo{{/if}} {{#if feito}}feito{{/if}}" data-action="irPasso" data-passo="{{id}}">
+    <span class="num">{{#if feito}}<i class="fas fa-check"></i>{{else}}{{num}}{{/if}}</span>
+    <i class="fas {{icone}}"></i> <span>{{nome}}</span>
+  </a>
+  {{/each}}
+</nav>

@@ -1,0 +1,41 @@
+{
+ "_id": "NbJXMsPwcQUEnKok",
+ "name": "Finishing Move",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "qSfhZyBNAN4SMoJT",
+ "system": {
+  "description": "<p>Uma vez por Combate, Derrote um alvo com 5 ou menos de Coragem com um golpe acrobático espetacular inventado pelo próprio Wrestler. Exemplo: The Coach Quag Triple Swizzle Power Pounce!</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Wrestler (Profissão 3)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "wrestler",
+   "grau": 3,
+   "auto": {
+    "uso": "combate"
+   }
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!NbJXMsPwcQUEnKok"
+}

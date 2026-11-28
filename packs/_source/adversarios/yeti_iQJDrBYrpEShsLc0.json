@@ -1,0 +1,107 @@
+{
+ "_id": "iQJDrBYrpEShsLc0",
+ "name": "Yeti",
+ "type": "adversary",
+ "img": "systems/land-of-eem-rpg/assets/tokens/adversary.webp",
+ "folder": "JY7t69dAkVhMb2qf",
+ "system": {
+  "actions": 2,
+  "attack": 2,
+  "block": 2,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": 0,
+  "description": "<p class=\"eem-fonte\"><em>Under Mucklands Adversaries</em> · Criatura · <strong>Nível</strong> 1–10 · <strong>Classes</strong> B, Cm</p><p>Primo do ettin, o yeti é um brutamontes de pelo branco que vive em climas frios, seja nas Underlands ou no alto dos picos mais altos de Eem. Os yetis têm fama de monstros temíveis que devoram viajantes perdidos, mas esses são só os yetis de que se ouve falar. Escondidas em cavernas aconchegantes vivem famílias de yetis que caçam a fauna local e fazem de tudo para evitar confrontos com o povo.</p><p><strong>Nomes:</strong> Zeg, Geddi, Porca, Vash</p><h3>Habilidades</h3><p><strong class=\"ability\">Snowball</strong> Se houver neve, pode fazer um Ataque à distância Snowball. Em um Acerto 9+, o alvo fica <a class=\"eem-cond\" data-eem-condicao=\"stunned\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> ATORDOADO</a>.</p><p><strong class=\"ability\">Bone-Chilling Howl</strong> No começo do Conflito, todos em Longa distância fazem um @SkillCheck[mettle]{Teste de Brio}.</p><ul><li>1–2: o alvo fica <a class=\"eem-cond\" data-eem-condicao=\"frightened\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> APAVORADO</a> e sofre [[/r 1d12]] de Pavor.</li><li>3–5: o alvo sofre [[/r 1d12]] de Pavor.</li><li>6–8: o alvo sofre [[/r 1d6]] de Pavor.</li><li>9–11: o alvo não é afetado.</li><li>12+: o alvo fica imune ao Bone-Chilling Howl pelo resto da sessão.</li></ul><p><strong class=\"ability\">Frosty Breath</strong> Uma vez a cada 3 rodadas, pode fazer um Ataque corpo a corpo ou à distância soprando um hálito impossivelmente frio. Com 9 ou mais, o alvo fica <a class=\"eem-cond\" data-eem-condicao=\"paralyzed\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> PARALISADO</a>, congelado.</p><p><strong class=\"ability\">Sweeping Blow</strong> Uma vez a cada rodada, pode atacar [[/r 1d4]] alvos em Curta distância.</p><h3>Vulnerabilidades</h3><p>Fogo causa o dobro de Pavor a um yeti, e ele usa o hálito gelado para apagá-lo quando pode.</p><h3>Social</h3><p>Muitos yetis são criaturas familiares que ficam na sua, em cavernas de gelo escondidas. Suas preocupações são caçar comida suficiente e manter seus domínios seguros. Mas os mais famosos são os yetis solitários, que assombram a natureza como reis incontestáveis do frio. Esses brutamontes adoram a emoção da caçada e não têm interesse em ficar \"em segurança\". Muitas vezes são raivosos e vingativos e nem tentam negociar com o povo. Na cultura yeti, acredita-se que quando um yeti dá as costas à família, ele escolheu se tornar uma fera.</p><h3>Combate</h3><p>Yetis são lutadores formidáveis que entram na briga depois de bombardear a presa com bolas de neve compactadas. Usam os uivos e o hálito gelado para controlar o campo de batalha. Um só yeti consegue enfrentar um grupo de aventureiros, fazendo-os fugir de medo, parar congelados ou ficar no caminho das garras em varredura.</p><h3>Derrota</h3><p>Um yeti desprezado é um yeti rancoroso. Por sorte, yetis odeiam sair de seus territórios, então quase nunca perseguem alguém para longe em busca de vingança.</p><h3>Vitória</h3><p>Yetis brutos arrastam as vítimas para suas cavernas de gelo e guardam as novas refeições no gelo, penduradas ou enterradas na neve para ficarem bem geladinhas e refrescantes. Outros yetis se contentam em expulsar os inimigos de seus territórios.</p>",
+  "dread": "1d12",
+  "dreadDie": "d12",
+  "dreadMod": 0,
+  "keywords": [
+   "Grande",
+   "Solo/Grupo"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Yeti",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "systems/land-of-eem-rpg/assets/tokens/adversary.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 27,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-patreon": {
+   "fonte": "Under Mucklands Adversaries",
+   "nivel": "1–10",
+   "classes": [
+    "B",
+    "C"
+   ],
+   "auto": [
+    {
+     "nome": "Snowball",
+     "condicoes": [
+      "stunned"
+     ]
+    },
+    {
+     "nome": "Bone-Chilling Howl",
+     "teste": "mettle",
+     "condicoes": [
+      "frightened"
+     ]
+    },
+    {
+     "nome": "Frosty Breath",
+     "condicoes": [
+      "paralyzed"
+     ]
+    },
+    {
+     "nome": "Sweeping Blow",
+     "rolagem": "1d4"
+    }
+   ]
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!iQJDrBYrpEShsLc0"
+}

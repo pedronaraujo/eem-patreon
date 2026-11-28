@@ -1,0 +1,39 @@
+{
+ "_id": "4FTIbS7PAkIqYcau",
+ "name": "Magnate",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "WJTgqMRPiHzl1QVG",
+ "system": {
+  "description": "<p><em>Choose a Career Path</em></p><p>Duas vezes por sessão, pague em Moedas de Cobre sem de fato usar as Moedas que tem em mãos.</p>",
+  "collapsed": true,
+  "source": "Tycoon"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio",
+   "classe": "tycoon",
+   "grupo": "Choose a Career Path",
+   "auto": {
+    "uso": "sessao2"
+   }
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!4FTIbS7PAkIqYcau"
+}

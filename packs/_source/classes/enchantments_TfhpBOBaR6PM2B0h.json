@@ -1,0 +1,40 @@
+{
+ "_id": "TfhpBOBaR6PM2B0h",
+ "name": "Enchantments",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "5D6XSIPSxLKX3NZ0",
+ "system": {
+  "description": "<p><em>Choose a Craft</em></p><p>@SkillCheck[charm]{Teste de Charme}: Uma vez por sessão, enamore um PNJ por alguns minutos.</p>",
+  "collapsed": true,
+  "source": "Witch"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio",
+   "classe": "witch",
+   "grupo": "Choose a Craft",
+   "auto": {
+    "uso": "sessao",
+    "teste": "charm"
+   }
+  }
+ },
+ "sort": 5,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!TfhpBOBaR6PM2B0h"
+}

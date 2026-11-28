@@ -1,0 +1,39 @@
+{
+ "_id": "gRQaLkJp5dJ2V7vI",
+ "name": "Swamps & Marshes",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "chtIeKLAsfI5UOGu",
+ "system": {
+  "description": "<p><em>Choose a Favored Terrain</em></p><p>Ganhe +3 de Coragem Temporária em pântanos e brejos. O grupo do Unicorn viaja normalmente em pântanos.</p>",
+  "collapsed": true,
+  "source": "Unicorn"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio",
+   "classe": "unicorn",
+   "grupo": "Choose a Favored Terrain",
+   "auto": {
+    "coragem_temporaria": 3
+   }
+  }
+ },
+ "sort": 8,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!gRQaLkJp5dJ2V7vI"
+}

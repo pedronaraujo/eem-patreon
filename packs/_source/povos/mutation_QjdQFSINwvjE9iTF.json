@@ -1,0 +1,39 @@
+{
+ "_id": "QjdQFSINwvjE9iTF",
+ "name": "Mutation",
+ "type": "quirk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/quirk.webp",
+ "folder": "1jw6eLYIpTL90fgf",
+ "system": {
+  "description": "<p>O PJ tem uma Mutação aleatória da tabela de Mutações (combine com o Mestre para adaptá-la ao PJ).</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "peculiaridade",
+   "povo": "sarpathi",
+   "nome_pt": null,
+   "auto": {
+    "tabela": "mutacoes"
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!QjdQFSINwvjE9iTF"
+}

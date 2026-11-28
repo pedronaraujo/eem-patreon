@@ -1,0 +1,85 @@
+{
+ "_id": "MTQWBVe44WbzLZGc",
+ "name": "Too Big",
+ "type": "quirk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/quirk.webp",
+ "folder": "E01KwYxQ2luMDOwt",
+ "system": {
+  "description": "<p>A arquitetura de Eem nem sempre comporta trolls. O PJ tem Deficiência em Esconder-se em Povoados.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [
+  {
+   "_id": "FxUuJFCY71R0riMr",
+   "name": "Too Big: Deficiência",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.deficiencies",
+      "type": "add",
+      "value": "Esconder-se em Povoados",
+      "priority": null,
+      "phase": "initial"
+     }
+    ]
+   },
+   "disabled": false,
+   "start": null,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "transfer": true,
+   "statuses": [],
+   "showIcon": 1,
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!items.effects!MTQWBVe44WbzLZGc.FxUuJFCY71R0riMr"
+  }
+ ],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "peculiaridade",
+   "povo": "troll",
+   "nome_pt": null,
+   "auto": {
+    "deficiencia": "Esconder-se em Povoados"
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!MTQWBVe44WbzLZGc"
+}

@@ -1,0 +1,52 @@
+{
+ "_id": "2OxjS70022AJJv2E",
+ "name": "Slippery",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "UiSY3BkxK3WrRdyk",
+ "system": {
+  "description": "<p>Uma vez por Combate, ganhe –1 de Defesa por uma rodada.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "mandra",
+   "nome_pt": null,
+   "auto": {
+    "uso": "combate",
+    "efeito_proprio": {
+     "rotulo": "–1 Defesa (1 rodada)",
+     "changes": [
+      {
+       "key": "system.defense",
+       "type": "add",
+       "value": -1
+      }
+     ],
+     "duracao": {
+      "rounds": 1
+     }
+    }
+   }
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!2OxjS70022AJJv2E"
+}

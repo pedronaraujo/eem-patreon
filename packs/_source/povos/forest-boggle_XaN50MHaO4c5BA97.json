@@ -1,0 +1,23 @@
+{
+ "_id": "XaN50MHaO4c5BA97",
+ "name": "Forest Boggle",
+ "type": "Item",
+ "folder": "ODCBR3BHu3DTEwBc",
+ "sorting": "m",
+ "sort": 11,
+ "color": null,
+ "description": "",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!folders!XaN50MHaO4c5BA97"
+}

@@ -1,0 +1,480 @@
+id: alquimia
+nome: Receitas Alquímicas
+formula: 1d100
+fonte: Livro Básico
+itens:
+- faixa:
+  - 1
+  - 2
+  nome: Antídoto de Veneno
+  raridade: Comum
+  texto: Cura qualquer veneno.
+  componentes:
+  - 🌿 Raiz de Caca
+  - 🐾 Veneno de Víbora-Chamuscante
+- faixa:
+  - 3
+  - 4
+  nome: Arma Negra
+  raridade: Comum
+  texto: PJ Malandro ganha +1 em Ataque e Pavor ao usar a Habilidade Punhalada nas Costas com uma arma revestida. Dura pela sessão.
+  componentes:
+  - 🎣 Lula do Brejo
+- faixa:
+  - 5
+  - 6
+  nome: Cardo-grimpador Engarrafado
+  raridade: Comum
+  texto: Despeje no chão para conjurar videiras de Cardo-grimpador de crescimento rápido.
+  componentes:
+  - 🌿 Cardo-grimpador
+  - 🎣 Berbigão Azedo
+- faixa:
+  - 7
+  - 8
+  nome: Cola de Calha
+  raridade: Comum
+  texto: Adesivo extremamente forte que une objetos como supercola.
+  componentes:
+  - 🐾 Gosma de Lesca
+  - 🐾 Gosma de Merga Sapo
+- faixa:
+  - 9
+  - 10
+  nome: Cola Grudenta
+  raridade: Comum
+  texto: Qualquer um que pise na cola grudenta fica Enredado por 1d4+1 rodadas.
+  componentes:
+  - 🐾 Gosma de Lesca
+  - 🌿 Raiz-Fundidora
+- faixa:
+  - 11
+  - 12
+  nome: Fogo Líquido
+  raridade: Comum
+  texto: Arremesse em um alvo em Média ou Longa distância. O alvo e qualquer um em Curta distância dele sofrem 1d6 de Pavor e ficam Queimando.
+  componentes:
+  - 🌿 Trepadeira Rabo-de-Serpe
+  - 🌿 Beijo-de-Brasa
+- faixa:
+  - 13
+  - 14
+  nome: Graxa Louca
+  raridade: Comum
+  texto: Graxa extremamente escorregadia e inflamável.
+  componentes:
+  - 🎣 Gosmento Estreito
+- faixa:
+  - 15
+  - 16
+  nome: Pó Cegante
+  raridade: Comum
+  texto: Alvo fica Cego.
+  componentes:
+  - 🌿 Nuvem Espinhosa
+  - 🐾 Olho de Esfarrapado
+- faixa:
+  - 17
+  - 18
+  nome: Pó de Arbustinho
+  raridade: Rara
+  texto: 'Invoque um aliado arbustinho reconstituído (Ataque: +1 Pavor: 1d6 Ações: 1 Defesa: +0 Coragem: 12 Brio: +1).'
+  componentes:
+  - 🌿 Erva-presa
+  - 🌿 Eremita da Montanha
+- faixa:
+  - 19
+  - 20
+  nome: Pó de Cócegas
+  raridade: Comum
+  texto: O alvo cai Prostrado e ri histericamente por cócegas por 10 minutos ou até ser machucado. Campeões resistem com um Teste de Brio.
+  componentes:
+  - 🌿 Mato Coceira
+  - 🌿 Flor de Silfren
+- faixa:
+  - 21
+  - 22
+  nome: Pó de Coceira
+  raridade: Comum
+  texto: Cria uma coceira tão forte que o alvo tentará se coçar a todo custo. Dura 1d4 horas.
+  componentes:
+  - 🌿 Mato Coceira
+  - 🐾 Cauda de Caleidoscóprio
+- faixa:
+  - 23
+  - 24
+  nome: Pó de Estupefaciente
+  raridade: Comum
+  texto: O alvo fica Paralisado por 1 minuto.
+  componentes:
+  - 🌿 Ouro do Rio
+  - 🌿 Videiras Grudentas de Wickle
+- faixa:
+  - 25
+  - 25
+  nome: Pó de Maldição
+  raridade: Bruxaria
+  texto: O alvo sofre uma maldição aleatória.
+  componentes:
+  - 🐾 Olho de Saparrão
+  - 🌿 Erva-de-bruxa
+  - 🌿 Gancho-Carmim
+- faixa:
+  - 26
+  - 27
+  nome: Pó Digestivo
+  raridade: Comum
+  texto: Corrói instantaneamente um objeto não vivo e não Mágico do tamanho de um punho.
+  componentes:
+  - 🌿 Trepadeira Podre
+  - 🐾 Pelota de Armaruja
+- faixa:
+  - 28
+  - 29
+  nome: Pó do Pensamento
+  raridade: Rara
+  texto: Leia os pensamentos de um alvo em Curta distância por 1 minuto.
+  componentes:
+  - 🌿 Folha Sussurrante
+- faixa:
+  - 30
+  - 31
+  nome: Pó do Silêncio
+  raridade: Rara
+  texto: Silencie todo o som em uma área do tamanho de uma sala por 10 minutos.
+  componentes:
+  - 🌿 Mata-Anorque
+  - 🐾 Asa de Morcego-das-terras-cacas
+- faixa:
+  - 32
+  - 33
+  nome: Pó do Sono
+  raridade: Comum
+  texto: Capanga ou Bruto alvo adormece por 1 hora ou até sofrer Pavor.
+  componentes:
+  - 🌿 Pó de Maripovo
+  - 🐾 Esporos de Fungoçais
+- faixa:
+  - 34
+  - 35
+  nome: Poção de Armamento
+  raridade: Rara
+  texto: Dois braços adicionais crescem em você por 1 hora. Em Combate, você pode atacar duas vezes.
+  componentes:
+  - 🌿 Raiz Anciã
+  - 🐾 Garra de Jagostão
+- faixa:
+  - 36
+  - 37
+  nome: Poção de Bravura
+  raridade: Comum
+  texto: Cura 1d6 de Coragem e ganha Vantagem em Testes de Brio por 1 hora.
+  componentes:
+  - 🌿 Fruta-de-Bobamora
+- faixa:
+  - 38
+  - 38
+  nome: Poção de Caminhada das Sombras
+  raridade: Bruxaria
+  texto: Torne-se uma sombra por 1 hora, capaz de se esgueirar para qualquer lugar. Pode atacar ou interagir com um objeto uma vez sem se tornar
+    corpóreo novamente.
+  componentes:
+  - 🌿 Sombrifungo
+  - 🐾 Icor de Lacraia Pisca-Pisca
+- faixa:
+  - 39
+  - 39
+  nome: Poção de Capuz da Matilha
+  raridade: Bruxaria
+  texto: 'Transforme-se em um lobo por 1 dia. (Ataque: +1, Defesa: –1, Pavor: 1d10)'
+  componentes:
+  - 🐾 Pele de Lobo
+  - 🌿 Olho de Weorg
+- faixa:
+  - 40
+  - 41
+  nome: Poção de Charme
+  raridade: Rara
+  texto: Quem beber fica apaixonado pela primeira pessoa que vir depois de beber. Dura 1 dia.
+  componentes:
+  - 🌿 Flor do Canto
+  - 🎣 Alcançador Malhado
+- faixa:
+  - 42
+  - 43
+  nome: Poção de Coragem
+  raridade: Comum
+  texto: Cura 1d12 de Coragem. Adicione Flor-das-Profundezas à receita para tornar 1d12+Nível.
+  componentes:
+  - 🐾 Muco de Carrapato-Cálice
+  - 🌿 Fruta-de-Bobamora
+- faixa:
+  - 44
+  - 45
+  nome: Poção de Despertar
+  raridade: Comum
+  texto: Você não precisa dormir por 2 dias. Também pode despertar um alvo de sono não natural.
+  componentes:
+  - 🌿 Despertar dos Sonhos
+  - 🌿 Flor-do-Brejo
+- faixa:
+  - 46
+  - 47
+  nome: Poção de Encolhimento
+  raridade: Rara
+  texto: Encolha para o tamanho de uma maçã por até uma sessão. A Coragem é reduzida à metade enquanto Minúsculo.
+  componentes:
+  - 🐾 Brilho de Piscalume
+  - 🐾 Icor de Lacraia Pisca-Pisca
+- faixa:
+  - 48
+  - 49
+  nome: Poção de Escamas de Dragão
+  raridade: Rara
+  texto: Ganhe –1 de Defesa pelo resto do Combate.
+  componentes:
+  - 🌿 Lírio do Dragão
+  - 🐾 Escamas de Lagarto-das-Fragas
+- faixa:
+  - 50
+  - 51
+  nome: Poção de Fala Animal
+  raridade: Rara
+  texto: Ganhe a capacidade de falar com bichos pela sessão.
+  componentes:
+  - 🌿 Língua de Coruja
+  - 🌿 Capuz de Gnomo
+- faixa:
+  - 52
+  - 52
+  nome: Poção de Fala Fantasma
+  raridade: Bruxaria
+  texto: Fale com os mortos e mortos-vivos por 10 minutos.
+  componentes:
+  - 🌿 Erva do Miasma
+  - 🌿 Flor do Espírito
+- faixa:
+  - 53
+  - 54
+  nome: Poção de Farejar
+  raridade: Comum
+  texto: Ganhe Vantagem em Testes de Busca e Percepção ao rastrear um alvo nomeado por 1 dia.
+  componentes:
+  - 🐾 Tromba de Fossniffador
+  - 🌿 Focinho-de-Orque
+- faixa:
+  - 55
+  - 56
+  nome: Poção de Gigantismo
+  raridade: Rara
+  texto: Cresça para o tamanho Enorme de uma casa por 10 minutos. Ganhe +2 de Coragem temporária por Nível.
+  componentes:
+  - 🌿 Sangue de Ettin
+  - 🐾 Rabo de Quilorato
+- faixa:
+  - 57
+  - 58
+  nome: Poção de Invisibilidade
+  raridade: Rara
+  texto: Torne-se invisível por 1 hora ou até entrar em Combate.
+  componentes:
+  - 🗻 Ferro do Vale da Tinta
+  - 🐾 Presa de Rizofante
+- faixa:
+  - 59
+  - 60
+  nome: Poção de Máscara
+  raridade: Rara
+  texto: Mude a aparência de seu rosto por 1 hora.
+  componentes:
+  - 🌿 Flor-de-Cinza
+  - 🐾 Fezes de Serpentrava
+- faixa:
+  - 61
+  - 62
+  nome: Poção de Mímica
+  raridade: Rara
+  texto: Soe exatamente como qualquer pessoa que já tenha ouvido antes por 1 hora.
+  componentes:
+  - 🌿 Azevinho do Julgamento
+  - 🐾 Fezes de Serpentrava
+- faixa:
+  - 63
+  - 64
+  nome: Poção de Mira Verdadeira
+  raridade: Comum
+  texto: Ganhe +1 em Ataque com armas à distância no próximo Combate.
+  componentes:
+  - 🌿 Musgo Brilhante
+  - 🗻 Raiz do Bosque de Ferro
+- faixa:
+  - 65
+  - 66
+  nome: Poção de Pés Ligeiros
+  raridade: Rara
+  texto: Corra incrivelmente rápido. Ganhe 2 de Velocidade (mova duas faixas de distância em uma rodada) pela sessão.
+  componentes:
+  - 🐾 Pelo de Chacoelho
+  - 🌿 Flor de Silfren
+- faixa:
+  - 67
+  - 68
+  nome: Poção de Petrificação
+  raridade: Rara
+  texto: Quem beber fica amaldiçoado e vira pedra.
+  componentes:
+  - 🌿 Flor-das-Profundezas
+  - 🌿 Carrapicho Negro
+- faixa:
+  - 69
+  - 69
+  nome: Poção de Quebra-Maldição
+  raridade: Bruxaria
+  texto: Cura uma maldição.
+  componentes:
+  - 🐾 Olho de Aranha Moppet
+  - 🌿 Erva-de-Bruxa
+- faixa:
+  - 70
+  - 71
+  nome: Poção de Resistência a Veneno
+  raridade: Comum
+  texto: Ganhe imunidade à próxima instância de Veneno. Dura pela sessão.
+  componentes:
+  - 🎣 Assobiador Ferrão
+  - 🌿 Trepadeira-espinhosa
+- faixa:
+  - 72
+  - 73
+  nome: Poção de Resistência ao Fogo
+  raridade: Comum
+  texto: Suporte calor extremo por 1 dia e ganhe +5 em Bloqueio contra fogo por 1 hora.
+  componentes:
+  - 🌿 Beijo-de-Brasa
+  - 🐾 Ossos de Touperíete
+- faixa:
+  - 74
+  - 75
+  nome: Poção de Resistência ao Frio
+  raridade: Comum
+  texto: Suporta frio extremo por um dia e ganha +5 de Bloqueio contra Pavor de frio por 1 hora.
+  componentes:
+  - 🌿 Florivela
+  - 🌿 Chama Branca
+- faixa:
+  - 76
+  - 77
+  nome: Poção de Respiração Aquática
+  raridade: Comum
+  texto: Respire debaixo d'água pela sessão.
+  componentes:
+  - 🌿 Musgo-do-brejo
+  - 🎣 Musgo Estrela
+- faixa:
+  - 78
+  - 79
+  nome: Poção de Salto Mola
+  raridade: Rara
+  texto: Salte 6 metros em todas as direções pela sessão.
+  componentes:
+  - 🐾 Ovo de Pássaro Zozo
+  - 🌿 Flor do Céu
+- faixa:
+  - 80
+  - 81
+  nome: Poção de Sustento
+  raridade: Comum
+  texto: Você não precisa se alimentar por 2d4 dias.
+  componentes:
+  - 🌿 Raiz de Caca
+  - 🌿 Casca de Troll
+- faixa:
+  - 82
+  - 83
+  nome: Poção de Transmogrificação
+  raridade: Rara
+  texto: Transmogrifique-se em uma espécie de Povo diferente por 1 dia.
+  componentes:
+  - 🌿 Trepadeira Podre
+  - 🎣 Boca de Bota Dissimulada
+- faixa:
+  - 84
+  - 85
+  nome: Poção de Truque
+  raridade: Rara
+  texto: Ganhe um uso da Habilidade de Gnomo Sortilegista.
+  componentes:
+  - 🌿 Semente de Sortilégios
+  - 🌿 Capuz de Gnomo
+  - 🌿 Florivela
+- faixa:
+  - 86
+  - 87
+  nome: Poção de Visão
+  raridade: Rara
+  texto: Enquanto focado, veja através de sólidos como se olhasse por um buraco por 1 hora.
+  componentes:
+  - 🌿 Erva-Espelho
+  - 🌿 Musgo Brilhante
+- faixa:
+  - 88
+  - 89
+  nome: Poção de Voo
+  raridade: Rara
+  texto: Você pode voar por 10 minutos.
+  componentes:
+  - 🐾 Pena de Goliota
+  - 🌿 Flor do Céu
+- faixa:
+  - 90
+  - 91
+  nome: Poção Forte
+  raridade: Rara
+  texto: Ganha Vantagem em Testes de Potência pela sessão.
+  componentes:
+  - 🌿 Sangue de Ettin
+- faixa:
+  - 92
+  - 93
+  nome: Tinta Invisível
+  raridade: Comum
+  texto: Tinta que só é legível pela pessoa pretendida.
+  componentes:
+  - 🌿 Despertar dos onhos
+- faixa:
+  - 94
+  - 95
+  nome: Unguento Porta-Vida
+  raridade: Comum
+  texto: Cure um Ferimento ou permita que um alvo rerrole um Teste de Desafiar a Morte que tenha falhado nos últimos minutos.
+  componentes:
+  - 🌿 Barba de Dríade
+  - 🌿 Flor do Espírito
+- faixa:
+  - 96
+  - 96
+  nome: Veneno Negro
+  raridade: Bruxaria
+  texto: Em um Acerto 9+ com uma arma mergulhada neste veneno, o Capanga ou Bruto alvo deve fazer um Teste de Vitalidade 6+ ou morre. Campeões
+    ficam Envenenados em vez de morrer.
+  componentes:
+  - 🌿 Cicatriz Negra
+  - 🐾 Veneno de Víbora-Chamuscante
+- faixa:
+  - 97
+  - 98
+  nome: Veneno Tranquilizante
+  raridade: Comum
+  texto: Em um Acerto 9+ com uma arma mergulhada neste veneno, o bicho adormece por 1 hora. Qualquer Pavor adicional resulta no despertar do bicho.
+  componentes:
+  - 🌿 Icor Choroso
+  - 🌿 Icor de Pantuca
+- faixa:
+  - 99
+  - 100
+  nome: Veneno Verde
+  raridade: Rara
+  texto: Em um Acerto 9+ com uma arma mergulhada neste veneno, o alvo deve fazer um Teste de Vitalidade 6+ ou fica Envenenado.
+  componentes:
+  - 🌿 Urtiga Górgona
+  - 🐾 Ferrão de Ferrão-das-Pedras

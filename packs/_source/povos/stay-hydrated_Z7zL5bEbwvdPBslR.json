@@ -1,0 +1,41 @@
+{
+ "_id": "Z7zL5bEbwvdPBslR",
+ "name": "Stay Hydrated",
+ "type": "quirk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/quirk.webp",
+ "folder": "D4sAZXbUZpk3U5xA",
+ "system": {
+  "description": "<p>Viver acima da água o tempo todo é um trabalho que dá sede. O PJ deve molhar a pele na água todos os dias (pode usar uma Ração para isso). Se não o fizer, fica Cansado até conseguir.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "peculiaridade",
+   "povo": "whalens",
+   "nome_pt": "Manter-se Hidratado",
+   "auto": {
+    "condicao_alvo": {
+     "6": "tired"
+    }
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!Z7zL5bEbwvdPBslR"
+}

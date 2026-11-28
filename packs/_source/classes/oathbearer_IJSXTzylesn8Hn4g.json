@@ -1,0 +1,43 @@
+{
+ "_id": "IJSXTzylesn8Hn4g",
+ "name": "Oathbearer",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "1TJ5tyNVkf7yDrS1",
+ "system": {
+  "description": "<p>A palavra do Cavaleiro Errante é sua maior honra. @SkillCheck[charm]{Teste de Charme}: Uma vez por sessão, faça uma promessa a um PNJ que, em circunstâncias normais, ele não aceitaria (o Mestre não deve usar Resultados Limitados). Se o Cavaleiro Errante não cumprir sua parte no trato, o Mestre deve impor consequências narrativas significativas.</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> Um troll capturou a filha de um magnata rico e não a libertará até que os industriais deixem seu pântano.</p><p><strong>Solução do PJ.</strong> — Liberte a garota, e eu lhe dou minha palavra de que o magnata deixará seu pântano.</p></blockquote>",
+  "collapsed": true,
+  "level": 7,
+  "source": "Knight-Errant",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "knight-errant",
+   "nivel": 7,
+   "nome_pt": "Juramentado",
+   "auto": {
+    "uso": "sessao",
+    "teste": "charm"
+   }
+  }
+ },
+ "sort": 171,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!IJSXTzylesn8Hn4g"
+}

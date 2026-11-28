@@ -1,0 +1,85 @@
+{
+ "_id": "e0GiHnNBVntlkirE",
+ "name": "Pocket-Sized",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "KKgQIbk4mrVMjRyV",
+ "system": {
+  "description": "<p>O PJ ganha –1 de Defesa contra adversários Grandes e Enormes e tem Proficiência em Esconder-se.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [
+  {
+   "_id": "kXNMmZmeCrpsS3ui",
+   "name": "Pocket-Sized: Proficiência",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.proficiencies",
+      "type": "add",
+      "value": "Esconder-se",
+      "priority": null,
+      "phase": "initial"
+     }
+    ]
+   },
+   "disabled": false,
+   "start": null,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "transfer": true,
+   "statuses": [],
+   "showIcon": 1,
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!items.effects!e0GiHnNBVntlkirE.kXNMmZmeCrpsS3ui"
+  }
+ ],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "faerie",
+   "nome_pt": null,
+   "auto": {
+    "proficiencia": "Esconder-se"
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!e0GiHnNBVntlkirE"
+}

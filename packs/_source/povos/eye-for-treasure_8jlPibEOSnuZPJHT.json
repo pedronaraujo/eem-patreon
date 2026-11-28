@@ -1,0 +1,36 @@
+{
+ "_id": "8jlPibEOSnuZPJHT",
+ "name": "Eye For Treasure",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "R8DyKcOyV8oWZH8f",
+ "system": {
+  "description": "<p>O PJ ganha +1 em Testes de Conhecimento ao identificar itens.</p>",
+  "collapsed": true,
+  "source": "Cultural"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "yowljack",
+   "nome_pt": null
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!8jlPibEOSnuZPJHT"
+}

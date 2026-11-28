@@ -1,0 +1,49 @@
+{
+ "_id": "YZ5JtgiiMfhieyam",
+ "name": "One Man's Trash Is A Junkmonger's Treasure",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "3hQmoR5pK6ZMVmLb",
+ "system": {
+  "description": "<p>@SkillCheck[search]{Teste de Busca}: A cada sessão, o Junkmonger pode tirar algo especial do Inventário.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Junkmonger (Profissão 3)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "junkmonger",
+   "grau": 3,
+   "auto": {
+    "uso": "cada_sessao",
+    "teste": "search",
+    "resultados": {
+     "1": "Fiapo de bolso.",
+     "3": "Um item Mundano aleatório.",
+     "6": "Um item Mundano escolhido.",
+     "9": "Um item Magnífico aleatório, ou um item Mundano escolhido.",
+     "12": "Um pergaminho de feitiço aleatório, ou um item Magnífico aleatório, ou um item Mundano escolhido."
+    }
+   }
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!YZ5JtgiiMfhieyam"
+}

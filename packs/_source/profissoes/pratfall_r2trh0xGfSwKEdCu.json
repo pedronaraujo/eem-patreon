@@ -1,0 +1,47 @@
+{
+ "_id": "r2trh0xGfSwKEdCu",
+ "name": "Pratfall",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "B8etKHTnkoBOMDtk",
+ "system": {
+  "description": "<p>O Jester não sofre Pavor ao cair ou ser arremessado de menos de 9 metros. @SkillCheck[nimbleness]{Teste de Agilidade}: Uma vez por sessão, faça um alvo rir histericamente com pastelão. Em Combate, o alvo fica Atordoado e deixa de considerar o Jester uma ameaça (até o Jester fazer algo hostil).</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Jester (Profissão 2)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "jester",
+   "grau": 2,
+   "auto": {
+    "uso": "sessao",
+    "teste": "nimbleness",
+    "condicao_alvo": {
+     "6": "stunned",
+     "9": "stunned",
+     "12": "stunned"
+    }
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!r2trh0xGfSwKEdCu"
+}

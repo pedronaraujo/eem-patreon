@@ -1,0 +1,42 @@
+{
+ "_id": "qtvVzOyUoKwneuMJ",
+ "name": "Magic Forge",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "moImMVw87m1wH0Os",
+ "system": {
+  "description": "<p>O Gnomo aprendeu a imbuir itens com magia. @SkillCheck[tinker]{Teste de Gambiarra}: Forje um item Mágico (pág. 100) e trabalhe com o Mestre para dar vida à ideia.</p>",
+  "collapsed": true,
+  "level": 10,
+  "source": "Gnome",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "gnome",
+   "nivel": 10,
+   "nome_pt": "Forja Mágica",
+   "auto": {
+    "teste": "tinker"
+   }
+  }
+ },
+ "sort": 201,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!qtvVzOyUoKwneuMJ"
+}

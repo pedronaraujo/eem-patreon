@@ -1,0 +1,43 @@
+{
+ "_id": "G1ECeZYSd8fnVqkl",
+ "name": "Friend Whistle",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "moImMVw87m1wH0Os",
+ "system": {
+  "description": "<p>Poderosos amigos da floresta atendem ao assovio do Gnomo. @SkillCheck[wilderness]{Teste de Sobrevivência}: Uma vez por sessão, invoque o amigo mágico mais próximo para ajudar: 1–2 Um Intruso Errante hostil! 3–5 Ninguém responde. 6–8 Um Unicórnio angustiado, que só ajuda após o Gnomo completar uma tarefa ou Encontro Aleatório. 9–11 Um pardal-sprite que oferece ajuda ou conselho. 12+ Um poderoso Unicórnio, que ajuda o Gnomo em qualquer tarefa ou o carrega para qualquer local na mesma região.</p>",
+  "collapsed": true,
+  "level": 7,
+  "source": "Gnome",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "gnome",
+   "nivel": 7,
+   "nome_pt": "Assovio Amigo",
+   "auto": {
+    "uso": "sessao",
+    "teste": "wilderness"
+   }
+  }
+ },
+ "sort": 170,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!G1ECeZYSd8fnVqkl"
+}

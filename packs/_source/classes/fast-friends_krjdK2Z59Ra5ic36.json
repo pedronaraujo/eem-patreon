@@ -1,0 +1,43 @@
+{
+ "_id": "krjdK2Z59Ra5ic36",
+ "name": "Fast Friends",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "6XkEx91gF3is2uMX",
+ "system": {
+  "description": "<p>Os Bardos têm um jeito que faz os outros se aproximarem. @SkillCheck[charm]{Teste de Charme}: Uma vez por sessão, instantaneamente fique amigo de um PNJ fora de Conflito.</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> Seria muito útil se o juiz mal-humorado ficasse do lado dos PJs.</p><p><strong>Solução do PJ.</strong> — Olha só, mas que chapéu grande e lindo! Emoldura perfeitamente suas feições marcantes.</p></blockquote>",
+  "collapsed": true,
+  "level": 4,
+  "source": "Bard",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "bard",
+   "nivel": 4,
+   "nome_pt": "Amizade Instantânea",
+   "auto": {
+    "uso": "sessao",
+    "teste": "charm"
+   }
+  }
+ },
+ "sort": 141,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!krjdK2Z59Ra5ic36"
+}

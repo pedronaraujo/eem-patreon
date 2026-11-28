@@ -1,0 +1,177 @@
+{
+ "_id": "vdBvjWKvipskT2ef",
+ "name": "Unicorn",
+ "pages": [
+  {
+   "_id": "LdCV1BowoVjUR3w3",
+   "name": "Visão geral",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<img src=\"modules/eem-patreon/assets/art/classe-unicorn.webp\" style=\"float:right;max-width:40%;border:none\"><p>Unicorns podem ter fama de criaturas brilhantes e majestosas (o que é totalmente verdade), mas também são, de fato, alguns dos seres mais poderosos e firmes que existem. Guardiões dos ermos, ajudam as coisas a crescer e defendem a terra da corrupção. Como os Gnomos, a Classe Unicorn também é o Povo do personagem.</p><p>Jogue de Unicorn se quiser ser um aliado resistente e poderoso da natureza, capaz de curar e manejar magia.</p><p><strong>Coragem:</strong> 13+Tino &nbsp; <strong>Pavor:</strong> 1d10</p><p><em>Fonte: The Unicorn Class Playtest V1 (Patreon)</em></p>"
+   },
+   "sort": 0,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!vdBvjWKvipskT2ef.LdCV1BowoVjUR3w3",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "fi7ROLOfW39wLYLg",
+   "name": "Benefícios",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Equine Body</h2><p>Todo Unicorn compartilha as três características a seguir.</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.VesVsIXr8EkiWAih]{Item Restrictions}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.xmW8ijL91zKVX3nj]{Mount}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.GRZmyrrGJHDNqSOi]{Pure Heart}</p><h2>Choose a Hair Color</h2><p>A crina de um Unicorn é um reflexo de seu espírito interior.</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.KiXtc5aBdvZj75tl]{Pastel}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.Qzp03X7nYYUvMQw3]{Neon}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.6ljdlbvvuGS0Afxa]{Dark}</p><h2>Choose a Favored Terrain</h2><p>Unicorns são os guardiões da natureza e se sentem mais à vontade num certo tipo de terreno.</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.hsmtskO9nxi6TpUE]{Forests & Meadows}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.FZn1DJ2YShUoQplm]{Mountains & Hills}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.gRQaLkJp5dJ2V7vI]{Swamps & Marshes}</p>"
+   },
+   "sort": 100000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!vdBvjWKvipskT2ef.fi7ROLOfW39wLYLg",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "xRqZgavx2bA6noE3",
+   "name": "Habilidades",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Nível 1</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.qsUOAktHs6cMFDtw]{Swifthoof}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.hYSllo35YGyOteCN]{Healing Flowers}</p><h2>Nível 2</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.WEF30vx5owwdWnZV]{Calming Presence}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.DIHNvgYPtKmvcSkw]{Friend to Many}</p><h2>Nível 3</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.6WuwOTyEnmxqD0E6]{Dazzling Aura}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.EPFGzBASPuaCDlWt]{Penetrating Gaze}</p><h2>Nível 4</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.Bqm3fo9uLpz7tGV8]{Hale and Hearty}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.Hvt8osr5lWQc7wmk]{Warden of the Wilderness}</p><h2>Nível 5</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.0uRmBLqy049sivRJ]{Nature Magic}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.G4mWYpyB5NwEIKTj]{Mighty Steed}</p><h2>Nível 6</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.3NOHWsKyDBrpEWHJ]{Gnome Companion}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.4N1MhrgOlaaKfeDR]{Thunder Hooves}</p><h2>Nível 7</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.ViKa62Zhjm2CrQmH]{Beacon of Hope}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.tYsJ6y97pGdnxipY]{Star Magic}</p><h2>Nível 8</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.bCQVb6NiTlf5xFzU]{Dream Quest}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.hNWFCIKBAo8CGEat]{Horn Blast}</p><h2>Nível 9</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.RUdd0OpaxsfxTJ3J]{Counsel of Thalatos}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.wIWPet7M5U3vmfEz]{Rainbow Strider}</p><h2>Nível 10</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.dVfkyMRhcABgfPbM]{Vorpal Horn}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.RelmRq3oiXYPgH5v]{Excelsior!}</p>"
+   },
+   "sort": 200000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!vdBvjWKvipskT2ef.xRqZgavx2bA6noE3",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "WGCzpQ141zfOfcDE",
+   "name": "História",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Biografia</h2><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.F9C56UZN4Wln6vUl]</p><h2>Ideais</h2><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.Q05iMzyez8mlQiD3]</p><h2>Defeitos</h2><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.ck8mXvbRVgOoZoED]</p><h2>Missão Pessoal</h2><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.sVtzdu6SvNaMX5Gn]</p><h2>Relacionamentos</h2><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.cmgHMRpYH6exGcTp]</p><p><strong>Aliado:</strong> Talvez um gnomo vigilante, um bicho amigável ou um knight-errant andarilho.</p><p><strong>Rival:</strong> Talvez um vilão maligno, um tycoon vil ou uma criatura poderosa.</p>"
+   },
+   "sort": 400000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!vdBvjWKvipskT2ef.WGCzpQ141zfOfcDE",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  }
+ ],
+ "folder": "H2ByY0k3WKsQJKep",
+ "sort": 7,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!journal!vdBvjWKvipskT2ef",
+ "categories": []
+}

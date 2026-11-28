@@ -1,0 +1,43 @@
+{
+ "_id": "SW7w2aPmpVc0z1tg",
+ "name": "Cantrip",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "ThPTuahMUQwRm3VR",
+ "system": {
+  "description": "<p>Um feitiço versátil para truques simples de magia. @SkillCheck[nimbleness]{Teste de Agilidade}: Duas vezes por sessão, lance um truque (apagar uma tocha, mover um objeto pequeno por telecinese, abaixar as calças de alguém, arrumar um quarto, soltar um jato de cores etc.).</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> Há uma alavanca inalcançável do outro lado da grade levadiça.</p><p><strong>Solução do PJ.</strong> “Vou lançar um truque para puxar a alavanca!”</p></blockquote>",
+  "collapsed": true,
+  "level": 1,
+  "source": "Wizard",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "wizard",
+   "nivel": 1,
+   "nome_pt": null,
+   "auto": {
+    "uso": "sessao2",
+    "teste": "nimbleness"
+   }
+  }
+ },
+ "sort": 111,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!SW7w2aPmpVc0z1tg"
+}

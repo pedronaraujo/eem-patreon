@@ -1,0 +1,253 @@
+{
+ "_id": "9TuQDqLuNVYfxLjC",
+ "name": "Wizard",
+ "pages": [
+  {
+   "_id": "pCtYtKvLgQOQjnxI",
+   "name": "Visão geral",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<img src=\"modules/eem-patreon/assets/art/classe-wizard.webp\" style=\"float:right;max-width:40%;border:none\"><p>Dizem que todos os Wizards de Eem estão mortos, mas isso não é inteiramente verdade. Ainda não. O Wizard é um herói de origem humilde, cujos poderes nascentes são em grande parte desconhecidos até para ele mesmo. Ao contrário dos feiticeiros, os Wizards não cobiçam nem acorrentam a magia ao seu comando; em vez disso, a consideram uma companheira cujas grandes maravilhas podem ajudar, fortalecer e encorajar.</p><p>Jogue de Wizard se quiser lançar feitiços criativos para resolver problemas e ser um combatente versátil.</p><p><strong>Coragem:</strong> 11+Tino &nbsp; <strong>Pavor:</strong> 1d8</p><p><em>Fonte: The Wizard Class Playtest V1.1 (Patreon)</em></p>"
+   },
+   "sort": 0,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!9TuQDqLuNVYfxLjC.pCtYtKvLgQOQjnxI",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "qcCElFZsUEHiPc8c",
+   "name": "Benefícios",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Wizard Magic</h2><p>Todo Wizard compartilha os três Benefícios a seguir.</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.w2AewW8F2I3P21Ql]{Starting Rune Words}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.LqUdAoPXXBrwceWv]{Dwimmercrafty}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.Uv18P1Zj3KppNNEN]{Force of Will}</p><h2>Choose an Origin</h2><p>O potencial mágico está dentro de todos os Wizards, mas alguns têm mais ajuda do que outros para despertá-lo.</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.JUbTi5dunVqum9Ap]{Innate}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.QECgtZnYNUOlBX8a]{Relic}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.jbF73ZsoIG7unym3]{Mentor}</p><h2>Choose a Virtue</h2><p>O poder de um Wizard de manejar magia vem de uma forte conexão com seu eu interior.</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.i9GLdvPcwKGKymrk]{Heart}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.XzO6QLU7i09CtTNq]{Mind}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.Xx6KMDEv3IEv2c6d]{Willpower}</p>"
+   },
+   "sort": 100000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!9TuQDqLuNVYfxLjC.qcCElFZsUEHiPc8c",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "QT0Bd5NmAxWfqqnQ",
+   "name": "Regras extras",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Rune Words (palavras rúnicas)</h2>\n<h3>Ganhando palavras rúnicas</h3>\n<p>A cada Nível, o Wizard ganha acesso a novas palavras rúnicas. No Nível 1, ganha as Starting Rune Words, que são Aprimoradas. Do Nível 2 ao 10, ganha uma nova Habilidade Rune Words. Escolha um método para ganhar as novas palavras da lista do Nível correspondente (pode mudar de método a cada Nível): role 4 palavras; escolha 2 palavras; ou escolha 1 e role 2. Rerrole repetidas. Se as palavras rúnicas de um Nível não forem Aprimoradas, elas são esquecidas.</p>\n<h3>Lançando feitiços de palavras rúnicas</h3>\n<ol><li>Combine duas ou mais palavras rúnicas de forma criativa e declare suas intenções para o feitiço. Palavras isoladas não formam feitiços.</li><li>O Mestre dá sua opinião, se houver. Isso pode incluir um Resultado Limitado.</li><li>Faça um Teste de Perícia relevante (na dúvida, use Brio) e interprete o resultado como qualquer outro Teste.</li><li>Cada palavra rúnica é considerada uma Habilidade de Uma vez por sessão. Você pode usar um Ponto de Missão para lançar um feitiço que inclua uma ou mais palavras já usadas na sessão.</li></ol>\n<h3>Feitiços de palavras rúnicas em Combate</h3>\n<p>O uso principal dos feitiços é resolver problemas de forma criativa. Eles não causam Pavor diretamente por si só, mas podem afetar o ambiente e causar Pavor indiretamente, a critério do Mestre. Podem, porém, adicionar um efeito narrativo a um ataque: por exemplo, um ataque Dwimmercrafty com as palavras “ice” e “contain” para PARALISAR um alvo num bloco de gelo.</p>\n<h3>Combo Máximo</h3>\n<p>Conforme sobe de Nível, o Wizard combina mais palavras rúnicas num feitiço. Combinar 3+ palavras deve ampliar a capacidade e o poder do feitiço, e o Wizard ganha Vantagem no Teste ao fazer isso.</p>\n<ul><li>Níveis 1–3: feitiços com 2 palavras rúnicas.</li><li>Níveis 4–7: feitiços com 3 palavras rúnicas.</li><li>Níveis 8–10: feitiços com 4 palavras rúnicas.</li></ul>\n<h3>Arbitrando feitiços de palavras rúnicas</h3>\n<p>Como os feitiços de palavras rúnicas são muito mais abertos que as Habilidades de Classe tradicionais, podem ser mais difíceis de arbitrar. Em geral, um Wizard deve conseguir afetar pessoas e coisas que percebe ao seu redor até Remota distância. Qualquer coisa mais poderosa deve ser tratada com cautela. Definir os efeitos é uma conversa entre jogador e Mestre, mas o Mestre tem a palavra final. Se necessário, use como exemplo a mecânica dos feitiços e itens Mágicos do Livro Básico.</p>\n<h3>Exemplos de feitiços</h3>\n<p>Apenas exemplos com palavras de Nível 1 e 2, não efeitos fixos. Use a imaginação!</p>\n<ul>\n<li><strong>Shadow + Story:</strong> conjurar um evento histórico encenado por sombras para aprender algo sobre o lugar; copiar o conteúdo de um livro; ocultar palavras/falas da visão ou audição de alguém.</li>\n<li><strong>Ice + Fear:</strong> congelar um alvo de pavor petrificante; deixar um alvo com medo do frio.</li>\n<li><strong>Metal + Wood:</strong> transformar metal em madeira ou vice-versa; criar uma porta reforçada de ferro para trancar uma casa; conjurar espadas para armar um grupo.</li>\n<li><strong>Dream + Beast:</strong> fazer alguém sonhar ou pensar numa fera específica; criar a ilusão de uma criatura, bicho ou rastejante.</li>\n<li><strong>Water + Ice + Wind:</strong> criar uma tempestade fria de granizo e neve; soprar inimigos para trás sobre uma camada de gelo escorregadio.</li>\n<li><strong>Hope + Light + Bolster:</strong> conjurar uma lanterna radiante para guiar o caminho por uma escuridão densa e sinistra; inspirar pessoas assustadas a serem heroicas.</li>\n<li><strong>Thunder + Metal + Gate:</strong> criar uma barreira que eletrifica metal; abrir com um soco trovejante um buraco numa grade levadiça.</li>\n</ul>\n"
+   },
+   "sort": 300000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!9TuQDqLuNVYfxLjC.QT0Bd5NmAxWfqqnQ",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "bw2Xahy3SfSChKe1",
+   "name": "Habilidades",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Nível 1</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.kUGHJ04Vlve2CBgw]{Wizard Familiar}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.SW7w2aPmpVc0z1tg]{Cantrip}</p><h2>Nível 2</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.IY8yJ5E1yZgkCos9]{Rune Words (Level 2)}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.HKnzDN9Nzq3gMqL7]{Arcane Texts}</p><h2>Nível 3</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.v11d5OR9SytRU1oQ]{Rune Words (Level 3)}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.1nQrQ8Zj6EM9AmZI]{Lightning Bolts}</p><h2>Nível 4</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.mZ8bKBtvzWGBUUFc]{Rune Words (Level 4)}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.PLUkHxmfTH6WVn9F]{Illusionist}</p><h2>Nível 5</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.2R0h6Sq3SwlB1W4n]{Rune Words (Level 5)}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.rms6szjgu4tvavcu]{Magic Meteor}</p><h2>Nível 6</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.JJs7uxWSlzGH1SoV]{Rune Words (Level 6)}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.KK4rXmvMyVBfwHP8]{Flight}</p><h2>Nível 7</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.QBgywEq7wEHjNFBG]{Rune Words (Level 7)}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.6Oyi63J2BugDzJTu]{Summoner}</p><h2>Nível 8</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.SrX5Ryn1Ao9UgOG5]{Rune Words (Level 8)}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.TASaYymeTTlzts07]{Dispellification}</p><h2>Nível 9</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.MZvWpfCbwKFsrpaN]{Rune Words (Level 9)}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.WxBD2HYAC9TqB0w3]{Dwimmerwild}</p><h2>Nível 10</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.inIHZOYraE8GVkEs]{Rune Words (Level 10)}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.MsMX08S3FSZNBZer]{Wizard Tower}</p>"
+   },
+   "sort": 200000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!9TuQDqLuNVYfxLjC.bw2Xahy3SfSChKe1",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "FS1kPL5MqlL14yQE",
+   "name": "História",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Biografia</h2><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.Mb7qbTTUr59n75H3]</p><h2>Ideais</h2><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.6imavwzDo4NT8g06]</p><h2>Defeitos</h2><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.0dkhJF9Uy14Dkd9v]</p><h2>Missão Pessoal</h2><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.kIYSzOxMoZGRt14D]</p><h2>Relacionamentos</h2><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.XPGPNFgREesCQrYD]</p><p><strong>Aliado:</strong> Talvez um mágico andarilho, um gnomo amante do saber ou um sparrow-sprite amigável.</p><p><strong>Rival:</strong> Talvez um policial supersticioso, um feiticeiro invejoso ou uma bruxa vingativa.</p>"
+   },
+   "sort": 400000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!9TuQDqLuNVYfxLjC.FS1kPL5MqlL14yQE",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "qv4oz5twchwbIGwr",
+   "name": "Tabelas",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.E4qhszUGz1YusO4N]</p><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.9qPtNdF8Qk0d1FwC]</p><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.hy1KS0VDvQMurkxS]</p><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.yizXwIzbJpdX5HIV]</p><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.tpmKcn3kbe8dujua]</p><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.0MF8fcGEnCk0MRJY]</p><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.zTliONCon0Tb45F3]</p><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.RR7rmj2sf0ERqq0W]</p><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.htTc08L7kS0fo4QP]</p><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.I9D8sGPDPUToMysx]</p>"
+   },
+   "sort": 500000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!9TuQDqLuNVYfxLjC.qv4oz5twchwbIGwr",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  }
+ ],
+ "folder": "H2ByY0k3WKsQJKep",
+ "sort": 9,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!journal!9TuQDqLuNVYfxLjC",
+ "categories": []
+}

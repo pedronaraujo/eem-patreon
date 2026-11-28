@@ -1,0 +1,40 @@
+{
+ "_id": "cCpEfV02x12WfmZD",
+ "name": "Resident Animal",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "Hrq5isQHggmtfedv",
+ "system": {
+  "description": "<p>Um animal companheiro vive entre os galhos do beamkin e dá conselhos. Uma vez por sessão, rerrole um @SkillCheck[wilderness]{Teste de Sobrevivência} ou Percepção.</p>",
+  "collapsed": true,
+  "source": "Cultural"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "beamkin",
+   "nome_pt": null,
+   "auto": {
+    "uso": "sessao",
+    "rerrolar": true
+   }
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!cCpEfV02x12WfmZD"
+}

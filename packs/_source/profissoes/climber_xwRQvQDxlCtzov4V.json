@@ -1,0 +1,38 @@
+{
+ "_id": "xwRQvQDxlCtzov4V",
+ "name": "Climber",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "GEmrg75f6NLaBjkE",
+ "system": {
+  "description": "<p>O Mountaineer escala qualquer coisa sem fazer Teste. Aliados ganham Vantagem ao escalar se o Mountaineer tiver tempo suficiente para montar o equipamento.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Mountaineer (Profissão 1)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "mountaineer",
+   "grau": 1
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!xwRQvQDxlCtzov4V"
+}

@@ -1,0 +1,85 @@
+{
+ "_id": "5A2351596U5PWjWN",
+ "name": "Pale Folk",
+ "type": "adversary",
+ "img": "systems/land-of-eem-rpg/assets/tokens/adversary.webp",
+ "folder": "JY7t69dAkVhMb2qf",
+ "system": {
+  "actions": 1,
+  "attack": 0,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -2,
+  "description": "<p class=\"eem-fonte\"><em>Under Mucklands Adversaries</em> · Criatura · <strong>Nível</strong> 1–5 · <strong>Classes</strong> Cp, B, Cm</p><p>De pele pálida, mirrados e sem olhos, os pale folk das Underlands podem ter uma aparência assustadora para quem vem da superfície. Com sorrisos cheios de dentes e uma risadinha esganiçada no lugar de idioma, o povo costuma se assustar com essas criaturas feéricas subterrâneas, quando na verdade elas são bem amigáveis. Vivem em pequenas tocas por toda a Underlands, mas adoram morar perto de cidades que atraem muitos bichos daninhos, sua principal comida.</p><p><strong>Nomes:</strong> Hkak, Ha-ha, Skut, Hee</p><h3>Habilidades</h3><p><strong class=\"ability\">Swarmers</strong> Três ou mais pale folk podem juntar suas Ações para fazer um único Ataque (+1 de Ataque para cada pale folk além de 3).</p><p><strong class=\"ability\">Little Grabby Hands</strong> Num Acerto Crítico, o pale folk agarra a arma do alvo e a arremessa longe.</p><h3>Social</h3><p>O idioma dos pale folk (o nome deles é impronunciável nas línguas comuns) soa como um conciliábulo das bruxas mais malvadas gargalhando, mas para eles é música. Muitas vezes tentam se aproximar de viajantes e moradores das cidades para trocar histórias e boatos, mas a aparência estranha costuma afugentar as pessoas. Já foram vistos mastigando ratos mortos como petisco e oferecendo saquinhos de insetos se contorcendo, sempre assentindo e sorrindo, esperançosos por novos amigos. Muita apreensão e mal-entendido acontece quando habitantes assustados das Underlands cruzam com pale folk entusiasmados demais.</p><h3>Combate</h3><p>Pale folk são amigáveis, mas lutam com a tenacidade de gremlins se forem recebidos com hostilidade. Cercam os oponentes e roem o equipamento, porque consideram as armas, e não quem as empunha, a maior ameaça ao seu bem-estar. Uma dupla de pale folk pode arrancar uma lança da mão de um inimigo e roer o cabo de madeira ao meio.</p><h3>Derrota</h3><p>Pale folk fogem para suas tocas escondidas nas rochas, muitas vezes pequenas demais para alguém segui-los. Já foram vistos desmoronando túneis próximos por puro despeito.</p><h3>Vitória</h3><p>Pale folk não se gabam nem comemoram a vitória sobre os inimigos. Em vez disso, quebram ou devoram as armas e enxotam os adversários do território, dando risadinhas, uivando e mostrando os dentes afiados.</p>",
+  "dread": "1d4",
+  "dreadDie": "d4",
+  "dreadMod": 0,
+  "keywords": [
+   "Pequeno",
+   "Horda",
+   "Sortilegista"
+  ],
+  "level": 1,
+  "parley": "2 (D)",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Pale Folk",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/land-of-eem-rpg/assets/tokens/adversary.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 14,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-patreon": {
+   "fonte": "Under Mucklands Adversaries",
+   "nivel": "1–5",
+   "classes": [
+    "G",
+    "B",
+    "C"
+   ],
+   "auto": []
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!5A2351596U5PWjWN"
+}

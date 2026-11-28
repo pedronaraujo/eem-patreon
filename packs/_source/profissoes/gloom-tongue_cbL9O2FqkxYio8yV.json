@@ -1,0 +1,44 @@
+{
+ "_id": "cbL9O2FqkxYio8yV",
+ "name": "Gloom Tongue",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "kfHM7uPdeqXce10q",
+ "system": {
+  "description": "<p>O Occultist pode falar e Negociar com mortos-vivos, incluindo Liches. O Occultist não pode ficar Apavorado, Enfeitiçado nem ser possuído.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Occultist (Profissão 2)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "occultist",
+   "grau": 2,
+   "auto": {
+    "imune": [
+     "frightened",
+     "ensorcelled"
+    ]
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!cbL9O2FqkxYio8yV"
+}

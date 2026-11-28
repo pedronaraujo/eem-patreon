@@ -1,0 +1,329 @@
+{
+ "_id": "NoJoYJ9v7fhGY0bE",
+ "name": "Covil: Prefixo do Nome",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "RMSe4zMDs3E2gbr7",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Dark / Shadow",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!NoJoYJ9v7fhGY0bE.RMSe4zMDs3E2gbr7"
+  },
+  {
+   "_id": "LNfGd7XwSuDuNHqb",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Harrowing / Forgotten",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!NoJoYJ9v7fhGY0bE.LNfGd7XwSuDuNHqb"
+  },
+  {
+   "_id": "GW2hseehPWBiv3mB",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Lonely / Sandy",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!NoJoYJ9v7fhGY0bE.GW2hseehPWBiv3mB"
+  },
+  {
+   "_id": "xHwseOokSjrIeAEl",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Bubbling / Windy",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!NoJoYJ9v7fhGY0bE.xHwseOokSjrIeAEl"
+  },
+  {
+   "_id": "jgshw49c3JNwybni",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Festering / Blustery",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!NoJoYJ9v7fhGY0bE.jgshw49c3JNwybni"
+  },
+  {
+   "_id": "UXiAHJhrEzTo658F",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Murmuring / Whispering",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!NoJoYJ9v7fhGY0bE.UXiAHJhrEzTo658F"
+  },
+  {
+   "_id": "p1iVriMWq1jCiQ8H",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Shuddering / Hexed",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!NoJoYJ9v7fhGY0bE.p1iVriMWq1jCiQ8H"
+  },
+  {
+   "_id": "iyIgguW66Tt2bVil",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Slimy / Lost",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!NoJoYJ9v7fhGY0bE.iyIgguW66Tt2bVil"
+  },
+  {
+   "_id": "STC314Nh2vIh0Gfd",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Haunted / Perilous",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!NoJoYJ9v7fhGY0bE.STC314Nh2vIh0Gfd"
+  },
+  {
+   "_id": "koGhtDyeVJiyxWxb",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Cursed / Creaking",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!NoJoYJ9v7fhGY0bE.koGhtDyeVJiyxWxb"
+  },
+  {
+   "_id": "1pOKVpGQwSiu4Gh4",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Whimpering / Baleful",
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!NoJoYJ9v7fhGY0bE.1pOKVpGQwSiu4Gh4"
+  },
+  {
+   "_id": "iT3R9gJPvfzMfvNz",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Ominous / Thorny",
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!NoJoYJ9v7fhGY0bE.iT3R9gJPvfzMfvNz"
+  },
+  {
+   "_id": "rzBotEpKvBeZZ6SQ",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Dire / Deadly",
+   "weight": 1,
+   "range": [
+    13,
+    13
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!NoJoYJ9v7fhGY0bE.rzBotEpKvBeZZ6SQ"
+  },
+  {
+   "_id": "3u6UjTgLVJXn8pvZ",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Tricky / Rumbling",
+   "weight": 1,
+   "range": [
+    14,
+    14
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!NoJoYJ9v7fhGY0bE.3u6UjTgLVJXn8pvZ"
+  },
+  {
+   "_id": "S5kYnZypuPnvH1G8",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Bloody / Rotten",
+   "weight": 1,
+   "range": [
+    15,
+    15
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!NoJoYJ9v7fhGY0bE.S5kYnZypuPnvH1G8"
+  },
+  {
+   "_id": "efVqKFtyOYXIpttr",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Treacherous / Howling",
+   "weight": 1,
+   "range": [
+    16,
+    16
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!NoJoYJ9v7fhGY0bE.efVqKFtyOYXIpttr"
+  },
+  {
+   "_id": "0CgmVBvqjgPjD0Fs",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Black / Fallen",
+   "weight": 1,
+   "range": [
+    17,
+    17
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!NoJoYJ9v7fhGY0bE.0CgmVBvqjgPjD0Fs"
+  },
+  {
+   "_id": "Udpey3CgogwHSJRc",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Old / Broken",
+   "weight": 1,
+   "range": [
+    18,
+    18
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!NoJoYJ9v7fhGY0bE.Udpey3CgogwHSJRc"
+  },
+  {
+   "_id": "2MYazqcJsSDDv4aA",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Rickety / Wicked",
+   "weight": 1,
+   "range": [
+    19,
+    19
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!NoJoYJ9v7fhGY0bE.2MYazqcJsSDDv4aA"
+  },
+  {
+   "_id": "yFt1blwuD2pSevzG",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "White / Blasted",
+   "weight": 1,
+   "range": [
+    20,
+    20
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!NoJoYJ9v7fhGY0bE.yFt1blwuD2pSevzG"
+  }
+ ],
+ "formula": "1d20",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "kuR9TbGJ6P5fEzwm",
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!NoJoYJ9v7fhGY0bE"
+}

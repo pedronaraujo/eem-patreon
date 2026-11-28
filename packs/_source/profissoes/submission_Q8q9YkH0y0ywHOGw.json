@@ -1,0 +1,44 @@
+{
+ "_id": "Q8q9YkH0y0ywHOGw",
+ "name": "Submission",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "qSfhZyBNAN4SMoJT",
+ "system": {
+  "description": "<p>O Wrestler sabe ser bem convincente dentro e fora do combate. @SkillCheck[might]{Teste de Potência}: Uma vez por sessão, convença um PNJ a recuar ou desistir de uma discussão. Uma vez por Combate, em um 6+, faça um Capanga se submeter e se render.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Wrestler (Profissão 2)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "wrestler",
+   "grau": 2,
+   "auto": {
+    "uso": "sessao",
+    "uso_extra": "combate",
+    "teste": "might",
+    "alvo_min": 6
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!Q8q9YkH0y0ywHOGw"
+}

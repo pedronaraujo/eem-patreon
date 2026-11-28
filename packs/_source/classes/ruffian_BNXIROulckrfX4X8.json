@@ -1,0 +1,40 @@
+{
+ "_id": "BNXIROulckrfX4X8",
+ "name": "Ruffian",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "vanX67BxaHSzU3Sh",
+ "system": {
+  "description": "<p><em>Choose a Style</em></p><p>@SkillCheck[might]{Teste de Potência}: Uma vez por sessão, deixe um Capanga ou Bruto desacordado se ele estiver desprevenido.</p>",
+  "collapsed": true,
+  "source": "Rascal"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio",
+   "classe": "rascal",
+   "grupo": "Choose a Style",
+   "auto": {
+    "uso": "sessao",
+    "teste": "might"
+   }
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!BNXIROulckrfX4X8"
+}

@@ -1,0 +1,38 @@
+{
+ "_id": "bIRAQNZtfHOjktNJ",
+ "name": "Tortoise Mount",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "HTNzZ7RFAZF8siAj",
+ "system": {
+  "description": "<p>Ganhe uma montaria Bogrillian Tortoise. Se o Bulwark for um Knight-Errant, ganhe a Habilidade de Montaria de Nível 5.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Bulwark (Profissão 2)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "bulwark",
+   "grau": 2
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!bIRAQNZtfHOjktNJ"
+}

@@ -1,0 +1,43 @@
+{
+ "_id": "IsM6sjRxiibca5b3",
+ "name": "Famous",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "6XkEx91gF3is2uMX",
+ "system": {
+  "description": "<p>Os Bardos são conhecidos por toda parte nas terras. @SkillCheck[charm]{Teste de Charme}: Uma vez por sessão, invente algo que um PNJ já ouviu falar sobre o Bardo.</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> O Mestre-de-Obras não está impressionado e se recusa a contratar o Bardo para uma missão.</p><p><strong>Solução do PJ.</strong> — Ah, é? Pois saiba que eu ganhei o concurso anual de comer tortas do Condado Pulguento — duas vezes!</p></blockquote>",
+  "collapsed": true,
+  "level": 5,
+  "source": "Bard",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "bard",
+   "nivel": 5,
+   "nome_pt": "Famoso",
+   "auto": {
+    "uso": "sessao",
+    "teste": "charm"
+   }
+  }
+ },
+ "sort": 150,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!IsM6sjRxiibca5b3"
+}

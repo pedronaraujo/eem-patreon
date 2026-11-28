@@ -1,0 +1,824 @@
+{
+ "_id": "6rPqNq58dF99j2me",
+ "name": "Receitas Alquímicas",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "DJSE2qQzwDkDeGoN",
+   "type": "text",
+   "name": "Antídoto de Veneno",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Antídoto de Veneno</strong> <em>(Comum)</em><br><small>🌿 Raiz de Caca · 🐾 Veneno de Víbora-Chamuscante</small>: Cura qualquer veneno.",
+   "weight": 1,
+   "range": [
+    1,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6rPqNq58dF99j2me.DJSE2qQzwDkDeGoN"
+  },
+  {
+   "_id": "h9jNQ3ILpqXjUi7n",
+   "type": "text",
+   "name": "Arma Negra",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Arma Negra</strong> <em>(Comum)</em><br><small>🎣 Lula do Brejo</small>: PJ Malandro ganha +1 em Ataque e Pavor ao usar a Habilidade Punhalada nas Costas com uma arma revestida. Dura pela sessão.",
+   "weight": 1,
+   "range": [
+    3,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6rPqNq58dF99j2me.h9jNQ3ILpqXjUi7n"
+  },
+  {
+   "_id": "Qzvy3Mh52H9XYesP",
+   "type": "text",
+   "name": "Cardo-grimpador Engarrafado",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Cardo-grimpador Engarrafado</strong> <em>(Comum)</em><br><small>🌿 Cardo-grimpador · 🎣 Berbigão Azedo</small>: Despeje no chão para conjurar videiras de Cardo-grimpador de crescimento rápido.",
+   "weight": 1,
+   "range": [
+    5,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6rPqNq58dF99j2me.Qzvy3Mh52H9XYesP"
+  },
+  {
+   "_id": "MLPyWn6LJu0B5THe",
+   "type": "text",
+   "name": "Cola de Calha",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Cola de Calha</strong> <em>(Comum)</em><br><small>🐾 Gosma de Lesca · 🐾 Gosma de Merga Sapo</small>: Adesivo extremamente forte que une objetos como supercola.",
+   "weight": 1,
+   "range": [
+    7,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6rPqNq58dF99j2me.MLPyWn6LJu0B5THe"
+  },
+  {
+   "_id": "22n3LI9J94fbXwWy",
+   "type": "text",
+   "name": "Cola Grudenta",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Cola Grudenta</strong> <em>(Comum)</em><br><small>🐾 Gosma de Lesca · 🌿 Raiz-Fundidora</small>: Qualquer um que pise na cola grudenta fica Enredado por [[/r 1d4+1]] rodadas.",
+   "weight": 1,
+   "range": [
+    9,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6rPqNq58dF99j2me.22n3LI9J94fbXwWy"
+  },
+  {
+   "_id": "lkbx4e7Htaj7OLyu",
+   "type": "text",
+   "name": "Fogo Líquido",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Fogo Líquido</strong> <em>(Comum)</em><br><small>🌿 Trepadeira Rabo-de-Serpe · 🌿 Beijo-de-Brasa</small>: Arremesse em um alvo em Média ou Longa distância. O alvo e qualquer um em Curta distância dele sofrem [[/r 1d6]] de Pavor e ficam Queimando.",
+   "weight": 1,
+   "range": [
+    11,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6rPqNq58dF99j2me.lkbx4e7Htaj7OLyu"
+  },
+  {
+   "_id": "exHrBNtW87L4AAXU",
+   "type": "text",
+   "name": "Graxa Louca",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Graxa Louca</strong> <em>(Comum)</em><br><small>🎣 Gosmento Estreito</small>: Graxa extremamente escorregadia e inflamável.",
+   "weight": 1,
+   "range": [
+    13,
+    14
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6rPqNq58dF99j2me.exHrBNtW87L4AAXU"
+  },
+  {
+   "_id": "lFfwODQd8lBLhbey",
+   "type": "text",
+   "name": "Pó Cegante",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Pó Cegante</strong> <em>(Comum)</em><br><small>🌿 Nuvem Espinhosa · 🐾 Olho de Esfarrapado</small>: Alvo fica Cego.",
+   "weight": 1,
+   "range": [
+    15,
+    16
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6rPqNq58dF99j2me.lFfwODQd8lBLhbey"
+  },
+  {
+   "_id": "jcu4nVlBsooXrCEC",
+   "type": "text",
+   "name": "Pó de Arbustinho",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Pó de Arbustinho</strong> <em>(Rara)</em><br><small>🌿 Erva-presa · 🌿 Eremita da Montanha</small>: Invoque um aliado arbustinho reconstituído (Ataque: +1 Pavor: [[/r 1d6]] Ações: 1 Defesa: +0 Coragem: 12 Brio: +1).",
+   "weight": 1,
+   "range": [
+    17,
+    18
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6rPqNq58dF99j2me.jcu4nVlBsooXrCEC"
+  },
+  {
+   "_id": "VxzzmxbyG0ePzWQi",
+   "type": "text",
+   "name": "Pó de Cócegas",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Pó de Cócegas</strong> <em>(Comum)</em><br><small>🌿 Mato Coceira · 🌿 Flor de Silfren</small>: O alvo cai Prostrado e ri histericamente por cócegas por 10 minutos ou até ser machucado. Campeões resistem com um @SkillCheck[mettle]{Teste de Brio}.",
+   "weight": 1,
+   "range": [
+    19,
+    20
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6rPqNq58dF99j2me.VxzzmxbyG0ePzWQi"
+  },
+  {
+   "_id": "wVkav8CEdTT8FNDC",
+   "type": "text",
+   "name": "Pó de Coceira",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Pó de Coceira</strong> <em>(Comum)</em><br><small>🌿 Mato Coceira · 🐾 Cauda de Caleidoscóprio</small>: Cria uma coceira tão forte que o alvo tentará se coçar a todo custo. Dura [[/r 1d4]] horas.",
+   "weight": 1,
+   "range": [
+    21,
+    22
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6rPqNq58dF99j2me.wVkav8CEdTT8FNDC"
+  },
+  {
+   "_id": "NQ5zqOkaKmoLPpGO",
+   "type": "text",
+   "name": "Pó de Estupefaciente",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Pó de Estupefaciente</strong> <em>(Comum)</em><br><small>🌿 Ouro do Rio · 🌿 Videiras Grudentas de Wickle</small>: O alvo fica Paralisado por 1 minuto.",
+   "weight": 1,
+   "range": [
+    23,
+    24
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6rPqNq58dF99j2me.NQ5zqOkaKmoLPpGO"
+  },
+  {
+   "_id": "CcrqedGQ4dwWgjQM",
+   "type": "text",
+   "name": "Pó de Maldição",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Pó de Maldição</strong> <em>(Bruxaria)</em><br><small>🐾 Olho de Saparrão · 🌿 Erva-de-bruxa · 🌿 Gancho-Carmim</small>: O alvo sofre uma maldição aleatória.",
+   "weight": 1,
+   "range": [
+    25,
+    25
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6rPqNq58dF99j2me.CcrqedGQ4dwWgjQM"
+  },
+  {
+   "_id": "wh63O43hLyk9NcSq",
+   "type": "text",
+   "name": "Pó Digestivo",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Pó Digestivo</strong> <em>(Comum)</em><br><small>🌿 Trepadeira Podre · 🐾 Pelota de Armaruja</small>: Corrói instantaneamente um objeto não vivo e não Mágico do tamanho de um punho.",
+   "weight": 1,
+   "range": [
+    26,
+    27
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6rPqNq58dF99j2me.wh63O43hLyk9NcSq"
+  },
+  {
+   "_id": "km6L2pOOf3xzdoLn",
+   "type": "text",
+   "name": "Pó do Pensamento",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Pó do Pensamento</strong> <em>(Rara)</em><br><small>🌿 Folha Sussurrante</small>: Leia os pensamentos de um alvo em Curta distância por 1 minuto.",
+   "weight": 1,
+   "range": [
+    28,
+    29
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6rPqNq58dF99j2me.km6L2pOOf3xzdoLn"
+  },
+  {
+   "_id": "gHv748oUvs8eLaQV",
+   "type": "text",
+   "name": "Pó do Silêncio",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Pó do Silêncio</strong> <em>(Rara)</em><br><small>🌿 Mata-Anorque · 🐾 Asa de Morcego-das-terras-cacas</small>: Silencie todo o som em uma área do tamanho de uma sala por 10 minutos.",
+   "weight": 1,
+   "range": [
+    30,
+    31
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6rPqNq58dF99j2me.gHv748oUvs8eLaQV"
+  },
+  {
+   "_id": "WykK8tpbalfYrlG5",
+   "type": "text",
+   "name": "Pó do Sono",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Pó do Sono</strong> <em>(Comum)</em><br><small>🌿 Pó de Maripovo · 🐾 Esporos de Fungoçais</small>: Capanga ou Bruto alvo adormece por 1 hora ou até sofrer Pavor.",
+   "weight": 1,
+   "range": [
+    32,
+    33
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6rPqNq58dF99j2me.WykK8tpbalfYrlG5"
+  },
+  {
+   "_id": "qctC45H4QyJCceWF",
+   "type": "text",
+   "name": "Poção de Armamento",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Poção de Armamento</strong> <em>(Rara)</em><br><small>🌿 Raiz Anciã · 🐾 Garra de Jagostão</small>: Dois braços adicionais crescem em você por 1 hora. Em Combate, você pode atacar duas vezes.",
+   "weight": 1,
+   "range": [
+    34,
+    35
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6rPqNq58dF99j2me.qctC45H4QyJCceWF"
+  },
+  {
+   "_id": "BlXZM68YfNNvF2FI",
+   "type": "text",
+   "name": "Poção de Bravura",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Poção de Bravura</strong> <em>(Comum)</em><br><small>🌿 Fruta-de-Bobamora</small>: Cura [[/r 1d6]] de Coragem e ganha Vantagem em Testes de Brio por 1 hora.",
+   "weight": 1,
+   "range": [
+    36,
+    37
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6rPqNq58dF99j2me.BlXZM68YfNNvF2FI"
+  },
+  {
+   "_id": "Fhi7in4WQ2BG0uMx",
+   "type": "text",
+   "name": "Poção de Caminhada das Sombras",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Poção de Caminhada das Sombras</strong> <em>(Bruxaria)</em><br><small>🌿 Sombrifungo · 🐾 Icor de Lacraia Pisca-Pisca</small>: Torne-se uma sombra por 1 hora, capaz de se esgueirar para qualquer lugar. Pode atacar ou interagir com um objeto uma vez sem se tornar corpóreo novamente.",
+   "weight": 1,
+   "range": [
+    38,
+    38
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6rPqNq58dF99j2me.Fhi7in4WQ2BG0uMx"
+  },
+  {
+   "_id": "V5RrDUMeceguqv5e",
+   "type": "text",
+   "name": "Poção de Capuz da Matilha",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Poção de Capuz da Matilha</strong> <em>(Bruxaria)</em><br><small>🐾 Pele de Lobo · 🌿 Olho de Weorg</small>: Transforme-se em um lobo por 1 dia. (Ataque: +1, Defesa: –1, Pavor: [[/r 1d10]])",
+   "weight": 1,
+   "range": [
+    39,
+    39
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6rPqNq58dF99j2me.V5RrDUMeceguqv5e"
+  },
+  {
+   "_id": "kZnaWsEXXEf3vD0H",
+   "type": "text",
+   "name": "Poção de Charme",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Poção de Charme</strong> <em>(Rara)</em><br><small>🌿 Flor do Canto · 🎣 Alcançador Malhado</small>: Quem beber fica apaixonado pela primeira pessoa que vir depois de beber. Dura 1 dia.",
+   "weight": 1,
+   "range": [
+    40,
+    41
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6rPqNq58dF99j2me.kZnaWsEXXEf3vD0H"
+  },
+  {
+   "_id": "KlKcylcaZMPTd6Dr",
+   "type": "text",
+   "name": "Poção de Coragem",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Poção de Coragem</strong> <em>(Comum)</em><br><small>🐾 Muco de Carrapato-Cálice · 🌿 Fruta-de-Bobamora</small>: Cura [[/r 1d12]] de Coragem. Adicione Flor-das-Profundezas à receita para tornar [[/r 1d12]]+Nível.",
+   "weight": 1,
+   "range": [
+    42,
+    43
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6rPqNq58dF99j2me.KlKcylcaZMPTd6Dr"
+  },
+  {
+   "_id": "MxDUpqnYFyU4YF0E",
+   "type": "text",
+   "name": "Poção de Despertar",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Poção de Despertar</strong> <em>(Comum)</em><br><small>🌿 Despertar dos Sonhos · 🌿 Flor-do-Brejo</small>: Você não precisa dormir por 2 dias. Também pode despertar um alvo de sono não natural.",
+   "weight": 1,
+   "range": [
+    44,
+    45
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6rPqNq58dF99j2me.MxDUpqnYFyU4YF0E"
+  },
+  {
+   "_id": "4pEL72P40Ju2Q9xk",
+   "type": "text",
+   "name": "Poção de Encolhimento",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Poção de Encolhimento</strong> <em>(Rara)</em><br><small>🐾 Brilho de Piscalume · 🐾 Icor de Lacraia Pisca-Pisca</small>: Encolha para o tamanho de uma maçã por até uma sessão. A Coragem é reduzida à metade enquanto Minúsculo.",
+   "weight": 1,
+   "range": [
+    46,
+    47
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6rPqNq58dF99j2me.4pEL72P40Ju2Q9xk"
+  },
+  {
+   "_id": "jBNzPgixdzaStnCB",
+   "type": "text",
+   "name": "Poção de Escamas de Dragão",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Poção de Escamas de Dragão</strong> <em>(Rara)</em><br><small>🌿 Lírio do Dragão · 🐾 Escamas de Lagarto-das-Fragas</small>: Ganhe –1 de Defesa pelo resto do Combate.",
+   "weight": 1,
+   "range": [
+    48,
+    49
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6rPqNq58dF99j2me.jBNzPgixdzaStnCB"
+  },
+  {
+   "_id": "xV3Y2aKsalQyKScc",
+   "type": "text",
+   "name": "Poção de Fala Animal",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Poção de Fala Animal</strong> <em>(Rara)</em><br><small>🌿 Língua de Coruja · 🌿 Capuz de Gnomo</small>: Ganhe a capacidade de falar com bichos pela sessão.",
+   "weight": 1,
+   "range": [
+    50,
+    51
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6rPqNq58dF99j2me.xV3Y2aKsalQyKScc"
+  },
+  {
+   "_id": "0KMKLZ4HTS1ErwFa",
+   "type": "text",
+   "name": "Poção de Fala Fantasma",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Poção de Fala Fantasma</strong> <em>(Bruxaria)</em><br><small>🌿 Erva do Miasma · 🌿 Flor do Espírito</small>: Fale com os mortos e mortos-vivos por 10 minutos.",
+   "weight": 1,
+   "range": [
+    52,
+    52
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6rPqNq58dF99j2me.0KMKLZ4HTS1ErwFa"
+  },
+  {
+   "_id": "RxFjjV8thT8Sgbwv",
+   "type": "text",
+   "name": "Poção de Farejar",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Poção de Farejar</strong> <em>(Comum)</em><br><small>🐾 Tromba de Fossniffador · 🌿 Focinho-de-Orque</small>: Ganhe Vantagem em Testes de Busca e Percepção ao rastrear um alvo nomeado por 1 dia.",
+   "weight": 1,
+   "range": [
+    53,
+    54
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6rPqNq58dF99j2me.RxFjjV8thT8Sgbwv"
+  },
+  {
+   "_id": "82KSMLyQxG4wTFpM",
+   "type": "text",
+   "name": "Poção de Gigantismo",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Poção de Gigantismo</strong> <em>(Rara)</em><br><small>🌿 Sangue de Ettin · 🐾 Rabo de Quilorato</small>: Cresça para o tamanho Enorme de uma casa por 10 minutos. Ganhe +2 de Coragem temporária por Nível.",
+   "weight": 1,
+   "range": [
+    55,
+    56
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6rPqNq58dF99j2me.82KSMLyQxG4wTFpM"
+  },
+  {
+   "_id": "MJ3WuDUm9Nomu9To",
+   "type": "text",
+   "name": "Poção de Invisibilidade",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Poção de Invisibilidade</strong> <em>(Rara)</em><br><small>🗻 Ferro do Vale da Tinta · 🐾 Presa de Rizofante</small>: Torne-se invisível por 1 hora ou até entrar em Combate.",
+   "weight": 1,
+   "range": [
+    57,
+    58
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6rPqNq58dF99j2me.MJ3WuDUm9Nomu9To"
+  },
+  {
+   "_id": "TnQHZSLSAasue0XD",
+   "type": "text",
+   "name": "Poção de Máscara",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Poção de Máscara</strong> <em>(Rara)</em><br><small>🌿 Flor-de-Cinza · 🐾 Fezes de Serpentrava</small>: Mude a aparência de seu rosto por 1 hora.",
+   "weight": 1,
+   "range": [
+    59,
+    60
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6rPqNq58dF99j2me.TnQHZSLSAasue0XD"
+  },
+  {
+   "_id": "nUFboVOTUemwBwlu",
+   "type": "text",
+   "name": "Poção de Mímica",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Poção de Mímica</strong> <em>(Rara)</em><br><small>🌿 Azevinho do Julgamento · 🐾 Fezes de Serpentrava</small>: Soe exatamente como qualquer pessoa que já tenha ouvido antes por 1 hora.",
+   "weight": 1,
+   "range": [
+    61,
+    62
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6rPqNq58dF99j2me.nUFboVOTUemwBwlu"
+  },
+  {
+   "_id": "zyfQ2Ep8B3hyoabG",
+   "type": "text",
+   "name": "Poção de Mira Verdadeira",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Poção de Mira Verdadeira</strong> <em>(Comum)</em><br><small>🌿 Musgo Brilhante · 🗻 Raiz do Bosque de Ferro</small>: Ganhe +1 em Ataque com armas à distância no próximo Combate.",
+   "weight": 1,
+   "range": [
+    63,
+    64
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6rPqNq58dF99j2me.zyfQ2Ep8B3hyoabG"
+  },
+  {
+   "_id": "QTAOwzvVx7YaNaGu",
+   "type": "text",
+   "name": "Poção de Pés Ligeiros",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Poção de Pés Ligeiros</strong> <em>(Rara)</em><br><small>🐾 Pelo de Chacoelho · 🌿 Flor de Silfren</small>: Corra incrivelmente rápido. Ganhe 2 de Velocidade (mova duas faixas de distância em uma rodada) pela sessão.",
+   "weight": 1,
+   "range": [
+    65,
+    66
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6rPqNq58dF99j2me.QTAOwzvVx7YaNaGu"
+  },
+  {
+   "_id": "kQYd8xWusQOQlxXW",
+   "type": "text",
+   "name": "Poção de Petrificação",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Poção de Petrificação</strong> <em>(Rara)</em><br><small>🌿 Flor-das-Profundezas · 🌿 Carrapicho Negro</small>: Quem beber fica amaldiçoado e vira pedra.",
+   "weight": 1,
+   "range": [
+    67,
+    68
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6rPqNq58dF99j2me.kQYd8xWusQOQlxXW"
+  },
+  {
+   "_id": "iHM8e7KWBdUp24CZ",
+   "type": "text",
+   "name": "Poção de Quebra-Maldição",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Poção de Quebra-Maldição</strong> <em>(Bruxaria)</em><br><small>🐾 Olho de Aranha Moppet · 🌿 Erva-de-Bruxa</small>: Cura uma maldição.",
+   "weight": 1,
+   "range": [
+    69,
+    69
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6rPqNq58dF99j2me.iHM8e7KWBdUp24CZ"
+  },
+  {
+   "_id": "lNsNCrjZbM06pOqk",
+   "type": "text",
+   "name": "Poção de Resistência a Veneno",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Poção de Resistência a Veneno</strong> <em>(Comum)</em><br><small>🎣 Assobiador Ferrão · 🌿 Trepadeira-espinhosa</small>: Ganhe imunidade à próxima instância de Veneno. Dura pela sessão.",
+   "weight": 1,
+   "range": [
+    70,
+    71
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6rPqNq58dF99j2me.lNsNCrjZbM06pOqk"
+  },
+  {
+   "_id": "kJwbFcIb2hIF8azX",
+   "type": "text",
+   "name": "Poção de Resistência ao Fogo",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Poção de Resistência ao Fogo</strong> <em>(Comum)</em><br><small>🌿 Beijo-de-Brasa · 🐾 Ossos de Touperíete</small>: Suporte calor extremo por 1 dia e ganhe +5 em Bloqueio contra fogo por 1 hora.",
+   "weight": 1,
+   "range": [
+    72,
+    73
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6rPqNq58dF99j2me.kJwbFcIb2hIF8azX"
+  },
+  {
+   "_id": "APUanvuMnNuPIJnj",
+   "type": "text",
+   "name": "Poção de Resistência ao Frio",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Poção de Resistência ao Frio</strong> <em>(Comum)</em><br><small>🌿 Florivela · 🌿 Chama Branca</small>: Suporta frio extremo por um dia e ganha +5 de Bloqueio contra Pavor de frio por 1 hora.",
+   "weight": 1,
+   "range": [
+    74,
+    75
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6rPqNq58dF99j2me.APUanvuMnNuPIJnj"
+  },
+  {
+   "_id": "ruwllC2vtdJ3BqJe",
+   "type": "text",
+   "name": "Poção de Respiração Aquática",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Poção de Respiração Aquática</strong> <em>(Comum)</em><br><small>🌿 Musgo-do-brejo · 🎣 Musgo Estrela</small>: Respire debaixo d'água pela sessão.",
+   "weight": 1,
+   "range": [
+    76,
+    77
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6rPqNq58dF99j2me.ruwllC2vtdJ3BqJe"
+  },
+  {
+   "_id": "H40EYazBqh2u2VQv",
+   "type": "text",
+   "name": "Poção de Salto Mola",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Poção de Salto Mola</strong> <em>(Rara)</em><br><small>🐾 Ovo de Pássaro Zozo · 🌿 Flor do Céu</small>: Salte 6 metros em todas as direções pela sessão.",
+   "weight": 1,
+   "range": [
+    78,
+    79
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6rPqNq58dF99j2me.H40EYazBqh2u2VQv"
+  },
+  {
+   "_id": "JG7svPvsGnp70xno",
+   "type": "text",
+   "name": "Poção de Sustento",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Poção de Sustento</strong> <em>(Comum)</em><br><small>🌿 Raiz de Caca · 🌿 Casca de Troll</small>: Você não precisa se alimentar por [[/r 2d4]] dias.",
+   "weight": 1,
+   "range": [
+    80,
+    81
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6rPqNq58dF99j2me.JG7svPvsGnp70xno"
+  },
+  {
+   "_id": "QqH3V9TjA6lfdbBK",
+   "type": "text",
+   "name": "Poção de Transmogrificação",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Poção de Transmogrificação</strong> <em>(Rara)</em><br><small>🌿 Trepadeira Podre · 🎣 Boca de Bota Dissimulada</small>: Transmogrifique-se em uma espécie de Povo diferente por 1 dia.",
+   "weight": 1,
+   "range": [
+    82,
+    83
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6rPqNq58dF99j2me.QqH3V9TjA6lfdbBK"
+  },
+  {
+   "_id": "tOgMyPzay6IQ92dw",
+   "type": "text",
+   "name": "Poção de Truque",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Poção de Truque</strong> <em>(Rara)</em><br><small>🌿 Semente de Sortilégios · 🌿 Capuz de Gnomo · 🌿 Florivela</small>: Ganhe um uso da Habilidade de Gnomo Sortilegista.",
+   "weight": 1,
+   "range": [
+    84,
+    85
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6rPqNq58dF99j2me.tOgMyPzay6IQ92dw"
+  },
+  {
+   "_id": "yd82RPiBr3CAimtz",
+   "type": "text",
+   "name": "Poção de Visão",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Poção de Visão</strong> <em>(Rara)</em><br><small>🌿 Erva-Espelho · 🌿 Musgo Brilhante</small>: Enquanto focado, veja através de sólidos como se olhasse por um buraco por 1 hora.",
+   "weight": 1,
+   "range": [
+    86,
+    87
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6rPqNq58dF99j2me.yd82RPiBr3CAimtz"
+  },
+  {
+   "_id": "4YCwyi86qTJ6nMfw",
+   "type": "text",
+   "name": "Poção de Voo",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Poção de Voo</strong> <em>(Rara)</em><br><small>🐾 Pena de Goliota · 🌿 Flor do Céu</small>: Você pode voar por 10 minutos.",
+   "weight": 1,
+   "range": [
+    88,
+    89
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6rPqNq58dF99j2me.4YCwyi86qTJ6nMfw"
+  },
+  {
+   "_id": "SYSz2eGZmb5o5kFL",
+   "type": "text",
+   "name": "Poção Forte",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Poção Forte</strong> <em>(Rara)</em><br><small>🌿 Sangue de Ettin</small>: Ganha Vantagem em Testes de Potência pela sessão.",
+   "weight": 1,
+   "range": [
+    90,
+    91
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6rPqNq58dF99j2me.SYSz2eGZmb5o5kFL"
+  },
+  {
+   "_id": "4YBK0WLc0t5jZUi1",
+   "type": "text",
+   "name": "Tinta Invisível",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Tinta Invisível</strong> <em>(Comum)</em><br><small>🌿 Despertar dos onhos</small>: Tinta que só é legível pela pessoa pretendida.",
+   "weight": 1,
+   "range": [
+    92,
+    93
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6rPqNq58dF99j2me.4YBK0WLc0t5jZUi1"
+  },
+  {
+   "_id": "vHPiys3WKoVjzTAX",
+   "type": "text",
+   "name": "Unguento Porta-Vida",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Unguento Porta-Vida</strong> <em>(Comum)</em><br><small>🌿 Barba de Dríade · 🌿 Flor do Espírito</small>: Cure um Ferimento ou permita que um alvo rerrole um Teste de Desafiar a Morte que tenha falhado nos últimos minutos.",
+   "weight": 1,
+   "range": [
+    94,
+    95
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6rPqNq58dF99j2me.vHPiys3WKoVjzTAX"
+  },
+  {
+   "_id": "SvyMbWCsyoAksTUB",
+   "type": "text",
+   "name": "Veneno Negro",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Veneno Negro</strong> <em>(Bruxaria)</em><br><small>🌿 Cicatriz Negra · 🐾 Veneno de Víbora-Chamuscante</small>: Em um Acerto 9+ com uma arma mergulhada neste veneno, o Capanga ou Bruto alvo deve fazer um @SkillCheck[vitality]{Teste de Vitalidade} 6+ ou morre. Campeões ficam Envenenados em vez de morrer.",
+   "weight": 1,
+   "range": [
+    96,
+    96
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6rPqNq58dF99j2me.SvyMbWCsyoAksTUB"
+  },
+  {
+   "_id": "5WmhzxxfaAjj3eT6",
+   "type": "text",
+   "name": "Veneno Tranquilizante",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Veneno Tranquilizante</strong> <em>(Comum)</em><br><small>🌿 Icor Choroso · 🌿 Icor de Pantuca</small>: Em um Acerto 9+ com uma arma mergulhada neste veneno, o bicho adormece por 1 hora. Qualquer Pavor adicional resulta no despertar do bicho.",
+   "weight": 1,
+   "range": [
+    97,
+    98
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6rPqNq58dF99j2me.5WmhzxxfaAjj3eT6"
+  },
+  {
+   "_id": "U5gNMy5aOpyxCloK",
+   "type": "text",
+   "name": "Veneno Verde",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Veneno Verde</strong> <em>(Rara)</em><br><small>🌿 Urtiga Górgona · 🐾 Ferrão de Ferrão-das-Pedras</small>: Em um Acerto 9+ com uma arma mergulhada neste veneno, o alvo deve fazer um @SkillCheck[vitality]{Teste de Vitalidade} 6+ ou fica Envenenado.",
+   "weight": 1,
+   "range": [
+    99,
+    100
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6rPqNq58dF99j2me.U5gNMy5aOpyxCloK"
+  }
+ ],
+ "formula": "1d100",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "jAFm3IXSTVifil3j",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!6rPqNq58dF99j2me"
+}

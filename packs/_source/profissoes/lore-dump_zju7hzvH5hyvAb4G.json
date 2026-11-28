@@ -1,0 +1,42 @@
+{
+ "_id": "zju7hzvH5hyvAb4G",
+ "name": "Lore Dump",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "LLPg2sDWDfVU8giq",
+ "system": {
+  "description": "<p>@SkillCheck[lore]{Teste de Conhecimento}: Uma vez por sessão, aprenda com o Mestre ou invente um saber sobre a história de uma pessoa, coisa, lugar ou época.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Historian (Profissão 2)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "historian",
+   "grau": 2,
+   "auto": {
+    "uso": "sessao",
+    "teste": "lore"
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!zju7hzvH5hyvAb4G"
+}

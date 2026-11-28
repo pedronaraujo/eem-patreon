@@ -1,0 +1,134 @@
+{
+ "_id": "c8XoEfYhF9B3VNON",
+ "name": "Tipo de Batalha Aleatório",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "kedfxl82X9B9pauw",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Voador",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!c8XoEfYhF9B3VNON.kedfxl82X9B9pauw"
+  },
+  {
+   "_id": "r4oYgWphAWQxV4qN",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Perfurante",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!c8XoEfYhF9B3VNON.r4oYgWphAWQxV4qN"
+  },
+  {
+   "_id": "YVQi7i8W2fHwetST",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Gosmento",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!c8XoEfYhF9B3VNON.YVQi7i8W2fHwetST"
+  },
+  {
+   "_id": "5PWWBapRgV19hgSp",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Feroz",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!c8XoEfYhF9B3VNON.5PWWBapRgV19hgSp"
+  },
+  {
+   "_id": "Yv3SrCAsoPsPnB8p",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Esquivo",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!c8XoEfYhF9B3VNON.Yv3SrCAsoPsPnB8p"
+  },
+  {
+   "_id": "vZbUIx0L4cKhYUYz",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Tanque",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!c8XoEfYhF9B3VNON.vZbUIx0L4cKhYUYz"
+  },
+  {
+   "_id": "SP7MHEbhwXBTRufA",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Venenoso",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!c8XoEfYhF9B3VNON.SP7MHEbhwXBTRufA"
+  }
+ ],
+ "formula": "1d7",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "3UuOGZtn64z27cPP",
+ "sort": 10,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!c8XoEfYhF9B3VNON"
+}

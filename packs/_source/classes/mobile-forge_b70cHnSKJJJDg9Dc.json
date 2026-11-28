@@ -1,0 +1,39 @@
+{
+ "_id": "b70cHnSKJJJDg9Dc",
+ "name": "Mobile Forge",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "4hxR48KFcJu0LIUA",
+ "system": {
+  "description": "<p>O Parça Leal tem um fossniffador que puxa uma carroça com uma forja acoplada. O fossniffador tem 10 Espaços de Inventário exclusivamente para Materiais. A forja pode ser usada durante a aventura, mas o Parça Leal não pode se mover e viajar enquanto estiver criando algo.</p>",
+  "collapsed": true,
+  "level": 6,
+  "source": "Loyal Chum",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "loyal-chum",
+   "nivel": 6,
+   "nome_pt": "Forja Móvel"
+  }
+ },
+ "sort": 160,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!b70cHnSKJJJDg9Dc"
+}

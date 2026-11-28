@@ -1,0 +1,41 @@
+{
+ "_id": "H63lOEKsvb2biyrJ",
+ "name": "Objection!",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "kNwW04ClrUgXVXxv",
+ "system": {
+  "description": "<p>A cada sessão, declare “protesto!” para reduzir um resultado de dado do Mestre em um nível: um Sucesso vira Sucesso com uma Reviravolta, uma Falha com um A Mais vira Falha Total etc.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Barrister (Profissão 2)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "barrister",
+   "grau": 2,
+   "auto": {
+    "uso": "cada_sessao"
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!H63lOEKsvb2biyrJ"
+}

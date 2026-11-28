@@ -1,0 +1,47 @@
+{
+ "_id": "Cv791p2kqNRxOztD",
+ "name": "Management Techniques",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "WJTgqMRPiHzl1QVG",
+ "system": {
+  "description": "<p>O Tycoon costuma alternar entre microgerenciar e delegar. @SkillCheck[intimidate]{Teste de Intimidação}: Uma vez por sessão, em um 6+, faça um aliado rerrolar uma rolagem. @SkillCheck[charm]{Teste de Charme}: Uma vez por sessão, o Tycoon pode fazer um aliado próximo realizar um Teste no lugar dele.</p>",
+  "collapsed": true,
+  "level": 4,
+  "source": "Tycoon",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "tycoon",
+   "nivel": 4,
+   "nome_pt": null,
+   "auto": {
+    "uso": "sessao",
+    "teste": [
+     "intimidate",
+     "charm"
+    ],
+    "alvo_min": 6
+   }
+  }
+ },
+ "sort": 140,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!Cv791p2kqNRxOztD"
+}

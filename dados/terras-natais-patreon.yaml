@@ -1,0 +1,10 @@
+terras_natais_novas:
+  - id: grimly-wood
+    nome: Grimly Wood
+    proficiencias: [Conhecimento de Fadas, Conhecimento de Fantasmas, Esconder-se, Colher Ervas, Escalar Árvores]
+    equipamento: ["Cantil (1)", "Machadinha (1)", "Rede de Borboleta (1)", "Lanterna (1)", "Rações Normais (1)", "Repelente de Pixies (0)", "Corda (2)", "Barraca (2)"]
+    espacos: 9
+  - id: shrym
+    nome: Shrym
+    proficiencias: [Sobrevivência ao Ar Livre, Mecânica, Conhecimento Tecnológico, Avaliação de Sucata, Conserto]
+    equipamento: [Cantil, Manto, Rações Normais, Óculos de Proteção, Ferramentas de Manufatura, Bolsa de Moedas de Cobre, Eletrochoque, "Isqueiro (Dado de Uso 1d20)"]

@@ -1,0 +1,36 @@
+{
+ "_id": "BiDZc4bGqySUu0TU",
+ "name": "True Grit",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "RaLwhpRSutl1wV2T",
+ "system": {
+  "description": "<p>Humanos suportaram muitas dificuldades desde os dias gloriosos de outrora. O PJ reduz o Pavor em 1 vindo de medo, dano mental e exaustão.</p>",
+  "collapsed": true,
+  "source": "Cultural"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "humans",
+   "nome_pt": "Bravura Indômita"
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!BiDZc4bGqySUu0TU"
+}

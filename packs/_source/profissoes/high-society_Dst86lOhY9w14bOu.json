@@ -1,0 +1,42 @@
+{
+ "_id": "Dst86lOhY9w14bOu",
+ "name": "High Society",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "ijr6EzBlvbdH1dJ9",
+ "system": {
+  "description": "<p>O Noble se enturma naturalmente com nobres, a realeza e executivos. @SkillCheck[charm]{Teste de Charme}: Uma vez por sessão, peça um favor a alguém da alta sociedade.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Noble (Profissão 2)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "noble",
+   "grau": 2,
+   "auto": {
+    "uso": "sessao",
+    "teste": "charm"
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!Dst86lOhY9w14bOu"
+}

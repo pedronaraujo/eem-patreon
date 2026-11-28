@@ -1,0 +1,209 @@
+{
+ "_id": "I9D8sGPDPUToMysx",
+ "name": "Wizard: Rune Words Level 10",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "3YxEDUoSxvXbHoRp",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Chaos (Caos)",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!I9D8sGPDPUToMysx.3YxEDUoSxvXbHoRp"
+  },
+  {
+   "_id": "9MpUNB53uXMGCqyT",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Command (Comando)",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!I9D8sGPDPUToMysx.9MpUNB53uXMGCqyT"
+  },
+  {
+   "_id": "mHycpyhJoBoNWQBy",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Gold (Ouro)",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!I9D8sGPDPUToMysx.mHycpyhJoBoNWQBy"
+  },
+  {
+   "_id": "Hr4cVr7ctlbJQhdG",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Order (Ordem)",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!I9D8sGPDPUToMysx.Hr4cVr7ctlbJQhdG"
+  },
+  {
+   "_id": "yl59EjsgpdtLkZwK",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Project (Projetar)",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!I9D8sGPDPUToMysx.yl59EjsgpdtLkZwK"
+  },
+  {
+   "_id": "aNp3GZSTxxTDQXBA",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Sonic (Sônico)",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!I9D8sGPDPUToMysx.aNp3GZSTxxTDQXBA"
+  },
+  {
+   "_id": "TWJ53JTPSGXkqY9R",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Spear (Lança)",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!I9D8sGPDPUToMysx.TWJ53JTPSGXkqY9R"
+  },
+  {
+   "_id": "YBwiiwu3VbTJxPA3",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Spirit (Espírito)",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!I9D8sGPDPUToMysx.YBwiiwu3VbTJxPA3"
+  },
+  {
+   "_id": "6Fgb0NKsewytIRvj",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Time (Tempo)",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!I9D8sGPDPUToMysx.6Fgb0NKsewytIRvj"
+  },
+  {
+   "_id": "cN80lty0XX4nT47F",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Veil (Véu)",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!I9D8sGPDPUToMysx.cN80lty0XX4nT47F"
+  },
+  {
+   "_id": "5Mii1PhonD6erkm2",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Weave (Tecer)",
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!I9D8sGPDPUToMysx.5Mii1PhonD6erkm2"
+  },
+  {
+   "_id": "biGU1MvF5WvsNc9E",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Wild (Selvagem)",
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!I9D8sGPDPUToMysx.biGU1MvF5WvsNc9E"
+  }
+ ],
+ "formula": "1d12",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "aZWW3TzrnSzoNu7E",
+ "sort": 9,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!I9D8sGPDPUToMysx"
+}

@@ -1,0 +1,177 @@
+{
+ "_id": "BLsxyFJ4p30VnnCr",
+ "name": "Witch",
+ "pages": [
+  {
+   "_id": "x0FJhSrxiHnFcZ7W",
+   "name": "Visão geral",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<img src=\"modules/eem-patreon/assets/art/classe-witch.webp\" style=\"float:right;max-width:40%;border:none\"><p>A Witch é uma praticante misteriosa, muitas vezes incompreendida, de artes ancestrais como alquimia, transmogrificação e magia de feitiço. Acompanhadas de familiares leais, vivem às margens da sociedade, mas consideram sua afinidade com encantamentos, maldições e trapaças vital para equilibrar a balança entre o certo e o errado.</p><p>Jogue de Witch se quiser ser uma alquimista mágica que transforma e engana.</p><p><strong>Coragem:</strong> 12+Tino &nbsp; <strong>Pavor:</strong> 1d8</p><p><em>Fonte: The Witch Class Playtest V1 (Patreon)</em></p>"
+   },
+   "sort": 0,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!BLsxyFJ4p30VnnCr.x0FJhSrxiHnFcZ7W",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "t1IIyJt57I4CzIqT",
+   "name": "Benefícios",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Witch Magic</h2><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.okYavMO8mxOwZeTc]{Dwimmercrafty}</p><h2>Choose a Familiar</h2><p>O Familiar da Witch é um ajudante mágico e falante que acompanha a Witch aonde ela for. Ele compartilha Habilidades e Coragem com a Witch e tem as mesmas Estatísticas e Perícias. Em Combate, o Familiar pode atacar no lugar da Witch. Escolha um Rastejante, Bicho ou Criatura de tamanho apropriado de um Bestiário de Land of Eem.</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.oEs21O2q42ibH404]{Creeper}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.NytleHty15D3fxvD]{Critter}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.0sWOb4qsWoC8OUuV]{Creature}</p><h2>Choose a Craft</h2><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.YocbNwJe7cPRlUyO]{Alchemy}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.TfhpBOBaR6PM2B0h]{Enchantments}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.15Q8QKaTr1f4AGrJ]{Death Magic}</p>"
+   },
+   "sort": 100000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!BLsxyFJ4p30VnnCr.t1IIyJt57I4CzIqT",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "4YTunx9E0tFuHzVb",
+   "name": "Habilidades",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Nível 1</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.lkfAXV7iOQBeZpxV]{Hex Magic}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.fdAZQcUiG616Lkyn]{Witch's Bargain}</p><h2>Nível 2</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.ZLsezixtxPB17yNg]{Debuffery}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.zRq9doTB3lMG4UD2]{Healing Poultices}</p><h2>Nível 3</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.oCVGD9k8KQuKQHiZ]{Weird Components}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.owawu5KpACIhhLV2]{Shapeshift}</p><h2>Nível 4</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.2OUrfYitzXPvWf8c]{Cackle}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.kJWzsesiiZq9FTaU]{Cauldrone}</p><h2>Nível 5</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.9lc6WIDqhmL1Un9J]{Spells and Talismans}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.SGg6LSgPbxqGBJ4w]{Curse Magic}</p><h2>Nível 6</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.m82eUnxiQCVe66EP]{Transmogrify}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.Vg2ie3416Rnabccb]{Broomstick}</p><h2>Nível 7</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.SIwksZB1YCSkvzgs]{Coven}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.IkwBlesZ8142azgM]{Guise}</p><h2>Nível 8</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.ZiwRtj198c2tvxzs]{Scry}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.0NqU5C61WldD1Mzv]{Zap}</p><h2>Nível 9</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.XqmA41Q6I58vgffP]{Ritual Magic}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.SQVGZi1SZAG94iqQ]{Monstrous Familiar}</p><h2>Nível 10</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.HEErL6DoHCzfrixV]{Folklore Legend}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.YfnqvneGv5JP1nzL]{Greater Shapeshift}</p>"
+   },
+   "sort": 200000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!BLsxyFJ4p30VnnCr.4YTunx9E0tFuHzVb",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "bGTdyf3fuodSjxeA",
+   "name": "História",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Biografia</h2><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.6Wrubtoe85vLpJml]</p><h2>Ideais</h2><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.uxE81sevBtLSC2l4]</p><h2>Defeitos</h2><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.RBXfEzxRTBeQjV5Q]</p><h2>Missão Pessoal</h2><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.ANRe19zUacv981ah]</p><h2>Relacionamentos</h2><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.wWb44WcrHuHXvZVx]</p><p><strong>Aliado:</strong> Talvez um alquimista astuto, um mago andarilho ou uma criatura dwimmercrafty.</p><p><strong>Rival:</strong> Talvez uma bruxa invejosa, um caçador de recompensas equivocado ou alguém vingativo que recebeu uma maldição.</p>"
+   },
+   "sort": 400000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!BLsxyFJ4p30VnnCr.bGTdyf3fuodSjxeA",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  }
+ ],
+ "folder": "H2ByY0k3WKsQJKep",
+ "sort": 8,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!journal!BLsxyFJ4p30VnnCr",
+ "categories": []
+}

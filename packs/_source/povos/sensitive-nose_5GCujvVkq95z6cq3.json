@@ -1,0 +1,39 @@
+{
+ "_id": "5GCujvVkq95z6cq3",
+ "name": "Sensitive Nose",
+ "type": "quirk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/quirk.webp",
+ "folder": "BlbDNIgAZPAY6JuL",
+ "system": {
+  "description": "<p>Acertos Críticos também Atordoam o PJ.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "peculiaridade",
+   "povo": "sharkuni",
+   "nome_pt": null,
+   "auto": {
+    "condicao_propria_botao": "stunned"
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!5GCujvVkq95z6cq3"
+}

@@ -1,0 +1,89 @@
+{
+ "_id": "5pNsi0Cl0HKvCemZ",
+ "name": "Perigos do Relicário do Mushrum King",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "E6meCu2ukheFKJex",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Chromadytes</strong>",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!5pNsi0Cl0HKvCemZ.E6meCu2ukheFKJex"
+  },
+  {
+   "_id": "mqMs7k4xSHgneEzv",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Kaleidoscorpions",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!5pNsi0Cl0HKvCemZ.mqMs7k4xSHgneEzv"
+  },
+  {
+   "_id": "NIt5qcKaI5j57bU1",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "@UUID[Compendium.eem-patreon.adversarios.Actor.EgU6b8xuDJiqJV0x]{Dungeonous Crabs}",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!5pNsi0Cl0HKvCemZ.NIt5qcKaI5j57bU1"
+  },
+  {
+   "_id": "jU3kQEUnP5eXBE4R",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Ekrak, o chromadyte (N7-Cm)",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!5pNsi0Cl0HKvCemZ.jU3kQEUnP5eXBE4R"
+  }
+ ],
+ "formula": "1d4",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "WQ3VkKCZBBedPxZS",
+ "sort": 7,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!5pNsi0Cl0HKvCemZ"
+}

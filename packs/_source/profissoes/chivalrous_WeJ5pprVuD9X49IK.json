@@ -1,0 +1,45 @@
+{
+ "_id": "WeJ5pprVuD9X49IK",
+ "name": "Chivalrous",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "lRD6fdDvmoo7Gi30",
+ "system": {
+  "description": "<p>@SkillCheck[charm]{Teste de Charme} ou Inspirar: Uma vez por sessão, o Cavalier pode impressionar profundamente alguém com sua destreza, honra ou palavras românticas, comovendo o PNJ (mais do que um Teste comum faria).</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Cavalier (Profissão 3)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "cavalier",
+   "grau": 3,
+   "auto": {
+    "uso": "sessao",
+    "teste": [
+     "charm",
+     "inspire"
+    ]
+   }
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!WeJ5pprVuD9X49IK"
+}

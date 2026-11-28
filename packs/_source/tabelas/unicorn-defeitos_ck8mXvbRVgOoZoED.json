@@ -1,0 +1,119 @@
+{
+ "_id": "ck8mXvbRVgOoZoED",
+ "name": "Unicorn: Defeitos",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "4NCJsOLRwhmWLxdl",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Julgar alguém precipitadamente.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ck8mXvbRVgOoZoED.4NCJsOLRwhmWLxdl"
+  },
+  {
+   "_id": "0kNTWi1Extn1wKD5",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Usar a força bruta numa situação delicada.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ck8mXvbRVgOoZoED.0kNTWi1Extn1wKD5"
+  },
+  {
+   "_id": "gJI4qw4qH38rQ66R",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Ameaçar alguém para fazer o que eu quero.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ck8mXvbRVgOoZoED.gJI4qw4qH38rQ66R"
+  },
+  {
+   "_id": "vjvLKQ6oMGwOVvHy",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Dizer a verdade quando é muito inconveniente.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ck8mXvbRVgOoZoED.vjvLKQ6oMGwOVvHy"
+  },
+  {
+   "_id": "FzqQ1oUXKfjha4Ba",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Recusar descanso mesmo quando é prudente.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ck8mXvbRVgOoZoED.FzqQ1oUXKfjha4Ba"
+  },
+  {
+   "_id": "G9ODNL3LF8TS2pUh",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Recusar pagamento por um trabalho bem feito.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ck8mXvbRVgOoZoED.G9ODNL3LF8TS2pUh"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "1mqGfo4oo0CpPzFa",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!ck8mXvbRVgOoZoED"
+}

@@ -1,0 +1,99 @@
+{
+ "_id": "ssX8pZP5Kmg0Ix84",
+ "name": "Fearbolg",
+ "type": "adversary",
+ "img": "systems/land-of-eem-rpg/assets/tokens/adversary.webp",
+ "folder": "JY7t69dAkVhMb2qf",
+ "system": {
+  "actions": 2,
+  "attack": 2,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 14,
+   "value": 14
+  },
+  "defense": -1,
+  "description": "<p class=\"eem-fonte\"><em>Under Mucklands Adversaries</em> · Criatura · <strong>Nível</strong> 4–10 · <strong>Classes</strong> B, Cm</p><p>Escondido nas sombras, o infame fearbolg aterroriza o povo com a mesma certeza de uma história de fantasma. Esses monstros peludos e sebosos espreitam de longe e emitem uma aura mágica pungente que provoca medo nas vítimas. Vê-lo de perto é encarar um brutamontes enorme, com uma cabeça do tamanho de meio corpo e uma bocarra medonha e sorridente cheia de dentes tortos. Eles sustentam o peso com ancas grossas e musculosas, mas se equilibram com antebraços finíssimos de dedos impossivelmente longos, com garras curvadas em ganchos cruéis.</p><p><em>Gordo, seboso, medonho, chegando, / resmunga, tropeça, engole o medo. / Olhe bem em cada curva do caminho: / o velho fearbolg marca o seu fim.</em> (Cantiga de ninar moledwerp)</p><p><strong>Nomes:</strong> Growlick, Shreeg, Gasper, Howlrattle</p><h3>Habilidades</h3><p><strong class=\"ability\">Shadowy Stalker</strong> Antes de um Conflito, o fearbolg conjura vozes perturbadoras na mente dos alvos em Média distância. A primeira fase de um Conflito com um fearbolg é sempre Combate, seguido de Negociar, Improvisar e Fugir.</p><p><strong class=\"ability\">The Voices In Your Head</strong> A cada rodada, todos os alvos em Média distância fazem um @SkillCheck[mettle]{Teste de Brio}. Com 5 ou menos, ficam APAVORADOS e sofrem [[/r 1d4]] de Pavor. Com 6 ou mais, sofrem 1 de Pavor.</p><p><strong class=\"ability\">Slasher</strong> Num Acerto Crítico, o alvo fica <a class=\"eem-cond\" data-eem-condicao=\"bleeding\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> SANGRANDO</a>.</p><h3>Vulnerabilidades</h3><p>Quando um fearbolg enfrenta um oponente corajoso o bastante para fazer uma piada ou um insulto, ele sofre –2 de Ataque contra esse oponente.</p><h3>Social</h3><p>Fearbolgs são criaturas totalmente solitárias e não fazem nenhum esforço para interagir com os outros, a não ser para atormentá-los. Eles se deliciam com crueldade, terror e o cheiro doce do medo. Detestam risadas e felicidade, que os enfurecem a ponto da violência. Mas antes de atacar a presa, o fearbolg a persegue e conjura dentro dela uma cacofonia de vozes para provocar medo e pavor.</p><h3>Combate</h3><p>Fearbolgs são ardilosos e cruéis, e brincam com a presa antes de atacar. Quando atacam, concentram-se no indivíduo mais apavorado, chegando a sair da briga para persegui-lo. Raramente enfrentam vários inimigos de frente: preferem recuar para um abrigo e atormentar por telepatia de um esconderijo próximo.</p><h3>Derrota</h3><p>Como todo valentão, o fearbolg foge com o rabo entre as pernas quando encara uma derrota de verdade. Quando um fearbolg morre, seus olhos perdem o brilho e ele implode, com um uivo, numa bola de pelo e sebo, para nunca mais assombrar a Land of Eem.</p><h3>Vitória</h3><p>Fearbolgs devoram os oponentes, com ossos e tudo.</p>",
+  "dread": "1d10",
+  "dreadDie": "d10",
+  "dreadMod": 0,
+  "keywords": [
+   "Grande",
+   "Solo",
+   "Rápido"
+  ],
+  "level": 4,
+  "parley": "1 (D)",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Fearbolg",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "systems/land-of-eem-rpg/assets/tokens/adversary.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 7,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-patreon": {
+   "fonte": "Under Mucklands Adversaries",
+   "nivel": "4–10",
+   "classes": [
+    "B",
+    "C"
+   ],
+   "auto": [
+    {
+     "nome": "The Voices In Your Head",
+     "teste": "mettle",
+     "condicoes": [
+      "frightened"
+     ],
+     "rolagem": "1d4"
+    },
+    {
+     "nome": "Slasher",
+     "condicoes": [
+      "bleeding"
+     ]
+    }
+   ]
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!ssX8pZP5Kmg0Ix84"
+}

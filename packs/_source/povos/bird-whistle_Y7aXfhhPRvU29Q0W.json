@@ -1,0 +1,36 @@
+{
+ "_id": "Y7aXfhhPRvU29Q0W",
+ "name": "Bird Whistle",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "OlbQjfFDCVpQ5Yp7",
+ "system": {
+  "description": "<p>Alígeros ainda mantêm suas capacidades de canto de pássaros. O PJ pode se comunicar com outros alígeros e pássaros por meio de assobios.</p>",
+  "collapsed": true,
+  "source": "Cultural"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "welkins",
+   "nome_pt": "Assobio de Pássaro"
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!Y7aXfhhPRvU29Q0W"
+}

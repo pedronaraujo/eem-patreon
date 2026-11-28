@@ -1,0 +1,119 @@
+{
+ "_id": "bNzk7s8QU8dgWHaF",
+ "name": "Intrusos Errantes: Sporewell Valley",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "QQW9TFLFdEbLF0bX",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Spongosaurs</strong>",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!bNzk7s8QU8dgWHaF.QQW9TFLFdEbLF0bX"
+  },
+  {
+   "_id": "6oAze9FuYj4ttATD",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Terrorsaur",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!bNzk7s8QU8dgWHaF.6oAze9FuYj4ttATD"
+  },
+  {
+   "_id": "0JxNqOEMZ6NkIka7",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Terrorpin",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!bNzk7s8QU8dgWHaF.0JxNqOEMZ6NkIka7"
+  },
+  {
+   "_id": "bruYhe3DdIpLlCIL",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Dracopillar",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!bNzk7s8QU8dgWHaF.bruYhe3DdIpLlCIL"
+  },
+  {
+   "_id": "MQbnVvzMqaq1PCXe",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Crag Lizards",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!bNzk7s8QU8dgWHaF.MQbnVvzMqaq1PCXe"
+  },
+  {
+   "_id": "bJVJwWtSBo6bqdPD",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "@UUID[Compendium.eem-patreon.adversarios.Actor.ssX8pZP5Kmg0Ix84]{Fearbolg}",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!bNzk7s8QU8dgWHaF.bJVJwWtSBo6bqdPD"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "WQ3VkKCZBBedPxZS",
+ "sort": 17,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!bNzk7s8QU8dgWHaF"
+}

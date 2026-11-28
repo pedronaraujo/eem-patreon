@@ -1,0 +1,49 @@
+{
+ "_id": "wIWPet7M5U3vmfEz",
+ "name": "Rainbow Strider",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "chtIeKLAsfI5UOGu",
+ "system": {
+  "description": "<p>Ganhe +1 de Velocidade. Uma vez por sessão, ganhe um breve momento de voo, ou crie uma ponte de arco-íris que pode se conectar a algo até Longa distância. Teste de Viagem: A cada sessão, transporte o grupo por [[/r 2d6]] Hexágonos ao viajar em terreno normal ou no terreno favorito do Unicorn.</p>",
+  "collapsed": true,
+  "level": 9,
+  "source": "Unicorn",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "unicorn",
+   "nivel": 9,
+   "nome_pt": null,
+   "auto": {
+    "uso": "sessao",
+    "rolar": [
+     {
+      "rotulo": "Hexágonos percorridos",
+      "formula": "2d6",
+      "tipo": "generico"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 191,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!wIWPet7M5U3vmfEz"
+}

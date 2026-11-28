@@ -1,0 +1,119 @@
+{
+ "_id": "0dkhJF9Uy14Dkd9v",
+ "name": "Wizard: Defeitos",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "bVVv2ywnNMM5b76d",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Desafiar alguém para um duelo de inteligência ou de magia.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!0dkhJF9Uy14Dkd9v.bVVv2ywnNMM5b76d"
+  },
+  {
+   "_id": "FMEU8ezyz2EkFww6",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Exibir minha magia na hora errada.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!0dkhJF9Uy14Dkd9v.FMEU8ezyz2EkFww6"
+  },
+  {
+   "_id": "V4dDYxrxQyVe5VZC",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Usar magia para complicar demais a solução de um problema.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!0dkhJF9Uy14Dkd9v.V4dDYxrxQyVe5VZC"
+  },
+  {
+   "_id": "y2rtDxpxZCw9I3HP",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Ir atrás de um item ou tesouro a qualquer custo.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!0dkhJF9Uy14Dkd9v.y2rtDxpxZCw9I3HP"
+  },
+  {
+   "_id": "Og6am2Ych74kTWqN",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Priorizar o conhecimento acima da segurança.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!0dkhJF9Uy14Dkd9v.Og6am2Ych74kTWqN"
+  },
+  {
+   "_id": "dkcQfTHvpw3rvQDO",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Ficar de braços cruzados quando alguém precisa de ajuda.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!0dkhJF9Uy14Dkd9v.dkcQfTHvpw3rvQDO"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "PPZLGew3dRBKFN1X",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!0dkhJF9Uy14Dkd9v"
+}

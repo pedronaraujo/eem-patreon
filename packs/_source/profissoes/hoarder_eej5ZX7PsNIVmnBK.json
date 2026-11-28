@@ -1,0 +1,95 @@
+{
+ "_id": "eej5ZX7PsNIVmnBK",
+ "name": "Hoarder",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "3hQmoR5pK6ZMVmLb",
+ "system": {
+  "description": "<p>Ganhe +10 de Inventário. Uma vez por sessão, o Junkmonger pode tirar um item Mundano aleatório do Inventário.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Junkmonger (Profissão 1)",
+  "class": ""
+ },
+ "effects": [
+  {
+   "_id": "InIKc3V51fHSmlrY",
+   "name": "Hoarder",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.inventory.max",
+      "type": "add",
+      "value": "10",
+      "priority": null,
+      "phase": "initial"
+     }
+    ]
+   },
+   "disabled": false,
+   "start": null,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "transfer": true,
+   "statuses": [],
+   "showIcon": 1,
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!items.effects!eej5ZX7PsNIVmnBK.InIKc3V51fHSmlrY"
+  }
+ ],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "junkmonger",
+   "grau": 1,
+   "auto": {
+    "uso": "sessao",
+    "tabela": "mundano",
+    "efeitos": [
+     {
+      "key": "system.inventory.max",
+      "type": "add",
+      "value": 10
+     }
+    ]
+   }
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!eej5ZX7PsNIVmnBK"
+}

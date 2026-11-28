@@ -1,0 +1,39 @@
+{
+ "_id": "LqUdAoPXXBrwceWv",
+ "name": "Dwimmercrafty",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "ThPTuahMUQwRm3VR",
+ "system": {
+  "description": "<p><em>Wizard Magic</em></p><p>Wizards podem fazer ataques corpo a corpo ou à distância com raios cintilantes de magia.</p>",
+  "collapsed": true,
+  "source": "Wizard"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio",
+   "classe": "wizard",
+   "grupo": "Wizard Magic",
+   "auto": {
+    "passivo": true
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!LqUdAoPXXBrwceWv"
+}

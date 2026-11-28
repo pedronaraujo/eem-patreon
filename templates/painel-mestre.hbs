@@ -1,0 +1,20 @@
+<section class="eem-painel-corpo">
+  <h3><i class="fas fa-sun"></i> Sessão</h3>
+  <button type="button" data-action="novaSessao"><i class="fas fa-rotate"></i> Iniciar nova sessão</button>
+  <p class="hint">Zera os usos "por sessão" e "por Combate" de todos os PJs e lista as habilidades de início de sessão.</p>
+  <h3><i class="fas fa-table-list"></i> Tabelas rápidas</h3>
+  <div class="eem-grade-botoes">
+    {{#each rapidas}}<button type="button" data-action="rolarRapida" data-chave="{{chave}}"><i class="fas {{icone}}"></i> {{nome}}</button>{{/each}}
+  </div>
+  {{#if extras.length}}
+  <h3><i class="fas fa-map"></i> Geradores</h3>
+  <div class="eem-grade-botoes">
+    {{#each extras}}<button type="button" data-action="{{acao}}" data-chave="{{chave}}" data-uuid="{{uuid}}"><i class="fas {{icone}}"></i> {{nome}}</button>{{/each}}
+  </div>
+  {{/if}}
+  <h3><i class="fas fa-wand-magic-sparkles"></i> Personagens</h3>
+  <div class="form-group" data-actor>
+    <select>{{#each pjs}}<option value="{{id}}">{{nome}}</option>{{/each}}<option value="">(criar novo)</option></select>
+    <button type="button" data-action="criacao">Abrir criação</button>
+  </div>
+</section>

@@ -1,0 +1,50 @@
+{
+ "_id": "6Dd7BMTV9r9gVnfT",
+ "name": "Blunderbuss",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "BQkUpVd6Zg0RwAa9",
+ "system": {
+  "description": "<p>Uma vez por Combate, o Pirate pode disparar seu bacamarte especial:</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Pirate (Profissão 3)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "pirate",
+   "grau": 3,
+   "auto": {
+    "uso": "combate",
+    "ataque": true,
+    "distancia": true,
+    "resultados": {
+     "1": "Saiu pela culatra! Sofra [[/r 1d4]] de Pavor.",
+     "3": "Tiro de Raspão.",
+     "6": "[[/r 2d6]] de Pavor.",
+     "9": "[[/r 2d8]] de Pavor.",
+     "12": "[[/r 2d8]] de Pavor, Acerto Crítico."
+    }
+   }
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!6Dd7BMTV9r9gVnfT"
+}

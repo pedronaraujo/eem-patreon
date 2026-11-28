@@ -1,0 +1,47 @@
+{
+ "_id": "Hr0H5ZDzEyJYG146",
+ "name": "Hook, Line, And Sinker",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "fwWt8le2kQ5mMw87",
+ "system": {
+  "description": "<p>@SkillCheck[nimbleness]{Teste de Agilidade}: Uma vez por sessão, o Fisher pode fisgar um item (ou Adversário aquático) com a linha de pesca e puxá-lo (até Longa distância). Em Combate, é só até Média distância e o Teste sofre Desvantagem. Adversários fisgados ficam Enredados.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Fisher (Profissão 2)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "fisher",
+   "grau": 2,
+   "auto": {
+    "uso": "sessao",
+    "teste": "nimbleness",
+    "condicao_alvo": {
+     "6": "entangled",
+     "9": "entangled",
+     "12": "entangled"
+    }
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!Hr0H5ZDzEyJYG146"
+}

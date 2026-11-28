@@ -1,0 +1,119 @@
+{
+ "_id": "HHS5lCRnIS0CdENF",
+ "name": "Loyal Chum: Biografia",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Que vida você deixou para trás para se tornar um aventureiro?</p>",
+ "results": [
+  {
+   "_id": "ov8TL7RJbxgC2QIa",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Não tinha perspectivas em casa, então segui meu melhor amigo para buscar nossa sorte na estrada.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!HHS5lCRnIS0CdENF.ov8TL7RJbxgC2QIa"
+  },
+  {
+   "_id": "az6lwbjjrFkntjOf",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Fui expulso da cidade pelos malandros locais e, um dia, voltarei para expulsá-los.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!HHS5lCRnIS0CdENF.az6lwbjjrFkntjOf"
+  },
+  {
+   "_id": "tpB6YxUFLlUPxWeQ",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Passei anos aprendendo meu ofício como aprendiz, mas o fascínio da vida de aventureiro era forte demais.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!HHS5lCRnIS0CdENF.tpB6YxUFLlUPxWeQ"
+  },
+  {
+   "_id": "LxUYYmF1r0uqmppj",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Fui escolhido para me aventurar pelo mundo afora para salvar minha vila da pobreza.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!HHS5lCRnIS0CdENF.LxUYYmF1r0uqmppj"
+  },
+  {
+   "_id": "pWYQnunhskf3vRGJ",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Minha vila pacífica foi destruída por algozes e os sobreviventes não tinham para onde ir.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!HHS5lCRnIS0CdENF.pWYQnunhskf3vRGJ"
+  },
+  {
+   "_id": "rqPqiB9gAbEq3j13",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Fui acusado injustamente de um crime, escapando de uma prisão perigosa por um triz.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!HHS5lCRnIS0CdENF.rqPqiB9gAbEq3j13"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "1Tf5tEE5YJfQpWJb",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!HHS5lCRnIS0CdENF"
+}

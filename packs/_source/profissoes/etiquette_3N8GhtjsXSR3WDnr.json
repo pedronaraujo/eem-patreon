@@ -1,0 +1,42 @@
+{
+ "_id": "3N8GhtjsXSR3WDnr",
+ "name": "Etiquette",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "ijr6EzBlvbdH1dJ9",
+ "system": {
+  "description": "<p>@SkillCheck[realms]{Teste de Terras}: Uma vez por sessão, invente a etiqueta adequada ou o comportamento esperado numa situação social.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Noble (Profissão 1)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "noble",
+   "grau": 1,
+   "auto": {
+    "uso": "sessao",
+    "teste": "realms"
+   }
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!3N8GhtjsXSR3WDnr"
+}

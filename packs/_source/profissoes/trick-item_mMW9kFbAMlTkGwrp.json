@@ -1,0 +1,42 @@
+{
+ "_id": "mMW9kFbAMlTkGwrp",
+ "name": "Trick Item",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "PnvTccfVhJX5q26w",
+ "system": {
+  "description": "<p>@SkillCheck[trickery]{Teste de Trapaça}: Uma vez por sessão, produza um item falso ou de pegadinha. OU @SkillCheck[trickery]{Teste de Trapaça} (Desvantagem): Declare retroativamente que um item do Magician ou de um aliado é na verdade um item de truque (e o verdadeiro está no inventário do Magician).</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Magician (Profissão 2)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "magician",
+   "grau": 2,
+   "auto": {
+    "uso": "sessao",
+    "teste": "trickery"
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!mMW9kFbAMlTkGwrp"
+}

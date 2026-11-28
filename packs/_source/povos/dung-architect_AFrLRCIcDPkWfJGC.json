@@ -1,0 +1,45 @@
+{
+ "_id": "AFrLRCIcDPkWfJGC",
+ "name": "Dung Architect",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "XaN50MHaO4c5BA97",
+ "system": {
+  "description": "<p>Boggles são mestres arquitetos de esterco. Ao acampar numa floresta ou área arborizada, o PJ pode curar [[/r 2d6]] de Coragem após uma noite de descanso.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "forest-boggle",
+   "nome_pt": null,
+   "auto": {
+    "rolar": [
+     {
+      "rotulo": "Cura no acampamento",
+      "formula": "2d6",
+      "tipo": "cura_propria"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!AFrLRCIcDPkWfJGC"
+}

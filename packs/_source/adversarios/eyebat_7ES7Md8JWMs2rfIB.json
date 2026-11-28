@@ -1,0 +1,99 @@
+{
+ "_id": "7ES7Md8JWMs2rfIB",
+ "name": "Eyebat",
+ "type": "adversary",
+ "img": "systems/land-of-eem-rpg/assets/tokens/adversary.webp",
+ "folder": "JY7t69dAkVhMb2qf",
+ "system": {
+  "actions": 1,
+  "attack": 2,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p class=\"eem-fonte\"><em>Under Mucklands Adversaries</em> · Bicho · <strong>Nível</strong> 1–7 · <strong>Classes</strong> Cp, B</p><p>Gorduchos e desajeitados, esses estranhos morcegos de um olho só aterrorizam as Underlands com o olhar perturbador. Eles se alimentam de sangue, e um eyebat drena uma vítima num instante com os dentes finos como agulhas. Histórias exageradas dizem que os eyebats não são naturais, e sim fruto dos experimentos de um mago desequilibrado. Ninguém sabe se é verdade, mas os moledwerps em especial têm medo deles, e feiticeiros às vezes os usam como familiares.</p><p><strong>Nomes:</strong> Winky, Brain Drain, Gazerbite, Blinky</p><h3>Habilidades</h3><p><strong class=\"ability\">Death Stare</strong> Na primeira vez que um personagem faz contato visual com eyebats num Conflito, ele faz um @SkillCheck[mettle]{Teste de Brio}.</p><ul><li>1–2: o alvo fica <a class=\"eem-cond\" data-eem-condicao=\"stunned\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> ATORDOADO</a> e sofre [[/r 1d8]] de Pavor.</li><li>3–5: o alvo fica <a class=\"eem-cond\" data-eem-condicao=\"stunned\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> ATORDOADO</a>.</li><li>6–8: o alvo sofre [[/r 1d8]] de Pavor.</li><li>9–11: sem efeito.</li><li>12+: o alvo fica imune ao Death Stare pelo resto da sessão.</li></ul><p><strong class=\"ability\">Vampiric Bite</strong> Quando um eyebat causa Pavor, ele recupera essa mesma quantidade de Coragem. Em um Acerto 9+, o eyebat se gruda no alvo, que sofre <a class=\"eem-cond\" data-eem-condicao=\"ongoingDread\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> PAVOR CONTÍNUO</a> (@SkillCheck[might]{Teste de Potência} para soltar). O eyebat não pode atacar enquanto estiver grudado.</p><h3>Vulnerabilidades</h3><p>Como voam mal, os eyebats têm dificuldade para perseguir presas e às vezes ficam desorientados e trombam uns nos outros.</p><h3>Combate</h3><p>Eyebats preferem ataques diretos, para manter os olhos fixos na presa e soltar o Death Stare perturbador por tempo suficiente para se grudar nela e sugar seu sangue.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Pequeno",
+   "Qualquer Número",
+   "Voador"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Eyebat",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/land-of-eem-rpg/assets/tokens/adversary.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 6,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-patreon": {
+   "fonte": "Under Mucklands Adversaries",
+   "nivel": "1–7",
+   "classes": [
+    "G",
+    "B"
+   ],
+   "auto": [
+    {
+     "nome": "Death Stare",
+     "teste": "mettle",
+     "condicoes": [
+      "stunned"
+     ]
+    },
+    {
+     "nome": "Vampiric Bite",
+     "teste": "might",
+     "condicoes": [
+      "ongoingDread"
+     ]
+    }
+   ]
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!7ES7Md8JWMs2rfIB"
+}

@@ -1,0 +1,119 @@
+{
+ "_id": "Ux4Pz5UnODzfhJOk",
+ "name": "Rascal: Biografia",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>A vida é dura, mas como você conseguiu sobreviver?</p>",
+ "results": [
+  {
+   "_id": "VPZiXNJtPcuF5EWj",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Fui um órfão dos guetos, batendo carteiras e engraxando sapatos.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Ux4Pz5UnODzfhJOk.VPZiXNJtPcuF5EWj"
+  },
+  {
+   "_id": "fr6A3gyVOegfYB5g",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Suando nas minas, como todo mundo com quem cresci, mas essa vida ficou para trás.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Ux4Pz5UnODzfhJOk.fr6A3gyVOegfYB5g"
+  },
+  {
+   "_id": "5kvymKYBvJNn7Ixt",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Se não fossem as gangues e os bandos de bandoleiros, eu provavelmente já era. Pena que quem entra não consegue mais sair.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Ux4Pz5UnODzfhJOk.5kvymKYBvJNn7Ixt"
+  },
+  {
+   "_id": "8q4AO1vXYJByIbTk",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Espionando pela cidade e vendendo segredos para quem pagasse mais.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Ux4Pz5UnODzfhJOk.8q4AO1vXYJByIbTk"
+  },
+  {
+   "_id": "Lbqj0yxLU1o3r5hA",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Fui forçado a trabalhar em dois empregos para capangas corporativos, até que um dia saqueei a folha de pagamento e fugi da cidade, sem nunca olhar para trás.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Ux4Pz5UnODzfhJOk.Lbqj0yxLU1o3r5hA"
+  },
+  {
+   "_id": "yDs2Qt9EZVPZHitF",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Acabei de sair da cadeia por roubar um pão quando criança. Agora, faço o possível para retribuir às pessoas que realmente precisam.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Ux4Pz5UnODzfhJOk.yDs2Qt9EZVPZHitF"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "LKaHsuEatPsNgQ0V",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!Ux4Pz5UnODzfhJOk"
+}

@@ -1,0 +1,5 @@
+2026/11/28-21:11:29.410178 7f2624ffc6c0 Delete type=3 #1
+2026/11/28-21:11:29.412079 7f2607fff6c0 Level-0 table #5: started
+2026/11/28-21:11:29.412791 7f2607fff6c0 Level-0 table #5: 1144 bytes OK
+2026/11/28-21:11:29.413426 7f2607fff6c0 Delete type=0 #3
+2026/11/28-21:11:29.413544 7f2607fff6c0 Manual compaction at level-0 from '!macros!VgsCUYpyEvVH5vgS' @ 72057594037927935 : 1 .. '!macros!fjQBwGHtZO4e5vWy' @ 0 : 0; will stop at (end)

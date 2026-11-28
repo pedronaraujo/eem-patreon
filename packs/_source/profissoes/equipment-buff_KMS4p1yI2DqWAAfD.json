@@ -1,0 +1,58 @@
+{
+ "_id": "KMS4p1yI2DqWAAfD",
+ "name": "Equipment Buff",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "ziXkQYLcjS1nqEha",
+ "system": {
+  "description": "<p>O Squire pode passar um Turno de Viagem lustrando o equipamento de um aliado (mesmo viajando numa Jornada Tranquila). No próximo Combate, a armadura dele ganha +1 de Bloqueio e a arma causa +2 de Pavor.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Squire (Profissão 1)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "squire",
+   "grau": 1,
+   "auto": {
+    "efeitos_alvo": [
+     {
+      "rotulo": "Equipamento lustrado (+1 Bloqueio, +2 Pavor)",
+      "changes": [
+       {
+        "key": "system.block",
+        "type": "add",
+        "value": 1
+       },
+       {
+        "key": "system.dreadMod",
+        "type": "add",
+        "value": 2
+       }
+      ],
+      "duracao": "combate"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!KMS4p1yI2DqWAAfD"
+}

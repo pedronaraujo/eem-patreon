@@ -1,0 +1,36 @@
+{
+ "_id": "DrPXrAjY05bFamSM",
+ "name": "Horticulture",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "1lrSPNUmrf3Kj7Dr",
+ "system": {
+  "description": "<p>Ao Colher Ervas, o PJ sempre pode escolher as Ervas em vez de rolar aleatoriamente.</p>",
+  "collapsed": true,
+  "source": "Cultural"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "kobold",
+   "nome_pt": null
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!DrPXrAjY05bFamSM"
+}

@@ -1,0 +1,42 @@
+{
+ "_id": "MZvWpfCbwKFsrpaN",
+ "name": "Rune Words (Level 9)",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "ThPTuahMUQwRm3VR",
+ "system": {
+  "description": "<p>Role 4, escolha 2, ou escolha 1 e role 2 palavras rúnicas da lista de Nível 9.</p>",
+  "collapsed": true,
+  "level": 9,
+  "source": "Wizard",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "wizard",
+   "nivel": 9,
+   "nome_pt": null,
+   "auto": {
+    "runas": 9
+   }
+  }
+ },
+ "sort": 190,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!MZvWpfCbwKFsrpaN"
+}

@@ -1,0 +1,36 @@
+{
+ "_id": "grZy2e3I8sDzD5np",
+ "name": "Literal Mind",
+ "type": "quirk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/quirk.webp",
+ "folder": "it9mtS4ZHdb0eJVv",
+ "system": {
+  "description": "<p>Gogomelos frequentemente interpretam o significado dos outros povos exatamente pelas palavras que foram usadas. Entenda algo literalmente num momento inoportuno.</p>",
+  "collapsed": true,
+  "source": "Cultural"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "peculiaridade",
+   "povo": "mushrums",
+   "nome_pt": "Mente Literal"
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!grZy2e3I8sDzD5np"
+}

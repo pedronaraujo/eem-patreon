@@ -1,0 +1,41 @@
+{
+ "_id": "q4yERJffkFjz9RnX",
+ "name": "Impersonations",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "8EfZ3EKVkFDL9UL1",
+ "system": {
+  "description": "<p>O Actor imita com perfeição a voz de qualquer pessoa que já ouviu. Um @SkillCheck[trickery]{Teste de Trapaça} pode ser necessário dependendo da situação ou do que o Actor diz durante a imitação.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Actor (Profissão 1)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "actor",
+   "grau": 1,
+   "auto": {
+    "teste": "trickery"
+   }
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!q4yERJffkFjz9RnX"
+}

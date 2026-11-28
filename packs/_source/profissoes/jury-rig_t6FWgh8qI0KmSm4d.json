@@ -1,0 +1,89 @@
+{
+ "_id": "t6FWgh8qI0KmSm4d",
+ "name": "Jury-Rig",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "Ga7gQwAbVXbwwfv7",
+ "system": {
+  "description": "<p>Ganhe Proficiência em Mecânica. @SkillCheck[tinker]{Teste de Gambiarra}: Uma vez por sessão, conserte temporariamente um item, máquina ou veículo quebrado sem os Materiais ou o tempo necessários. Dura pelo resto do encontro ou da sessão (a critério do Mestre) e não pode ser remendado de novo até ser consertado direito.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Mechanic (Profissão 1)",
+  "class": ""
+ },
+ "effects": [
+  {
+   "_id": "n6DMToM8Dl5dTBRO",
+   "name": "Jury-Rig: Proficiência",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.proficiencies",
+      "type": "add",
+      "value": "Mecânica",
+      "priority": null,
+      "phase": "initial"
+     }
+    ]
+   },
+   "disabled": false,
+   "start": null,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "transfer": true,
+   "statuses": [],
+   "showIcon": 1,
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!items.effects!t6FWgh8qI0KmSm4d.n6DMToM8Dl5dTBRO"
+  }
+ ],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "mechanic",
+   "grau": 1,
+   "auto": {
+    "uso": "sessao",
+    "teste": "tinker",
+    "proficiencia": "Mecânica"
+   }
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!t6FWgh8qI0KmSm4d"
+}

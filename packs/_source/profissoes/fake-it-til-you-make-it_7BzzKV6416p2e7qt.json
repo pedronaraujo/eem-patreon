@@ -1,0 +1,41 @@
+{
+ "_id": "7BzzKV6416p2e7qt",
+ "name": "Fake It Til You Make It",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "Y33D32nSMq6cG0US",
+ "system": {
+  "description": "<p>Duas vezes por sessão, ganhe Vantagem num Teste de Perícia com modificador negativo.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Charlatan (Profissão 1)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "charlatan",
+   "grau": 1,
+   "auto": {
+    "uso": "sessao2"
+   }
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!7BzzKV6416p2e7qt"
+}

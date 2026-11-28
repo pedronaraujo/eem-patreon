@@ -1,0 +1,42 @@
+{
+ "_id": "1i5shKIGEdXY4BLJ",
+ "name": "Rough Up",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "cG3FhLaKeMOxKSFT",
+ "system": {
+  "description": "<p>@SkillCheck[intimidate]{Teste de Intimidação}: Uma vez por sessão, convença um Capanga ou Bruto a recuar mesmo que tenha Negociar 0. Num 5 ou menos, cause Pavor ao alvo.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Gangster (Profissão 1)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "gangster",
+   "grau": 1,
+   "auto": {
+    "uso": "sessao",
+    "teste": "intimidate"
+   }
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!1i5shKIGEdXY4BLJ"
+}

@@ -1,0 +1,43 @@
+{
+ "_id": "SlLTxF0lGpOcX303",
+ "name": "Revive",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "8ussHLGMnw4lJvk6",
+ "system": {
+  "description": "<p>@SkillCheck[tinker]{Teste de Gambiarra} (Desvantagem): Num 12+, traga de volta à vida um personagem que acabou de morrer. Ele sofre uma Lesão Permanente.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Healer (Profissão 3)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "healer",
+   "grau": 3,
+   "auto": {
+    "teste": "tinker",
+    "desvantagem": true,
+    "alvo_min": 12
+   }
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!SlLTxF0lGpOcX303"
+}

@@ -1,0 +1,91 @@
+{
+ "_id": "DO3GEEGo3tjGz5iN",
+ "name": "Functional",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "WJTgqMRPiHzl1QVG",
+ "system": {
+  "description": "<p><em>Choose a Wardrobe</em></p><p>Ganhe +10 de Inventário.</p>",
+  "collapsed": true,
+  "source": "Tycoon"
+ },
+ "effects": [
+  {
+   "_id": "Ns9vLpwm24TgXfmS",
+   "name": "Functional",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.inventory.max",
+      "type": "add",
+      "value": "10",
+      "priority": null,
+      "phase": "initial"
+     }
+    ]
+   },
+   "disabled": false,
+   "start": null,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "transfer": true,
+   "statuses": [],
+   "showIcon": 1,
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!items.effects!DO3GEEGo3tjGz5iN.Ns9vLpwm24TgXfmS"
+  }
+ ],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio",
+   "classe": "tycoon",
+   "grupo": "Choose a Wardrobe",
+   "auto": {
+    "efeitos": [
+     {
+      "key": "system.inventory.max",
+      "type": "add",
+      "value": 10
+     }
+    ]
+   }
+  }
+ },
+ "sort": 4,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!DO3GEEGo3tjGz5iN"
+}

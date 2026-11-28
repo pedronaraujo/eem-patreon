@@ -1,0 +1,104 @@
+{
+ "_id": "jb4rAHk4MLg6s9eS",
+ "name": "Intrusos Errantes: Crystal Caverns",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "RvhlzS0a5zMWSHsC",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Chromadytes</strong>",
+   "weight": 1,
+   "range": [
+    1,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!jb4rAHk4MLg6s9eS.RvhlzS0a5zMWSHsC"
+  },
+  {
+   "_id": "F5KNnUpwnnzcwxLH",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Kaleidoscorpions",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!jb4rAHk4MLg6s9eS.F5KNnUpwnnzcwxLH"
+  },
+  {
+   "_id": "ITwpXCbwgmJ6Kw8p",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "@UUID[Compendium.eem-patreon.adversarios.Actor.4NR3XuZH6OAePvIG]{Magmar}",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!jb4rAHk4MLg6s9eS.ITwpXCbwgmJ6Kw8p"
+  },
+  {
+   "_id": "tBIdoZUqwRuDmCDe",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Stalag Mites",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!jb4rAHk4MLg6s9eS.tBIdoZUqwRuDmCDe"
+  },
+  {
+   "_id": "SJTMIFNzaXhbRQ9A",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "@UUID[Compendium.eem-patreon.adversarios.Actor.EgU6b8xuDJiqJV0x]{Dungeonous Crabs}",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!jb4rAHk4MLg6s9eS.SJTMIFNzaXhbRQ9A"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "WQ3VkKCZBBedPxZS",
+ "sort": 6,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!jb4rAHk4MLg6s9eS"
+}

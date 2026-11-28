@@ -1,0 +1,177 @@
+{
+ "_id": "c0XFhB2cDwYKkANL",
+ "name": "Knight-Errant",
+ "pages": [
+  {
+   "_id": "AKDbxXDIgLz5LFc8",
+   "name": "Visão geral",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<img src=\"systems/land-of-eem-rpg/assets/art/knight.png\" style=\"float:right;max-width:40%;border:none\"><p>Forte, rápido e corajoso, um Cavaleiro Errante é um guerreiro errante que empresta sua espada a uma causa. A cavalaria e o romantismo podem ter murchado e morrido para a maioria nas Terras de Eem, mas não para esses cavaleiros heroicos cuja bravura inspira todos que encontram.</p><p>Jogue como um Cavaleiro Errante se quiser ser um guerreiro habilidoso montado a cavalo que lidera o grupo.</p><p><strong>Coragem:</strong> 15+Tino &nbsp; <strong>Pavor:</strong> 1d10</p><p><em>Fonte: Livro Básico</em></p>"
+   },
+   "sort": 0,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!c0XFhB2cDwYKkANL.AKDbxXDIgLz5LFc8",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "n5ZS5JudVn0VGCeR",
+   "name": "Benefícios",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Choose Equipment</h2><p>Cavaleiros Errantes começam o jogo com um item Magnífico (pág. 82).</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.1LT06mmTSDHmF4OI]{Arma Magnífica}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.P2ELOz6hkD5mu9SN]{Peitoral Magnífico}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.woeyjMfCDxPQmL6a]{Estandarte Magnífico}</p><h2>Choose a Steed</h2><p>Todo Cavaleiro Errante tem uma montaria para percorrer as estradas e carregá-lo para a batalha. Enquanto montado, um Cavaleiro Errante não fica Cansado por viajar. Fora de Habilidades especiais, montarias não atacam em Combate e nada as fere, exceto em circunstâncias narrativas extremas (a critério do Mestre). Devido à natureza apertada de masmorras e afins, montarias geralmente não entram e devem ser deixadas do lado de fora.</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.BlT7wim9iiS1eo1N]{Mucklands Pony}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.FNLWQiyMyZygy5VC]{Bogrillian Tortoise}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.3gdyuI5hGa6c3vrf]{Zozo Bird}</p>"
+   },
+   "sort": 100000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!c0XFhB2cDwYKkANL.n5ZS5JudVn0VGCeR",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "MtxMdUPZd34UL1ff",
+   "name": "Habilidades",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Nível 1</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.wcKPgQxw4KfADLz9]{Wayfarer}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.WqGp3a9piwieX2Su]{Inspiring Orders}</p><h2>Nível 2</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.y9Z2zvsE7RoFNFOb]{Tactical Combat}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.UDWdl3jANmLMaDa0]{Feat of Strength}</p><h2>Nível 3</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.ZsI7aOh3sHlLTJA8]{Discerning Eye}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.uWRxYDK8olXtYAce]{Sworn Protector}</p><h2>Nível 4</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.Tr1agwm2gZw93r2D]{Martial Prowess}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.7E1YsLq8Zki8Gixs]{Faithful Steed}</p><h2>Nível 5</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.tmE8hWK7UVPHdaBg]{Worldwise}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.hIyTydgVxp2bKqOd]{Sweeping Strikes}</p><h2>Nível 6</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.gwoRs7PnoG0MkQFG]{Shrug it Off}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.PXFkOdzXv0T2xrww]{War Stories}</p><h2>Nível 7</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.fCI13tAkvKyHrELK]{Duel}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.IJSXTzylesn8Hn4g]{Oathbearer}</p><h2>Nível 8</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.M8c4Ydkg6s49NW1r]{Mighty Blow}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.Qm0MCWs4N3bZd14E]{Commanding Presence}</p><h2>Nível 9</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.4aeYPfCHw4HtjdXg]{Second Skin}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.JhZ5CXGEhMoQ7DG0]{Hero of the People}</p><h2>Nível 10</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.kw9pYA1kwf32hHRj]{Legendary Item}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.464yc9HDewPf3VNx]{Called Shot}</p>"
+   },
+   "sort": 200000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!c0XFhB2cDwYKkANL.MtxMdUPZd34UL1ff",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "Wdftdbdhk0xCD68c",
+   "name": "História",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Biografia</h2><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.BHZSUyZi5QsfQ2OY]</p><h2>Ideais</h2><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.loH9Zl5xc8tINu3j]</p><h2>Defeitos</h2><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.mSnwkOdJt22Yh7sH]</p><h2>Missão Pessoal</h2><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.MKSqXlWDTeua4pHG]</p><h2>Relacionamentos</h2><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.UFiNUjgePqyyDTeT]</p><p><strong>Aliado:</strong> Talvez um velho amigo de guerra, um ferreiro habilidoso ou um guarda da cidade de confiança.</p><p><strong>Rival:</strong> Talvez um inimigo jurado, um cavaleiro invejoso ou um caçador de recompensas.</p>"
+   },
+   "sort": 400000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!c0XFhB2cDwYKkANL.Wdftdbdhk0xCD68c",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  }
+ ],
+ "folder": "H2ByY0k3WKsQJKep",
+ "sort": 3,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!journal!c0XFhB2cDwYKkANL",
+ "categories": []
+}

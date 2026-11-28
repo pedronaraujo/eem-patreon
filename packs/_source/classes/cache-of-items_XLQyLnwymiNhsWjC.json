@@ -1,0 +1,44 @@
+{
+ "_id": "XLQyLnwymiNhsWjC",
+ "name": "Cache of Items",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "WJTgqMRPiHzl1QVG",
+ "system": {
+  "description": "<p>No início da sessão, role um item Magnífico e três itens Mundanos.</p>",
+  "collapsed": true,
+  "level": 9,
+  "source": "Tycoon",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "tycoon",
+   "nivel": 9,
+   "nome_pt": null,
+   "auto": {
+    "uso": "inicio_sessao",
+    "tabela": "mundano",
+    "tabela_qtd": 3
+   }
+  }
+ },
+ "sort": 190,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!XLQyLnwymiNhsWjC"
+}

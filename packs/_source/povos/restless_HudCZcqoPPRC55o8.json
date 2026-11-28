@@ -1,0 +1,36 @@
+{
+ "_id": "HudCZcqoPPRC55o8",
+ "name": "Restless",
+ "type": "quirk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/quirk.webp",
+ "folder": "csRhr8bC4GZclmt9",
+ "system": {
+  "description": "<p>Se o PJ não viajar pelo menos 5 Hexágonos numa sessão, começa a próxima sessão com –1 Ponto de Missão.</p>",
+  "collapsed": true,
+  "source": "Cultural"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "peculiaridade",
+   "povo": "dweorg",
+   "nome_pt": null
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!HudCZcqoPPRC55o8"
+}

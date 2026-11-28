@@ -1,0 +1,119 @@
+{
+ "_id": "xbqZovikPDCkC0ER",
+ "name": "Rascal: Defeitos",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "SrIUbzugynmMeBvm",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Dedurar alguém.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!xbqZovikPDCkC0ER.SrIUbzugynmMeBvm"
+  },
+  {
+   "_id": "OOm603NMgoxTDH7o",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Fugir como um covarde.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!xbqZovikPDCkC0ER.OOm603NMgoxTDH7o"
+  },
+  {
+   "_id": "G9Ljadz8X1XyB03f",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Apostar mesmo contra as chances.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!xbqZovikPDCkC0ER.G9Ljadz8X1XyB03f"
+  },
+  {
+   "_id": "KrSt6iQDBpSCATXC",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Mentir quando sei que não deveria.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!xbqZovikPDCkC0ER.KrSt6iQDBpSCATXC"
+  },
+  {
+   "_id": "YUyqgH50qBPOvZPU",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Abusar da hospitalidade.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!xbqZovikPDCkC0ER.YUyqgH50qBPOvZPU"
+  },
+  {
+   "_id": "80OrsHWGjNCsknaW",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Esconder segredos ou saques de um PNJ.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!xbqZovikPDCkC0ER.80OrsHWGjNCsknaW"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "LKaHsuEatPsNgQ0V",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!xbqZovikPDCkC0ER"
+}

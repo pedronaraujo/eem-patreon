@@ -1,0 +1,46 @@
+{
+ "_id": "hjHvhhZ3cJ3jr7rT",
+ "name": "Lifting Laughter",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "CY7cADmXtsR1OxIP",
+ "system": {
+  "description": "<p>A cada sessão, fora de Conflito, cure um aliado em [[/r 1d8]] de Coragem.</p>",
+  "collapsed": true,
+  "source": "Cultural"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "flitterfolk",
+   "nome_pt": null,
+   "auto": {
+    "uso": "cada_sessao",
+    "rolar": [
+     {
+      "rotulo": "Cura",
+      "formula": "1d8",
+      "tipo": "cura"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!hjHvhhZ3cJ3jr7rT"
+}

@@ -1,0 +1,39 @@
+{
+ "_id": "I9I2DBiULtff1umZ",
+ "name": "Former Life",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "3vGEet0JAe5EH1Q6",
+ "system": {
+  "description": "<p>Escolha o povo do PJ antes de virar mutant. O PJ tem um Benefício de Povo do seu Povo original.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "mutant",
+   "nome_pt": null,
+   "auto": {
+    "beneficio_outro_povo": true
+   }
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!I9I2DBiULtff1umZ"
+}

@@ -1,0 +1,149 @@
+{
+ "_id": "SLZj1rp5MhMyYWZ0",
+ "name": "Rascal: Relacionamentos",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "AMXlyzIXoXPXpHZ8",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "________ é gente boa, mas precisa aprender que a vida não é um morango.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!SLZj1rp5MhMyYWZ0.AMXlyzIXoXPXpHZ8"
+  },
+  {
+   "_id": "4HW0WpAnQzAjU2sS",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "________ conhece meus segredos mais sombrios, então preciso descobrir os dele.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!SLZj1rp5MhMyYWZ0.4HW0WpAnQzAjU2sS"
+  },
+  {
+   "_id": "ORSpIACuQUyQnPgG",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "________ me dedurou no passado, e ainda não superei isso direito.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!SLZj1rp5MhMyYWZ0.ORSpIACuQUyQnPgG"
+  },
+  {
+   "_id": "J3oWsJOXECLE1uBf",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "________ me irrita tanto que não sei se devo dar um soco ou um beijo nele!",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!SLZj1rp5MhMyYWZ0.J3oWsJOXECLE1uBf"
+  },
+  {
+   "_id": "xfsPR8OPdkY1LrIc",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "________ é um tolo, mas eu também sou. Então seremos tolos juntos!",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!SLZj1rp5MhMyYWZ0.xfsPR8OPdkY1LrIc"
+  },
+  {
+   "_id": "rWRCNaq43ueiEW0l",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "________ acha que ainda estou em dívida, mas quando é que vai ser o suficiente?",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!SLZj1rp5MhMyYWZ0.rWRCNaq43ueiEW0l"
+  },
+  {
+   "_id": "SqJgtmcvAYuGyqXk",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "________ e eu éramos unha e carne, mas agora não conversamos muito e não sei por quê.",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!SLZj1rp5MhMyYWZ0.SqJgtmcvAYuGyqXk"
+  },
+  {
+   "_id": "KcTR4n6Ssr4ldaoA",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "________ é gentil, corajoso e verdadeiro… então por que é meu amigo?",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!SLZj1rp5MhMyYWZ0.KcTR4n6Ssr4ldaoA"
+  }
+ ],
+ "formula": "1d8",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "LKaHsuEatPsNgQ0V",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!SLZj1rp5MhMyYWZ0"
+}

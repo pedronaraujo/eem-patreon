@@ -1,0 +1,43 @@
+{
+ "_id": "U6kPVnz2u9DF4ESm",
+ "name": "Barfly",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "vanX67BxaHSzU3Sh",
+ "system": {
+  "description": "<p>Tavernas por todo canto são como segundas casas para o Malandro. @SkillCheck[realms]{Teste de Terras}: Uma vez por sessão, invente uma taverna para visitar nas Terras de Eem, mesmo no meio do nada. O taverneiro responderá a uma pergunta qualquer, e pelo menos um PNJ aleatório estará presente.</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> Nos pântanos remotos do Lamaçal, os PJs se perdem enquanto procuram uma bruxa local.</p><p><strong>Solução do PJ.</strong> — Acho que o Barril Flutuante é por aqui! Talvez o taverneiro saiba algo sobre a bruxa?</p></blockquote>",
+  "collapsed": true,
+  "level": 3,
+  "source": "Rascal",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "rascal",
+   "nivel": 3,
+   "nome_pt": "Freguês De Bar",
+   "auto": {
+    "uso": "sessao",
+    "teste": "realms"
+   }
+  }
+ },
+ "sort": 130,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!U6kPVnz2u9DF4ESm"
+}

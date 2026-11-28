@@ -1,0 +1,89 @@
+{
+ "_id": "IJIAreO3t0iGTShy",
+ "name": "Puppet Show",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "4uN6Ipa41IznWWpQ",
+ "system": {
+  "description": "<p>Ganhe a Proficiência Marionetes. O Puppeteer tem os materiais para fazer marionetes elaboradas. @SkillCheck[charm]{Teste de Charme}: Uma vez por sessão, apresente um teatro de marionetes. Pode ser para entreter uma plateia, mas também para ilustrar um argumento e convencer um PNJ.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Puppeteer (Profissão 1)",
+  "class": ""
+ },
+ "effects": [
+  {
+   "_id": "Kopgmchs8lggBcl8",
+   "name": "Puppet Show: Proficiência",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.proficiencies",
+      "type": "add",
+      "value": "Marionetes",
+      "priority": null,
+      "phase": "initial"
+     }
+    ]
+   },
+   "disabled": false,
+   "start": null,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "transfer": true,
+   "statuses": [],
+   "showIcon": 1,
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!items.effects!IJIAreO3t0iGTShy.Kopgmchs8lggBcl8"
+  }
+ ],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "puppeteer",
+   "grau": 1,
+   "auto": {
+    "uso": "sessao",
+    "teste": "charm",
+    "proficiencia": "Marionetes"
+   }
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!IJIAreO3t0iGTShy"
+}

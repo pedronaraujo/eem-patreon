@@ -1,0 +1,89 @@
+{
+ "_id": "CLqoIFk8uMRopXZd",
+ "name": "Pungeon: Esporos do Lichenthrope",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "erXZNXMuQVQIiUhu",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Você contraiu Lichenthropy. Tem 7 dias para achar uma cura ou vira planta-lobisomem!",
+   "weight": 1,
+   "range": [
+    1,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!CLqoIFk8uMRopXZd.erXZNXMuQVQIiUhu"
+  },
+  {
+   "_id": "VOiUOXEAYrFOdwR9",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Você fica atordoado e se dobra num acesso de tosse e chiado.",
+   "weight": 1,
+   "range": [
+    3,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!CLqoIFk8uMRopXZd.VOiUOXEAYrFOdwR9"
+  },
+  {
+   "_id": "gFAroqY0bmhFYgTJ",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "–1 em todas as ações nesta rodada e na próxima.",
+   "weight": 1,
+   "range": [
+    6,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!CLqoIFk8uMRopXZd.gFAroqY0bmhFYgTJ"
+  },
+  {
+   "_id": "OgNskylpiP4QAw8j",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Nada acontece, e os esporos não afetam você até o fim do encontro.",
+   "weight": 1,
+   "range": [
+    9,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!CLqoIFk8uMRopXZd.OgNskylpiP4QAw8j"
+  }
+ ],
+ "formula": "1d12",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "lrIiWCyHehvhpEdc",
+ "sort": 5,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!CLqoIFk8uMRopXZd"
+}

@@ -1,0 +1,36 @@
+{
+ "_id": "UgLFVA4nbz2E6tiM",
+ "name": "Nearsighted",
+ "type": "quirk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/quirk.webp",
+ "folder": "rlbEi3uvxB4cNx6q",
+ "system": {
+  "description": "<p>Muçaros vêm de uma terra empoeirada e de baixa visibilidade. O PJ tem Deficiência em Ver Objetos Distantes.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "peculiaridade",
+   "povo": "shryms",
+   "nome_pt": "Míope"
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!UgLFVA4nbz2E6tiM"
+}

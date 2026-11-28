@@ -1,0 +1,92 @@
+{
+ "_id": "4NR3XuZH6OAePvIG",
+ "name": "Magmar",
+ "type": "adversary",
+ "img": "systems/land-of-eem-rpg/assets/tokens/adversary.webp",
+ "folder": "JY7t69dAkVhMb2qf",
+ "system": {
+  "actions": 2,
+  "attack": 1,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 11,
+   "value": 11
+  },
+  "defense": -2,
+  "description": "<p class=\"eem-fonte\"><em>Under Mucklands Adversaries</em> · Criatura · <strong>Nível</strong> 3–10 · <strong>Classes</strong> Cp, B, Cm</p><p>Seres de magma vivo que se fundem e comungam na rocha borbulhante e fervente do núcleo de Eem. Os magmar nadam pelas correntes de sistemas de lava ativos e saem do calor derretido só para procurar presas ou defender seus territórios. Conseguem moldar o corpo viscoso em várias formas e, embora raramente deixem os corpos de magma e lava, podem se juntar para formar rios de magmar que atravessam a paisagem. Embora muitas vezes apareçam nos mesmos lugares que os volcanoids, as duas criaturas não são parentes e vivem em conflito.</p><p><strong>Nomes:</strong> Maglar, Var, Moltang, Grom</p><h3>Habilidades</h3><p><strong class=\"ability\">Hot Viscosity</strong> Imune a fogo e calor. Sofre metade do Pavor de armas à distância. Atacantes corpo a corpo sofrem 2 de Pavor contra o magmar.</p><p><strong class=\"ability\">Maw of Magma</strong> Em um Acerto 9–11, o alvo fica <a class=\"eem-cond\" data-eem-condicao=\"burning\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> QUEIMANDO</a>, e num Acerto Crítico também fica <a class=\"eem-cond\" data-eem-condicao=\"engulfed\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> ENGOLFADO</a>.</p><p><strong class=\"ability\">Boiling Point</strong> Ao ser derrotado, o magmar explode numa rajada que causa Pavor a todos os alvos em Curta distância.</p><h3>Vulnerabilidades</h3><p>Magmar sofrem o dobro de Pavor de efeitos de frio.</p><h3>Social</h3><p>Os magmar são um só com o magma e protegem muito seus lares vulcânicos. Raramente lidam com o povo, a não ser quando estão com fome de matéria orgânica. Suas vozes são como lava borbulhando, e quando se zangam seus gritos são erupções estrondosas. Aliás, os magmar têm pavio curto. Detestam acordos e preferem atacar a se fazer de bonzinhos.</p><h3>Combate</h3><p>Os magmar estendem tentáculos de magma e abrem as bocarras para devorar. Preferem ficar no conforto de seus lares de lava, mas se aventuram um pouco para fora. Grupos e hordas de magmar são perigosos porque se coordenam para formar rios de lava que cercam inimigos ou percorrem longas distâncias.</p><h3>Derrota</h3><p>Os magmar esquentam cada vez mais até chegar ao ponto de ebulição e entrar em erupção.</p><h3>Vitória</h3><p>Os magmar costumam lutar só para defender sua terra ou se alimentar de matéria orgânica, então um PJ derrotado tem sorte se escapar com vida.</p>",
+  "dread": "1d10",
+  "dreadDie": "d10",
+  "dreadMod": 0,
+  "keywords": [
+   "Qualquer Tamanho",
+   "Qualquer Número"
+  ],
+  "level": 3,
+  "parley": "1 (D)",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Magmar",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/land-of-eem-rpg/assets/tokens/adversary.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 11,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-patreon": {
+   "fonte": "Under Mucklands Adversaries",
+   "nivel": "3–10",
+   "classes": [
+    "G",
+    "B",
+    "C"
+   ],
+   "auto": [
+    {
+     "nome": "Maw of Magma",
+     "condicoes": [
+      "burning",
+      "engulfed"
+     ]
+    }
+   ]
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!4NR3XuZH6OAePvIG"
+}

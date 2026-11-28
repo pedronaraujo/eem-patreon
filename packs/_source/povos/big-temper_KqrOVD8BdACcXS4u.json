@@ -1,0 +1,39 @@
+{
+ "_id": "KqrOVD8BdACcXS4u",
+ "name": "Big Temper",
+ "type": "quirk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/quirk.webp",
+ "folder": "zlPBAg4Vz309nHdx",
+ "system": {
+  "description": "<p>Bugbears têm reputação de terem pavio curto. Quando insultado, humilhado ou ameaçado, faça um @SkillCheck[mettle]{Teste de Brio} ou comece uma briga.</p>",
+  "collapsed": true,
+  "source": "Cultural"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "peculiaridade",
+   "povo": "bugbears",
+   "nome_pt": "Pavio Curto",
+   "auto": {
+    "teste": "mettle"
+   }
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!KqrOVD8BdACcXS4u"
+}

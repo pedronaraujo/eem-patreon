@@ -1,0 +1,42 @@
+{
+ "_id": "1fcamg9h7fMRg5FC",
+ "name": "Wayfinder",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "NmnGH6WYTq1xaoQF",
+ "system": {
+  "description": "<p>O Pilgrim encontra uma Descoberta num Teste de Viagem 11+. Uma vez por sessão, rerrole um Teste de Viagem, ou deixe um aliado rerrolar o dele.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Pilgrim (Profissão 1)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "pilgrim",
+   "grau": 1,
+   "auto": {
+    "uso": "sessao",
+    "rerrolar": true
+   }
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!1fcamg9h7fMRg5FC"
+}

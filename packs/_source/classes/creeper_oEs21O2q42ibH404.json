@@ -1,0 +1,39 @@
+{
+ "_id": "oEs21O2q42ibH404",
+ "name": "Creeper",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "5D6XSIPSxLKX3NZ0",
+ "system": {
+  "description": "<p><em>Choose a Familiar</em></p><p>(Minúsculo/Pequeno — moonrat, Mucklands bat, singe viper etc.) Uma vez por sessão, o familiar rastejante pode se esgueirar, espionar ou fazer reconhecimento sem ser visto em um local fechado.</p>",
+  "collapsed": true,
+  "source": "Witch"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio",
+   "classe": "witch",
+   "grupo": "Choose a Familiar",
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!oEs21O2q42ibH404"
+}

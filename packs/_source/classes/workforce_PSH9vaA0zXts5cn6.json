@@ -1,0 +1,43 @@
+{
+ "_id": "PSH9vaA0zXts5cn6",
+ "name": "Workforce",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "0yxRtP7naZDELFu6",
+ "system": {
+  "description": "<p>Trabalhos grandes exigem músculo e experiência extras. @SkillCheck[inspire]{Teste de Inspirar}: Uma vez por sessão, convoque uma grande força de trabalho para construir, cavar ou realizar alguma outra tarefa grande.</p>",
+  "collapsed": true,
+  "level": 8,
+  "source": "Dungeoneer",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "dungeoneer",
+   "nivel": 8,
+   "nome_pt": "Mão De Obra",
+   "auto": {
+    "uso": "sessao",
+    "teste": "inspire"
+   }
+  }
+ },
+ "sort": 181,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!PSH9vaA0zXts5cn6"
+}

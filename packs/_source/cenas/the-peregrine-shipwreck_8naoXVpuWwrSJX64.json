@@ -1,0 +1,40 @@
+{
+ "_id": "8naoXVpuWwrSJX64",
+ "name": "The Peregrine Shipwreck",
+ "active": false,
+ "navigation": false,
+ "navOrder": 2,
+ "background": {
+  "src": "modules/eem-patreon/assets/mapas/peregrine-shipwreck.webp"
+ },
+ "width": 3300,
+ "height": 2550,
+ "padding": 0.05,
+ "grid": {
+  "type": 0,
+  "size": 100
+ },
+ "tokenVision": false,
+ "fog": {
+  "exploration": false
+ },
+ "thumb": "modules/eem-patreon/assets/mapas/peregrine-shipwreck.webp",
+ "folder": null,
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!scenes!8naoXVpuWwrSJX64"
+}

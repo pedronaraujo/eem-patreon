@@ -1,0 +1,39 @@
+{
+ "_id": "xmW8ijL91zKVX3nj",
+ "name": "Mount",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "chtIeKLAsfI5UOGu",
+ "system": {
+  "description": "<p><em>Equine Body</em></p><p>Unicorns carregam confortavelmente 1 passageiro e ficam Sobrecarregados com mais passageiros.</p>",
+  "collapsed": true,
+  "source": "Unicorn"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio",
+   "classe": "unicorn",
+   "grupo": "Equine Body",
+   "auto": {
+    "passivo": true
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!xmW8ijL91zKVX3nj"
+}

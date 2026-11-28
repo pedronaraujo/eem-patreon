@@ -1,0 +1,102 @@
+{
+ "_id": "84YEz92oTxbe7hzm",
+ "name": "Guards",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "WJTgqMRPiHzl1QVG",
+ "system": {
+  "description": "<p>Uma dupla de guarda-costas pessoais que protege o Tycoon do perigo. A Defesa do Tycoon é substituída pela Defesa dos guardas (–1). Duas vezes por sessão, os guardas podem Bloquear [[/r 1d6]] de Pavor. Os guardas são Derrotados quando o Tycoon é Derrotado.</p>",
+  "collapsed": true,
+  "level": 2,
+  "source": "Tycoon",
+  "class": ""
+ },
+ "effects": [
+  {
+   "_id": "eG04wi7W8kb6QaL8",
+   "name": "Guards",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.defense",
+      "type": "override",
+      "value": "-1",
+      "priority": null,
+      "phase": "initial"
+     }
+    ]
+   },
+   "disabled": false,
+   "start": null,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "transfer": true,
+   "statuses": [],
+   "showIcon": 1,
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!items.effects!84YEz92oTxbe7hzm.eG04wi7W8kb6QaL8"
+  }
+ ],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "tycoon",
+   "nivel": 2,
+   "nome_pt": null,
+   "auto": {
+    "uso": "sessao2",
+    "efeitos": [
+     {
+      "key": "system.defense",
+      "type": "override",
+      "value": -1
+     }
+    ],
+    "rolar": [
+     {
+      "rotulo": "Bloqueio dos guardas",
+      "formula": "1d6",
+      "tipo": "bloqueio"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 120,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!84YEz92oTxbe7hzm"
+}

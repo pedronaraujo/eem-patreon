@@ -1,0 +1,119 @@
+{
+ "_id": "IPVws9hIr1Wd09Er",
+ "name": "Cogumelos Raros do Mushroom Maze",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "osY3mKmGrtKK1wM0",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Jumbo helix",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!IPVws9hIr1Wd09Er.osY3mKmGrtKK1wM0"
+  },
+  {
+   "_id": "N1aUa5iQ3me8kGWJ",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Bulbed lattice",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!IPVws9hIr1Wd09Er.N1aUa5iQ3me8kGWJ"
+  },
+  {
+   "_id": "YGbYP5MwofVJoIp5",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Dancing milkcap",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!IPVws9hIr1Wd09Er.YGbYP5MwofVJoIp5"
+  },
+  {
+   "_id": "3o7tSIwXfCYCd9rB",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Mottled black cap",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!IPVws9hIr1Wd09Er.3o7tSIwXfCYCd9rB"
+  },
+  {
+   "_id": "yjojztfAJ5L6LlZc",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Skycap",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!IPVws9hIr1Wd09Er.yjojztfAJ5L6LlZc"
+  },
+  {
+   "_id": "OW1ZDHbcj9fRBffR",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Onion top",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!IPVws9hIr1Wd09Er.OW1ZDHbcj9fRBffR"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "WQ3VkKCZBBedPxZS",
+ "sort": 16,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!IPVws9hIr1Wd09Er"
+}

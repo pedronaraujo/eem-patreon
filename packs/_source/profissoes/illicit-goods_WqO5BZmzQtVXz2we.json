@@ -1,0 +1,42 @@
+{
+ "_id": "WqO5BZmzQtVXz2we",
+ "name": "Illicit Goods",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "76vwijGQjlfiAVtS",
+ "system": {
+  "description": "<p>@SkillCheck[realms]{Teste de Terras}: Uma vez por sessão, o Smuggler pode revelar um item raro ou incomum do Inventário. Sofra Desvantagem para revelar um item Mágico com propriedade de uso único.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Smuggler (Profissão 3)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "smuggler",
+   "grau": 3,
+   "auto": {
+    "uso": "sessao",
+    "teste": "realms"
+   }
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!WqO5BZmzQtVXz2we"
+}

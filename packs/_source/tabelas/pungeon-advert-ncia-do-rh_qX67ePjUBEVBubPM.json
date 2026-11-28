@@ -1,0 +1,119 @@
+{
+ "_id": "qX67ePjUBEVBubPM",
+ "name": "Pungeon: Advertência do RH",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "MYkSvj9JvB3je1Oh",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Seu comportamento grave merece 2 advertências por escrito. Role duas vezes.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!qX67ePjUBEVBubPM.MYkSvj9JvB3je1Oh"
+  },
+  {
+   "_id": "RiWiAwfVEXpDQCJk",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Puxão de Orelha: você sofre [[/r 1d6]] de Pavor.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!qX67ePjUBEVBubPM.RiWiAwfVEXpDQCJk"
+  },
+  {
+   "_id": "kUJJ8fSwABIcQt34",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Plano de Melhoria de Desempenho: você não pode mentir nem trapacear até o fim da aventura.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!qX67ePjUBEVBubPM.kUJJ8fSwABIcQt34"
+  },
+  {
+   "_id": "PEOx5k6HvBPDk2jj",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Reportar ao Chefe: se alguém tentar se esgueirar, você precisa anunciar isso para o mundo.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!qX67ePjUBEVBubPM.PEOx5k6HvBPDk2jj"
+  },
+  {
+   "_id": "14jpICjCSqZW7DR9",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Serviço Comunitário: você precisa doar um item do seu inventário para os achados e perdidos.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!qX67ePjUBEVBubPM.14jpICjCSqZW7DR9"
+  },
+  {
+   "_id": "0mybErNWIB7BzYF0",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Controle da Raiva: você causa –1 de Pavor até o fim da aventura.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!qX67ePjUBEVBubPM.0mybErNWIB7BzYF0"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "lrIiWCyHehvhpEdc",
+ "sort": 6,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!qX67ePjUBEVBubPM"
+}

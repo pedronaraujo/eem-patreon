@@ -1,0 +1,59 @@
+{
+ "_id": "7C6MZZV7cNHTUz1w",
+ "name": "The Great and Powerful Manseeny",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "iuNCfpgCVtM4no8w",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Maldição: role na tabela de Maldições.",
+   "weight": 1,
+   "range": [
+    1,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!7C6MZZV7cNHTUz1w.iuNCfpgCVtM4no8w"
+  },
+  {
+   "_id": "QtVNIbNVI2wJm6yE",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Bênção: role na tabela de Bênçãos.",
+   "weight": 1,
+   "range": [
+    4,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!7C6MZZV7cNHTUz1w.QtVNIbNVI2wJm6yE"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "3UuOGZtn64z27cPP",
+ "sort": 24,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!7C6MZZV7cNHTUz1w"
+}

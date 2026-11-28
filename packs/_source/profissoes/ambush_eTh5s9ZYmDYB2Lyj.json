@@ -1,0 +1,43 @@
+{
+ "_id": "eTh5s9ZYmDYB2Lyj",
+ "name": "Ambush",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "1mNxrIhADfWp6Duq",
+ "system": {
+  "description": "<p>O Bandit sempre ataca primeiro na primeira rodada de Combate. @SkillCheck[sneak]{Teste de Furtividade}: Uma vez por sessão, arme uma emboscada contra alvo(s) desavisado(s). Num Conflito, em um 6+, todo o grupo do Bandit também pode atacar primeiro na primeira rodada de Combate.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Bandit (Profissão 2)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "bandit",
+   "grau": 2,
+   "auto": {
+    "uso": "sessao",
+    "teste": "sneak",
+    "alvo_min": 6
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!eTh5s9ZYmDYB2Lyj"
+}

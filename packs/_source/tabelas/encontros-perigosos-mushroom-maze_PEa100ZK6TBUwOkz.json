@@ -1,0 +1,209 @@
+{
+ "_id": "PEa100ZK6TBUwOkz",
+ "name": "Encontros Perigosos: Mushroom Maze",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "ng4hXD7GXI8cPq1q",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Uma longa trilha de terra feita por mushrums serpenteia por uma montanha de cogumelos. O perigo maior são os esporos de zagnoth, que ardem se tocados, causando [[/r 1d8]] de Pavor. @SkillCheck[mettle]{Teste de Brio}: com 5 ou menos, o alvo fica <a class=\"eem-cond\" data-eem-condicao=\"paralyzed\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> PARALISADO</a>. Moscas-roedoras infestam a área e se alimentam das presas paralisadas.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!PEa100ZK6TBUwOkz.ng4hXD7GXI8cPq1q"
+  },
+  {
+   "_id": "aJmoPJJLzblESXDe",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um túnel em saca-rolhas, cheio de subidas, ladeado de chapéus-de-sapo coloridos. Um coletor de chapéus-de-sapo <strong>mushrum</strong> perdido, chamado Keelo, está assustado e precisa de ajuda para sair do Mushroom Maze.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!PEa100ZK6TBUwOkz.aJmoPJJLzblESXDe"
+  },
+  {
+   "_id": "vCI3q0t5EL1rGTei",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Uma caverna vasta coberta por uma teia gigante de micélio. O temido <strong>zarakna'rawr</strong> pôs ovos aqui, que pulsam em ninhadas pelo chão. Perturbá-los faz eclodir filhotes famintos (como moppet spider N3-B).",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!PEa100ZK6TBUwOkz.vCI3q0t5EL1rGTei"
+  },
+  {
+   "_id": "HQn8k6xCTbPQ0Fxv",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "A Cluttercap Cavern, uma caverna em que o teto e o chão são ligados por centenas de pilares estreitos de cogumelos chamados cluttercaps. Andar aqui é como atravessar um trepa-trepa caótico onde hordas de @UUID[Compendium.eem-patreon.adversarios.Actor.dvIkliJcitxMPswR]{reegaldeeks} fazem ninho.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!PEa100ZK6TBUwOkz.HQn8k6xCTbPQ0Fxv"
+  },
+  {
+   "_id": "A9lL1zwr0rpyMDjb",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Uma velha ponte de pedra numa fenda estreita entre a base de duas árvores de chapéu-de-sapo gigantes, que os moradores chamam de The Gnarlybells. O lugar é habitado por um troll mal-humorado chamado Steadmun, que não recebe um pedágio decente há anos. Ele gosta de comida e de itens.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!PEa100ZK6TBUwOkz.A9lL1zwr0rpyMDjb"
+  },
+  {
+   "_id": "ZSzdjeoCY238Cwqp",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Gremlins</strong> perdidos, que entraram na Fungal Jungle como clandestinos num barco, ficam radiantes de ver os PJs… porque eles devem ter tecnologia gostosa!",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!PEa100ZK6TBUwOkz.ZSzdjeoCY238Cwqp"
+  },
+  {
+   "_id": "jCCCu8EAib5UHKdr",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um bando errante de <strong>spongosaurs</strong> tenta surrupiar a comida das mochilas dos PJs. Se os PJs revidarem, os spongosaurs atacam.",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!PEa100ZK6TBUwOkz.jCCCu8EAib5UHKdr"
+  },
+  {
+   "_id": "zVZ2BRhaL1u0i8Q7",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um <strong>snagbunny</strong> curioso pula atrás dos PJs enquanto viajam. Ele tenta ser fofo, piscando os olhos, rolando para ganhar carinho na barriga etc. Se os PJs caírem nessa, uma horda de snagbunnies surge para atacar.",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!PEa100ZK6TBUwOkz.zVZ2BRhaL1u0i8Q7"
+  },
+  {
+   "_id": "wH3sz3Tl1CtJNaRc",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "@SkillCheck[nimbleness]{Teste de Agilidade} para evitar um fosso-armadilha coberto de folhas. Se alguém cair, aparece uma patrulha de caçadores mushrum, prontos para pegar a presa.",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!PEa100ZK6TBUwOkz.wH3sz3Tl1CtJNaRc"
+  },
+  {
+   "_id": "p4udvXUu3DoBPF3t",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Há um zumbido terrível, e uma nuvem de moscas-roedoras passa pela paisagem.",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!PEa100ZK6TBUwOkz.p4udvXUu3DoBPF3t"
+  },
+  {
+   "_id": "IkUIHr6KjOaYCvWQ",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Parece que dweorgs estão pedindo socorro ao longe, mas se os PJs forem investigar, são emboscados por @UUID[Compendium.eem-patreon.adversarios.Actor.aMczb7yOEy46avPf]{pitwhistlers}.",
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!PEa100ZK6TBUwOkz.IkUIHr6KjOaYCvWQ"
+  },
+  {
+   "_id": "DvRZQFDaTOR7bM7l",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um caminho de pedra desce até uma clareira. @SkillCheck[perception]{Teste de Percepção} para notar ossos por perto. As pedras são, na verdade, uma família de @UUID[Compendium.eem-patreon.adversarios.Actor.GrigoaHgaNqCDmfE]{gobblestones} prontos para comer.",
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!PEa100ZK6TBUwOkz.DvRZQFDaTOR7bM7l"
+  }
+ ],
+ "formula": "1d12",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "WQ3VkKCZBBedPxZS",
+ "sort": 13,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!PEa100ZK6TBUwOkz"
+}

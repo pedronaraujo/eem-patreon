@@ -1,0 +1,42 @@
+{
+ "_id": "NE3wFrTi2rwU7oks",
+ "name": "Hot Shot Ace",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "mZ8LDgLdgrYPi0V9",
+ "system": {
+  "description": "<p>Uma vez por sessão, faça um @SkillCheck[charm]{Teste de Charme} no lugar de outra Perícia Social ou de Saber.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Pilot (Profissão 2)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "pilot",
+   "grau": 2,
+   "auto": {
+    "uso": "sessao",
+    "teste": "charm"
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!NE3wFrTi2rwU7oks"
+}

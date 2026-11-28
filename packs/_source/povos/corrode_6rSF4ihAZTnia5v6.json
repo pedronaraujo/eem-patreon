@@ -1,0 +1,40 @@
+{
+ "_id": "6rSF4ihAZTnia5v6",
+ "name": "Corrode",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "WHGG1EsTuAqNDSRG",
+ "system": {
+  "description": "<p>@SkillCheck[vitality]{Teste de Vitalidade}: Uma vez por sessão, destrua um item Mundano de 3 Espaços ou menos.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "mung",
+   "nome_pt": null,
+   "auto": {
+    "uso": "sessao",
+    "teste": "vitality"
+   }
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!6rSF4ihAZTnia5v6"
+}

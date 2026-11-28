@@ -1,0 +1,42 @@
+{
+ "_id": "IY8yJ5E1yZgkCos9",
+ "name": "Rune Words (Level 2)",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "ThPTuahMUQwRm3VR",
+ "system": {
+  "description": "<p>Role 4, escolha 2, ou escolha 1 e role 2 palavras rúnicas da lista de Nível 2.</p>",
+  "collapsed": true,
+  "level": 2,
+  "source": "Wizard",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "wizard",
+   "nivel": 2,
+   "nome_pt": null,
+   "auto": {
+    "runas": 2
+   }
+  }
+ },
+ "sort": 120,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!IY8yJ5E1yZgkCos9"
+}

@@ -1,0 +1,119 @@
+{
+ "_id": "MljB071oPudrVBFZ",
+ "name": "Intrusos Errantes: Copperdust Mines",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "FFUvKMC8m4CE9CT7",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Ladrões",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!MljB071oPudrVBFZ.FFUvKMC8m4CE9CT7"
+  },
+  {
+   "_id": "jyK0X6pY7GvCXJo3",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Tommyknacker",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!MljB071oPudrVBFZ.jyK0X6pY7GvCXJo3"
+  },
+  {
+   "_id": "GblBcCd1CSm7WX8Z",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Dweorgs",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!MljB071oPudrVBFZ.GblBcCd1CSm7WX8Z"
+  },
+  {
+   "_id": "pSZlbeHalCy3QksS",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Dungeoneers rivais</strong>",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!MljB071oPudrVBFZ.pSZlbeHalCy3QksS"
+  },
+  {
+   "_id": "po7GJq0wp95dwSnk",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Gângsteres",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!MljB071oPudrVBFZ.po7GJq0wp95dwSnk"
+  },
+  {
+   "_id": "noDjgpDEO80qEMf5",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Bandidos",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!MljB071oPudrVBFZ.noDjgpDEO80qEMf5"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "3UuOGZtn64z27cPP",
+ "sort": 15,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!MljB071oPudrVBFZ"
+}

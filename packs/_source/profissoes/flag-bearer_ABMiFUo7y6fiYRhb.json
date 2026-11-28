@@ -1,0 +1,41 @@
+{
+ "_id": "ABMiFUo7y6fiYRhb",
+ "name": "Flag Bearer",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "ziXkQYLcjS1nqEha",
+ "system": {
+  "description": "<p>O Squire é uma figura inspiradora em qualquer grupo. A cada sessão, cada outro membro do grupo pode rerrolar um Teste de Perícia de Tino ou de Vigor na presença do Squire.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Squire (Profissão 3)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "squire",
+   "grau": 3,
+   "auto": {
+    "uso": "cada_sessao"
+   }
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!ABMiFUo7y6fiYRhb"
+}

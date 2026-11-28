@@ -1,0 +1,42 @@
+{
+ "_id": "11K7sLH3fQf71kSX",
+ "name": "Master Tailor",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "kpqCHfUW5U6lOMEC",
+ "system": {
+  "description": "<p>@SkillCheck[tinker]{Teste de Gambiarra}: Uma vez por sessão, faça rapidamente roupas novas para todo o grupo sem os materiais à mão. Além disso, num Teste de Manufatura 12+ de roupa ou Armadura Leve, o Tailor cria um item [tailor made], que concede o benefício a seguir além de quaisquer outros Traços Magníficos: Roupa: adicione um Traço de Roupa à escolha. Armadura Leve: adicione um Traço de Armadura à escolha.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Tailor (Profissão 3)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "tailor",
+   "grau": 3,
+   "auto": {
+    "uso": "sessao",
+    "teste": "tinker"
+   }
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!11K7sLH3fQf71kSX"
+}

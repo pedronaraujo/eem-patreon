@@ -1,0 +1,139 @@
+{
+ "_id": "yywNGmh44kyAbq1l",
+ "name": "Pontos de Interesse do Patreon",
+ "pages": [
+  {
+   "_id": "sVG4kRjMJYnfF5uV",
+   "name": "The Peregrine Shipwreck",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p class=\"eem-mapa\"><img src=\"modules/eem-patreon/assets/mapas/peregrine-shipwreck-mestre.webp\" alt=\"Mapa do Mestre\" style=\"max-width:100%;border:none\"></p><p>O mapa numerado acima é só do Mestre. A cena \"The Peregrine Shipwreck\" no compêndio de Cenas usa o mapa sem números, para os jogadores.</p><p>Sucata, destroços e placas de casco de metal chamuscadas estão espalhados por uma cratera considerável. No centro repousam os destroços da Peregrine, uma máquina voadora experimental do reino oriental de Shrym.</p><h3>Área 1: The Bramblebee Perimeter</h3><p>Bramblebees zumbem em volta dos detritos amassados da máquina voadora caída.</p><ul><li>Doze bramblebees (N3-Cp) formam um perímetro em volta do local da queda, cada uma voando para lá e para cá em padrões desordenados. Passar escondido tem Desvantagem.</li><li>Pegadas se afastam do local da queda. São da tripulação, que saiu atrás de ajuda mas foi capturada por yowljacks no mesmo Hexágono. A tripulação está listada no manifesto achado na Área 4. Eles podem ser resgatados no acampamento de bandidos yowljack (ponto de interesse ainda não publicado: o MC decide).</li><li>Uma lâmpada de alerta do tamanho de um punho, solta do casco, pisca forte a cada poucos segundos.</li></ul><h3>Área 2: The Outer Hull</h3><p>O casco azul e cinza da máquina voadora está surrado, amassado e até rasgado.</p><ul><li>Duas bramblebees mortas estão no chão entre as asas, diante da porta do compartimento de carga (Área 3), mortas pelos saqueadores yowljack lá dentro.</li><li>Um buraco no casco do lado de fora da cabine (Área 7) deixa entrar um PJ Pequeno. Três <strong>gremlins</strong> (N3-Cp) já estão dentro do casco comendo fios.</li><li>Duas asas mecânicas surradas estremecem e batem de tempos em tempos. Testes de Agilidade para não ser atingido pelas asas e sofrer [[/r 1d6]] de Pavor.</li></ul><h3>Área 3: The Cargo Bay</h3><p>Uma câmara espaçosa, com caixas e carga espalhadas por todo o chão.</p><ul><li>Dois saqueadores yowljack (N6-B), Ripper e Reddak, estão vasculhando as caixas de carga. Eles estão armados com armas de repelente de insetos e conseguiram atravessar o perímetro de abelhas. Já saquearam 5 bolsas de Moedas de Prata e um Tesouro Velho.<ul><li>Ripper e Reddak fazem parte do grupo de yowljacks que capturou três tripulantes que buscavam ajuda.</li><li>Eles também pegaram algumas das peças que a Peregrine devia entregar, mas a maior parte ainda está nas caixas.</li><li><strong>Bug Repellent Gun:</strong> causa +[[/r 1d8]] de Pavor a insetoides. Dado de Uso [[/r 1d20]].</li></ul></li><li>No total, há uma dúzia de caixas cheias de peças mecânicas enormes. @SkillCheck[lore]{Teste de Conhecimento} ou de Gambiarra para saber que são peças de cave-eaters shrym. Pesam uma tonelada e seriam difíceis de transportar.</li><li>Sinkworms se contorcem por buracos no chão e já puxaram uma caixa para dentro da terra arenosa.</li><li>Uma escada leva à Área 4. Componentes da sala de máquinas da Área 5 descem até o nível de baixo do navio, ao lado do compartimento de carga.</li></ul><h3>Área 4: The Commons</h3><p>Uma área comum com mesa, cadeiras e suprimentos para longas viagens pelo ar.</p><ul><li>A despensa está vazia de comida, a não ser por uma única Ração Normal.</li><li>Um manifesto encadernado em couro contém a lista da carga e a lista da tripulação da Peregrine.<ul><li><strong>Carga:</strong> o navio entregava um carregamento enorme à Subterranean Pits and Lairs LLC de peças de reposição para cave-eaters shrym, os veículos perfuradores que são a espinha dorsal da expansão das Underlands. A SPL pagaria uma bolsa de Moedas Antigas se as peças fossem entregues.</li><li><strong>Tripulação:</strong> Captain Kora Dunkin, Senior Engineer Scat Winchell, Pilot Tag Donahoo e Navigator Pert Pelky.</li></ul></li><li>Um extintor de incêndio movido a faísca pende do teto. Acioná-lo apaga incêndios com jatos de espuma expansiva.</li><li>A escada no chão desce para a Área 3. A porta e o chão da Área 5 estão cobertos de mel grudento, que deixa <a class=\"eem-cond\" data-eem-condicao=\"slowed\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> LENTO</a> até ser limpo. Uma porta leva à Área 6.</li></ul><h3>Área 5: The Honeycomb Heart</h3><p>A sala de máquinas foi completamente tomada pelas bramblebees, que construíram um labirinto de favos lá dentro.</p><ul><li>Boa parte do maquinário e das peças está emperrada de mel.</li><li>São necessários 3 Testes de Busca bem-sucedidos para atravessar todo o labirinto de favos. Falhas e Reviravoltas resultam num encontro com uma bramblebee (N1-B).<ul><li>No segundo Teste bem-sucedido, os PJs acham o engenheiro, Scat Winchell, vivo mas preso no mel grudento. Tudo que ele lembra é que a tripulação saiu atrás de ajuda enquanto ele ficou com o navio.</li><li>No terceiro Teste bem-sucedido, os PJs chegam ao fim do labirinto e acham o conjunto de baterias de faísca ainda funcionando, guardado por uma bramblebee (N6-Cm). As bramblebees o usam para aquecer as larvas que se desenvolvem nos favos.</li></ul></li><li>Remover o conjunto de baterias de faísca é trabalho difícil, e todas as bramblebees precisam ser resolvidas antes. Todas as abelhas da Área 1 entram se perceberem que a bateria foi desligada. O conjunto de baterias é enorme e pesado, mas qualquer inventor rico ou empresa o compraria por 5 bolsas de Moedas Antigas.</li></ul><h3>Área 6: The Cabins</h3><p>Quatro quartos, dois de cada lado do corredor, com camas e pertences pessoais da tripulação.</p><ul><li><strong>Quarto 1, do Navegador:</strong> um mapa encharcado das Dustwall Mountains embaixo de um pote de picles quebrado, e uma luneta.</li><li><strong>Quarto 2, do Engenheiro:</strong> 10× Materiais, 3× Componentes Elementais aleatórios dos Mucklands e um kit de reparos.</li><li><strong>Quarto 3, do Piloto:</strong> a <em>Dungeoneer Magazine</em> edição especial <em>Shane Shandar em Shrym</em>, e bifes de cobra shrym (Ração Gourmet).</li><li><strong>Quarto 4 (trancado), do Capitão:</strong> <strong>Magnificent Lightwell Brand Electro-Pistols</strong>, um par de pistolas de latão estilo pederneira com baterias de faísca cintilantes zumbindo nos cabos [true] [quick] [lucky]. Há também um Tesouro Velho.</li><li>A porta para a Área 7 está levemente barricada pelos gremlins lá dentro.</li></ul><h3>Área 7: The Cockpit</h3><p>Feixes de fios cortados, painéis rachados e placas de teto penduradas.</p><ul><li>Um grupo de <strong>gremlins</strong> (7×N3-Cp) está comendo os controles de navegação e o equipamento.</li><li>Embaixo do banco do piloto há uma pistola sinalizadora (Dado de Uso [[/r 1d6]]) e uma caixa de chocolates finos de spithra.</li><li>@SkillCheck[tinker]{Teste de Gambiarra}: usar os computadores do navio revela que a Peregrine sofreu danos demais para voar, mas o conjunto de baterias de faísca que alimenta o navio na Área 5 ainda funciona. Levaria muitos reparos e tempo para fazer a Peregrine voar de novo… mas não é impossível.</li></ul>"
+   },
+   "sort": 0,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!yywNGmh44kyAbq1l.sVG4kRjMJYnfF5uV",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "mgxd81mKIRSSYRyR",
+   "name": "Raldar's Reliquary",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p class=\"eem-mapa\"><img src=\"modules/eem-patreon/assets/mapas/raldars-reliquary-mestre.webp\" alt=\"Mapa do Mestre\" style=\"max-width:100%;border:none\"></p><p>O mapa numerado acima é só do Mestre. A cena \"Raldar's Reliquary\" no compêndio de Cenas usa o mapa sem números, para os jogadores.</p><p>Um relicário de Epoli perdido há muito tempo, escondido atrás de uma cachoeira. Vários grupos rivais chegaram ao mesmo tempo atrás do tesouro.</p><h3>Personagens</h3><ul><li><strong>Sir Saudar:</strong> um cavaleiro felmog (N4-B) rústico, vestido na armadura modesta de uma casa menor. Saudar seguiu boatos locais de uma porta secreta atrás de uma cachoeira, só para achar um relicário de Epoli perdido há muito tempo.<ul><li><em>Traços:</em> honrado, obstinado, faz cara de desdém.</li><li><em>Motivação:</em> conseguir relíquias para dar prestígio à casa da sua família.</li></ul></li><li><strong>Bellauran:</strong> uma Ember Knight de meia-idade (Ataque +0, Defesa –1, Coragem 15, Pavor [[/r 1d10]], Bloqueio 1, Brio +2) de olhar duro. Ela tem um mapa rudimentar do relicário, guardado por séculos pelos anciões da Order of the Ember.<ul><li><em>Traços:</em> ar nobre, demora a confiar, tatuada de juramentos.</li><li><em>Motivação:</em> recuperar as relíquias e usá-las na luta contra o Gloom King.</li></ul></li><li><strong>Slinks, Slinger e Sloop:</strong> ladrões boggle (3×N7-Cp) de fama nefasta, vestidos com macacões escuros de corpo inteiro, que trabalham quase só para o poderoso magnata do dungeoneering Krog, da Krog &amp; Sons, Inc.<ul><li><em>Traços:</em> sorrateiros, armam armadilhas, vivem discutindo.</li><li><em>Motivação:</em> saquear o tesouro para Krog.</li></ul></li><li><strong>\"Padfoot\" Pumpernell:</strong> um goblin <strong>dungeoneer rival</strong> (N1-Cm) com uma equipe de três (3×N3-Cp), que soube do tesouro quando os boggles discutiam em Port Lagoonie.<ul><li><em>Traços:</em> oportunista, além da sua capacidade, ri de nervoso.</li><li><em>Motivação:</em> sair do relicário com butim suficiente para comprar uma propriedade em Conch.</li></ul></li><li><strong>Renalia the Executrix:</strong> uma cavaleira felmog (N5-Cm) de nascimento nobre, jurada à Order of the Black Candle e acompanhada de Thrakmarl, sua manticora \"de estimação\" (N5-B).<ul><li><em>Traços:</em> implacável, desleal, dentes afiados.</li><li><em>Motivação:</em> surrupiar os livros secretos do relicário e vendê-los aos feiticeiros do Broken Circle.</li></ul></li></ul><h3>Área 1: The Griffon Door</h3><p>Bem atrás de uma cachoeira estrondosa, descendo um túnel molhado e gotejante que brilha com veios de quartzo marfim, há uma porta sólida e manchada com um motivo ornamentado de grifo.</p><ul><li>A porta pesada está entreaberta. @SkillCheck[might]{Teste de Potência} para empurrá-la até o fim. Falhas e Reviravoltas podem alertar Slinks, Slinger e Sloop perto da Área 4.</li><li>Os boggles espalharam estrepes logo depois da entrada. @SkillCheck[perception]{Teste de Percepção} para notar e @SkillCheck[nimbleness]{Teste de Agilidade} para evitar. Senão, os estrepes deixam <a class=\"eem-cond\" data-eem-condicao=\"slowed\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> LENTO</a> e causam [[/r 1d4]] de Pavor.</li><li>A porta em si vale duas bolsas de Moedas Antigas, mas pesa quase meia tonelada.</li></ul><h3>Área 2: The Dwelling Place</h3><p>Uma pequena câmara retangular cinzelada na rocha, decorada com uma tapeçaria realmente magnífica.</p><ul><li>Muito tempo atrás, Raldar, o Wing-Knight, morava nesta câmara espartana. Só restam uma laje de pedra como cama e uma tapeçaria intacta na parede.<ul><li>A tapeçaria mostra uma frota de Wing-Knights voando sobre a antiga cidade de Epoli. Ela diz: \"Por asa vigiamos, de lança em riste, sobre a cidade de ouro que persiste. Nossa coragem soa quando o grifo entoa: inquebrantáveis são os juramentos que guardamos.\"</li><li>Ela vende por uma bolsa de Moedas Antigas a compradores interessados em artefatos antigos.</li></ul></li><li>Um martelo e um cinzel Magníficos [superb] estão largados numa pilha de entulho.</li></ul><h3>Área 3: The Passage of Torches</h3><p>Sete tochas ladeiam a parede de rocha, mas só a quarta está acesa.</p><ul><li>Se a segunda tocha for acesa, as paredes da Área 2 se iluminam com uma inscrição que conta a história e os feitos de Raldar e dos Wing-Knights. O último feito é proteger as relíquias de Epoli de serem destruídas pelo Gloom King, e renascer das cinzas.</li><li>Se a sexta tocha for acesa, luzes iluminam o lago da Área 6, que brilha como um céu noturno estrelado.</li><li>Se a quarta tocha for apagada, a porta do cofre (Área 4) se fecha e tranca.</li><li>Se qualquer tocha de número ímpar for acesa, estrelas de arremesso saem de fendas nas paredes, causando [[/r 1d8]] de Pavor a quem falhar em Testes de Agilidade. Isso continua toda rodada até que sejam apagadas.</li></ul><h3>Área 4: The Vault</h3><p>Diferente do resto do relicário, esta câmara é feita de blocos de pedra entalhada, cintados de ferro enferrujado.</p><ul><li>Slinks, Slinger e Sloop vasculham o cofre vazio enquanto discutem sem parar.<ul><li>Slinks está convencido de que deve haver um alçapão escondido com mais tesouro.</li><li>Slinger acha que deviam \"atacar os dungeoneers goblins\".</li><li>Sloop está preocupado que \"Krog vai ficar bravo se voltarem de mãos abanando\".</li></ul></li><li>De fato, há uma sala escondida com mais tesouro. Se o juramento dos Wing-Knights (da tapeçaria na Área 2) for dito em voz alta, a parede esquerda inteira sobe, revelando um Tesouro Mítico.</li></ul><h3>Área 5: The Caved-In Passage</h3><p>Uma passagem se ramifica para a esquerda, mas o túnel desabou, deixando uma parede de entulho no caminho.</p><ul><li>Há sinais de uma explosão recente: o ar está acre e ainda cheira a pólvora.</li><li>Vozes fracas se ouvem do outro lado do entulho, que bloqueia o caminho para a Área 7. Um homem e uma mulher discutem sobre como escapar da situação de estarem presos.<ul><li>As vozes são de Sir Saudar e Bellauran, inimigos que foram os primeiros a brigar pelo tesouro do cofre antes de \"Padfoot\" Pumpernell chegar.</li></ul></li><li>Mover o entulho à mão leva um dia inteiro de trabalho, sem outra solução.</li><li>@SkillCheck[search]{Teste de Busca}: gotas de sangue fresco levam a uma rachadura com corrente de ar na parede da caverna, a entrada da Área 6.</li></ul><h3>Área 6: The Hidden Lake</h3><p>Uma caverna circular grande, com um lago pequeno e frio e uma ilhota no meio.</p><ul><li>\"Padfoot\" Pumpernell e sua equipe goblin de três recuaram para a ilha depois de uma escaramuça com Sir Saudar e Bellauran. Estão arranhados, machucados e cansados.<ul><li>Slinks, Slinger e Sloop sabem que eles estão lá, mas hesitam em atacar de frente.</li></ul></li><li>A equipe de Pumpernell tem parte do tesouro do cofre num baú grande: um Tesouro Velho.</li></ul><h3>Área 7: The Wizard's Study</h3><p>Uma câmara cheia de livros antigos, pergaminhos e itens alquímicos.</p><ul><li>Apesar de serem adversários, Sir Saudar e Bellauran concordaram em trabalhar juntos por enquanto. A perna de Saudar está ferida, e o braço de Bellauran também.</li><li>O gabinete tem [[/r 1d12]] livros aleatórios, [[/r 1d6]] poções aleatórias, [[/r 1d6]] pergaminhos de feitiço aleatórios e dois grimórios, que permitem aos Wizards aprender os feitiços neles como Habilidades de Uma vez por sessão:<ul><li><em>The Way of the Wayward Wizard</em>, de Abner Twifflemoot, com poesias sobre chá e o feitiço Abner's Amnesia.</li><li><em>The Conjuration of Conscience</em>, de Ilfendorf, com reflexões sobre moralidade e o feitiço Ilfendorf's Escape.</li></ul></li><li>No momento em que qualquer grupo tentar sair do relicário com os livros e pergaminhos, é confrontado por Renalia the Executrix e sua manticora Thrakmarl. Ela não tem lealdade nenhuma ao colega cavaleiro felmog.</li></ul>"
+   },
+   "sort": 100000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!yywNGmh44kyAbq1l.mgxd81mKIRSSYRyR",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "qVAUXtHX58Jya3zY",
+   "name": "Undertower of the Fallen Fang",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p class=\"eem-mapa\"><img src=\"modules/eem-patreon/assets/mapas/undertower-fallen-fang-mestre.webp\" alt=\"Mapa do Mestre\" style=\"max-width:100%;border:none\"></p><p>O mapa numerado acima é só do Mestre. A cena \"Undertower of the Fallen Fang\" no compêndio de Cenas usa o mapa sem números, para os jogadores.</p><p>Uma torre sarpathi afundada, com a entrada em forma de cabeça de serpente caída. Hoje é disputada por um flitterfolk acampado e por sarpathi reavers de Lord Zorath, e ainda guarda rastros dos Exiles.</p><h3>Área 1: The Slither Gate</h3><p>Um obelisco de pedra, frio ao toque. Motivos de serpentes estão gravados na superfície lisa.</p><ul><li>O obelisco vibra com uma ressonância parecida com a de um diapasão. Marcas fumegantes em volta da estrutura sugerem que foi ativado há pouco.</li><li>@SkillCheck[search]{Teste de Busca}: há rastros grossos no cascalho. Com 12+, fica claro que são rastros de sarpathi rastejando.</li></ul><h3>Área 2: The Fallen Fangs</h3><p>Uma cabeça de serpente de pedra negra jaz desabada, com duas presas enormes cravadas no chão. Ameias esfareladas desabam sobre a entrada.</p><ul><li>As ameias esfareladas formam uma rampa. No alto da estrutura, no canto de trás, há uma bolsa de couro com Moedas de Prata e um diário de alguém chamado Dorian Ryder.<ul><li>O diário conta a vida de Dorian como Exile sob o infame Lazlar Rake. Dorian acredita que os Exiles vão dominar as Underlands.</li><li>Há um desenho de quatro serpentinos idênticos, cada um com o braço esquerdo dobrado para o lado (uma dica de como abrir a porta secreta para a Área 8).</li></ul></li><li>@SkillCheck[nimbleness]{Teste de Agilidade} para se espremer entre as presas e entrar sem abalar a estrutura. Numa Falha, sofre [[/r 1d6]] de Pavor dos pedaços de pedra que caem. Se vários PJs falharem, perturbam um ninho de moonrats.</li><li>Depois de uma passagem começa uma rampa de pedra que desce para a Área 3.</li></ul><h3>Área 3: The Stonewall Pit</h3><p>A rampa termina de repente, despencando num fosso escuro. Vozes ecoam e pedrinhas caem tilintando na escuridão.</p><ul><li>A luz revela uma plataforma de pedra estreita (oito metros abaixo) diante de uma porta que leva à Área 4. A plataforma está escorregadia de limo.</li><li>Claramente as rampas e os andares de baixo desabaram, criando o fosso. No total, a queda até o andar mais baixo (Área 6) é de quinze metros, e cair até o fundo causa [[/r 3d6]] de Pavor.</li></ul><h3>Área 4: The Hall of Ropes</h3><p>Uma teia de cordas soltas e podres se estica e se cruza pelo corredor na altura dos joelhos, criando uma espécie de pista de obstáculos. No meio do corredor, um esqueleto tem o braço preso nas cordas.</p><ul><li>As cordas são encantadas, além de espinhosas e farpadas. Tocar uma corda faz as cordas próximas laçarem e deixarem os membros ENREDADOS.</li><li>PJs Pequenos podem rastejar por baixo das cordas sem tocá-las (@SkillCheck[nimbleness]{Teste de Agilidade}).</li><li>Dá para tentar passar levantando bem os pés (@SkillCheck[nimbleness]{Teste de Agilidade} com Desvantagem).</li><li>Runas escondidas na parede perto da porta desativam a armadilha se ditas em voz alta, recolhendo as cordas para dentro das paredes. @SkillCheck[lore]{Teste de Conhecimento}: as runas dizem \"Snake Bite\".</li><li>A porta no fim do corredor está barricada. Mas bater educadamente e pedir para entrar é bem recebido pelo flitterfolk da Área 5.</li></ul><h3>Área 5: The Nectar Well</h3><p>Pedra rachada, cores hipnóticas rodopiantes, escorpiões correndo.</p><ul><li>Latas vazias e amassadas de Fizzy Wiz, embalagens de salgadinho e bitucas de charuto cobrem o chão.</li><li>Um guerreiro flitterfolk (N5-Cp) se encolhe no canto, segurando uma adaga. O nome dele é Hihak, e ele andava acampado aqui, mas levou um susto com os intrusos sarpathi.<ul><li>Hihak tem uma Pilha de Saque que divide se os PJs livrarem o lugar dos sarpathi.</li></ul></li><li>@SkillCheck[lore]{Teste de Conhecimento}: o poço borbulha com um líquido vermelho sagrado que os sarpathi chamam de Blood of Ehk. Acredita-se que ele expande a consciência.<ul><li>Quem bebe tem uma visão de uma terra devastada e ouve um silvo ensurdecedor de areia rodopiante e nuvens ribombando. Relâmpagos revelam as escamas enroladas de uma serpente do tamanho de uma montanha, com a cabeça escondida pelas nuvens. Outro clarão vem de um pássaro em chamas do mesmo tamanho. As figuras se chocam no céu.</li></ul></li></ul><h3>Área 6: The Bottom of the Pit</h3><p>Pedaços de pedra esfarelada, caídos dos andares de cima, cobrem o chão desta sala circular e escura.</p><ul><li>Um baú de ferro com 3 receitas Alquímicas aleatórias e seus Componentes está escondido embaixo de uma pilha de pedras no lado esquerdo da sala.</li><li>Gravadas no chão estão frases como \"Exiles Rule\", \"Dorian Wuz Here\" e \"The Future is Brighter Than This\".</li><li>Uma porta leva a um corredor e uma rampa que desce para o nível mais baixo da torre. Se os PJs fizerem barulho aqui, os sarpathi reavers da Área 7 os emboscam no corredor.</li></ul><h3>Área 7: The Armory</h3><p>Três estátuas sarpathi de pedra ladeiam os lados esquerdo e direito da sala; algumas seguram armas de verdade nas mãos de pedra, vestem armaduras de verdade, ou as duas coisas, como manequins.</p><ul><li>Seis sarpathi reavers (5×N4-Cp, 1×N4-Cm) começaram a tirar as armas e armaduras dos manequins de pedra. Se os PJs foram silenciosos até aqui, os sarpathi se assustam com sua presença. Senão, as cobras estão escondidas atrás das estátuas para uma emboscada.<ul><li>Os sarpathi são lacaios de Lord Zorath, que tomou o Castle Exile nos Under Mucklands (veja o diário Under Mucklands). Eles têm a missão de retomar os postos e locais sarpathi perdidos pelas Underlands.</li></ul></li><li>No total, há [[/r 1d6]] armas Mundanas, [[/r 1d4]] armas Magníficas, [[/r 1d4]] armaduras Mundanas e [[/r 1d4]] armaduras Magníficas.</li><li>Quando a sala fica em silêncio, dá para ouvir um alarme fraco, que parece vir de trás da parede. Se cada braço esquerdo das estátuas perto da parede esquerda for girado para o lado, uma passagem secreta se abre na alvenaria, levando à Área 8.</li></ul><h3>Área 8: The Hidden Cache</h3><p>No centro de uma pequena câmara, um baú de ouro abafa o som do alarme.</p><ul><li>No baú há um Tesouro Velho. Há também uma pequena esfera de vidro piscando com luz verde, a fonte do alarme. Se for pega, a imagem tremeluzente de um adolescente se projeta do item e fala:<ul><li>\"Exiles, aqui é o Ryder. Se algum de vocês ouvir esta mensagem, venham para o Castle X agora mesmo. Rápido.\"</li><li>A esfera faz parte de um par: um item Mágico chamado <strong>The Orbs of Omo</strong>. Uma esfera pode mandar uma mensagem para a outra.</li><li>Se os PJs contatarem Dorian Ryder, ele desconfia, mas fica curioso. No momento ele está numa aliança desconfortável com a comitiva sarpathi de Lord Zorath, esperando contatar os antigos aliados, que se separaram. Ryder tenta usar os sarpathi para os próprios objetivos, mas está sozinho e além da sua capacidade.</li></ul></li></ul>"
+   },
+   "sort": 200000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!yywNGmh44kyAbq1l.qVAUXtHX58Jya3zY",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  }
+ ],
+ "folder": "mxfR4khAKxfozs8C",
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!journal!yywNGmh44kyAbq1l",
+ "categories": []
+}

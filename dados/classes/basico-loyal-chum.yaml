@@ -1,0 +1,221 @@
+id: loyal-chum
+nome: Loyal Chum
+nome_pt: Parça Leal
+fonte: Livro Básico
+descricao: Confiável e verdadeiro, um Parça Leal é o aliado por excelência e o companheiro de viagem ideal. Suas contribuições podem às vezes
+  passar despercebidas, mas eles são a espinha dorsal de qualquer grupo de aventureiros, sempre ali para dar uma mãozinha ou um conselho útil.
+jogue: Jogue como um Parça Leal se você quer ser a “cola” do grupo, fortalecendo aliados e sendo sempre útil num aperto.
+coragem:
+  base: 13
+  atributo: vim
+pavor: d6
+beneficios:
+- grupo: Choose a Best Chum
+  escolha: 1
+  intro: Escolha alguém no grupo (PJ ou PNJ) para ser seu Parça de Verdade e selecione um Benefício de Parça de Verdade especial, utilizável uma
+    vez por sessão. Se, por qualquer motivo, o Parça de Verdade deixar o grupo de aventureiros permanentemente, escolha um novo Parça de Verdade.
+  itens:
+  - id: lighten-the-mood
+    nome: Lighten the Mood
+    texto: Diga algo engraçado ou gentil para curar o Parça de Verdade em 1d12.
+  - id: take-the-hit
+    nome: Take the Hit
+    texto: Sofra o Pavor que seria direcionado ao Parça de Verdade.
+  - id: share-the-load
+    nome: Share the Load
+    texto: Sofra as consequências de um Teste fracassado do Parça de Verdade.
+- grupo: Choose a Handicraft
+  escolha: 1
+  intro: Parças Leais são hábeis em um ofício manual específico, aperfeiçoado ao longo da vida.
+  itens:
+  - id: cooking
+    nome: Cooking
+    texto: Quando o Parça Leal cozinha uma refeição, todos que comerem recuperam 1d10 em vez de 1d6 após uma noite de descanso.
+  - id: building
+    nome: Building
+    texto: Rerrole um Teste ao Criar algo (exceto Alquimia e Culinária).
+  - id: alchemy
+    nome: Alchemy
+    texto: Tudo o que o Parça Leal criar com Alquimia tem seu Dado de Uso aumentado em um passo.
+habilidades:
+  1:
+  - id: old-chums
+    nome: Old Chums
+    nome_pt: Velhos Parças
+    texto: 'O Parça Leal tem amigos por toda parte. Teste de Charme: Uma vez por sessão, invente um velho amigo que o Parça Leal encontrou e que
+      pode ajudar ou dar conselhos.'
+    exemplo:
+      cenario: Os PJs chegam a uma cidade pequena, sem saber como encontrar as ruínas submersas de Glip.
+      solucao: — Sabe, minha velha amiga Gragnak mora por aqui. Ela era Masmorreira! Talvez ela saiba onde podemos encontrar um mapa!
+  - id: lend-a-hand
+    nome: Lend a Hand
+    nome_pt: Dar Uma Mão
+    texto: O Parça Leal está sempre ali para impedir a queda de alguém. Uma vez por sessão, se um aliado fracassar em um Teste, o Parça Leal pode
+      fazer o Teste em seu lugar, substituindo o resultado do aliado. Além disso, ganhe Vantagem ao impedir a queda de alguém, puxá-lo de uma
+      situação de perigo ou algo similar.
+  2:
+  - id: eye-for-clues
+    nome: Eye for Clues
+    nome_pt: Faro Para Pistas
+    texto: 'Às vezes as respostas estão bem debaixo do nariz do Parça Leal. Teste de Busca: Uma vez por sessão, crie uma pista encontrada para
+      ajudar a resolver um problema ou descobrir algo. Ação Instantânea'
+    exemplo:
+      cenario: Os PJs exploram uma mina desmoronada em busca de um mineiro perdido.
+      solucao: — Olha, este é o capacete do mineiro. Ele deve ter ido por aqui!
+  - id: folklore
+    nome: Folklore
+    nome_pt: Folclore
+    texto: 'Todas as velhas lendas e histórias assustadoras têm um fundo de verdade. Teste de Conhecimento: Uma vez por sessão, invente uma superstição
+      antiga ou lenda sobre uma criatura, bicho, costume ou conceito. Ação Instantânea'
+    exemplo:
+      cenario: O príncipe malvado vai se casar com a princesa amanhã, mas os PJs precisam de mais tempo para colocar seu plano de salvá-la em
+        ação.
+      solucao: 'O Parça Leal fala com o rei e diz: — O senhor não pode realizar o casamento amanhã! Qualquer pantaneiro sabe que dá azar casar
+        na véspera de lua cheia.'
+  3:
+  - id: well-rounded
+    nome: Well-Rounded
+    nome_pt: Versátil
+    texto: Experiência duramente conquistada levou a horizontes ampliados. Escolha uma Habilidade de Classe de Nível 3 de outra classe.
+  - id: improvise
+    nome: Improvise
+    nome_pt: 'Improvisar:'
+    texto: 'Conte com o Parça Leal para improvisar algo útil na hora do aperto. Teste de Gambiarra: Uma vez por sessão, rapidamente crie, engenhe
+      ou conserte algo, utilizando quaisquer recursos disponíveis. Pelo menos um item deve ser sacrificado para funcionar — às vezes mais (a critério
+      do Mestre), dependendo da complexidade. O item criado dura apenas até o final do encontro.'
+    exemplo:
+      cenario: Atravessar a passagem na montanha levará tempo demais, e os PJs nunca vão alcançar o masmorreiro rival que fugiu com a joia preciosa.
+      solucao: — Usando nossas capas, galhos de árvore, corda e arreios, vou improvisar uma asa-delta para descer a montanha mais rápido. Vou
+        tentar interceptá-los.
+  4:
+  - id: jack-of-all-trades
+    nome: Jack of All Trades
+    nome_pt: Pau Para Toda Obra
+    texto: Você não é especializado em nada, mas versado em muitas disciplinas. Duas vezes por sessão, nomeie uma atividade específica ou Proficiência.
+      Pelo resto da sessão, ganhe Vantagem ao fazer um Teste relevante.
+    exemplo:
+      cenario: Escorpiões mortíferos rastejam por todo o chão da masmorra.
+      solucao: — Por sorte, sou especialista em domar escorpiões!
+  - id: local-history
+    nome: Local History
+    nome_pt: História Local
+    texto: 'História nem sempre se aprende em livros e tumbas antigas. Teste de Terras: Uma vez por sessão, invente um boato sobre a história
+      recente ou eventos de um lugar dentro do Aglomerado de Hexágonos atual. Ação Instantânea'
+    exemplo:
+      cenario: Um aliado precisa dos serviços de uma bruxa para remover uma maldição antes que ela se torne permanente!
+      solucao: — Me lembro de uma bruxa velha que morava por essas bandas, e os moradores locais expulsaram-na para dentro do pântano.
+  5:
+  - id: unsung-hero
+    nome: Unsung Hero
+    nome_pt: Herói Anônimo
+    texto: As contribuições do Parça Leal muitas vezes passam despercebidas — mas fazem a diferença. A cada sessão, durante um encontro, todos
+      os resultados de 5 nos Testes dos aliados contam como 6.
+  - id: pep-talk
+    nome: Pep Talk
+    nome_pt: Palavras De Ânimo
+    texto: "As palavras de um Parça Leal podem acender uma centelha de esperança. Teste de Inspirar: Duas vezes por sessão, em um 6+, escolha\
+      \ uma das seguintes opções: \x8F Conceda a um aliado um Ponto de Missão gratuito para uso imediato. \x8F Conceda a um aliado Vantagem antes\
+      \ de um Teste. \x8F Cure um aliado em 1d6."
+  6:
+  - id: mobile-forge
+    nome: Mobile Forge
+    nome_pt: Forja Móvel
+    texto: O Parça Leal tem um fossniffador que puxa uma carroça com uma forja acoplada. O fossniffador tem 10 Espaços de Inventário exclusivamente
+      para Materiais. A forja pode ser usada durante a aventura, mas o Parça Leal não pode se mover e viajar enquanto estiver criando algo.
+  - id: pick-up-the-slack
+    nome: Pick Up the Slack
+    nome_pt: Tampar O Buraco
+    texto: O Parça Leal mantém as coisas funcionando quando tudo dá errado. Uma vez por sessão, quando múltiplos aliados precisarem fazer o mesmo
+      Teste de Perícia, faça um único Teste de Perícia para todos.
+  7:
+  - id: pick-on-someone-your-own-size
+    nome: Pick on Someone Your Own Size
+    nome_pt: Briga Com Quem É De Briga
+    texto: O que falta ao Parça Leal em perícia marcial, sobra em coragem. Uma vez por Combate, provoque um Adversário para que ele ataque o Parça
+      Leal em vez de qualquer aliado por 2 rodadas (e ganhe –2 de Defesa durante o período).
+  - id: loyal-pet
+    nome: Loyal Pet
+    nome_pt: Mascote
+    texto: "O Parça Leal tem um mascote: um bicho de estimação leal de sua escolha que o acompanha aonde quer que vá. \x8F Pantachorro: Pode ser\
+      \ montado por PJs Pequenos e tem 5 Espaços de Inventário. Sabe buscar e nadar. Teste de Sobrevivência: Uma vez por Combate, o pantachorro\
+      \ pode desarmar um Capanga ou Bruto. \x8F Jacaruja: Pode alçar voo e responde perguntas de sim ou não. Uma vez por Combate, o jacaruja pode\
+      \ atacar um alvo, causando 1d10 de Pavor; o Parça Leal também pode atacar nessa rodada. \x8F Gaturana: Concede +1 em Caça ao Tesouro e é\
+      \ adepta de espionagem, furtividade e se espremer por frestas pequenas."
+  8:
+  - id: home-and-hearth
+    nome: Home and Hearth
+    nome_pt: Lar E Lareira
+    texto: "O Parça Leal consegue fazer qualquer acampamento parecer um lar aconchegante, não importa onde esteja. Teste de Charme: Uma vez por\
+      \ sessão, em um 6 a 8, escolha 1 opção abaixo. Em um 9 a 11, escolha duas. Em um 12+, receba todas as três. Além disso, o Parça Leal ganha\
+      \ acesso a um lar em um assentamento à sua escolha, onde mora um PNJ amigável (talvez um familiar ou um amor). \x8F Quando o grupo comer\
+      \ e descansar aqui, recupere 2d6 de Coragem (ou 2d10 se o Parça Leal usar o Benefício de Culinária) \x8F O local fica escondido de Intrusos\
+      \ Errantes e PNJs hostis. \x8F Testes de Gambiarra ganham Vantagem aqui."
+  - id: to-arms
+    nome: To Arms!
+    nome_pt: Às Armas!
+    texto: Fortaleça os aliados com um chamado ardente à ação. Uma vez por Combate, todos os aliados causam +1d6 de Pavor por 2 rodadas.
+  9:
+  - id: friendship-bracelets
+    nome: Friendship Bracelets
+    nome_pt: Pulseiras Da Amizade
+    texto: Todos os outros PJs são considerados Parças de Verdade do Parça Leal. Escolha um Benefício do Parça de Verdade adicional. Ao desenvolver
+      um Relacionamento com um PJ ou PNJ aliado, os PJs ganham 2 XP em vez de 1.
+  - id: according-to-plan
+    nome: According to Plan
+    nome_pt: Conforme O Plano
+    texto: 'Parças Leais preparam o terreno para planos com bastante antecedência. Teste de Gambiarra: Uma vez por sessão, faça a recapitulação
+      de uma ação passada que o Parça Leal realizou recentemente “fora das câmeras” para ajudar na situação atual. A recapitulação só pode acontecer
+      se o Parça Leal pudesse ter estado recentemente presente no local da ação passada.'
+    exemplo:
+      cenario: Os PJs precisam se infiltrar no museu da cidade e roubar de volta uma relíquia dos barbatanos, mas o prédio está lotado de guardas.
+      solucao: — Eu visitei o museu mais cedo hoje e destranquei a janela por dentro. É só esperar os guardas passarem e pular para dentro.
+  10:
+  - id: heroic-surge
+    nome: Heroic Surge
+    nome_pt: Surto Heroico
+    texto: O Parça Leal procura dentro de si e encontra a força interior. A Cada Sessão, tenha um sucesso automático em qualquer Teste.
+  - id: muster-courage
+    nome: Muster Courage
+    nome_pt: Juntar Coragem
+    texto: Fortaleça os aliados com palavras de encorajamento. A Cada Sessão, cure todos os aliados em 3d6 de Coragem.
+historia:
+  biografia_pergunta: Que vida você deixou para trás para se tornar um aventureiro?
+  biografia:
+  - Não tinha perspectivas em casa, então segui meu melhor amigo para buscar nossa sorte na estrada.
+  - Fui expulso da cidade pelos malandros locais e, um dia, voltarei para expulsá-los.
+  - Passei anos aprendendo meu ofício como aprendiz, mas o fascínio da vida de aventureiro era forte demais.
+  - Fui escolhido para me aventurar pelo mundo afora para salvar minha vila da pobreza.
+  - Minha vila pacífica foi destruída por algozes e os sobreviventes não tinham para onde ir.
+  - Fui acusado injustamente de um crime, escapando de uma prisão perigosa por um triz.
+  aliado: Talvez um amigo de infância, um mentor sábio ou um parente bondoso.
+  rival: Talvez um valentão de antigamente, um bandido local ou um guarda da cidade corrupto.
+  ideais:
+  - Fazer um novo amigo.
+  - Arriscar a vida por um membro do grupo.
+  - Ser o primeiro a se jogar no perigo.
+  - Acalmar uma briga quando a violência é iminente.
+  - Assumir o fardo de outra pessoa.
+  - Defender alguém mais fraco.
+  defeitos:
+  - Dizer algo sem filtro mesmo quando é inconveniente.
+  - Cair nas mentiras ou truques de alguém.
+  - Compartilhar informação demais com um Adversário.
+  - Meter o nariz onde não é chamado.
+  - Tropeçar ou atrapalhar-se numa hora ruim.
+  - Fugir como um covarde.
+  missoes:
+  - Impedir que ________ caia em mãos erradas.
+  - Salvar ________ da captura, mesmo que pareça impossível.
+  - Seguir ________ em situações de perigo e assumir a Missão Pessoal dessa pessoa.
+  - Destruir ________ e acabar com uma maldição secular em minha família.
+  - Buscar justiça por ________ e voltar para casa como herói.
+  - Recuperar ________ e devolvê-lo ao seu legítimo dono.
+  relacionamentos:
+  - ________ e eu nos conhecemos desde a infância e nada ficaria entre nós.
+  - ________ quase certamente está me roubando, mas sempre divide a comida.
+  - ________ é um grande rabugento, mas vou fazer de tudo para ser amigo dele.
+  - Na noite em que nos conhecemos, _______ e eu conversamos por horas e acabamos dormindo no ombro um do outro.
+  - ________ não é a pessoa que eu esperava, mas salvou minha vida.
+  - Devo muito a ________, mesmo ele dizendo que estamos quites.
+  - Quando estamos sozinhos, ______ parece gostar de mim, mas faz piada de mim na frente dos outros.
+  - ________ tem orgulho demais para pedir ajuda, então vou ajudá-lo mesmo sem receber agradecimentos.

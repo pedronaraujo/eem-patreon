@@ -1,0 +1,119 @@
+{
+ "_id": "ya584jzX1Fz3G4qL",
+ "name": "Tycoon: Defeitos",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "X2dNsSuT21MlUSn1",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Deixar a ganância falar mais alto.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ya584jzX1Fz3G4qL.X2dNsSuT21MlUSn1"
+  },
+  {
+   "_id": "uCUt7LCut3FHmIiS",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Passar a perna em alguém.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ya584jzX1Fz3G4qL.uCUt7LCut3FHmIiS"
+  },
+  {
+   "_id": "zdPSEsaPCprOfHI7",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Fazer um negócio dar errado.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ya584jzX1Fz3G4qL.zdPSEsaPCprOfHI7"
+  },
+  {
+   "_id": "LL9eEUrjhMzcAAvV",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Ostentar minha riqueza na frente dos menos afortunados.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ya584jzX1Fz3G4qL.LL9eEUrjhMzcAAvV"
+  },
+  {
+   "_id": "1sRIBqlRfuB7a4z1",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Criticar alguém poderoso.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ya584jzX1Fz3G4qL.1sRIBqlRfuB7a4z1"
+  },
+  {
+   "_id": "6v39iDqYsagRPBky",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Esconder segredos ou espólios de um PNJ.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ya584jzX1Fz3G4qL.6v39iDqYsagRPBky"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "YGKN8Jzzm4t7KSoO",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!ya584jzX1Fz3G4qL"
+}

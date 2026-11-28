@@ -1,0 +1,39 @@
+{
+ "_id": "9mrGT3iTAOSCHZfu",
+ "name": "School",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "AV0dunw4KHYk7OHA",
+ "system": {
+  "description": "<p>O PJ pode escolher uma Proficiência adicional da sua Terra Natal.</p>",
+  "collapsed": true,
+  "source": "Cultural"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "finfolk",
+   "nome_pt": null,
+   "auto": {
+    "proficiencia_extra": 1
+   }
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!9mrGT3iTAOSCHZfu"
+}

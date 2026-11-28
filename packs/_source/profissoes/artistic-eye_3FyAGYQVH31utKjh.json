@@ -1,0 +1,89 @@
+{
+ "_id": "3FyAGYQVH31utKjh",
+ "name": "Artistic Eye",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "ZIBX2gqLgyi0ISEL",
+ "system": {
+  "description": "<p>Ganhe Proficiência em Arte, que abrange fazer e conhecer qualquer arte criativa. O Artist sempre tem ferramentas à mão para pintar, desenhar e escrever. @SkillCheck[tinker]{Teste de Gambiarra}: Uma vez por sessão, embeleze um objeto ou espaço (sem os itens necessários à mão).</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Artist (Profissão 1)",
+  "class": ""
+ },
+ "effects": [
+  {
+   "_id": "VSvIPV6WybSMXdV6",
+   "name": "Artistic Eye: Proficiência",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.proficiencies",
+      "type": "add",
+      "value": "Arte",
+      "priority": null,
+      "phase": "initial"
+     }
+    ]
+   },
+   "disabled": false,
+   "start": null,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "transfer": true,
+   "statuses": [],
+   "showIcon": 1,
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!items.effects!3FyAGYQVH31utKjh.VSvIPV6WybSMXdV6"
+  }
+ ],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "artist",
+   "grau": 1,
+   "auto": {
+    "uso": "sessao",
+    "teste": "tinker",
+    "proficiencia": "Arte"
+   }
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!3FyAGYQVH31utKjh"
+}

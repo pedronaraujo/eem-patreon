@@ -1,0 +1,119 @@
+{
+ "_id": "6Wrubtoe85vLpJml",
+ "name": "Witch: Biografia",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Qual é a sua história com a bruxaria? Crie, role ou escolha uma resposta.</p>",
+ "results": [
+  {
+   "_id": "JQJCLDyainu5t0h0",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Cresci num vilarejo supersticioso e vivia sendo perseguida, mas agora meu jeito com feitiços ajuda a virar o jogo contra valentões em todo lugar.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6Wrubtoe85vLpJml.JQJCLDyainu5t0h0"
+  },
+  {
+   "_id": "gBIKWC8LNWJWELdk",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Sempre fiquei contente sozinha, praticando minha bruxaria, escondida longe da civilização. Mas uma escuridão terrível se espalha pela terra, e juro enfrentá-la de frente.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6Wrubtoe85vLpJml.gBIKWC8LNWJWELdk"
+  },
+  {
+   "_id": "66FlHeWmKknPEpSE",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Minha família tem uma longa linhagem de bruxas, e as artes místicas são passadas de geração em geração.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6Wrubtoe85vLpJml.66FlHeWmKknPEpSE"
+  },
+  {
+   "_id": "MDQVZMJTEyC3vxeP",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Meu vilarejo sucumbiu a uma doença mortal, mas uma bruxa bondosa me encontrou e me criou como se fosse sua.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6Wrubtoe85vLpJml.MDQVZMJTEyC3vxeP"
+  },
+  {
+   "_id": "DAR7DpgRK2QhsZnj",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Fui aprendiz de uma bruxa dominadora que não compartilhava meus ideais, então fui embora e nunca olhei para trás.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6Wrubtoe85vLpJml.DAR7DpgRK2QhsZnj"
+  },
+  {
+   "_id": "BrmBCJs0RMWV4inD",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "O povo precisa de bruxas, saiba disso ou não, então passo meus dias ajudando o máximo de gente possível — de consertar ossos a consertar corações.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6Wrubtoe85vLpJml.BrmBCJs0RMWV4inD"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "wSXF8ipUwqj2ZbUc",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!6Wrubtoe85vLpJml"
+}

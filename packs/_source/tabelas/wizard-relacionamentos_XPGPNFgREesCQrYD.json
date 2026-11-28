@@ -1,0 +1,149 @@
+{
+ "_id": "XPGPNFgREesCQrYD",
+ "name": "Wizard: Relacionamentos",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "TljWIPObSFVZGzgW",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Provei a ___ que nada é impossível, e agora me tem em mais alta conta do que provavelmente deveria.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XPGPNFgREesCQrYD.TljWIPObSFVZGzgW"
+  },
+  {
+   "_id": "5YHFFUbpvRkbJIbL",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "___ me ajudou a escapar por pouco de uns gângsteres que queriam me transformar no bobo da corte do chefe deles.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XPGPNFgREesCQrYD.5YHFFUbpvRkbJIbL"
+  },
+  {
+   "_id": "nmq7cyVD1Ij3A6te",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Convenci ___ a me acompanhar numa expedição perigosa só para vê-lo(a) se machucar; agora me sinto responsável pela segurança dele(a).",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XPGPNFgREesCQrYD.nmq7cyVD1Ij3A6te"
+  },
+  {
+   "_id": "HEnHKeQEYP2SQJdh",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Quando eu estava fugindo, ___ me acolheu e cuidou de mim no meu pior momento, e farei o mesmo por ele(a).",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XPGPNFgREesCQrYD.HEnHKeQEYP2SQJdh"
+  },
+  {
+   "_id": "qecXHXOHGxwhJtR5",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "___ tem um item misterioso em sua posse, e estou ansioso para entender seus segredos.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XPGPNFgREesCQrYD.qecXHXOHGxwhJtR5"
+  },
+  {
+   "_id": "yc251fHQQUbUAOJM",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "___ me trata como atração de circo, sempre pedindo que eu use magia para diversão e benefício dele(a).",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XPGPNFgREesCQrYD.yc251fHQQUbUAOJM"
+  },
+  {
+   "_id": "9GjFjSh2Kf0XOsR9",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "___ desconfia de mim, achando que não passo de um charlatão.",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XPGPNFgREesCQrYD.9GjFjSh2Kf0XOsR9"
+  },
+  {
+   "_id": "9YGjSUm52dHAtGN0",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Percebo que ___ está escondendo algo do grupo, mas não vai encontrar julgamento da minha parte.",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XPGPNFgREesCQrYD.9YGjSUm52dHAtGN0"
+  }
+ ],
+ "formula": "1d8",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "PPZLGew3dRBKFN1X",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!XPGPNFgREesCQrYD"
+}

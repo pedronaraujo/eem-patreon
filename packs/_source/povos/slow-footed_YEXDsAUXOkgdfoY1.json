@@ -1,0 +1,36 @@
+{
+ "_id": "YEXDsAUXOkgdfoY1",
+ "name": "Slow-Footed",
+ "type": "quirk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/quirk.webp",
+ "folder": "zIKb1HTCZwSk4mfq",
+ "system": {
+  "description": "<p>Torugas não são geralmente os melhores corredores. O PJ tem Deficiência em Fugir.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "peculiaridade",
+   "povo": "quortles",
+   "nome_pt": "Passo Lento"
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!YEXDsAUXOkgdfoY1"
+}

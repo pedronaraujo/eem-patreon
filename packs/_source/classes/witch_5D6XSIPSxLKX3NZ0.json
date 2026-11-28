@@ -1,0 +1,23 @@
+{
+ "_id": "5D6XSIPSxLKX3NZ0",
+ "name": "Witch",
+ "type": "Item",
+ "folder": "LVZ9tAUAwCLvgbCS",
+ "sorting": "m",
+ "sort": 8,
+ "color": null,
+ "description": "",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!folders!5D6XSIPSxLKX3NZ0"
+}

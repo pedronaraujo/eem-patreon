@@ -1,0 +1,93 @@
+{
+ "_id": "pZEbObPc000vvG6P",
+ "name": "Stygobiters",
+ "type": "adversary",
+ "img": "systems/land-of-eem-rpg/assets/tokens/adversary.webp",
+ "folder": "JY7t69dAkVhMb2qf",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 0,
+  "class": "",
+  "courage": {
+   "max": 0,
+   "value": 0
+  },
+  "defense": 0,
+  "description": "<p class=\"eem-fonte\"><em>Under Mucklands Adversaries</em> · Rastejante</p><p>Peixes de caverna anfíbios que existem em duas variedades: uma alada, com boca dentuça de ventosa, e outra escaladora de quatro patas, com dentes finos como agulhas. O que têm em comum é um raio luminoso na barbatana dorsal, como o do peixe-diabo, cuja luz atrai presas. Aventureiros às vezes os confundem com lanternas vivas no breu das Underlands. Curiosamente, os stygobiters dormem e põem ovos na água, mas caçam fora dela. São conhecidos pelos enxames enormes e implacáveis, capazes de devorar criaturas muito maiores que eles.</p><h3>Habilidades</h3><p><strong class=\"ability\">Suction-Mouthed Flyers</strong> Voador. Em um Acerto 9+, os stygobiters se grudam no alvo e causam <a class=\"eem-cond\" data-eem-condicao=\"ongoingDread\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> PAVOR CONTÍNUO</a> (@SkillCheck[might]{Teste de Potência} para soltar).</p><p><strong class=\"ability\">Four-Legged Climbers</strong> Rápido. Num Acerto Crítico, o alvo fica <a class=\"eem-cond\" data-eem-condicao=\"bleeding\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> SANGRANDO</a>.</p><h3>Vulnerabilidades</h3><p>Stygobiters são atraídos pela luz, mas luzes muito fortes, que ofuscam suas próprias barbatanas luminosas, os afugentam.</p>",
+  "dread": "1d10",
+  "dreadDie": "d10",
+  "dreadMod": 0,
+  "keywords": [
+   "Pequeno"
+  ],
+  "level": 1,
+  "parley": "",
+  "type": "creeper",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Stygobiters",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/land-of-eem-rpg/assets/tokens/adversary.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 20,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-patreon": {
+   "fonte": "Under Mucklands Adversaries",
+   "nivel": "",
+   "classes": [],
+   "auto": [
+    {
+     "nome": "Suction-Mouthed Flyers",
+     "teste": "might",
+     "condicoes": [
+      "ongoingDread"
+     ]
+    },
+    {
+     "nome": "Four-Legged Climbers",
+     "condicoes": [
+      "bleeding"
+     ]
+    }
+   ]
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!pZEbObPc000vvG6P"
+}

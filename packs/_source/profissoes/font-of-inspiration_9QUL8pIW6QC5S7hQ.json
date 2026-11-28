@@ -1,0 +1,50 @@
+{
+ "_id": "9QUL8pIW6QC5S7hQ",
+ "name": "Font of Inspiration",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "ZIBX2gqLgyi0ISEL",
+ "system": {
+  "description": "<p>@SkillCheck[inspire]{Teste de Inspirar}: Uma vez por sessão, em um 6+, escolha uma das opções:</p><ul><li>Conceda Vantagem no Teste de Perícia de um aliado antes da rolagem.</li><li>Cure um aliado em [[/r 1d6]] de Coragem.</li><li>O Artist pode gastar um Ponto de Missão no Teste de Perícia de um aliado.</li></ul>",
+  "collapsed": true,
+  "level": null,
+  "source": "Artist (Profissão 2)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "artist",
+   "grau": 2,
+   "auto": {
+    "uso": "sessao",
+    "teste": "inspire",
+    "alvo_min": 6,
+    "rolar": [
+     {
+      "rotulo": "Cura",
+      "formula": "1d6",
+      "tipo": "cura"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!9QUL8pIW6QC5S7hQ"
+}

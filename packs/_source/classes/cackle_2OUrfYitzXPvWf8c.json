@@ -1,0 +1,57 @@
+{
+ "_id": "2OUrfYitzXPvWf8c",
+ "name": "Cackle",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "5D6XSIPSxLKX3NZ0",
+ "system": {
+  "description": "<p>@SkillCheck[intimidate]{Teste de Intimidação}: Uma vez por Combate, em um 6+, escolha uma das opções. Ação Instantânea.</p><ul><li>Cure a si mesma em [[/r 1d4+1]] de Coragem.</li><li>Cause [[/r 1d4]] de Pavor a todos os Adversários criaturas em Média distância.</li><li>Aumente em +1 o Teste ou a rolagem de Ataque da Witch.</li></ul>",
+  "collapsed": true,
+  "level": 4,
+  "source": "Witch",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "witch",
+   "nivel": 4,
+   "nome_pt": null,
+   "auto": {
+    "uso": "combate",
+    "teste": "intimidate",
+    "alvo_min": 6,
+    "instantanea": true,
+    "rolar": [
+     {
+      "rotulo": "Curar a si mesma",
+      "formula": "1d4+1",
+      "tipo": "cura_propria"
+     },
+     {
+      "rotulo": "Pavor em área",
+      "formula": "1d4",
+      "tipo": "pavor"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 140,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!2OUrfYitzXPvWf8c"
+}

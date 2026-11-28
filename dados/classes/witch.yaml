@@ -1,0 +1,326 @@
+id: witch
+nome: Witch
+fonte: "The Witch Class Playtest V1 (Patreon)"
+arte: witch
+descricao: >-
+  A Witch é uma praticante misteriosa, muitas vezes incompreendida, de artes ancestrais como alquimia,
+  transmogrificação e magia de feitiço. Acompanhadas de familiares leais, vivem às margens da sociedade,
+  mas consideram sua afinidade com encantamentos, maldições e trapaças vital para equilibrar a balança
+  entre o certo e o errado.
+jogue: Jogue de Witch se quiser ser uma alquimista mágica que transforma e engana.
+coragem: {base: 12, atributo: vim}
+pavor: d8
+
+beneficios:
+  - grupo: Witch Magic
+    escolha: todos
+    itens:
+      - id: dwimmercrafty
+        nome: Dwimmercrafty
+        texto: Witches podem atacar com raios crepitantes de magia, corpo a corpo ou à distância.
+        auto: {passivo: true}
+  - grupo: Choose a Familiar
+    escolha: 1
+    intro: >-
+      O Familiar da Witch é um ajudante mágico e falante que acompanha a Witch aonde ela for. Ele compartilha
+      Habilidades e Coragem com a Witch e tem as mesmas Estatísticas e Perícias. Em Combate, o Familiar pode
+      atacar no lugar da Witch. Escolha um Rastejante, Bicho ou Criatura de tamanho apropriado de um Bestiário de Land of Eem.
+    itens:
+      - id: familiar-creeper
+        nome: Creeper
+        texto: >-
+          (Minúsculo/Pequeno — moonrat, Mucklands bat, singe viper etc.) Uma vez por sessão,
+          o familiar rastejante pode se esgueirar, espionar ou fazer reconhecimento sem ser visto em um local fechado.
+        auto: {uso: sessao}
+      - id: familiar-critter
+        nome: Critter
+        texto: >-
+          (Pequeno — rack owl, eyebat, cattypillar etc.) Uma vez por sessão, o familiar bicho pode
+          se esgueirar, espionar ou fazer reconhecimento sem ser visto em um local ao ar livre.
+        auto: {uso: sessao}
+      - id: familiar-creature
+        nome: Creature
+        texto: (Pequeno/Povo — imp, kobold, homunculus etc.) Uma vez por sessão, rerrole um Teste de Conhecimento, Busca ou Gambiarra.
+        auto: {uso: sessao, rerrolar: true}
+  - grupo: Choose a Craft
+    escolha: 1
+    itens:
+      - id: craft-alchemy
+        nome: Alchemy
+        texto: No início da sessão, role um item de Alquimia aleatório. A Witch conhece todas as receitas de Bruxaria.
+        auto: {uso: inicio_sessao, tabela: alquimia}
+      - id: craft-enchantments
+        nome: Enchantments
+        texto: "Teste de Charme: Uma vez por sessão, enamore um PNJ por alguns minutos."
+        auto: {uso: sessao, teste: charm}
+      - id: craft-death-magic
+        nome: Death Magic
+        texto: Ganhe +2 de Pavor.
+        auto: {efeitos: [{key: system.dreadMod, type: add, value: 2}]}
+
+habilidades:
+  1:
+    - id: hex-magic
+      nome: Hex Magic
+      texto: >-
+        Teste de Trapaça: Uma vez por sessão, lance um feitiço sobre um alvo que causa um problema temporário,
+        como brotar um rabo peludo, dar mau hálito, deixar a espada de alguém mole como macarrão etc.
+        Em Combate, o feitiço dura 1 rodada.
+      exemplo:
+        cenario: Um River Baron vaidoso, que guarda rancor dos PJs, está na mesma festa da alta sociedade.
+        solucao: "“Vou enfeitiçar o River Baron com uma espinha gigante no nariz para ele não suportar ser visto!”"
+      auto: {uso: sessao, teste: trickery}
+    - id: witchs-bargain
+      nome: Witch's Bargain
+      texto: >-
+        Teste de Conhecimento: Uma vez por sessão, consiga algo de um PNJ em troca da expertise da Witch.
+        Proponha o que a Witch oferece (o que leva tempo, mas pode acontecer “fora de cena”) e o que deseja do PNJ.
+        OU, em um 6+, role um PNJ aleatório que busca a ajuda da Witch. O PNJ seguirá as ordens da Witch pelo resto
+        da sessão (Teste de Moral com –2 para exigências absurdas).
+      exemplo:
+        cenario: Os PJs investigam uma carga desaparecida, mas um gângster suspeito esconde informações.
+        solucao: "“Em troca do que você sabe sobre a carga, eu te ajudo com a sua vida amorosa. Não deve ser fácil manter uma namorada sendo um gângster suspeito.”"
+      auto: {uso: sessao, teste: lore, alvo_min: 6, pnj: true}
+  2:
+    - id: debuffery
+      nome: Debuffery
+      texto: >-
+        Teste de Trapaça: Uma vez por sessão, enfraqueça um PNJ ou Adversário alvo. Em um 6+, escolha uma das opções:
+      opcoes:
+        - A próxima ação dele sofre Desvantagem.
+        - O alvo fica desajeitado; deixa algo cair, tropeça etc.
+        - O alvo sofre +1 de Defesa, –1 de Ataque ou –2 de Pavor por uma rodada.
+      auto:
+        uso: sessao
+        teste: trickery
+        alvo_min: 6
+        efeitos_alvo:
+          - {rotulo: "+1 Defesa (1 rodada)", changes: [{key: system.defense, type: add, value: 1}], duracao: {rounds: 1}}
+          - {rotulo: "–1 Ataque (1 rodada)", changes: [{key: system.attack, type: add, value: -1}], duracao: {rounds: 1}}
+          - {rotulo: "–2 Pavor (1 rodada)", changes: [{key: system.dreadMod, type: add, value: -2}], duracao: {rounds: 1}}
+    - id: healing-poultices
+      nome: Healing Poultices
+      texto: >-
+        Uma vez por sessão, cure um aliado em Curta distância em 1d4+1 de Coragem. No Nível 3, também cura ATORDOADO;
+        no Nível 5, também cura CEGO e SURDO; no Nível 7, também cura CANSADO. No Nível 9, também cura ENVENENADO.
+      auto:
+        uso: sessao
+        rolar: [{rotulo: Cataplasma, formula: 1d4+1, tipo: cura}]
+        curar_condicoes_nivel: {3: [stunned], 5: [blinded, deafened], 7: [tired], 9: [poisoned]}
+  3:
+    - id: weird-components
+      nome: Weird Components
+      texto: >-
+        Teste de Gambiarra: Uma vez por sessão, nomeie dois ou três ingredientes esquisitos que criam um item
+        alquímico de uso único com um efeito temático desejado. Ganhe +1 de bônus no Teste se os ingredientes rimarem.
+      exemplo:
+        cenario: A entrada de um túnel para uma ruína subterrânea está bloqueada por um pedregulho.
+        solucao: "“Vou preparar um pó de levitação para mover o pedregulho usando o rabo de um espantalho, um ovo de codorna e um prego de ferradura.”"
+      auto: {uso: sessao, teste: tinker, modificadores: [{rotulo: "Os ingredientes rimam", valor: 1}]}
+    - id: shapeshift
+      nome: Shapeshift
+      texto: >-
+        Uma vez por sessão, a Witch pode se transformar em um Bicho ou Rastejante Minúsculo, Pequeno ou Médio por um
+        encontro ou cena. A Witch possui as Habilidades do Bicho ou Rastejante (não o bloco de estatísticas) e pode falar,
+        mas não pode usar nenhuma de suas outras Habilidades ou equipamentos enquanto transformada. Ação Instantânea.
+      auto: {uso: sessao, instantanea: true}
+  4:
+    - id: cackle
+      nome: Cackle
+      texto: "Teste de Intimidação: Uma vez por Combate, em um 6+, escolha uma das opções. Ação Instantânea."
+      opcoes:
+        - Cure a si mesma em 1d4+1 de Coragem.
+        - Cause 1d4 de Pavor a todos os Adversários criaturas em Média distância.
+        - Aumente em +1 o Teste ou a rolagem de Ataque da Witch.
+      auto: {uso: combate, teste: intimidate, alvo_min: 6, instantanea: true, rolar: [{rotulo: Curar a si mesma, formula: 1d4+1, tipo: cura_propria}, {rotulo: Pavor em área, formula: 1d4, tipo: pavor}]}
+    - id: cauldrone
+      nome: Cauldrone
+      texto: >-
+        A Witch tem um cauldrone, um caldeirão ambulante e semiconsciente com braços que conseguem manipular objetos.
+        O cauldrone tem +10 de Inventário para Componentes, concede +1 em Testes de Alquimia e Culinária e reduz pela
+        metade o tempo de fabricação de Alquimia.
+      auto: {passivo: true, efeitos: [{key: system.inventory.max, type: add, value: 10}]}
+  5:
+    - id: spells-and-talismans
+      nome: Spells and Talismans
+      texto: >-
+        No início de cada sessão, role um pergaminho de feitiço aleatório da tabela de Feitiços (que só a Witch pode lançar).
+        Uma vez por sessão, nomeie uma fonte específica de Pavor, como um tipo de arma, pedras, garras de bichos,
+        feitiços mágicos etc. A Witch e todos os aliados em Média distância ganham +1 de Bloqueio contra ela durante um Conflito ou cena.
+      auto: {uso: sessao, tabela: feiticos, inicio_sessao: true, efeito_grupo: {rotulo: "+1 Bloqueio contra a fonte nomeada", changes: [{key: system.block, type: add, value: 1}], duracao: cena}}
+    - id: curse-magic
+      nome: Curse Magic
+      texto: >-
+        Teste de Brio: Uma vez por sessão, aflija um alvo com uma maldição personalizada inventada pela Witch (a critério
+        do Mestre); ou, em um 9+, aflija um alvo com uma maldição aleatória da tabela de Maldições. As consequências de
+        amaldiçoar levianamente podem logo alcançar a Witch.
+      exemplo:
+        cenario: Um feiticeiro acabou de roubar um valioso livro mágico dos PJs e está prestes a lê-lo e liberar seu poder.
+        solucao: "“Vou amaldiçoar o feiticeiro para ele ficar analfabeto!”"
+      auto: {uso: sessao, teste: mettle, alvo_min: 9, tabela: maldicoes}
+  6:
+    - id: transmogrify
+      nome: Transmogrify
+      texto: >-
+        Teste de Gambiarra: Uma vez por sessão, amaldiçoe um item ou PNJ alvo para que se transforme em outra coisa
+        (–1 contra Brutos e –3 contra Campeões). Em um 6+, role 1d4 para determinar a transmogrificação. Em 6–8, dura
+        1d4 rodadas; em 9–11, dura 1d4 horas; em 12+, dura um dia. Itens e bichos que se tornam seres sencientes costumam
+        ter personalidades erráticas.
+      opcoes:
+        - "1: Role um item Mundano aleatório"
+        - "2: Role um Povo aleatório"
+        - "3: Role um bicho aleatório"
+        - "4: Role uma criatura aleatória"
+      auto:
+        uso: sessao
+        teste: tinker
+        alvo_min: 6
+        modificadores: [{rotulo: "Contra Bruto (–1)", valor: -1}, {rotulo: "Contra Campeão (–3)", valor: -3}]
+        resultados:
+          6: "Transmogrifica por [[/r 1d4]] rodadas. Forma: [[/r 1d4]] (1 Mundano, 2 Povo, 3 bicho, 4 criatura)."
+          9: "Transmogrifica por [[/r 1d4]] horas. Forma: [[/r 1d4]] (1 Mundano, 2 Povo, 3 bicho, 4 criatura)."
+          12: "Transmogrifica por um dia. Forma: [[/r 1d4]] (1 Mundano, 2 Povo, 3 bicho, 4 criatura)."
+    - id: broomstick
+      nome: Broomstick
+      texto: >-
+        Uma vez por sessão, a Witch pode voar em sua vassoura durante um encontro ou cena inteira. Ela pode levar +1
+        passageiro, tem Velocidade 2 e –1 de Defesa. Testes de Agilidade são necessários para pilotar a vassoura sob pressão.
+      auto: {uso: sessao, efeito_proprio: {rotulo: Voando na vassoura, changes: [{key: system.defense, type: add, value: -1}], duracao: cena}}
+  7:
+    - id: coven
+      nome: Coven
+      texto: "Teste de Terras: Uma vez por sessão, a Witch pode pedir ajuda à sua comunidade de bruxas. Em 6–11, escolha 1 opção; em 12+, escolha 2:"
+      opcoes:
+        - Receba ajuda em uma tarefa geral.
+        - Contate uma entidade do mundo espiritual.
+        - Pesquise ou invente um conhecimento oculto.
+        - Alimente todos no acampamento e cure 2d6 após uma noite de descanso.
+      auto: {uso: sessao, teste: realms, resultados: {6: "Escolha 1 opção.", 9: "Escolha 1 opção.", 12: "Escolha 2 opções."}, rolar: [{rotulo: Cura do acampamento, formula: 2d6, tipo: cura}]}
+    - id: guise
+      nome: Guise
+      texto: >-
+        Teste de Trapaça: Uma vez por sessão, a Witch pode se disfarçar magicamente de outro Povo, fantasiado, por até uma
+        hora (Desvantagem se for se parecer com um indivíduo específico).
+      exemplo:
+        cenario: Os PJs estão se infiltrando num covil com bandidos patrulhando cada esquina.
+        solucao: "“Vou me disfarçar de bandido humano usando armadura de pele e um elmo com chifres!”"
+      auto: {uso: sessao, teste: trickery}
+  8:
+    - id: scry
+      nome: Scry
+      texto: >-
+        Teste de Busca: Uma vez por sessão, use uma bola de cristal para espionar uma pessoa ou lugar (Desvantagem se a
+        Witch nunca encontrou ou visitou o alvo).
+      exemplo:
+        cenario: Os PJs foram contratados para encontrar uma princesa sequestrada, mas não fazem ideia de quem a levou.
+        solucao: "“Vou tentar ver na minha bola de cristal e, com sorte, ter uma ideia de onde ela está e com quem!”"
+      auto: {uso: sessao, teste: search}
+    - id: zap
+      nome: Zap
+      texto: "Uma vez por Combate, a Witch pode fazer um ataque à distância contra um alvo."
+      auto:
+        uso: combate
+        ataque: true
+        resultados:
+          1: "A Witch fica ATORDOADA."
+          3: "Cause [[/r 1d8]] de Pavor a um Adversário em Curta distância do alvo."
+          6: "Cause [[/r 2d8]] de Pavor."
+          9: "Cause [[/r 3d8]] de Pavor."
+          12: "Cause [[/r 3d8]] de Pavor ao alvo e [[/r 1d8]] de Pavor a todos os Adversários em Curta distância do alvo."
+        condicao_propria: {1: stunned}
+  9:
+    - id: ritual-magic
+      nome: Ritual Magic
+      texto: >-
+        Teste de Conhecimento: A cada sessão, lance um feitiço elaborado para ajudar a resolver um problema. Quanto mais
+        complicado o problema, mais obstáculos (como tempo prolongado, muitas pessoas ou pessoas específicas, um local
+        específico, itens raros etc.). Falhas e Reviravoltas costumam significar complicações terríveis. Ritual Magic pode
+        ser usada para quebrar maldições, mas isso sempre exige 1d4+1 obstáculos — conseguir ingredientes raros/nojentos
+        em lugares/Adversários difíceis e usá-los de um jeito específico.
+      exemplo:
+        cenario: Um PNJ importante foi amaldiçoado e transformado em pedra.
+        solucao: "O PJ rola 3 obstáculos. “Conheço um ritual, mas não vai ser fácil! Precisamos banhá-lo no ranho de um hipogrufo no topo de um pico de montanha.”"
+      auto: {uso: cada_sessao, teste: lore, rolar: [{rotulo: "Obstáculos para quebrar maldição", formula: 1d4+1}]}
+    - id: monstrous-familiar
+      nome: Monstrous Familiar
+      texto: >-
+        Aumente o Pavor para 1d10 e ganhe +2 de Coragem. Familiares monstruosos podem atacar no lugar da Witch. Eles
+        compartilham a Coragem com a Witch e têm as mesmas Estatísticas e Perícias (exceto que têm +2 de Potência).
+      opcoes:
+        - "Werewolf. Ataque: Duas vezes por Combate, o lobisomem pode atacar duas vezes em uma rodada."
+        - "Mindless Skeleton. Uma vez por sessão, bloqueie 1d4+1 de Pavor contra a Witch, um familiar ou um aliado em Curta distância."
+        - "Inkpot Spider. Teste de Sobrevivência: Uma vez por sessão, deixe ENREDADO um alvo em Curta ou Média distância."
+      auto:
+        efeitos: [{key: system.dreadDie, type: override, value: d10}, {key: system.courage.max, type: add, value: 2}]
+        rolar: [{rotulo: "Bloqueio do Mindless Skeleton", formula: 1d4+1, tipo: bloqueio}]
+  10:
+    - id: folklore-legend
+      nome: Folklore Legend
+      texto: Escolha um Título Heroico da lista e insira a Terra Natal da Witch ou outra área à sua escolha.
+      opcoes:
+        - >-
+          The Faerie Witch of ___. A Witch é uma curandeira popular amada e conhecida como aliada de todos.
+          • Uma vez por sessão, fora de Conflito, cure um aliado em 1d8 de Coragem ou cure FERIDO.
+          • Teste de Charme: Uma vez por sessão, conceda uma Bênção a um aliado ou PNJ. Em 6–8, role uma Bênção aleatória;
+          em 9–11, role 2 Bênçãos e escolha uma; em 12+, escolha qualquer Bênção.
+        - >-
+          The Wise Witch of ___. A Witch é procurada por heróis e vilões de Eem por sua grande sabedoria e expertise.
+          • Teste de Conhecimento: Uma vez por sessão, crie uma lenda ou saber sobre o oculto, a história desconhecida ou a alquimia.
+          • Teste de Terras: Uma vez por sessão, invente um PNJ herói ou vilão que procura a ajuda da Witch numa missão.
+          Em troca, o PNJ ajudará a Witch.
+        - >-
+          The Whispered Witch of ___. A Witch é temida entre o povo, tornando-se até tema de histórias assustadoras de ninar
+          e cantigas de roda. • Teste de Conhecimento: Uma vez por sessão, crie um conto infame sobre a Witch que outros já
+          ouviram, para impressioná-los ou assustá-los (+1 de bônus se rimar). • Teste de Terras: Consiga uma audiência com
+          um PNJ vilanesco (exceto criminosos e gângsteres).
+      auto: {uso: sessao, rolar: [{rotulo: "Cura (Faerie Witch)", formula: 1d8, tipo: cura}]}
+    - id: greater-shapeshift
+      nome: Greater Shapeshift
+      texto: >-
+        Uma vez por sessão, a Witch pode se transformar em um Bicho ou Criatura Médio, Grande ou Enorme por até 10 minutos
+        ou 3 rodadas de Combate. A Witch possui as Habilidades do Bicho ou Criatura (não o bloco de estatísticas) e pode
+        falar, mas não pode usar nenhuma de suas outras Habilidades ou equipamentos enquanto transformada. Ao voltar ao
+        normal depois de algo Enorme, a Witch sofre 1d6 de Pavor.
+      auto: {uso: sessao, rolar: [{rotulo: "Pavor ao voltar de forma Enorme", formula: 1d6, tipo: pavor_proprio}]}
+
+historia:
+  biografia_pergunta: Qual é a sua história com a bruxaria? Crie, role ou escolha uma resposta.
+  biografia:
+    - Cresci num vilarejo supersticioso e vivia sendo perseguida, mas agora meu jeito com feitiços ajuda a virar o jogo contra valentões em todo lugar.
+    - Sempre fiquei contente sozinha, praticando minha bruxaria, escondida longe da civilização. Mas uma escuridão terrível se espalha pela terra, e juro enfrentá-la de frente.
+    - Minha família tem uma longa linhagem de bruxas, e as artes místicas são passadas de geração em geração.
+    - Meu vilarejo sucumbiu a uma doença mortal, mas uma bruxa bondosa me encontrou e me criou como se fosse sua.
+    - Fui aprendiz de uma bruxa dominadora que não compartilhava meus ideais, então fui embora e nunca olhei para trás.
+    - O povo precisa de bruxas, saiba disso ou não, então passo meus dias ajudando o máximo de gente possível — de consertar ossos a consertar corações.
+  aliado: Talvez um alquimista astuto, um mago andarilho ou uma criatura dwimmercrafty.
+  rival: Talvez uma bruxa invejosa, um caçador de recompensas equivocado ou alguém vingativo que recebeu uma maldição.
+  ideais:
+    - Ajudar alguém ferido ou apaixonado.
+    - Perdoar um inimigo.
+    - Ganhar o respeito de um cético.
+    - Provar que a violência não é a resposta.
+    - Revelar uma verdade oculta ou uma magia perdida.
+    - Fazer um acordo muito a meu favor.
+  defeitos:
+    - Trair alguém.
+    - Enganar alguém que não merece.
+    - Ser condescendente com alguém poderoso.
+    - Correr um risco desnecessário com magia.
+    - Deixar meu ego levar a melhor.
+    - Desafiar alguém para um duelo de inteligência ou de magia.
+  missoes:
+    - Descobrir o ___ perdido e usar seus segredos para ajudar o mundo.
+    - Estabelecer um(a) ___ que acolha todos que passarem por suas portas.
+    - Encontrar um jeito de quebrar a maldição “inquebrável” lançada sobre ___.
+    - Desfazer o(a) ___ criado(a) pelo(a) perverso(a) ___.
+    - Localizar e restaurar o(a) ___ de ___.
+    - Destruir ___ antes que caia em mãos erradas.
+  relacionamentos:
+    - O povo costuma ter medo de mim, mas ___ sempre foi gentil e acolhedor comigo.
+    - ___ me defendeu de uma multidão furiosa com forcados que quase acabou comigo, e viajamos juntos desde então.
+    - Se dependesse de mim, eu transformaria ___ num nabo, para ver se finalmente para de tagarelar.
+    - ___ desconfia da minha bruxaria, mas vou mostrar que ela é muito mais do que feitiços e maldições.
+    - Mesmo brigando, ___ e eu somos farinha do mesmo saco.
+    - Curei ___ de uma maldição boba usando uns truques antigos, mas ainda assim não me dá valor.
+    - Talvez eu tenha uma queda por ___, mas obviamente ___ nunca olharia para mim.
+    - ___ anda atrás de mim como se fosse um dos meus familiares.

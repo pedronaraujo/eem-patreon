@@ -1,0 +1,39 @@
+{
+ "_id": "n413dfGdDXXK65Xc",
+ "name": "Cold-Blooded",
+ "type": "quirk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/quirk.webp",
+ "folder": "3IohtmXQl70KwkT7",
+ "system": {
+  "description": "<p>O PJ fica Enfraquecido em ambientes frios.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "peculiaridade",
+   "povo": "dratch",
+   "nome_pt": null,
+   "auto": {
+    "condicao_propria_botao": "weakened"
+   }
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!n413dfGdDXXK65Xc"
+}

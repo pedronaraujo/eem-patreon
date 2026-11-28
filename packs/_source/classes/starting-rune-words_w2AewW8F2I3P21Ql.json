@@ -1,0 +1,39 @@
+{
+ "_id": "w2AewW8F2I3P21Ql",
+ "name": "Starting Rune Words",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "ThPTuahMUQwRm3VR",
+ "system": {
+  "description": "<p><em>Wizard Magic</em></p><p>Role 4, escolha 2, ou escolha 1 e role 2 palavras rúnicas da lista Inicial. Essas palavras rúnicas são Aprimoradas.</p>",
+  "collapsed": true,
+  "source": "Wizard"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio",
+   "classe": "wizard",
+   "grupo": "Wizard Magic",
+   "auto": {
+    "runas": "inicial"
+   }
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!w2AewW8F2I3P21Ql"
+}

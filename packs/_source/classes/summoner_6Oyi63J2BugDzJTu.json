@@ -1,0 +1,50 @@
+{
+ "_id": "6Oyi63J2BugDzJTu",
+ "name": "Summoner",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "ThPTuahMUQwRm3VR",
+ "system": {
+  "description": "<p>O Wizard invoca uma entidade de um lugar distante em Eem. @SkillCheck[realms]{Teste de Terras}: Uma vez por sessão, invoque um PNJ aleatório da tabela do Livro Básico, ou um Adversário criatura, bicho ou rastejante aleatório do Bestiário. Em Combate, um Adversário invocado é hostil a alvos aleatórios, salvo indicação em contrário.</p>",
+  "collapsed": true,
+  "level": 7,
+  "source": "Wizard",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "wizard",
+   "nivel": 7,
+   "nome_pt": null,
+   "auto": {
+    "uso": "sessao",
+    "teste": "realms",
+    "resultados": {
+     "1": "A entidade é hostil aos PJs.",
+     "3": "Nada é invocado.",
+     "6": "A entidade desaparece após [[/r 1d4]] rodadas.",
+     "9": "A entidade desaparece após o encontro ou cena.",
+     "12": "A entidade desaparece após o encontro ou cena; porém um PNJ ou criatura invocado pode ficar por vontade própria (a critério do Mestre). Um Adversário invocado é hostil aos inimigos do Wizard."
+    }
+   }
+  }
+ },
+ "sort": 171,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!6Oyi63J2BugDzJTu"
+}

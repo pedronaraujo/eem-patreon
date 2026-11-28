@@ -1,0 +1,119 @@
+{
+ "_id": "ANRe19zUacv981ah",
+ "name": "Witch: Missão Pessoal",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "LB6xilUAcHb106KC",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Descobrir o ___ perdido e usar seus segredos para ajudar o mundo.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ANRe19zUacv981ah.LB6xilUAcHb106KC"
+  },
+  {
+   "_id": "s3xzheGwNmrzpdrH",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Estabelecer um(a) ___ que acolha todos que passarem por suas portas.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ANRe19zUacv981ah.s3xzheGwNmrzpdrH"
+  },
+  {
+   "_id": "d4gshs5h0jx3phDF",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Encontrar um jeito de quebrar a maldição “inquebrável” lançada sobre ___.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ANRe19zUacv981ah.d4gshs5h0jx3phDF"
+  },
+  {
+   "_id": "FsCZMgeNYf9zw9e3",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Desfazer o(a) ___ criado(a) pelo(a) perverso(a) ___.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ANRe19zUacv981ah.FsCZMgeNYf9zw9e3"
+  },
+  {
+   "_id": "YwwA7MQj5Vh0AcJl",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Localizar e restaurar o(a) ___ de ___.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ANRe19zUacv981ah.YwwA7MQj5Vh0AcJl"
+  },
+  {
+   "_id": "oF1YIKGxHrfQuAWy",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Destruir ___ antes que caia em mãos erradas.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ANRe19zUacv981ah.oF1YIKGxHrfQuAWy"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "wSXF8ipUwqj2ZbUc",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!ANRe19zUacv981ah"
+}

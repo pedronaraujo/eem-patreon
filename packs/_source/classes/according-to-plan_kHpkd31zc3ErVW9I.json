@@ -1,0 +1,43 @@
+{
+ "_id": "kHpkd31zc3ErVW9I",
+ "name": "According to Plan",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "4hxR48KFcJu0LIUA",
+ "system": {
+  "description": "<p>Parças Leais preparam o terreno para planos com bastante antecedência. @SkillCheck[tinker]{Teste de Gambiarra}: Uma vez por sessão, faça a recapitulação de uma ação passada que o Parça Leal realizou recentemente “fora das câmeras” para ajudar na situação atual. A recapitulação só pode acontecer se o Parça Leal pudesse ter estado recentemente presente no local da ação passada.</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> Os PJs precisam se infiltrar no museu da cidade e roubar de volta uma relíquia dos barbatanos, mas o prédio está lotado de guardas.</p><p><strong>Solução do PJ.</strong> — Eu visitei o museu mais cedo hoje e destranquei a janela por dentro. É só esperar os guardas passarem e pular para dentro.</p></blockquote>",
+  "collapsed": true,
+  "level": 9,
+  "source": "Loyal Chum",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "loyal-chum",
+   "nivel": 9,
+   "nome_pt": "Conforme O Plano",
+   "auto": {
+    "uso": "sessao",
+    "teste": "tinker"
+   }
+  }
+ },
+ "sort": 191,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!kHpkd31zc3ErVW9I"
+}

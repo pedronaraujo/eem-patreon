@@ -1,0 +1,209 @@
+{
+ "_id": "jDfhm99GamVKaBXn",
+ "name": "Pungeon: PNJs Prisioneiros",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "GYRH36pe7F1Giojm",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Hal Birdman: um welkin alabardeiro (<em>halberdman</em>) durão que ataca uma vez por rodada em combate.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!jDfhm99GamVKaBXn.GYRH36pe7F1Giojm"
+  },
+  {
+   "_id": "YDyZXv0E9Y7bbZAO",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "E. Normus Beardenstache: um gnome com bigode e barba premiados (<em>enormous beard and mustache</em>), de 9 metros e fortes como um cabo de aço.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!jDfhm99GamVKaBXn.YDyZXv0E9Y7bbZAO"
+  },
+  {
+   "_id": "J4LDXjqlnPkfJdWb",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Sir Render: um cavaleiro humano covarde que se rende (<em>surrender</em>) a uma criatura no lugar do grupo.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!jDfhm99GamVKaBXn.J4LDXjqlnPkfJdWb"
+  },
+  {
+   "_id": "Me9kpWjFlSBWZze7",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Amanda Lyn: uma bard shrym com um bandolim (<em>mandolin</em>) que toca uma melodia calmante para curar [[/r 1d6]], três vezes na Pungeon.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!jDfhm99GamVKaBXn.Me9kpWjFlSBWZze7"
+  },
+  {
+   "_id": "YXEu5Hg1NTpTaGp3",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Ms. Chiff Uzz: uma rascal goblin (<em>mischievous</em>, travessa) com jeito para abrir fechaduras, bater carteiras e apostar.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!jDfhm99GamVKaBXn.YXEu5Hg1NTpTaGp3"
+  },
+  {
+   "_id": "AzRnLGSplT3MsJ3y",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Seymour Gaggs: um boggart comediante de adereços, hilário (<em>see more gags</em>, veja mais piadas), com jeito para distrações e para aliviar a tensão.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!jDfhm99GamVKaBXn.AzRnLGSplT3MsJ3y"
+  },
+  {
+   "_id": "OGewBEDD7n9d3jJ6",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Claude Fingerman: um lobisomem brutamontes com garras longas e afiadas (<em>clawed finger man</em>) que escala paredes e carrega um PJ nas costas.",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!jDfhm99GamVKaBXn.OGewBEDD7n9d3jJ6"
+  },
+  {
+   "_id": "3cnswV2n6BEIhAK9",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Darren Doo: um boggle temerário heroico (<em>daring do</em>, ousadia) disposto a correr riscos ridiculamente perigosos e a se jogar de cabeça nos problemas.",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!jDfhm99GamVKaBXn.3cnswV2n6BEIhAK9"
+  },
+  {
+   "_id": "Dd2GYvq2NEsZ85mW",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Boaris Cunningham: um espião orch fantasiado de ganso (<em>boorish cunning</em>). Deixa o grupo rolar dois encontros e ouvir a primeira frase de cada um antes de escolher que direção seguir.",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!jDfhm99GamVKaBXn.Dd2GYvq2NEsZ85mW"
+  },
+  {
+   "_id": "w4mW0LCIRcHByYUb",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Shelly Beaker: uma alquimista quortle (casco, <em>shell</em>, e béquer, <em>beaker</em>) que tem uma poção de cura, uma de antídoto e uma poção aleatória.",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!jDfhm99GamVKaBXn.w4mW0LCIRcHByYUb"
+  },
+  {
+   "_id": "rkGoLZ3u9AB7bb8U",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Wanda Rinn: uma bogril sucateira andarilha (<em>wandering</em>) que tem quaisquer três itens mundanos que os PJs quiserem.",
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!jDfhm99GamVKaBXn.rkGoLZ3u9AB7bb8U"
+  },
+  {
+   "_id": "fp9YGQ4AfNVL05NP",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Mike &amp; Olly G.: dois mushrum micólogos (<em>mycology</em>) que acham e identificam cogumelos especiais. Duas vezes por aventura, um PJ pode criar o efeito desejado de um cogumelo (ao comê-lo), a critério do MC.",
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!jDfhm99GamVKaBXn.fp9YGQ4AfNVL05NP"
+  }
+ ],
+ "formula": "1d12",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "lrIiWCyHehvhpEdc",
+ "sort": 9,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!jDfhm99GamVKaBXn"
+}

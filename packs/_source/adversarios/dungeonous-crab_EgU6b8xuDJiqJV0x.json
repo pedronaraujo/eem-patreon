@@ -1,0 +1,91 @@
+{
+ "_id": "EgU6b8xuDJiqJV0x",
+ "name": "Dungeonous Crab",
+ "type": "adversary",
+ "img": "systems/land-of-eem-rpg/assets/tokens/adversary.webp",
+ "folder": "JY7t69dAkVhMb2qf",
+ "system": {
+  "actions": 2,
+  "attack": 1,
+  "block": 2,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p class=\"eem-fonte\"><em>Under Mucklands Adversaries</em> · Bicho · <strong>Nível</strong> 1–6 · <strong>Classes</strong> Cp, B, Cm</p><p>Crustáceos grandes e robustos, esses caranguejos poderosos são famosos pela garra esquerda gigante. Os dungeonous crabs, fiéis ao nome, vivem em masmorras e cavernas, mas não são nativos delas. Há muito tempo, durante a Guerra dos Magos, tiranos trouxeram essas criaturas da Glittering Coast e as encantaram para servir de \"caranguejos de guarda\" em suas fortalezas. Desde então a população se espalhou e hoje vive como uma nova espécie nas Underlands de Eem.</p><p><strong>Nomes:</strong> Tunnel Clacker, Rankleclaw, Cave Pincher, Pit Cruncher</p><h3>Habilidades</h3><p><strong class=\"ability\">Mega Pincer</strong> Em um Acerto 9–11, o alvo fica <a class=\"eem-cond\" data-eem-condicao=\"entangled\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> ENREDADO</a>, e num Acerto Crítico sua arma ou armadura quebra. Só um personagem pode estar Enredado por vez.</p><h3>Vulnerabilidades</h3><p>Dungeonous crabs que caem de costas ficam perigosamente vulneráveis. Sem conseguir se desvirar com facilidade, ficam praticamente inofensivos quando virados.</p><h3>Combate</h3><p>Dungeonous crabs preferem a garra enorme para pegar e esmagar os oponentes. Gostam de lutar em espaços apertados, onde os oponentes não conseguem fugir nem se esquivar com facilidade, e por isso costumam atacar pelas costas depois que a presa já entrou numa sala.</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Qualquer Tamanho",
+   "Solo/Grupo"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Dungeonous Crab",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/land-of-eem-rpg/assets/tokens/adversary.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 5,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-patreon": {
+   "fonte": "Under Mucklands Adversaries",
+   "nivel": "1–6",
+   "classes": [
+    "G",
+    "B",
+    "C"
+   ],
+   "auto": [
+    {
+     "nome": "Mega Pincer",
+     "condicoes": [
+      "entangled"
+     ]
+    }
+   ]
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!EgU6b8xuDJiqJV0x"
+}

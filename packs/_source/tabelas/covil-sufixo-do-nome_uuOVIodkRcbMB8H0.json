@@ -1,0 +1,329 @@
+{
+ "_id": "uuOVIodkRcbMB8H0",
+ "name": "Covil: Sufixo do Nome",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "KwVRH9su4iq1PFMl",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Hold / Spire",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!uuOVIodkRcbMB8H0.KwVRH9su4iq1PFMl"
+  },
+  {
+   "_id": "PN6jloMH0rRYOmDG",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Ruins / Stone",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!uuOVIodkRcbMB8H0.PN6jloMH0rRYOmDG"
+  },
+  {
+   "_id": "vAtwH4kiggTzYw0j",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Crags / Hollow",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!uuOVIodkRcbMB8H0.vAtwH4kiggTzYw0j"
+  },
+  {
+   "_id": "m8BCMAiSMQEzeKF8",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Gully / Castle",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!uuOVIodkRcbMB8H0.m8BCMAiSMQEzeKF8"
+  },
+  {
+   "_id": "7DBotOq0hjijvQ0s",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Gulch / Graveyard",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!uuOVIodkRcbMB8H0.7DBotOq0hjijvQ0s"
+  },
+  {
+   "_id": "EQeJopx8nq00f86e",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Tor / Barrow",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!uuOVIodkRcbMB8H0.EQeJopx8nq00f86e"
+  },
+  {
+   "_id": "96ZAmkfKjPsxkdcn",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Wood / Fissure",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!uuOVIodkRcbMB8H0.96ZAmkfKjPsxkdcn"
+  },
+  {
+   "_id": "uJXOp9Ni9n7AL8T2",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Fen / Glade",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!uuOVIodkRcbMB8H0.uJXOp9Ni9n7AL8T2"
+  },
+  {
+   "_id": "rT4u87bbPuFv9aBc",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Cave / Pit",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!uuOVIodkRcbMB8H0.rT4u87bbPuFv9aBc"
+  },
+  {
+   "_id": "IfQW81lQZeuDSJo7",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Crater / Mire",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!uuOVIodkRcbMB8H0.IfQW81lQZeuDSJo7"
+  },
+  {
+   "_id": "N9ERhVzmmTrNJ8cQ",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Gorge / Tower",
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!uuOVIodkRcbMB8H0.N9ERhVzmmTrNJ8cQ"
+  },
+  {
+   "_id": "BOHWZJ2h7aB96CAu",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Vale / Well",
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!uuOVIodkRcbMB8H0.BOHWZJ2h7aB96CAu"
+  },
+  {
+   "_id": "4qTSLV3piTIoXy52",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Bluff / Ridge",
+   "weight": 1,
+   "range": [
+    13,
+    13
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!uuOVIodkRcbMB8H0.4qTSLV3piTIoXy52"
+  },
+  {
+   "_id": "p5MguD5lnAVvKrbO",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Cliff / Dune",
+   "weight": 1,
+   "range": [
+    14,
+    14
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!uuOVIodkRcbMB8H0.p5MguD5lnAVvKrbO"
+  },
+  {
+   "_id": "IF58Q0pOatllz2ac",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Ridge / Pond",
+   "weight": 1,
+   "range": [
+    15,
+    15
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!uuOVIodkRcbMB8H0.IF58Q0pOatllz2ac"
+  },
+  {
+   "_id": "k0DxlhdmjgrwljrK",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Falls / Trail",
+   "weight": 1,
+   "range": [
+    16,
+    16
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!uuOVIodkRcbMB8H0.k0DxlhdmjgrwljrK"
+  },
+  {
+   "_id": "ZWWW15OCHfXFVOwh",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Reach / Heights",
+   "weight": 1,
+   "range": [
+    17,
+    17
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!uuOVIodkRcbMB8H0.ZWWW15OCHfXFVOwh"
+  },
+  {
+   "_id": "Q593C2fG4tdpZCqL",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Hill / Junkyard",
+   "weight": 1,
+   "range": [
+    18,
+    18
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!uuOVIodkRcbMB8H0.Q593C2fG4tdpZCqL"
+  },
+  {
+   "_id": "SJ8qXC0ytbVfz4q0",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Tomb / Lake",
+   "weight": 1,
+   "range": [
+    19,
+    19
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!uuOVIodkRcbMB8H0.SJ8qXC0ytbVfz4q0"
+  },
+  {
+   "_id": "vkUagRHyWsXuTxR8",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Dump / Den",
+   "weight": 1,
+   "range": [
+    20,
+    20
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!uuOVIodkRcbMB8H0.vkUagRHyWsXuTxR8"
+  }
+ ],
+ "formula": "1d20",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "kuR9TbGJ6P5fEzwm",
+ "sort": 3,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!uuOVIodkRcbMB8H0"
+}

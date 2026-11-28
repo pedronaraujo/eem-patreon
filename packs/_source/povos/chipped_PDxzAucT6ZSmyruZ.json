@@ -1,0 +1,36 @@
+{
+ "_id": "PDxzAucT6ZSmyruZ",
+ "name": "Chipped",
+ "type": "quirk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/quirk.webp",
+ "folder": "xpVRB79YN6pXU7EM",
+ "system": {
+  "description": "<p>Lascas no corpo do chromadyte racham com facilidade. O PJ sofre +2 de Pavor de armas contundentes e de Acertos Críticos.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "peculiaridade",
+   "povo": "chromadyte",
+   "nome_pt": null
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!PDxzAucT6ZSmyruZ"
+}

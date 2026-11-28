@@ -1,0 +1,28 @@
+<div class="eem-cartao land-of-eem">
+  <header class="eem-cartao-topo">
+    <img src="{{item.img}}" alt="">
+    <div>
+      <h3>{{item.name}}</h3>
+      <div class="eem-sub">{{item.system.source}}{{#if uso}} · {{uso}}{{/if}}{{#if instantanea}} · Ação Instantânea{{/if}}</div>
+    </div>
+  </header>
+  {{#if gastouPM}}<p class="eem-pm"><i class="fas fa-star"></i> Gastou 1 Ponto de Missão para usar de novo.</p>{{/if}}
+  <details class="eem-desc"><summary>Descrição</summary>{{{@root.descricaoHTML}}}</details>
+  {{#if teste}}
+  <table class="rollModifiers">
+    {{#each teste.linhas}}<tr><td>{{rotulo}}</td><td class="text-right">{{sinal}}{{abs}}</td></tr>{{/each}}
+    <tr class="darker"><td><strong>Total (limite ±3)</strong></td><td class="text-right"><strong>{{teste.modSinal}}{{teste.modAbs}}</strong></td></tr>
+    {{#if teste.modoRotulo}}<tr class="{{teste.modo}}"><td colspan="2" class="text-center"><strong>{{teste.modoRotulo}}</strong></td></tr>{{/if}}
+  </table>
+  {{{teste.html}}}
+  <h3 class="eem-faixa faixa-{{teste.faixa}}">{{teste.rotuloFaixa}}</h3>
+  {{#if teste.alvoMin}}<p class="eem-alvo {{#if teste.sucessoAlvo}}ok{{else}}falha{{/if}}">Precisa de {{teste.alvoMin}}+: {{#if teste.sucessoAlvo}}conseguiu{{else}}não conseguiu{{/if}}.</p>{{/if}}
+  {{/if}}
+  {{#if textoFaixa}}<div class="eem-texto-faixa">{{{textoFaixa}}}</div>{{/if}}
+  {{#if botoes.length}}
+  <div class="eem-botoes">
+    {{#each botoes}}<button type="button" data-eem-acao="{{acao}}" data-eem-dados="{{dados}}"><i class="fas {{icone}}"></i> {{rotulo}}</button>{{/each}}
+  </div>
+  {{/if}}
+  {{#if limite}}<p class="eem-usos">Usos restantes: {{restantes}}/{{limite}}</p>{{/if}}
+</div>

@@ -1,0 +1,42 @@
+{
+ "_id": "JBHTPYxVFLJFi0Qd",
+ "name": "Playwright",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "8EfZ3EKVkFDL9UL1",
+ "system": {
+  "description": "<p>O Actor é um ator talentoso com conhecimento enciclopédico de peças e literatura. @SkillCheck[lore]{Teste de Conhecimento}: Uma vez por sessão, invente uma citação marcante de uma peça para influenciar a situação.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Actor (Profissão 3)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "actor",
+   "grau": 3,
+   "auto": {
+    "uso": "sessao",
+    "teste": "lore"
+   }
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!JBHTPYxVFLJFi0Qd"
+}

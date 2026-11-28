@@ -1,0 +1,42 @@
+{
+ "_id": "CwKgzppYVdQRruqL",
+ "name": "We're the Exterminators",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "0eegSlyo4i9XdN8H",
+ "system": {
+  "description": "<p>@SkillCheck[charm]{Teste de Charme}: Uma vez por sessão, convença um PNJ a permitir acesso a uma área.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Exterminator (Profissão 2)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "exterminator",
+   "grau": 2,
+   "auto": {
+    "uso": "sessao",
+    "teste": "charm"
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!CwKgzppYVdQRruqL"
+}

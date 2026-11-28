@@ -1,0 +1,42 @@
+{
+ "_id": "TG3LLH6MCEM2Pfv9",
+ "name": "Tail Whip",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "3IohtmXQl70KwkT7",
+ "system": {
+  "description": "<p>Uma vez por Combate, faça um alvo Grande ou menor cair Prostrado.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "dratch",
+   "nome_pt": null,
+   "auto": {
+    "uso": "combate",
+    "condicao_alvo": {
+     "1": "prone"
+    }
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!TG3LLH6MCEM2Pfv9"
+}

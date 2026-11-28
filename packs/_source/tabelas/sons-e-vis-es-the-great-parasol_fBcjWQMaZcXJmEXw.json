@@ -1,0 +1,119 @@
+{
+ "_id": "fBcjWQMaZcXJmEXw",
+ "name": "Sons e Visões: The Great Parasol",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "HA4aiShEKS0LrszM",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um mushrum jovem devora um bolo de cogumelo todo retorcido e enrolado com um sorriso guloso.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!fBcjWQMaZcXJmEXw.HA4aiShEKS0LrszM"
+  },
+  {
+   "_id": "kyM5196U3INvmSDf",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Acompanhantes escoltam um mushrum antiquíssimo do Eldcap Council pelas ruas, enquanto ele sorri e acena.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!fBcjWQMaZcXJmEXw.kyM5196U3INvmSDf"
+  },
+  {
+   "_id": "DT7HvehhDhMXPuxK",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um dweorg e um moledwerp gritam \"Cheguem mais!\" e exibem os relógios maravilhosos e incrivelmente comuns que têm à venda.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!fBcjWQMaZcXJmEXw.DT7HvehhDhMXPuxK"
+  },
+  {
+   "_id": "4VxpRkfP7fjuNkuJ",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Dois guardas mushrum riem de um mímico goblin fingindo estar preso numa caixa invisível.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!fBcjWQMaZcXJmEXw.4VxpRkfP7fjuNkuJ"
+  },
+  {
+   "_id": "UacvlsiTMc9KipC8",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um moledwerp toca um sino enquanto vende dusknuggets fritos para uma multidão.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!fBcjWQMaZcXJmEXw.UacvlsiTMc9KipC8"
+  },
+  {
+   "_id": "KeXMC6lhO6dh3C0r",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um bando de wyverns minúsculos corre para debaixo de um chapéu-de-sapo selvagem à beira da rua com um pão fúngico roubado.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!fBcjWQMaZcXJmEXw.KeXMC6lhO6dh3C0r"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "WQ3VkKCZBBedPxZS",
+ "sort": 4,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!fBcjWQMaZcXJmEXw"
+}

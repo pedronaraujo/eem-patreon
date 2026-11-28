@@ -1,0 +1,113 @@
+{
+ "_id": "SQVGZi1SZAG94iqQ",
+ "name": "Monstrous Familiar",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "5D6XSIPSxLKX3NZ0",
+ "system": {
+  "description": "<p>Aumente o Pavor para [[/r 1d10]] e ganhe +2 de Coragem. Familiares monstruosos podem atacar no lugar da Witch. Eles compartilham a Coragem com a Witch e têm as mesmas Estatísticas e Perícias (exceto que têm +2 de Potência).</p><ul><li>Werewolf. Ataque: Duas vezes por Combate, o lobisomem pode atacar duas vezes em uma rodada.</li><li>Mindless Skeleton. Uma vez por sessão, bloqueie [[/r 1d4+1]] de Pavor contra a Witch, um familiar ou um aliado em Curta distância.</li><li>Inkpot Spider. @SkillCheck[wilderness]{Teste de Sobrevivência}: Uma vez por sessão, deixe ENREDADO um alvo em Curta ou Média distância.</li></ul>",
+  "collapsed": true,
+  "level": 9,
+  "source": "Witch",
+  "class": ""
+ },
+ "effects": [
+  {
+   "_id": "v5cxtgNZhHwcq9Vn",
+   "name": "Monstrous Familiar",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.dreadDie",
+      "type": "override",
+      "value": "d10",
+      "priority": null,
+      "phase": "initial"
+     },
+     {
+      "key": "system.courage.max",
+      "type": "add",
+      "value": "2",
+      "priority": null,
+      "phase": "initial"
+     }
+    ]
+   },
+   "disabled": false,
+   "start": null,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "transfer": true,
+   "statuses": [],
+   "showIcon": 1,
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!items.effects!SQVGZi1SZAG94iqQ.v5cxtgNZhHwcq9Vn"
+  }
+ ],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "witch",
+   "nivel": 9,
+   "nome_pt": null,
+   "auto": {
+    "efeitos": [
+     {
+      "key": "system.dreadDie",
+      "type": "override",
+      "value": "d10"
+     },
+     {
+      "key": "system.courage.max",
+      "type": "add",
+      "value": 2
+     }
+    ],
+    "rolar": [
+     {
+      "rotulo": "Bloqueio do Mindless Skeleton",
+      "formula": "1d4+1",
+      "tipo": "bloqueio"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 191,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!SQVGZi1SZAG94iqQ"
+}

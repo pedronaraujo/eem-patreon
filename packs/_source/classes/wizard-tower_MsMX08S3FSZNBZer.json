@@ -1,0 +1,48 @@
+{
+ "_id": "MsMX08S3FSZNBZer",
+ "name": "Wizard Tower",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "ThPTuahMUQwRm3VR",
+ "system": {
+  "description": "<p>O Wizard possui uma torre num Hexágono escolhido. A torre é administrada por uma equipe de sparrow-sprites leais. Escolha 3 opções:</p><ul><li>Laboratory: No início da sessão, ganhe um item de Alquimia aleatório.</li><li>Library: Uma vez por sessão, pegue um livro sobre qualquer assunto e ganhe ou conceda Vantagem em um Teste relacionado a esse assunto.</li><li>Planetarium: No início da sessão, role [[/r 2d12]] e anote os dois números. Para cada número do Planetário, o Wizard pode substituir o resultado do próprio dado, ou do Mestre, por um número anotado.</li><li>Scrying Chamber: @SkillCheck[search]{Teste de Busca}: Uma vez por sessão, descubra um rumor sobre uma pessoa ou lugar.</li><li>Sparrow-Sprite Post: @SkillCheck[realms]{Teste de Terras}: Uma vez por sessão, envie uma mensagem a um contato conhecido, mesmo entre regiões e reinos.</li><li>Summoning Circle: A cada sessão, rerrole um resultado de entidade do Summoner. Três vezes por campanha, o Wizard pode se teletransportar, junto com aliados em Média distância, para a Wizard Tower.</li></ul>",
+  "collapsed": true,
+  "level": 10,
+  "source": "Wizard",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "wizard",
+   "nivel": 10,
+   "nome_pt": null,
+   "auto": {
+    "rolar": [
+     {
+      "rotulo": "Planetarium (2d12)",
+      "formula": "2d12",
+      "tipo": "generico"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 201,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!MsMX08S3FSZNBZer"
+}

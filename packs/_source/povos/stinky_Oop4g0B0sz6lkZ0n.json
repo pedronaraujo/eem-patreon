@@ -1,0 +1,36 @@
+{
+ "_id": "Oop4g0B0sz6lkZ0n",
+ "name": "Stinky",
+ "type": "quirk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/quirk.webp",
+ "folder": "AV0dunw4KHYk7OHA",
+ "system": {
+  "description": "<p>Povos que não vivem perto da água não gostam do cheiro. O PJ sofre –1 de Charme ao interagir com povos que não vivem perto da água.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "peculiaridade",
+   "povo": "finfolk",
+   "nome_pt": null
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!Oop4g0B0sz6lkZ0n"
+}

@@ -1,0 +1,44 @@
+{
+ "_id": "RUdd0OpaxsfxTJ3J",
+ "name": "Counsel of Thalatos",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "chtIeKLAsfI5UOGu",
+ "system": {
+  "description": "<p>O Unicorn pode buscar conselho para guiá-lo em sua missão, conjurando uma projeção astral de unicórnios sábios. @SkillCheck[lore]{Teste de Conhecimento}: Uma vez por sessão, em um 6+, escolha uma das opções:</p><ul><li>Invente um saber mítico na Land of Eem.</li><li>Faça ao Mestre uma pergunta sobre qualquer coisa relacionada à aventura e receba a resposta que o mestre do saber mais sábio de Eem saberia.</li><li>Tenha uma vaga impressão do futuro. Pergunte ao Mestre o que provavelmente acontecerá se uma certa escolha for feita.</li></ul><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> O grupo está sendo perseguido por um bando de dracos voadores.</p><p><strong>Solução do PJ.</strong> “Dizem que este lugar foi pisoteado por ogros nos dias primordiais de Eem, e seus passos abriram trincheiras na terra. Devemos achar abrigo daqueles dracos.”</p></blockquote>",
+  "collapsed": true,
+  "level": 9,
+  "source": "Unicorn",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "unicorn",
+   "nivel": 9,
+   "nome_pt": null,
+   "auto": {
+    "uso": "sessao",
+    "teste": "lore",
+    "alvo_min": 6
+   }
+  }
+ },
+ "sort": 190,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!RUdd0OpaxsfxTJ3J"
+}

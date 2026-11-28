@@ -1,0 +1,48 @@
+{
+ "_id": "uSSzEnhxCq6evdDX",
+ "name": "Cease and Desist",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "kNwW04ClrUgXVXxv",
+ "system": {
+  "description": "<p>@SkillCheck[lore]{Teste de Conhecimento}: Uma vez por sessão, faça um PNJ parar o que está fazendo citando uma violação da lei. Em Combate, em um 6+, o alvo fica Atordoado.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Barrister (Profissão 3)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "barrister",
+   "grau": 3,
+   "auto": {
+    "uso": "sessao",
+    "teste": "lore",
+    "alvo_min": 6,
+    "condicao_alvo": {
+     "6": "stunned",
+     "9": "stunned",
+     "12": "stunned"
+    }
+   }
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!uSSzEnhxCq6evdDX"
+}

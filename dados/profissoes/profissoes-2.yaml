@@ -1,0 +1,146 @@
+- id: chef
+  nome: Chef
+  graus:
+    - {id: comfort-food, nome: Comfort Food, texto: "Quando o Chef faz um Teste de Culinária, os consumíveis alimentam o dobro de pessoas. Quem come a comida do Chef cura 3 de Coragem na hora (até três vezes por dia por pessoa). Comer gasta uma ação durante um Conflito.", auto: {rolar: [{rotulo: Cura da comida, formula: "3", tipo: cura}]}}
+    - {id: make-do, nome: Make Do, texto: "Uma vez por sessão, substitua um Componente exigido numa receita de Culinária por qualquer outro Componente não Elemental.", auto: {uso: sessao}}
+    - {id: rare-spices, nome: Rare Spices, texto: "Teste de Gambiarra: Uma vez por sessão, crie um prato especial com um efeito desejado. Pratos mais poderosos são difíceis de fazer — sofra Desvantagem no Teste.", auto: {uso: sessao, teste: tinker}}
+- id: comedian
+  nome: Comedian
+  graus:
+    - {id: taunt, nome: Taunt, texto: "Teste de Trapaça: Provoque um PNJ ou Adversário a fazer algo pouco vantajoso ou tolo.", auto: {teste: trickery}}
+    - {id: punchline, nome: Punchline, texto: "Teste de Charme: Uma vez por sessão, em um 6+, incapacite alguém de tanto rir. Em Combate, também cause 1d4 de Pavor e o alvo é considerado Paralisado.", auto: {uso: sessao, teste: charm, alvo_min: 6, rolar: [{rotulo: Pavor, formula: 1d4, tipo: pavor}], condicao_alvo: {6: paralyzed, 9: paralyzed, 12: paralyzed}}}
+    - {id: one-liner, nome: One Liner, texto: "Teste de Charme: Uma vez por sessão, pontue um momento narrativo com uma frase de efeito “hilária”. Em um 6+, a frase adiciona um benefício extra ao último Teste, Ataque ou à situação em geral. Numa Falha, adicione uma Reviravolta extra.", auto: {uso: sessao, teste: charm, alvo_min: 6}}
+- id: cryptozoologist
+  nome: Cryptozoologist
+  graus:
+    - {id: dog-eared-bestiary, nome: Dog-Eared Bestiary, texto: "O Cryptozoologist pode falar e Negociar com bichos. Ele sempre reconhece o tipo de criatura, bicho ou rastejante que encontra."}
+    - {id: rarely-seen-in-the-wild, nome: Rarely Seen In The Wild, texto: "Teste de Conhecimento: Uma vez por sessão, invente os comportamentos sociais de um bicho ou rastejante.", auto: {uso: sessao, teste: lore}}
+    - {id: unbelievable-discovery, nome: Unbelievable Discovery, texto: "Teste de Sobrevivência: Uma vez por sessão, invente e encontre um bicho único na Land of Eem. Em um 6+, descreva o bicho e role na tabela de Reação do Intruso Errante para determinar sua disposição. Num 5–, role um encontro aleatório.", auto: {uso: sessao, teste: wilderness, alvo_min: 6, tabela: intruso}}
+- id: exterminator
+  nome: Exterminator
+  graus:
+    - {id: various-sprays-and-repellents, nome: Various Sprays and Repellents, texto: "O Exterminator pode causar Pavor a qualquer Rastejante insetoide, aracnoide ou praga (trate como Brutos de Nível 5–10). Cause o dobro de Pavor em todos os Acertos contra Adversários desses tipos (até Criaturas e Bichos), incluindo os que vivem na lama e na sujeira."}
+    - {id: were-the-exterminators, nome: "We're the Exterminators", texto: "Teste de Charme: Uma vez por sessão, convença um PNJ a permitir acesso a uma área.", auto: {uso: sessao, teste: charm}}
+    - {id: various-holy-and-magic-implements, nome: Various Holy and Magic Implements, texto: "O Exterminator é certificado para combater as forças dos mortos-vivos. Causa o dobro de Pavor em todos os Acertos contra Adversários mortos-vivos, até Liches."}
+- id: farmer
+  nome: Farmer
+  graus:
+    - {id: good-harvest, nome: Good Harvest, texto: "Uma vez por sessão, o Farmer pode alimentar todo o grupo. Além disso, no início de cada sessão, o Farmer rola um Componente de Erva e um de Fera aleatórios.", auto: {uso: sessao}}
+    - {id: wrangler, nome: Wrangler, texto: "O Farmer pode tentar Amansar um bicho com Amansar 0. Uma vez por sessão, ganhe Vantagem para Amansar um bicho, OU tente laçar um alvo e deixá-lo Enredado.", auto: {uso: sessao, condicao_alvo: {6: entangled, 9: entangled, 12: entangled}}}
+    - {id: herder, nome: Herder, texto: "O Farmer tem galinhas, ovelhas, cabras, uma mula de carga (+10 de Inventário) e um doggart pastor. Nenhum pode entrar em construções ou masmorras, mas ficam seguros do lado de fora. Todos os animais do grupo são bem alimentados pelo Farmer. Teste de Sobrevivência: Uma vez por sessão, solte o rebanho para causar caos numa área, até dentro de uma construção.", auto: {uso: sessao, teste: wilderness, efeitos: [{key: system.inventory.max, type: add, value: 10}]}}
+- id: fisher
+  nome: Fisher
+  graus:
+    - id: expert-angler
+      nome: Expert Angler
+      texto: "Ganhe Perícia Superior em Pescar. Uma vez por sessão, o Fisher pode escolher encontrar um peixe raro aleatório num Sucesso em vez de usar a tabela da região."
+      opcoes:
+        - "1. Braying Saberfish. Componente: Saberfish Fillet. Braised Saberfish (Culinária): Ração Gourmet que cura 2 de Coragem."
+        - "2. Conqueror Crab. Componente: Conqueror Crab Tar. Bottled Tar (Alquimia): Combine com Gutter Glue. Quando arremessado, num Acerto 9+, o alvo fica Enredado e sofre Desvantagem para escapar."
+        - "3. Barbecuda. Componente: Barbecuda. BBQ Barbecuda (Culinária): Aguente calor extremo por um dia e ganhe +5 de Bloqueio contra Pavor de fogo e calor por 1 hora."
+        - "4. Bubblegoose. Componente: Bubblegoose Venom. Swell Juice (Alquimia): Aplique numa arma. Num Acerto 6+, o membro do alvo incha como um balão; o membro afetado flutua na água e não pode ser usado por 1d4 horas."
+        - "5. Lightning Eel. Componente: Lightning Sac. Traço de Arma [Lightning] (Manufatura): Combine com qualquer receita de arma flexível. Efeito: a arma ganha o traço [lightning] — cause +1d4 de Pavor, mas numa Falha Crítica quem empunha sofre 4 de Pavor."
+        - "6. Kraken. Componente: Kraken Ink. Amnesia Soda (Culinária): Combine com rascal cider. Apaga as últimas 2d6 horas de memória de quem bebe."
+      auto: {uso: sessao, rolar: [{rotulo: Peixe raro, formula: 1d6, tipo: generico}]}
+    - {id: hook-line-and-sinker, nome: "Hook, Line, And Sinker", texto: "Teste de Agilidade: Uma vez por sessão, o Fisher pode fisgar um item (ou Adversário aquático) com a linha de pesca e puxá-lo (até Longa distância). Em Combate, é só até Média distância e o Teste sofre Desvantagem. Adversários fisgados ficam Enredados.", auto: {uso: sessao, teste: nimbleness, condicao_alvo: {6: entangled, 9: entangled, 12: entangled}}}
+    - id: strange-find
+      nome: Strange Find
+      texto: "A cada sessão, num Teste de Pesca 12+, o Fisher pode em vez disso conseguir um Achado Estranho. Role 1d12:"
+      auto: {uso: cada_sessao, rolar: [{rotulo: Achado Estranho, formula: 1d12, tipo: generico}], resultados_d12: {1: "Um peixe falante que vai bater um papo.", 6: "Item Mundano ou Moedas de Cobre.", 9: "Item Magnífico ou Moedas de Prata.", 12: "Item Mágico."}}
+- id: fortune-teller
+  nome: Fortune Teller
+  graus:
+    - {id: fortunes, nome: Fortunes, texto: "Teste de Percepção: Uma vez por sessão, na presença de um PNJ, invente um detalhe pessoal sobre ele, ou revele uma previsão sobre sua vida.", auto: {uso: sessao, teste: perception}}
+    - id: lucky-charms
+      nome: Lucky Charms
+      texto: "Duas vezes por sessão, o Fortune Teller pode dar a um aliado um amuleto da sorte (item de uso único que dura a sessão). O Fortune Teller só tem um de cada em estoque por sessão."
+      opcoes:
+        - "Shedu Figurine: Concede +5 de Coragem Temporária."
+        - "Bag of Pixie Dust: Ganhe um Ponto de Missão."
+        - "Jackalrabbit's Foot: Ganhe uma explosão de velocidade (Velocidade 2 num Conflito)."
+        - "Troggle Paw: Ganhe +1 de Ataque e de Pavor por uma rodada."
+        - "Vial of Gloom: Ganhe Vantagem num Teste de Furtividade."
+      auto: {uso: sessao2, efeitos_alvo: [{rotulo: "Troggle Paw (+1 Ataque e Pavor, 1 rodada)", changes: [{key: system.attack, type: add, value: 1}, {key: system.dreadMod, type: add, value: 1}], duracao: {rounds: 1}}]}
+    - {id: forecasts, nome: Forecasts, texto: "Teste de Conhecimento: Uma vez por sessão, preveja o resultado de uma ação ou evento futuro. O resultado não dita exatamente o desfecho do evento, mas deve influenciá-lo de alguma forma (a critério do Mestre).", auto: {uso: sessao, teste: lore}}
+- id: gambler
+  nome: Gambler
+  graus:
+    - {id: stack-the-deck, nome: Stack the Deck, texto: "Uma vez por sessão, ganhe Vantagem em qualquer rolagem antes de ela ser feita. Ou imponha Desvantagem numa rolagem do Mestre antes de ela ser feita.", auto: {uso: sessao}}
+    - {id: double-or-nothing, nome: Double or Nothing, texto: "Uma vez por sessão, quando o Gambler tiver Desvantagem num Teste, declare Dobro ou Nada. Em 1–5, é uma Falha Total; em 6–12, é um Sucesso Total.", auto: {uso: sessao}}
+    - {id: lucky-number, nome: Lucky Number, texto: "No início de cada sessão, role 1d12. O resultado é o número da sorte do Gambler na sessão. Sempre que o Gambler rolar o número da sorte, adicione um “a mais” narrativo à situação.", auto: {uso: inicio_sessao, rolar: [{rotulo: Número da sorte, formula: 1d12, tipo: generico}]}}
+- id: gangster
+  nome: Gangster
+  graus:
+    - {id: rough-up, nome: Rough Up, texto: "Teste de Intimidação: Uma vez por sessão, convença um Capanga ou Bruto a recuar mesmo que tenha Negociar 0. Num 5 ou menos, cause Pavor ao alvo.", auto: {uso: sessao, teste: intimidate}}
+    - {id: streetwise, nome: Streetwise, texto: "Teste de Terras: Uma vez por sessão, invente um local mal-afamado cheio de criminosos ou um costume local entre criminosos.", auto: {uso: sessao, teste: realms}}
+    - {id: organized-crime, nome: Organized Crime, texto: "Teste de Trapaça: Uma vez por sessão, declare retroativamente que a gangue do Gangster já cuidou de algo. Por exemplo, mandou uma mensagem a um PNJ, plantou um item útil, destrancou uma porta etc.", auto: {uso: sessao, teste: trickery}}
+- id: healer
+  nome: Healer
+  graus:
+    - {id: healing-hands, nome: Healing Hands, texto: "Duas vezes por sessão, cure 1d6 de Coragem de um aliado em Curta distância.", auto: {uso: sessao2, rolar: [{rotulo: Cura, formula: 1d6, tipo: cura}]}}
+    - {id: healing-salve, nome: Healing Salve, texto: "Teste de Gambiarra: Uma vez por sessão, fora de Conflito, cure um aliado numa quantidade de Coragem igual ao resultado. Num 12+, também cure uma Condição.", auto: {uso: sessao, teste: tinker, cura_resultado: true}}
+    - {id: revive, nome: Revive, texto: "Teste de Gambiarra (Desvantagem): Num 12+, traga de volta à vida um personagem que acabou de morrer. Ele sofre uma Lesão Permanente.", auto: {teste: tinker, desvantagem: true, alvo_min: 12}}
+- id: herbalist
+  nome: Herbalist
+  graus:
+    - {id: master-herbs-picker, nome: Master Herbs Picker, texto: "O Herbalist tem Perícia Superior ao Colher Ervas. No início da sessão, o jardim móvel do Herbalist produz um Componente de Erva aleatório. Teste de Gambiarra: Uma vez por sessão, tire do jardim um Componente de Erva escolhido.", auto: {uso: sessao, teste: tinker}}
+    - {id: herbology, nome: Herbology, texto: "Uma vez por sessão, o Herbalist pode curar a si mesmo ou a um aliado em 1d4 de Coragem. Quando o Herbalist cura alguém, adicione +2 à rolagem de cura. Além disso, Componentes de Erva não são gastos nos Testes de Alquimia fracassados do Herbalist.", auto: {uso: sessao, rolar: [{rotulo: Cura, formula: 1d4+2, tipo: cura}]}}
+    - {id: rare-flora, nome: Rare Flora, texto: "Teste de Sobrevivência: Uma vez por sessão, encontre uma planta necessária ou crie as propriedades especiais de uma planta encontrada nos ermos.", auto: {uso: sessao, teste: wilderness}}
+- id: historian
+  nome: Historian
+  graus:
+    - {id: breadth-of-history, nome: Breadth of History, texto: "Ganhe a Proficiência História. O Historian identifica completamente qualquer item sem fazer Teste e fala e lê com competência qualquer idioma antigo ou moderno.", auto: {proficiencia: História}}
+    - {id: lore-dump, nome: Lore Dump, texto: "Teste de Conhecimento: Uma vez por sessão, aprenda com o Mestre ou invente um saber sobre a história de uma pessoa, coisa, lugar ou época.", auto: {uso: sessao, teste: lore}}
+    - {id: history-repeats-itself, nome: History Repeats Itself, texto: "Teste de Conhecimento: Uma vez por sessão, relacione a situação atual a um momento da história para ganhar uma percepção ou vantagem.", auto: {uso: sessao, teste: lore}}
+- id: hunter
+  nome: Hunter
+  graus:
+    - {id: tracking, nome: Tracking, texto: "Teste de Busca: O Hunter pode tentar rastrear um alvo não importa quanto tempo tenha passado. Vários Testes podem ser necessários em longas distâncias.", auto: {teste: search}}
+    - {id: beast-lore, nome: Beast Lore, texto: "Ganhe Perícia Superior ao Caçar. Teste de Sobrevivência: Uma vez por sessão, em um 6+, descubra as Vulnerabilidades de um bicho ou rastejante.", auto: {uso: sessao, teste: wilderness, alvo_min: 6}}
+    - {id: the-hunted, nome: The Hunted, texto: "Uma vez por combate, escolha um Adversário. O Hunter causa Pavor com Vantagem contra esse alvo.", auto: {uso: combate, vantagem_pavor: true}}
+- id: jester
+  nome: Jester
+  graus:
+    - id: play-the-fool
+      nome: Play the Fool
+      texto: "Teste de Trapaça: Uma vez por sessão, o Jester pode se fazer de bobo e palhaço, provocando uma reação na plateia. Em 6–8, escolha 1 opção; em 9–11, escolha até 2; em 12+, escolha até 3."
+      opcoes: [Fazer a plateia acreditar que o Jester é desastrado e inofensivo., Distrair a plateia de algo óbvio acontecendo por perto., Deixar a plateia extremamente incomodada., Deixar a plateia perplexa e confusa.]
+      auto: {uso: sessao, teste: trickery, resultados: {6: "Escolha 1 opção.", 9: "Escolha até 2 opções.", 12: "Escolha até 3 opções."}}
+    - {id: pratfall, nome: Pratfall, texto: "O Jester não sofre Pavor ao cair ou ser arremessado de menos de 9 metros. Teste de Agilidade: Uma vez por sessão, faça um alvo rir histericamente com pastelão. Em Combate, o alvo fica Atordoado e deixa de considerar o Jester uma ameaça (até o Jester fazer algo hostil).", auto: {uso: sessao, teste: nimbleness, condicao_alvo: {6: stunned, 9: stunned, 12: stunned}}}
+    - {id: prop-comedy, nome: Prop Comedy, texto: "Teste de Charme: Uma vez por sessão, o Jester pode tirar do inventário um item personalizado e excêntrico para efeito cômico e/ou utilidade. Num 12+, primeiro tira dois itens Mundanos aleatórios.", auto: {uso: sessao, teste: charm, tabela: mundano}}
+- id: junkmonger
+  nome: Junkmonger
+  graus:
+    - {id: hoarder, nome: Hoarder, texto: "Ganhe +10 de Inventário. Uma vez por sessão, o Junkmonger pode tirar um item Mundano aleatório do Inventário.", auto: {uso: sessao, tabela: mundano, efeitos: [{key: system.inventory.max, type: add, value: 10}]}}
+    - {id: uncanny-heap, nome: Uncanny Heap, texto: "Ganhe +20 de Inventário. O Junkmonger não pode usar Furtividade, mas pode carregar itens volumosos (coisas que normalmente uma pessoa não carrega) no Inventário.", auto: {efeitos: [{key: system.inventory.max, type: add, value: 20}]}}
+    - id: one-mans-trash
+      nome: "One Man's Trash Is A Junkmonger's Treasure"
+      texto: "Teste de Busca: A cada sessão, o Junkmonger pode tirar algo especial do Inventário."
+      auto:
+        uso: cada_sessao
+        teste: search
+        resultados: {1: "Fiapo de bolso.", 3: "Um item Mundano aleatório.", 6: "Um item Mundano escolhido.", 9: "Um item Magnífico aleatório, ou um item Mundano escolhido.", 12: "Um pergaminho de feitiço aleatório, ou um item Magnífico aleatório, ou um item Mundano escolhido."}
+- id: magician
+  nome: Magician
+  graus:
+    - {id: prestidigitation, nome: Prestidigitation, texto: "Teste de Agilidade: Uma vez por sessão, faça um truque de prestidigitação que beira a magia de verdade.", auto: {uso: sessao, teste: nimbleness}}
+    - {id: trick-item, nome: Trick Item, texto: "Teste de Trapaça: Uma vez por sessão, produza um item falso ou de pegadinha. OU Teste de Trapaça (Desvantagem): Declare retroativamente que um item do Magician ou de um aliado é na verdade um item de truque (e o verdadeiro está no inventário do Magician).", auto: {uso: sessao, teste: trickery}}
+    - {id: scroll-collection, nome: Scroll Collection, texto: "Role um pergaminho de Feitiço aleatório no início de cada sessão. Se não for usado durante a sessão, ele se perde.", auto: {uso: inicio_sessao, tabela: feiticos}}
+- id: mathemagician
+  nome: Mathemagician
+  graus:
+    - {id: probability-control, nome: Probability Control, texto: "O Mathemagician rola 2d6 em vez de 1d12 em qualquer Perícia com modificador +0 ou pior. Uma vez por sessão, um aliado pode rolar 2d6 em qualquer Perícia com modificador +0 ou pior.", auto: {uso: sessao, dado_2d6: true}}
+    - {id: carry-the-one, nome: Carry the One, texto: "Uma vez por sessão, conceda +1 de bônus a qualquer rolagem, mesmo depois de rolada.", auto: {uso: sessao}}
+    - {id: crunch-the-numbers, nome: Crunch the Numbers, texto: "Uma vez por sessão, o Mathemagician ou um aliado pode fazer um Teste ou Ataque sem o limite de bônus de +3.", auto: {uso: sessao}}
+- id: mechanic
+  nome: Mechanic
+  graus:
+    - {id: jury-rig, nome: Jury-Rig, texto: "Ganhe Proficiência em Mecânica. Teste de Gambiarra: Uma vez por sessão, conserte temporariamente um item, máquina ou veículo quebrado sem os Materiais ou o tempo necessários. Dura pelo resto do encontro ou da sessão (a critério do Mestre) e não pode ser remendado de novo até ser consertado direito.", auto: {uso: sessao, teste: tinker, proficiencia: Mecânica}}
+    - {id: sputter-drone, nome: Sputter-Drone, texto: "O Mechanic tem um assistente sputter-drone, um robô de um olho só, cabeça em forma de cúpula e membros mecânicos; não tem personalidade de verdade, mas é obediente e capaz. O sputter-drone faz tarefas simples, ergue cargas pesadas e fabrica itens Mundanos se tiver ferramentas e tempo. Uma vez por sessão, concede Vantagem num Teste de Gambiarra ou Potência.", auto: {uso: sessao}}
+    - {id: sputter-and-spark, nome: Sputter and Spark, texto: "Uma vez por sessão, fabrique um item de sputter ou spark, dando-lhe funções mecânicas e/ou elétricas (pense em tecnologia steampunk). Siga as regras normais de Manufatura.", auto: {uso: sessao}}
+- id: merchant
+  nome: Merchant
+  graus:
+    - {id: cargo-chest, nome: Cargo Chest, texto: "No início de cada sessão, role um Componente e um item Mundano aleatórios.", auto: {uso: inicio_sessao, tabela: mundano}}
+    - {id: wholesale, nome: Wholesale, texto: "Uma vez por sessão, o Merchant pode vender 3 itens de mesmo custo em Moedas a um vendedor num povoado. Em troca, recebe uma bolsa da mesma Moeda.", auto: {uso: sessao}}
+    - {id: barter, nome: Barter, texto: "Teste de Charme: Uma vez por sessão, o Merchant pode fechar um acordo trocando seu(s) item(ns) por algo não material (um serviço, ajuda, clemência etc.). Quanto mais importante o acordo, maior o preço pedido.", auto: {uso: sessao, teste: charm}}

@@ -1,0 +1,96 @@
+{
+ "_id": "dVfkyMRhcABgfPbM",
+ "name": "Vorpal Horn",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "chtIeKLAsfI5UOGu",
+ "system": {
+  "description": "<p>Aumente o Pavor para [[/r 1d12]]. Num Acerto Crítico, o Unicorn pode causar uma Lesão Permanente. @SkillCheck[might]{Teste de Potência}: Uma vez por sessão, corte qualquer material.</p>",
+  "collapsed": true,
+  "level": 10,
+  "source": "Unicorn",
+  "class": ""
+ },
+ "effects": [
+  {
+   "_id": "9a9FhENBvsBXg5rN",
+   "name": "Vorpal Horn",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.dreadDie",
+      "type": "override",
+      "value": "d12",
+      "priority": null,
+      "phase": "initial"
+     }
+    ]
+   },
+   "disabled": false,
+   "start": null,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "transfer": true,
+   "statuses": [],
+   "showIcon": 1,
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!items.effects!dVfkyMRhcABgfPbM.9a9FhENBvsBXg5rN"
+  }
+ ],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "unicorn",
+   "nivel": 10,
+   "nome_pt": null,
+   "auto": {
+    "uso": "sessao",
+    "teste": "might",
+    "efeitos": [
+     {
+      "key": "system.dreadDie",
+      "type": "override",
+      "value": "d12"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 200,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!dVfkyMRhcABgfPbM"
+}

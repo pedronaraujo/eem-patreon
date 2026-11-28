@@ -1,0 +1,119 @@
+{
+ "_id": "vXktoNAmmatKupyT",
+ "name": "Intrusos Errantes: Great Goblin Turnpike",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "TelBLZkGuPbgW4YK",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Ladrões",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!vXktoNAmmatKupyT.TelBLZkGuPbgW4YK"
+  },
+  {
+   "_id": "ajXyKe5nnGrYZTf0",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Bandidos",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!vXktoNAmmatKupyT.ajXyKe5nnGrYZTf0"
+  },
+  {
+   "_id": "kbYWzOeZWnDNSbxM",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Dweorgs",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!vXktoNAmmatKupyT.kbYWzOeZWnDNSbxM"
+  },
+  {
+   "_id": "uMnb5taXGi2lPMMl",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Dungeoneers rivais</strong>",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!vXktoNAmmatKupyT.uMnb5taXGi2lPMMl"
+  },
+  {
+   "_id": "Fbys4Mz1vjHJ3ddZ",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Gângsteres",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!vXktoNAmmatKupyT.Fbys4Mz1vjHJ3ddZ"
+  },
+  {
+   "_id": "bIUjGRjeYAtqov5R",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Troll",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!vXktoNAmmatKupyT.bIUjGRjeYAtqov5R"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "3UuOGZtn64z27cPP",
+ "sort": 17,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!vXktoNAmmatKupyT"
+}

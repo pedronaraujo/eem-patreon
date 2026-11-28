@@ -1,0 +1,55 @@
+{
+ "_id": "rms6szjgu4tvavcu",
+ "name": "Magic Meteor",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "ThPTuahMUQwRm3VR",
+ "system": {
+  "description": "<p>Ataque à distância: Uma vez por Combate, cause Pavor a um alvo em Média, Longa ou Remota distância.</p>",
+  "collapsed": true,
+  "level": 5,
+  "source": "Wizard",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "wizard",
+   "nivel": 5,
+   "nome_pt": null,
+   "auto": {
+    "uso": "combate",
+    "ataque": true,
+    "distancia": true,
+    "resultados": {
+     "1": "O feitiço sai pela culatra e causa [[/r 1d4]] de Pavor ao Wizard.",
+     "3": "Erra, mas parte do ambiente pega fogo.",
+     "6": "Cause Pavor.",
+     "9": "Cause Pavor e QUEIMANDO.",
+     "12": "Cause o dobro de Pavor e QUEIMANDO e, se quiser, parte do ambiente pega fogo."
+    },
+    "condicao_alvo": {
+     "9": "burning",
+     "12": "burning"
+    }
+   }
+  }
+ },
+ "sort": 151,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!rms6szjgu4tvavcu"
+}

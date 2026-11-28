@@ -1,0 +1,242 @@
+id: rascal
+nome: Rascal
+nome_pt: Malandro
+fonte: Livro Básico
+descricao: Um Malandro é um patife trapaceiro, do tipo que você pode encontrar entre bandoleiros ou se matando nos piores trabalhos de qualquer
+  masmorra. Eles fazem o que precisam para sobreviver num mundo governado pelos vilões, aprendendo alguns truques do ofício pelo caminho.
+jogue: Jogue com um Malandro se você quer ser um trapaceiro furtivo que se mete (e sai) de encrencas com facilidade.
+coragem:
+  base: 12
+  atributo: vim
+pavor: d6
+beneficios:
+- grupo: Choose a Style
+  escolha: 1
+  intro: Forasteiros muitas vezes colocam todos os patifes num mesmo saco, mas Malandros entendem as verdadeiras nuances da profissão.
+  itens:
+  - id: burglar
+    nome: Burglar
+    texto: O Malandro sempre carrega gazuas e tem Vantagem ao arrombar fechaduras.
+  - id: charlatan
+    nome: Charlatan
+    texto: No início de uma sessão, o Malandro pode criar uma identidade falsa elaborada com um kit de disfarce que pode até fazê-lo parecer de
+      outro Povo.
+  - id: ruffian
+    nome: Ruffian
+    texto: 'Teste de Potência: Uma vez por sessão, deixe um Capanga ou Bruto desacordado se ele estiver desprevenido.'
+- grupo: Choose a Hustle
+  escolha: 1
+  intro: O mundo é duro, e todo Malandro aperfeiçoa um jeito específico de se virar.
+  itens:
+  - id: fibbing
+    nome: Fibbing
+    texto: Uma vez por sessão, ganhe Vantagem em um Teste de Trapaça.
+  - id: gambling
+    nome: Gambling
+    texto: Uma vez por sessão, rerrole um Teste, mas se o resultado for igual ou menor, as consequências ruins são piores que o normal
+  - id: pickpocketing
+    nome: Pickpocketing
+    texto: Uma vez por sessão, roube um item de um alvo desprevenido. Role na tabela de Itens Mundanos (pág. 88) e pegue o item mais próximo que
+      ocupe (0) ou (1) Espaço de Item.
+habilidades:
+  1:
+  - id: disappearing-act
+    nome: Disappearing Act
+    nome_pt: Ato De Desaparecer
+    texto: 'O Malandro tem a habilidade estranha de sumir de vista. Teste de Furtividade: Uma vez por sessão, esconda-se em plena vista — mesmo
+      em circunstâncias aparentemente impossíveis.'
+  - id: sticky-fingers
+    nome: Sticky Fingers
+    nome_pt: Mão Leve
+    texto: 'Os dedos do Malandro sempre encontram o que precisam. Teste de Agilidade: Uma vez por sessão, bata a carteira de um PNJ e invente
+      um Item Mundano.'
+    exemplo:
+      cenario: Andando pela masmorra, um mineiro desavisado passa distraído, mal notando o Malandro.
+      solucao: — Vou bater a carteira dele e pegar a chave daquela porta trancada pela qual passamos antes.
+  2:
+  - id: slingshot
+    nome: Slingshot
+    nome_pt: Estilingue
+    texto: 'O estilingue é o melhor amigo do Malandro, e está sempre à mão. Teste de Agilidade: Uma vez por sessão, use o estilingue para acertar
+      algo com precisão cirúrgica para criar um efeito útil ou narrativo.'
+    exemplo:
+      cenario: Chegando tarde demais, o Malandro vê o carrasco levantar o machado acima da cabeça de seu amigo capturado, enquanto a multidão
+        assiste horrorizada.
+      solucao: — Vou atirar no gatilho de um alçapão embaixo do meu amigo para fazê-lo cair bem na hora que o machado descer!
+  - id: freak-out
+    nome: Freak Out
+    nome_pt: Mistressa Não
+    texto: 'O Malandro sabe como irritar profundamente as pessoas. Teste de Intimidação: Uma vez por sessão, fora de Conflito, faça uma careta
+      feia ou algo nojento para espantar ou irritar múltiplos Capangas, um Bruto ou um Campeão.'
+  3:
+  - id: barfly
+    nome: Barfly
+    nome_pt: Freguês De Bar
+    texto: 'Tavernas por todo canto são como segundas casas para o Malandro. Teste de Terras: Uma vez por sessão, invente uma taverna para visitar
+      nas Terras de Eem, mesmo no meio do nada. O taverneiro responderá a uma pergunta qualquer, e pelo menos um PNJ aleatório estará presente.'
+    exemplo:
+      cenario: Nos pântanos remotos do Lamaçal, os PJs se perdem enquanto procuram uma bruxa local.
+      solucao: — Acho que o Barril Flutuante é por aqui! Talvez o taverneiro saiba algo sobre a bruxa?
+  - id: recruit
+    nome: Recruit
+    nome_pt: Recrutar
+    texto: 'A grama é mais verde do lado dos mocinhos, mas ainda não tem plano odontológico. Teste de Charme: Uma vez por Combate, num 6+, faça
+      um Capanga mudar para o lado do Malandro pelo resto do Combate.'
+  4:
+  - id: beg
+    nome: Beg
+    nome_pt: Mendigar
+    texto: 'O Malandro desce aos mais baixos níveis. Teste de Trapaça: Uma vez por sessão, mendigue descaradamente para conseguir algo. Ou, uma
+      vez por sessão, faça um esforço de última hora, humilhante, para evitar um Combate antes que ele comece, mas com um grande custo.'
+    exemplo:
+      cenario: O Gnomo não cede — de jeito nenhum ele vai permitir que o grupo use seu poderoso artefato para ajudar na missão. É perigoso demais!
+      solucao: — Por favorzinhooooo?! Só dessa vez? Vai ajudar tanto a gente! Por favor, Sr. Gnomo? Por favorzinhooooo?!
+  - id: slippery
+    nome: Slippery
+    nome_pt: Escorregadio
+    texto: 'É sempre melhor correr do que ficar e morrer! Teste de Agilidade: Uma vez por Combate, em um 9+, redirecione todos os ataques de Adversários
+      contra o Malandro em uma rodada para outro Adversário aleatório em Média distância. Além disso, sempre que o Malandro fugir ou se esconder
+      do Combate, ele recupera 1d6 de Coragem, mas sofre 1d6 de Pavor se voltar.'
+  5:
+  - id: gang
+    nome: Gang
+    nome_pt: Quadrilha
+    texto: 'O Malandro pode reunir uma gangue de outros malandros. Teste de Terras: Uma vez por sessão, convoque um grupo de outros malandros
+      para ajudar com uma tarefa. Eles são especialmente adeptos de roubos, intimidações e tramoias em geral.'
+    exemplo:
+      cenario: Os PJs precisam se infiltrar em um cassino clandestino, mas chegar com um Gnomo e um Parça Leal não vai funcionar.
+      solucao: — Olha, aqui é o território do Dragão Roxo, e eles me devem um favor. Com eles do nosso lado, ninguém vai estranhar.
+  - id: backstabber
+    nome: Backstabber
+    nome_pt: Punhalada Nas Costas
+    texto: 'Nunca fique frente a frente com um inimigo! Ataque: Uma vez por Combate, apunhale um Adversário desprevenido pelas costas: 1–2 Errou!
+      3–5 Acertou! 6–8 Acertou com Pavor ×2! 9–11 Acertou com Pavor ×3! 12+ Acertou com Pavor ×3 com o resultado máximo!'
+  6:
+  - id: shady-contact
+    nome: Shady Contact
+    nome_pt: Contato Escuso
+    texto: 'O Malandro tem conexões com criminosos e elementos de má índole. Teste de Terras: Uma vez por sessão, crie um contato de reputação
+      duvidosa ou questionável, que possa oferecer ajuda ou conselho.'
+    exemplo:
+      cenario: Os PJs arrumam briga com o chefão da gangue local e precisam de um contato com uma facção rival.
+      solucao: — Conheço um cara que consegue marcar uma reunião para a gente. O nome dele é Skrag Dente-de-Feijão. Ele é uma espécie de “despachante”
+        por aqui.
+  - id: con-artist
+    nome: Con Artist
+    nome_pt: Golpista
+    texto: 'O jeito puxa-saco do Malandro engana os outros, fazendo com que baixem a guarda. Teste de Trapaça: Uma vez por sessão, leve um PNJ
+      a revelar informações retidas ou secretas durante uma conversa.'
+    exemplo:
+      cenario: Os PJs precisam desvendar um caso de assassinato, e o Malandro está puxando o saco do conselheiro de um diplomata (o principal
+        suspeito).
+      solucao: — Enquanto conversamos, pergunto sobre o que eles estavam fazendo na outra noite… na esperança de que o conselheiro se atrapalhe
+        e desminta o álibi do diplomata.
+  7:
+  - id: spread-rumours
+    nome: Spread Rumours
+    nome_pt: Espalhar Boatos
+    texto: 'Às vezes é mais fácil fazer a sujeira do que cavar para encontrá-la. Teste de Trapaça: Uma vez por sessão, espalhe por toda parte
+      um boato que exija muito trabalho de investigação para ser desmentido: 1–2 O boato não se espalha e todo mundo acha que o Malandro é mentiroso.
+      3–5 O boato não se espalha. 6–8 O boato se espalha por todo o Aglomerado de Hexágonos atual em 1 dia. 9–11 O boato se espalha por toda a
+      região em 2 dias. 12+ O boato se espalha por todo o reino em 4 dias.'
+    exemplo:
+      cenario: Kurdok, o Caçador de Recompensas, está perseguindo os PJs há semanas, tentando prendê-los por um crime que não cometeram!
+      solucao: — Circula um boato de que o próprio Kurdok tem uma recompensa bem gorda pela cabeça dele. Qualquer um que quiser ganhar uma grana
+        boa devia prender o Kurdok!
+  - id: bribery
+    nome: Bribery
+    nome_pt: Suborno
+    texto: 'O Malandro sabe como facilitar as coisas com um agrado. Teste de Charme: Uma vez por sessão, suborne um PNJ sem realmente usar Moedas
+      que estejam em mãos.'
+    exemplo:
+      cenario: Um par de guardas impede a entrada dos PJs em uma festa exclusiva organizada por um Barão Fluvial.
+      solucao: — E aí, que tal vocês dois deixarem a gente entrar e eu compenso vocês?
+  8:
+  - id: scathing-insult
+    nome: Scathing Insult
+    nome_pt: Insulto Contundente
+    texto: 'O Malandro tem talento para detonar os outros. Teste de Intimidação: Uma vez por Combate, escolha um Adversário e mostre para ele
+      com quantos paus se faz uma canoa: 1–2 O insulto sai pela culatra e agora o Adversário foca no Malandro. 3–5 O insulto não cola e o Adversário
+      ri do Malandro. 6–8 Reduza um Capanga a 0 de Coragem ou reduza à metade a Coragem de um Bruto. 9+ Reduza um Capanga a 0 de Coragem, reduza
+      à metade a Coragem de um Bruto ou cause 1d12 de Pavor a um Campeão.'
+  - id: blame-game
+    nome: Blame Game
+    nome_pt: Jogo Da Culpa
+    texto: 'Se o Malandro acredita nisso, bom, ainda é mentira — mas pode funcionar. Teste de Trapaça: Uma vez por sessão, invente uma história
+      acusando alguém (ou algo) de um delito, maldade ou acidente, mesmo que seja absurdo.'
+    exemplo:
+      cenario: Depois de se infiltrar no covil de um dragão para roubar seu tesouro, o Malandro é descoberto pelo dragão furioso.
+      solucao: — Ei, não olha para mim! Ouvi um boato de que a Gangue do Pé Torto estava planejando um roubo. Só vim aqui para avisar o senhor
+        sobre os verdadeiros ladrões!
+  9:
+  - id: tumbler
+    nome: Tumbler
+    nome_pt: Saltimbanco
+    texto: 'O Malandro é um acrobata incrível. Teste de Agilidade: Uma vez por sessão, execute um feito acrobático espetacular além das capacidades
+      de um aventureiro normal. Uma Vez por Combate, em um 9+, mova-se para posicionar-se e usar Punhalada nas Costas contra um Adversário alerta
+      em Média distância.'
+  - id: secret-hideout
+    nome: Secret Hideout
+    nome_pt: Esconderijo Secreto
+    texto: 'O Malandro tem acesso a esconderijos em todos os reinos. Teste de Terras: Uma vez por sessão, vá para um covil secreto de malandros
+      para se refugiar. Qualquer um que esteja perseguindo o Malandro e seus aliados perde o rastro. O covil é ocupado por um receptador malandro
+      vendendo mercadorias ilícitas, e três PNJs aleatórios que compartilham boatos.'
+  10:
+  - id: high-stakes-bet
+    nome: High Stakes Bet
+    nome_pt: Aposta De Alto Risco
+    texto: 'Às vezes o Malandro prefere resolver as coisas com cartas em vez de pancadaria. Teste de Trapaça: Uma vez por sessão, convença um
+      PNJ ou resolva um Conflito com um Adversário, com um jogo de azar: 1–2 Perde e aceita os termos 3–5 Aceita os termos do Adversário, mas
+      o Malandro adiciona um benefício 6–8 Chega a um acordo com o Adversário 9–11 Dita termos favoráveis 12+ Dita termos extremamente favoráveis'
+  - id: infamous
+    nome: Infamous
+    nome_pt: Infame
+    texto: "Para o bem ou para o mal, o Malandro é conhecido em toda parte como um patife e um malandro. Escolha um Título Heroico da lista e\
+      \ insira a Terra Natal do Malandro ou outra área à sua escolha. \x8F O Malandro Cavaleiro de O povo comum reverencia o Malandro, mas os\
+      \ ricos e poderosos o temem. Além disso, pessoas simples sempre oferecem abrigo, comida e suprimentos básicos — chegando a encobrir o Malandro\
+      \ e arriscando suas vidas para ajudar. \x8F O Manto Silencioso de Malandros e ladrões respeitam profundamente o Malandro, mas as autoridades\
+      \ o desprezam. Teste de Terras: Uma vez por sessão, peça um favor a qualquer facção criminosa. As autoridades em toda parte suspeitam do\
+      \ Malandro, mas entendem que não podem tocá-lo sem provas. \x8F O Bandido Fora da Lei de A mera menção ou aparição do Malandro causa medo\
+      \ em todos. A cada sessão, faça todos os PNJs e criaturas Capangas e Brutos presentes fugirem ao ver o Malandro."
+historia:
+  biografia_pergunta: A vida é dura, mas como você conseguiu sobreviver?
+  biografia:
+  - Fui um órfão dos guetos, batendo carteiras e engraxando sapatos.
+  - Suando nas minas, como todo mundo com quem cresci, mas essa vida ficou para trás.
+  - Se não fossem as gangues e os bandos de bandoleiros, eu provavelmente já era. Pena que quem entra não consegue mais sair.
+  - Espionando pela cidade e vendendo segredos para quem pagasse mais.
+  - Fui forçado a trabalhar em dois empregos para capangas corporativos, até que um dia saqueei a folha de pagamento e fugi da cidade, sem nunca
+    olhar para trás.
+  - Acabei de sair da cadeia por roubar um pão quando criança. Agora, faço o possível para retribuir às pessoas que realmente precisam.
+  aliado: Talvez um ladrão de pequenos furtos, um espião secreto ou um mendigo da cidade.
+  rival: Talvez um líder de gangue, um assassino ou um guarda corrupto.
+  ideais:
+  - Roubar algo valioso.
+  - Sair de enrascadas com minha lábia.
+  - Compartilhar um saque precioso com quem precisa.
+  - Defender alguém mais fraco.
+  - Pegar alguém desprevenido.
+  - Descobrir um segredo.
+  defeitos:
+  - Dedurar alguém.
+  - Fugir como um covarde.
+  - Apostar mesmo contra as chances.
+  - Mentir quando sei que não deveria.
+  - Abusar da hospitalidade.
+  - Esconder segredos ou saques de um PNJ.
+  missoes:
+  - Roubar do desprezível ________ e dar aos oprimidos.
+  - Tornar-me meu próprio chefe e construir um império ________.
+  - Pagar minha dívida gigantesca com ________.
+  - Prover ________ com o necessário para sobreviver.
+  - Impedir que ________ fique poderoso demais e oprima os fracos.
+  - Ganhar uma fortuna roubando o valioso e fortemente guardado ________.
+  relacionamentos:
+  - ________ é gente boa, mas precisa aprender que a vida não é um morango.
+  - ________ conhece meus segredos mais sombrios, então preciso descobrir os dele.
+  - ________ me dedurou no passado, e ainda não superei isso direito.
+  - ________ me irrita tanto que não sei se devo dar um soco ou um beijo nele!
+  - ________ é um tolo, mas eu também sou. Então seremos tolos juntos!
+  - ________ acha que ainda estou em dívida, mas quando é que vai ser o suficiente?
+  - ________ e eu éramos unha e carne, mas agora não conversamos muito e não sei por quê.
+  - ________ é gentil, corajoso e verdadeiro… então por que é meu amigo?

@@ -1,0 +1,119 @@
+{
+ "_id": "qMXvQBFcRUTr2O2a",
+ "name": "Sons e Visões: Far Village",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "dPtJs6Wpt5xhywUe",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um agricultor mushrum empurra um carrinho com uma pastinaca gigante.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!qMXvQBFcRUTr2O2a.dPtJs6Wpt5xhywUe"
+  },
+  {
+   "_id": "vr0kMYWJ16kIhJXo",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um dungeoneer boggart aposentado acende um cachimbo comprido de madeira enquanto se ajeita numa cadeira de balanço.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!qMXvQBFcRUTr2O2a.vr0kMYWJ16kIhJXo"
+  },
+  {
+   "_id": "DiCB0opmpWlVIv0j",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "O juiz de um concurso de cultivo de chapéus-de-sapo prende uma fita azul no colete de um mushrum radiante.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!qMXvQBFcRUTr2O2a.DiCB0opmpWlVIv0j"
+  },
+  {
+   "_id": "9RDuTfHJVkGvrq0w",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Crianças mushrum perseguem com uma rede um spongosaur filhote que estava embaixo de uma varanda.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!qMXvQBFcRUTr2O2a.9RDuTfHJVkGvrq0w"
+  },
+  {
+   "_id": "E7i2APEcNfTnRIFE",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um dungeoneer moledwerp pede o caminho para as Crystal Caverns a dois mushrums veteranos, que avisam para ele ficar longe.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!qMXvQBFcRUTr2O2a.E7i2APEcNfTnRIFE"
+  },
+  {
+   "_id": "BQK9t56wZT9vAaPI",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um cartógrafo goblin desenha com todo o cuidado o mapa da Far Village.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!qMXvQBFcRUTr2O2a.BQK9t56wZT9vAaPI"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "WQ3VkKCZBBedPxZS",
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!qMXvQBFcRUTr2O2a"
+}

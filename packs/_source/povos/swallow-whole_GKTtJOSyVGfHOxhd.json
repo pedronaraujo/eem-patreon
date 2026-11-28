@@ -1,0 +1,41 @@
+{
+ "_id": "GKTtJOSyVGfHOxhd",
+ "name": "Swallow Whole",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "UiSY3BkxK3WrRdyk",
+ "system": {
+  "description": "<p>@SkillCheck[vitality]{Teste de Vitalidade}: Uma vez por Conflito, num 12+, derrote um rastejante Minúsculo.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "mandra",
+   "nome_pt": null,
+   "auto": {
+    "uso": "combate",
+    "teste": "vitality",
+    "alvo_min": 12
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!GKTtJOSyVGfHOxhd"
+}

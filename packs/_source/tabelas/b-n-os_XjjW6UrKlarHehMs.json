@@ -1,0 +1,779 @@
+{
+ "_id": "XjjW6UrKlarHehMs",
+ "name": "Bênçãos",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Bênçãos são efeitos mágicos de uso único que podem ser ativados instantaneamente como uma reação.</p>",
+ "results": [
+  {
+   "_id": "pX7BCgHPiasCrfYE",
+   "type": "text",
+   "name": "Amigo das Fadas",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Amigo das Fadas</strong>: Remove uma Maldição.",
+   "weight": 1,
+   "range": [
+    1,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XjjW6UrKlarHehMs.pX7BCgHPiasCrfYE"
+  },
+  {
+   "_id": "hrmO2utrgEE0duJY",
+   "type": "text",
+   "name": "Assovio do Guerreiro",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Assovio do Guerreiro</strong>: Assobia para invocar a ajuda de um PNJ aleatório em uma luta.",
+   "weight": 1,
+   "range": [
+    3,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XjjW6UrKlarHehMs.hrmO2utrgEE0duJY"
+  },
+  {
+   "_id": "oIpQ7GDAnWY6Jb23",
+   "type": "text",
+   "name": "Audaz e Valente",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Audaz e Valente</strong>: Resista a ficar Apavorado.",
+   "weight": 1,
+   "range": [
+    5,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XjjW6UrKlarHehMs.oIpQ7GDAnWY6Jb23"
+  },
+  {
+   "_id": "Sfc3LnLU8xH2obEe",
+   "type": "text",
+   "name": "Auréola de Hado",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Auréola de Hado</strong>: Imune aos efeitos do Miasma por um encontro.",
+   "weight": 1,
+   "range": [
+    7,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XjjW6UrKlarHehMs.Sfc3LnLU8xH2obEe"
+  },
+  {
+   "_id": "zvOxm7ufOLrj10CX",
+   "type": "text",
+   "name": "Barriga Cheia",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Barriga Cheia</strong>: Não necessite de comida ou bebida por 3 Dias.",
+   "weight": 1,
+   "range": [
+    9,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XjjW6UrKlarHehMs.zvOxm7ufOLrj10CX"
+  },
+  {
+   "_id": "eIahUyZWYa9lLa2D",
+   "type": "text",
+   "name": "Bufar de Bravura",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Bufar de Bravura</strong>: Segure a respiração por até 1 hora.",
+   "weight": 1,
+   "range": [
+    11,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XjjW6UrKlarHehMs.eIahUyZWYa9lLa2D"
+  },
+  {
+   "_id": "Q3DTNLwjI0zv3RXQ",
+   "type": "text",
+   "name": "Caçador de Espíritos",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Caçador de Espíritos</strong>: Encontre e fale com um fantasma.",
+   "weight": 1,
+   "range": [
+    13,
+    14
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XjjW6UrKlarHehMs.Q3DTNLwjI0zv3RXQ"
+  },
+  {
+   "_id": "YTxg3O6AzoamDBYw",
+   "type": "text",
+   "name": "Caçador de Tesouros",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Caçador de Tesouros</strong>: Ganhe +3 em um @SkillCheck[treasurehunting]{Teste de Caça ao Tesouro}.",
+   "weight": 1,
+   "range": [
+    15,
+    16
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XjjW6UrKlarHehMs.YTxg3O6AzoamDBYw"
+  },
+  {
+   "_id": "U1SNSD8Dp1hkfB6S",
+   "type": "text",
+   "name": "Chave Sortilégica",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Chave Sortilégica</strong>: Abre qualquer porta.",
+   "weight": 1,
+   "range": [
+    17,
+    18
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XjjW6UrKlarHehMs.U1SNSD8Dp1hkfB6S"
+  },
+  {
+   "_id": "Hn4sohrVLDcgUK8C",
+   "type": "text",
+   "name": "Como o Vento",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Como o Vento</strong>: Corra incrivelmente rápido (Velocidade 3) por um encontro.",
+   "weight": 1,
+   "range": [
+    19,
+    20
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XjjW6UrKlarHehMs.Hn4sohrVLDcgUK8C"
+  },
+  {
+   "_id": "rlFBZnE7tuKxz9j5",
+   "type": "text",
+   "name": "Como um Peixe",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Como um Peixe</strong>: Nade tão rápida e agilmente quanto um peixe por 1 hora.",
+   "weight": 1,
+   "range": [
+    21,
+    22
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XjjW6UrKlarHehMs.rlFBZnE7tuKxz9j5"
+  },
+  {
+   "_id": "NRgQ1uP4qLIYwif4",
+   "type": "text",
+   "name": "Concentração Vitoriosa",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Concentração Vitoriosa</strong>: Obtenha um Sucesso Total em uma Habilidade de Classe.",
+   "weight": 1,
+   "range": [
+    23,
+    24
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XjjW6UrKlarHehMs.NRgQ1uP4qLIYwif4"
+  },
+  {
+   "_id": "MKlBj6k3Cfi7aLAx",
+   "type": "text",
+   "name": "Coração de Grifo",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Coração de Grifo</strong>: Ganha +10 de Coragem máxima pela sessão.",
+   "weight": 1,
+   "range": [
+    25,
+    26
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XjjW6UrKlarHehMs.MKlBj6k3Cfi7aLAx"
+  },
+  {
+   "_id": "xUuyKBNYCVrBEYhc",
+   "type": "text",
+   "name": "Coração Vaporoso",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Coração Vaporoso</strong>: Obtenha um Sucesso Total em um @SkillCheck[tinker]{Teste de Gambiarra}.",
+   "weight": 1,
+   "range": [
+    27,
+    28
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XjjW6UrKlarHehMs.xUuyKBNYCVrBEYhc"
+  },
+  {
+   "_id": "7hLs0rvZLYdnCvnq",
+   "type": "text",
+   "name": "Curvador de Sombras",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Curvador de Sombras</strong>: Desaparece nas sombras e permanece indetectável até se revelar ou atacar.",
+   "weight": 1,
+   "range": [
+    29,
+    30
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XjjW6UrKlarHehMs.7hLs0rvZLYdnCvnq"
+  },
+  {
+   "_id": "3H1U1CK4bUoIuk5P",
+   "type": "text",
+   "name": "Desembaraço",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Desembaraço</strong>: Manufature um item sem os Materiais necessários.",
+   "weight": 1,
+   "range": [
+    31,
+    32
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XjjW6UrKlarHehMs.3H1U1CK4bUoIuk5P"
+  },
+  {
+   "_id": "TOQ1QeqGiHLdBZfd",
+   "type": "text",
+   "name": "Despercebido",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Despercebido</strong>: Inimigos não o reconhecerão por 10 minutos.",
+   "weight": 1,
+   "range": [
+    33,
+    34
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XjjW6UrKlarHehMs.TOQ1QeqGiHLdBZfd"
+  },
+  {
+   "_id": "YQGPJIQwp4RVYBfl",
+   "type": "text",
+   "name": "Escalada de Aranha",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Escalada de Aranha</strong>: Grude em qualquer superfície por 10 minutos.",
+   "weight": 1,
+   "range": [
+    35,
+    36
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XjjW6UrKlarHehMs.YQGPJIQwp4RVYBfl"
+  },
+  {
+   "_id": "P3eMlmRyR8iYETRu",
+   "type": "text",
+   "name": "Escamas de Dragão",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Escamas de Dragão</strong>: Imune a fogo por 10 minutos.",
+   "weight": 1,
+   "range": [
+    37,
+    38
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XjjW6UrKlarHehMs.P3eMlmRyR8iYETRu"
+  },
+  {
+   "_id": "Ww5KqZ8QAuVsNz41",
+   "type": "text",
+   "name": "Ficar Forte",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Ficar Forte</strong>: Ganhe +3 em Potência por um encontro.",
+   "weight": 1,
+   "range": [
+    39,
+    40
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XjjW6UrKlarHehMs.Ww5KqZ8QAuVsNz41"
+  },
+  {
+   "_id": "U4c5hK9rvzS7k4Br",
+   "type": "text",
+   "name": "Fique Firme e Seja Leal",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Fique Firme e Seja Leal</strong>: Bloqueie [[/r 1d10+10]] de Pavor.",
+   "weight": 1,
+   "range": [
+    41,
+    42
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XjjW6UrKlarHehMs.U4c5hK9rvzS7k4Br"
+  },
+  {
+   "_id": "BXmftscKAlUabzb4",
+   "type": "text",
+   "name": "Galante",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Galante</strong>: Ganhe Vantagem ao arriscar sua vida por outro.",
+   "weight": 1,
+   "range": [
+    43,
+    44
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XjjW6UrKlarHehMs.BXmftscKAlUabzb4"
+  },
+  {
+   "_id": "C6lWmm1besQRUywI",
+   "type": "text",
+   "name": "Galanteador",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Galanteador</strong>: Encanta alguém para seguir uma sugestão.",
+   "weight": 1,
+   "range": [
+    45,
+    46
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XjjW6UrKlarHehMs.C6lWmm1besQRUywI"
+  },
+  {
+   "_id": "2ru6gHpKCuALeegR",
+   "type": "text",
+   "name": "Golpe Trovão",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Golpe Trovão</strong>: Causa um Acerto Crítico em um Ataque corpo a corpo.",
+   "weight": 1,
+   "range": [
+    47,
+    48
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XjjW6UrKlarHehMs.2ru6gHpKCuALeegR"
+  },
+  {
+   "_id": "UidbxxlxSa9PFiNJ",
+   "type": "text",
+   "name": "Graça da Imperatriz",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Graça da Imperatriz</strong>: Se você fosse morrer, em vez disso sobreviva com uma Lesão Permanente e desperte de um sonho no qual a antiga Imperatriz de Epoli o encorajou a continuar sua jornada.",
+   "weight": 1,
+   "range": [
+    49,
+    50
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XjjW6UrKlarHehMs.UidbxxlxSa9PFiNJ"
+  },
+  {
+   "_id": "6BCZhMDzB9DUgURY",
+   "type": "text",
+   "name": "Guiado pela Luz Estelar",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Guiado pela Luz Estelar</strong>: Encontra uma Descoberta em um Teste de Viagem.",
+   "weight": 1,
+   "range": [
+    51,
+    52
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XjjW6UrKlarHehMs.6BCZhMDzB9DUgURY"
+  },
+  {
+   "_id": "lGF6PxlTZ7nG4Ae6",
+   "type": "text",
+   "name": "Mais Fortes Juntos",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Mais Fortes Juntos</strong>: Todos os PJs ganham +2 de XP no final da sessão.",
+   "weight": 1,
+   "range": [
+    53,
+    54
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XjjW6UrKlarHehMs.lGF6PxlTZ7nG4Ae6"
+  },
+  {
+   "_id": "olCmag5XiSyBPoPm",
+   "type": "text",
+   "name": "Mão Firme",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Mão Firme</strong>: Evita deixar cair algo ou se atrapalhar ao manusear isso por 10 minutos.",
+   "weight": 1,
+   "range": [
+    55,
+    56
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XjjW6UrKlarHehMs.olCmag5XiSyBPoPm"
+  },
+  {
+   "_id": "nMMpeenZ4tHIO9Z4",
+   "type": "text",
+   "name": "Marca do Pardal",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Marca do Pardal</strong>: Envie uma mensagem rápida com um pardal-sprite para qualquer lugar do mundo.",
+   "weight": 1,
+   "range": [
+    57,
+    58
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XjjW6UrKlarHehMs.nMMpeenZ4tHIO9Z4"
+  },
+  {
+   "_id": "D14SHqjeQMqqzI9C",
+   "type": "text",
+   "name": "Mestre das Feras",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Mestre das Feras</strong>: Pode Negociar com qualquer bicho.",
+   "weight": 1,
+   "range": [
+    59,
+    60
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XjjW6UrKlarHehMs.D14SHqjeQMqqzI9C"
+  },
+  {
+   "_id": "BcAcgo9Ef2nPBCIv",
+   "type": "text",
+   "name": "Olhos de Águia, Ouvidos de Lebre",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Olhos de Águia, Ouvidos de Lebre</strong>: Resista a ficar Cego ou Surdo.",
+   "weight": 1,
+   "range": [
+    61,
+    62
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XjjW6UrKlarHehMs.BcAcgo9Ef2nPBCIv"
+  },
+  {
+   "_id": "SC0pe2zxSKPPS0uq",
+   "type": "text",
+   "name": "Pé Firme",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Pé Firme</strong>: Evita escorregar ou cair por 10 minutos.",
+   "weight": 1,
+   "range": [
+    63,
+    64
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XjjW6UrKlarHehMs.SC0pe2zxSKPPS0uq"
+  },
+  {
+   "_id": "ZC4usyFMQrIndg6G",
+   "type": "text",
+   "name": "Pele de Ferro",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Pele de Ferro</strong>: Ignora um Ferimento.",
+   "weight": 1,
+   "range": [
+    65,
+    66
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XjjW6UrKlarHehMs.ZC4usyFMQrIndg6G"
+  },
+  {
+   "_id": "A2VoNydchjy4yGiv",
+   "type": "text",
+   "name": "Polegar Verde",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Polegar Verde</strong>: Encontra qualquer Componente de Erva de sua escolha.",
+   "weight": 1,
+   "range": [
+    67,
+    68
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XjjW6UrKlarHehMs.A2VoNydchjy4yGiv"
+  },
+  {
+   "_id": "mWWjkFeOJhV6AU1L",
+   "type": "text",
+   "name": "Presente da Abundância",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Presente da Abundância</strong>: Encontre comida para todo o grupo de aventureiros.",
+   "weight": 1,
+   "range": [
+    69,
+    70
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XjjW6UrKlarHehMs.mWWjkFeOJhV6AU1L"
+  },
+  {
+   "_id": "Id10HcC7TCZFFgnA",
+   "type": "text",
+   "name": "Prospector",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Prospector</strong>: Encontra um Componente Elemental de sua escolha.",
+   "weight": 1,
+   "range": [
+    71,
+    72
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XjjW6UrKlarHehMs.Id10HcC7TCZFFgnA"
+  },
+  {
+   "_id": "uG4GbsIrklvHPvpl",
+   "type": "text",
+   "name": "Quebra-Maldição",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Quebra-Maldição</strong>: Destrói completamente um item amaldiçoado.",
+   "weight": 1,
+   "range": [
+    73,
+    74
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XjjW6UrKlarHehMs.uG4GbsIrklvHPvpl"
+  },
+  {
+   "_id": "XLYq3ipG6XEzaGra",
+   "type": "text",
+   "name": "Saltador",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Saltador</strong>: Salte até 30 metros.",
+   "weight": 1,
+   "range": [
+    75,
+    76
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XjjW6UrKlarHehMs.XLYq3ipG6XEzaGra"
+  },
+  {
+   "_id": "hu5tTJKGX8Qsl6v6",
+   "type": "text",
+   "name": "Santo Cantor",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Santo Cantor</strong>: Executa uma balada perfeita e bela para mudar a disposição de alguém.",
+   "weight": 1,
+   "range": [
+    77,
+    78
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XjjW6UrKlarHehMs.hu5tTJKGX8Qsl6v6"
+  },
+  {
+   "_id": "MHIsdLpCn9gOCRFR",
+   "type": "text",
+   "name": "Sonhos Reveladores",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Sonhos Reveladores</strong>: Sonhe com uma pista, obstáculo ou pessoa que traga esclarecimentos sobre sua Missão.",
+   "weight": 1,
+   "range": [
+    79,
+    80
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XjjW6UrKlarHehMs.MHIsdLpCn9gOCRFR"
+  },
+  {
+   "_id": "7m8AwaRFHecytJSL",
+   "type": "text",
+   "name": "Sorte com Dinheiro",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Sorte com Dinheiro</strong>: Ganhe 3 bolsas de Moedas de Ouro.",
+   "weight": 1,
+   "range": [
+    81,
+    82
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XjjW6UrKlarHehMs.7m8AwaRFHecytJSL"
+  },
+  {
+   "_id": "ALpFpBuz47VCuJLz",
+   "type": "text",
+   "name": "Surfista das Nuvens",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Surfista das Nuvens</strong>: Deslize magicamente para evitar qualquer queda.",
+   "weight": 1,
+   "range": [
+    83,
+    84
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XjjW6UrKlarHehMs.ALpFpBuz47VCuJLz"
+  },
+  {
+   "_id": "cnrT4y8qdwK3dibb",
+   "type": "text",
+   "name": "Tiro Certo",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Tiro Certo</strong>: Acerta automaticamente com um Ataque à distância.",
+   "weight": 1,
+   "range": [
+    85,
+    86
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XjjW6UrKlarHehMs.cnrT4y8qdwK3dibb"
+  },
+  {
+   "_id": "tNad5UDJNl0i3oWB",
+   "type": "text",
+   "name": "Toque Curativo",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Toque Curativo</strong>: Cura um Ferimento com um toque.",
+   "weight": 1,
+   "range": [
+    87,
+    88
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XjjW6UrKlarHehMs.tNad5UDJNl0i3oWB"
+  },
+  {
+   "_id": "c1yTUbfhKUDbCxW5",
+   "type": "text",
+   "name": "Toque da Dríade",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Toque da Dríade</strong>: Cura 10 de Coragem de si mesmo ou de um aliado.",
+   "weight": 1,
+   "range": [
+    89,
+    90
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XjjW6UrKlarHehMs.c1yTUbfhKUDbCxW5"
+  },
+  {
+   "_id": "BocG7UqdNWtGoEbR",
+   "type": "text",
+   "name": "Toque Purificador",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Toque Purificador</strong>: Cura veneno com um toque.",
+   "weight": 1,
+   "range": [
+    91,
+    92
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XjjW6UrKlarHehMs.BocG7UqdNWtGoEbR"
+  },
+  {
+   "_id": "H1bXIBH17EAcOKIO",
+   "type": "text",
+   "name": "Uma Grande Bênção",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Uma Grande Bênção</strong>: Escolha uma Bênção. Pode ser escolhida instantaneamente como reação a algo.",
+   "weight": 1,
+   "range": [
+    93,
+    94
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XjjW6UrKlarHehMs.H1bXIBH17EAcOKIO"
+  },
+  {
+   "_id": "mLY7lNPneTuSEemQ",
+   "type": "text",
+   "name": "Vidente da Verdade",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Vidente da Verdade</strong>: Detecta automaticamente a próxima mentira que ouvir ou ler.",
+   "weight": 1,
+   "range": [
+    95,
+    96
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XjjW6UrKlarHehMs.mLY7lNPneTuSEemQ"
+  },
+  {
+   "_id": "Y4ME3dWGviT3yX9x",
+   "type": "text",
+   "name": "Visão Além da Visão",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Visão Além da Visão</strong>: Prevê se determinada ação terá um desfecho positivo ou negativo.",
+   "weight": 1,
+   "range": [
+    97,
+    98
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XjjW6UrKlarHehMs.Y4ME3dWGviT3yX9x"
+  },
+  {
+   "_id": "xdvrmSEEz90mifa3",
+   "type": "text",
+   "name": "Voz do Arauto",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Voz do Arauto</strong>: Negocia com um Adversário em uma situação impossível.",
+   "weight": 1,
+   "range": [
+    99,
+    100
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XjjW6UrKlarHehMs.xdvrmSEEz90mifa3"
+  }
+ ],
+ "formula": "1d100",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "jAFm3IXSTVifil3j",
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!XjjW6UrKlarHehMs"
+}

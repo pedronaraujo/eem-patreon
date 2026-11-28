@@ -1,0 +1,41 @@
+{
+ "_id": "zIjBrRdGpJ3YvOr9",
+ "name": "Outlaw",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "1mNxrIhADfWp6Duq",
+ "system": {
+  "description": "<p>O Bandit geralmente se enturma com criminosos se não tiverem motivo para hostilidade. Ganhe Vantagem em Testes de Intimidação contra Povos (exceto contra a lei). No início de todo Conflito, ganhe +1 de Coragem Temporária se estiver com pelo menos outro aliado.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Bandit (Profissão 1)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "bandit",
+   "grau": 1,
+   "auto": {
+    "coragem_temporaria": 1
+   }
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!zIjBrRdGpJ3YvOr9"
+}

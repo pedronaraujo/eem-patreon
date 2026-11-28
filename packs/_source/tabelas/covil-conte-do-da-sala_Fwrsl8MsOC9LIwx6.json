@@ -1,0 +1,89 @@
+{
+ "_id": "Fwrsl8MsOC9LIwx6",
+ "name": "Covil: Conteúdo da Sala",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "OxDr9JpJpDvUKFVl",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Descrição de Sala aleatória.",
+   "weight": 1,
+   "range": [
+    1,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Fwrsl8MsOC9LIwx6.OxDr9JpJpDvUKFVl"
+  },
+  {
+   "_id": "6p8XGgvKuEWwZneE",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Descrição de Sala aleatória e um Adversário do Covil.",
+   "weight": 1,
+   "range": [
+    3,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Fwrsl8MsOC9LIwx6.6p8XGgvKuEWwZneE"
+  },
+  {
+   "_id": "4PkXJRXWCqJ9p70k",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Descrição de Sala aleatória e uma Armadilha do Covil.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Fwrsl8MsOC9LIwx6.4PkXJRXWCqJ9p70k"
+  },
+  {
+   "_id": "yges8kiVUH2Gc9L6",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um Perigo de Masmorra aleatório (Livro Básico).",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Fwrsl8MsOC9LIwx6.yges8kiVUH2Gc9L6"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "kuR9TbGJ6P5fEzwm",
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!Fwrsl8MsOC9LIwx6"
+}

@@ -1,0 +1,36 @@
+{
+ "_id": "d3rc1xlORPfVquL4",
+ "name": "Undersight",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "it9mtS4ZHdb0eJVv",
+ "system": {
+  "description": "<p>Os olhos dos gogomelos são adaptados ao escuro. O PJ consegue ver claramente coisas no escuro em Curta e Média distância.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "mushrums",
+   "nome_pt": "Visão Subterrânea"
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!d3rc1xlORPfVquL4"
+}

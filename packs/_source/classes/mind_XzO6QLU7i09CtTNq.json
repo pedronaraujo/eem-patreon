@@ -1,0 +1,39 @@
+{
+ "_id": "XzO6QLU7i09CtTNq",
+ "name": "Mind",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "ThPTuahMUQwRm3VR",
+ "system": {
+  "description": "<p><em>Choose a Virtue</em></p><p>Role uma palavra rúnica adicional a cada Nível.</p>",
+  "collapsed": true,
+  "source": "Wizard"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio",
+   "classe": "wizard",
+   "grupo": "Choose a Virtue",
+   "auto": {
+    "passivo": true
+   }
+  }
+ },
+ "sort": 7,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!XzO6QLU7i09CtTNq"
+}

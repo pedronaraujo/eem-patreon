@@ -1,0 +1,633 @@
+{
+ "_id": "opn0qjTGN1ypheen",
+ "name": "Povos (Livro Básico)",
+ "pages": [
+  {
+   "_id": "RdYdbm6K2Onrh12c",
+   "name": "Boggarts",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<img src=\"systems/land-of-eem-rpg/assets/art/folk/boggart.webp\" style=\"float:right;max-width:35%;border:none\"><p>Os pantaneiros são o povo mais espalhado por todas as Terras de Eem e os habitantes originais das Terras Cacas. Eles existem de formas muito diversas, com diferentes tamanhos e cores. Embora tecnicamente da mesma espécie que os goblins, não possuem os característicos dentes afiados e narizes pontudos. Os pantaneiros têm uma história lendária nas Terras Cacas, famosos por seu artesanato em madeira e pedra. A região é rica em costumes, tradições e festividades pantaneiras que são celebradas por muitos outros povos.</p><p><strong>Exemplos de nomes:</strong> Peachie, Danno, Skobert, Wiler, Busky, Gilda, Maud, Dazmina</p><p><strong>Tamanho:</strong> Pequeno, Médio, Grande</p><p><strong>Perícias:</strong> +1 Terras, +1 Gambiarra, +1 Charme (escolha uma); –1 Conhecimento, –1 Sobrevivência, –1 Trapaça (escolha uma)</p><p><strong>Terras Natais:</strong> The Used T'Be Forest, The Drippy Downs, The Quagmash, River Country, Fleabag County, The Underlands, Scalawag Strand</p><h2>Benefícios</h2><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.i2tKNq9kOndOArFO]{Crafty}</p><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.snDtBETHSdfhKXEe]{Haggler}</p><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.D82XEqN7sMj5KaSy]{Ubiquitous}</p><h2>Peculiaridades</h2><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.ZWaGxn6fjP0Wc7kA]{Commoner}</p><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.dGczoT71viqCnSST]{Bog Folk}</p>"
+   },
+   "sort": 0,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!opn0qjTGN1ypheen.RdYdbm6K2Onrh12c",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "sm1FycTh6PoWQ2WW",
+   "name": "Boggles",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<img src=\"systems/land-of-eem-rpg/assets/art/folk/boggle.webp\" style=\"float:right;max-width:35%;border:none\"><p>Os boblins são os primos diminutos dos goblins, compartilhando características como narizes e orelhas pontudas. Boblins tendem a ser amantes da diversão, despreocupados e extrovertidos, que se deliciam com a malandragem; algo que atribuem ao fato de terem vivido perto de fadas quando habitavam as florestas antigas de Eem. Hoje, muitos boblins vivem nas grandes cidades, com famílias numerosas espremidas em apartamentos minúsculos. Devido à sua baixa estatura, são frequentemente empregados como trabalhadores em masmorras e minas, fazendo os serviços menos glamourosos disponíveis, como se espremer em frestas apertadas e passar furtivamente por bestas perigosas.</p><p><strong>Exemplos de nomes:</strong> Hooch, Fidget, Runner, Bip, Bop, Malk, Ewika, Zooty</p><p><strong>Tamanho:</strong> Pequeno</p><p><strong>Perícias:</strong> +1 Charme, +1 Agilidade, +1 Furtividade (escolha uma); –1 Potência, –1 Intimidação, –1 Brio (escolha uma)</p><p><strong>Terras Natais:</strong> The Used T'Be Forest, The Drippy Downs, The Quagmash, River Country, Fleabag County, The Underlands, Scalawag Strand</p><h2>Benefícios</h2><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.rkBmtGlyag6mbnvJ]{Boggle Solidarity}</p><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.eh4CSpE9abapIpzn]{Escape Artist}</p><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.FZyE7DuNewl6klcZ]{Tiny}</p><h2>Peculiaridades</h2><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.13N5Kuz5TsENPLb6]{Pipsqueak}</p><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.KuxrF3DKkXQXe38V]{Small-boned}</p>"
+   },
+   "sort": 100000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!opn0qjTGN1ypheen.sm1FycTh6PoWQ2WW",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "gUJCkwsICXpmvK5l",
+   "name": "Bogrils",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<img src=\"systems/land-of-eem-rpg/assets/art/folk/bogril.webp\" style=\"float:right;max-width:35%;border:none\"><p>Os bogrílios são um povo rechonchudo similar a sapos, de pernas finas, tão confortáveis em rios quanto em terra firme. Há muito tempo, os bogrílios eram conhecidos por sua associação com os famosos Baluartes, uma facção de protetores que mantinham a lei e a ordem nas Terras Cacas, mas cujos números diminuíram. Hoje em dia, muitos bogrílios são andarilhos que preferem a estrada aberta à vida apertada das cidades e à correria da moderna Era das Masmorras.</p><p><strong>Exemplos de nomes:</strong> Dook, Mildy, Gordimus, Tad, Lila, Bolin, Gogamee, Yorpa</p><p><strong>Tamanho:</strong> Médio, Grande</p><p><strong>Perícias:</strong> +1 Terras, +1 Atletismo, +1 Vitalidade (escolha uma); –1 Furtividade, –1 Agilidade, –1 Gambiarra (escolha uma)</p><p><strong>Terras Natais:</strong> The Used T'Be Forest, The Drippy Downs, The Quagmash, River Country, Fleabag County, The Underlands, Scalawag Strand</p><h2>Benefícios</h2><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.j2Y7b2bkdlW4E8fN]{Wanderer}</p><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.laLTQ1ezF4YiEJqZ]{Deep Breath}</p><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.vygOzd9BJ2M5Peks]{Long Leaper}</p><h2>Peculiaridades</h2><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.MV0LUbHbMpWtjoho]{Clammy Handshake}</p><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.TRUjJD2GP6OfLGYO]{Involuntary Ribbit}</p>"
+   },
+   "sort": 200000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!opn0qjTGN1ypheen.gUJCkwsICXpmvK5l",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "kosvFq2COd8mMdOh",
+   "name": "Bugbears",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<img src=\"systems/land-of-eem-rpg/assets/art/folk/bugbear.webp\" style=\"float:right;max-width:35%;border:none\"><p>Os Bugbears são um povo ursino robusto e peludo, oriundo das colinas e montanhas. Geralmente conhecidos por serem fortes de corpo e vontade, frequentemente buscam aventuras para se testar. Culturalmente, os bugbears tendem a ser pessoas pé no chão que trabalham com a terra como fazendeiros e caçadores e não curtem nada mais do que uma boa luta corporal e um belo copo alto de sidra. Só não fique no lado oposto ao deles — o temperamento dos bugbears é lendário.</p><p><strong>Exemplos de nomes:</strong> Sorn, Barquin, Deldrum, Henna, Oggram, Virna, Mags, Hinch</p><p><strong>Tamanho:</strong> Grande</p><p><strong>Perícias:</strong> +1 Potência, +1 Sobrevivência, +1 Intimidação (escolha uma); –1 Furtividade, –1 Percepção, –1 Inspirar (escolha uma)</p><p><strong>Terras Natais:</strong> The Used T'Be Forest, The Drippy Downs, The Quagmash, River Country, Fleabag County</p><h2>Benefícios</h2><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.JH8vVYBB94trLZs5]{No Hesitation}</p><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.0U05a5Qn7WHKHPBA]{Rassling}</p><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.FxIYuEsywav6mdtD]{Tanky}</p><h2>Peculiaridades</h2><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.KqrOVD8BdACcXS4u]{Big Temper}</p><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.Ba9YpoxfLble7KnQ]{Big Eater}</p>"
+   },
+   "sort": 300000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!opn0qjTGN1ypheen.kosvFq2COd8mMdOh",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "k4ZCnO5O7c1KQmGY",
+   "name": "Gelatinous Goos",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<img src=\"systems/land-of-eem-rpg/assets/art/folk/goo.webp\" style=\"float:right;max-width:35%;border:none\"><p>As Gosmas Gelatinosas são criaturas geleia nativas do núcleo de Eem e são de muitos tamanhos e cores — embora o azul seja o mais comum. São muito maleáveis, capazes de se achatar e se espremer por frestas e suportam temperaturas extremas. Não têm olhos nem boca, mas podem perceber e se expressar mesmo assim, e se alimentam absorvendo comida dentro de seus corpos translúcidos de geleia, decompondo matéria orgânica macia. As gosmas falam sua própria língua única — o Gosmonês — e conseguem entender a Língua do Povo, mas não conseguem falá-la. Como são raras e isoladas, não existe uma cultura forte de gosmas gelatinosas nas Terras Cacas.</p><p><strong>Exemplos de nomes:</strong> Gooey, Squish, Squoop, Florp, Bloog, Gummy, Spunky, Wriggle</p><p><strong>Tamanho:</strong> Pequeno, Médio</p><p><strong>Perícias:</strong> +1 Busca, +1 Percepção, +1 Agilidade (escolha uma); –1 Gambiarra, –1 Inspirar, –1 Brio (escolha uma)</p><p><strong>Terras Natais:</strong> The Underlands</p><h2>Benefícios</h2><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.WpfDweuLpAZyoDlm]{Gem Sniffing}</p><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.ZKgBWKuiYB6uUhx9]{Heat Resistant}</p><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.EUb20E5qQcVYuhoD]{Jelly Body}</p><h2>Peculiaridades</h2><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.VkuUti0OSwrg52Bv]{Language Barrier}</p><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.ReKs53Yi6RIYpGok]{Legless}</p>"
+   },
+   "sort": 400000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!opn0qjTGN1ypheen.k4ZCnO5O7c1KQmGY",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "rYBWWnrqKjuf5Ekk",
+   "name": "Gnomes",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<img src=\"systems/land-of-eem-rpg/assets/art/folk/gnome.webp\" style=\"float:right;max-width:35%;border:none\"><p>Gnomos são pequenos seres mágicos que protegem a natureza de perigos, frequentemente habitando árvores e cogumelos gigantes. A maioria dos gnomos vem de Tilin-Vale, a floresta exuberante ao sul do Bosque Denso, mas muitos se aventuram pelo mundo e dedicam suas longas vidas a vigiar a terra. Tendem a ter bom coração e um profundo apreço pela natureza, pelas pessoas e pelos confortos do lar. É raro encontrar um gnomo amargurado que despreza um mundo imperfeito. Gnomos só podem ser da Classe Gnomo.</p><p><strong>Exemplos de nomes:</strong> Linus, Leopold, Nerman, Gandy, Whillamina, Dorotheen, Inga, Charlotte</p><p><strong>Tamanho:</strong> Pequeno</p><p><strong>Perícias:</strong> +1 Conhecimento, +1 Sobrevivência, +1 Inspirar (escolha uma); –1 Potência, –1 Intimidação, –1 Trapaça (escolha uma)</p><p><strong>Terras Natais:</strong> The Drippy Downs, The Quagmash, River Country, Fleabag County, The Dingledell</p><h2>Benefícios</h2><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.2FB6jpbSRTdfdh3F]{Animal Companion}</p><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.F273d1LHWlOrQW4G]{Critterspeak}</p><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.ytkeAxvUKCd10fXd]{Great Resolve}</p><h2>Peculiaridades</h2><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.gm4H6m3Vel7EFPBj]{Brave to a Fault}</p><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.78PsgED9H5rBZOrR]{Painfully Honest}</p>"
+   },
+   "sort": 500000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!opn0qjTGN1ypheen.rYBWWnrqKjuf5Ekk",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "GjCiO9DtAdPWtSfl",
+   "name": "Goblins",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<img src=\"systems/land-of-eem-rpg/assets/art/folk/goblin.webp\" style=\"float:right;max-width:35%;border:none\"><p>Goblins são um povo de pele em tons de verde, nariz pontudo e dentes afiados, que há muito tempo se pareciam com os pantaneiros antes de se mudarem para o subterrâneo. Os goblins são creditados como os principais arquitetos da Era das Masmorras, que moldou o mundo moderno, para o bem ou para o mal. Muitos tendem a ser diligentes e empreendedores, vendo oportunidades de aventura em cada esquina. Frequentemente valorizam a educação e o aprendizado, conseguir um bom emprego e gastar seu dinheiro suado nas coisas boas da vida (como roupas finas, comida gourmet e espetáculos de comédia pastelão).</p><p><strong>Exemplos de nomes:</strong> Rog, Keef, Frowna, Marj, Skampy, Lloyd, Broomhilda, Blanch</p><p><strong>Tamanho:</strong> Pequeno, Médio, Grande</p><p><strong>Perícias:</strong> +1 Percepção, +1 Gambiarra, +1 Trapaça (escolha uma); –1 Conhecimento, –1 Sobrevivência, –1 Inspirar (escolha uma)</p><p><strong>Terras Natais:</strong> The Used T'Be Forest, The Drippy Downs, The Quagmash, River Country, Fleabag County, The Underlands, Scalawag Strand</p><h2>Benefícios</h2><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.kuZB077DT7gB6a5N]{Industrious}</p><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.ztUEhmGWzY6jcfB9]{Trade School}</p><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.cs1sUjaPr9MW4y7Q]{Undersight}</p><h2>Peculiaridades</h2><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.ExjYjb1FAKzOGzrI]{Fancy}</p><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.osfSdfIk9zgTMSAR]{Old Grudges}</p>"
+   },
+   "sort": 600000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!opn0qjTGN1ypheen.GjCiO9DtAdPWtSfl",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "4hPbzQAGZBcMhMVR",
+   "name": "Humans",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<img src=\"systems/land-of-eem-rpg/assets/art/folk/human.webp\" style=\"float:right;max-width:35%;border:none\"><p>Num mundo de pantaneiros, boblins, goblins e pantalões, um humano às vezes parece um peixe fora d'água. É que não existem muitos deles nas Terras Cacas. Tirando os Batedores Felmog, que são originalmente do extremo norte, a maioria vive em comunidades remotas e leva uma vida modesta como fazendeiros e caçadores. Embora muitos povos em Eem considerem os humanos pouco notáveis, as lendas contam uma história diferente — uma história de reinos dourados, heróis galantes e uma era perdida de maravilhas e conquistas. Mas até a maioria dos humanos já esqueceu essa história antiga.</p><p><strong>Exemplos de nomes:</strong> Coop, Shuke, Percival, Knol, Canta, Gwendolyn, Lyra, Lionen</p><p><strong>Tamanho:</strong> Pequeno, Médio, Grande</p><p><strong>Perícias:</strong> +1 Sobrevivência, +1 Vitalidade, +1 Furtividade (escolha uma); –1 Furtividade, –1 Brio, –1 Terras (escolha uma)</p><p><strong>Terras Natais:</strong> The Used T'Be Forest, The Drippy Downs, The Quagmash, River Country, Fleabag County, The Underlands, Scalawag Strand</p><h2>Benefícios</h2><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.qx0StxHEVMG3gWLQ]{Self-Taught}</p><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.LFnRp702wAtntjKu]{Stories of Old}</p><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.BiDZc4bGqySUu0TU]{True Grit}</p><h2>Peculiaridades</h2><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.SiUMz9ZyXnxDNYpN]{Conspicuous}</p><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.46JqU748i2w6nGua]{Lost History}</p>"
+   },
+   "sort": 700000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!opn0qjTGN1ypheen.4hPbzQAGZBcMhMVR",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "sXq89Djs8ckSLT2m",
+   "name": "Imps",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<img src=\"systems/land-of-eem-rpg/assets/art/folk/imp.webp\" style=\"float:right;max-width:35%;border:none\"><p>Diabretes são pequenas criaturas aladas que foram invocadas e criadas por magia. Hoje em dia, a maioria dos indivíduos que usam magia poderosa são feiticeiros nefastos e bruxas, e os diabretes frequentemente se veem escapando das garras de tais algozes. Os diabretes variam muito em disposição, mas muitos são espertos, senão malandros, que valorizam a liberdade e o entusiasmo. Compartilham sorrisos largos característicos com muitos dentes, pele brilhante e coriácea, asinhas de morcego e pés balançantes de lagarto. Todos os diabretes conseguem pairar com suas asas, mas voar é difícil e cansativo, e não conseguem carregar seu inventário enquanto voam.</p><p><strong>Exemplos de nomes:</strong> Zigglidorglmorkin (ou Ziggy), Mindisnarglfarfen (ou Mindy), Jibblfragldak (ou Jibb), Wendimablcrabbi (ou Wendy), Tigglimurflbeefer (ou Tigg), Bellawistlwisker (ou Bella), Toddermuhjamblewip (ou Todd), Pendltoonhamperwish (ou Penny)</p><p><strong>Tamanho:</strong> Pequeno</p><p><strong>Perícias:</strong> +1 Trapaça, +1 Agilidade, +1 Furtividade (escolha uma); –1 Charme, –1 Potência, –1 Atletismo (escolha uma)</p><p><strong>Terras Natais:</strong> The Used T'Be Forest, The Drippy Downs, The Quagmash, The Underlands</p><h2>Benefícios</h2><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.UUAONM11Hdokq2F7]{Imp Speed}</p><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.3PSMycXVKA9wb47l]{Imp Tricks}</p><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.edf1QShO4vVhMBqs]{Imp Wings}</p><h2>Peculiaridades</h2><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.Alc4TqTkvA6fZhdx]{Bad Reputation}</p><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.jjt6yvOz8P8W4DlE]{Obsequious}</p>"
+   },
+   "sort": 800000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!opn0qjTGN1ypheen.sXq89Djs8ckSLT2m",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "cSxzWlLxjkgJ7xum",
+   "name": "Mushrums",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<img src=\"systems/land-of-eem-rpg/assets/art/folk/mushrum.webp\" style=\"float:right;max-width:35%;border:none\"><p>Os Gogomelos são um povo fungoide com cabeças em forma de cogumelo que variam em tamanho, forma e cor, mas geralmente são mais baixos que humanos. Originários de colônias muito unidas onde os indivíduos podem compartilhar pensamentos telepaticamente entre si, frequentemente falam num tom monótono, agudo e cantado. Como raramente são integrados à sociedade em geral, alguns gogomelos têm dificuldade em interpretar os sinais sociais e entender o humor de outros povos, tendendo a levar as coisas muito ao pé da letra.</p><p><strong>Exemplos de nomes:</strong> Tymbo’zama’gowadax (ou Tymbo), Zona’imbok (ou Zona), Ooda’wunga (ou Ooda), Leeloo’weebaway (ou Leeloo), Myko’morga’megolomungus (ou Myko), Jera’moona (ou Jera), Babo’jeejo (ou Babo), Gabba’zorn (ou Gabba)</p><p><strong>Tamanho:</strong> Pequeno, Médio</p><p><strong>Perícias:</strong> +1 Sobrevivência, +1 Vitalidade, +1 Furtividade (escolha uma); –1 Terras, –1 Charme, –1 Trapaça (escolha uma)</p><p><strong>Terras Natais:</strong> The Underlands, The Quagmash</p><h2>Benefícios</h2><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.AE3CDMUyS98oTyzP]{Multiply}</p><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.YjUVUNZf0E3FYnzy]{Telepathy}</p><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.d3rc1xlORPfVquL4]{Undersight}</p><h2>Peculiaridades</h2><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.OU2gR2gomgusuFJa]{Bad With Money}</p><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.grZy2e3I8sDzD5np]{Literal Mind}</p>"
+   },
+   "sort": 900000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!opn0qjTGN1ypheen.cSxzWlLxjkgJ7xum",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "Er7KuDsVVccL2LO3",
+   "name": "Quortles",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<img src=\"systems/land-of-eem-rpg/assets/art/folk/quortle.webp\" style=\"float:right;max-width:35%;border:none\"><p>Os torugas são um pequeno povo tartaruga nativo de rios e áreas alagadiças. Conhecidos por suas carapaças duras e afinidade com alquimia e herbalismo, raramente habitam lugares sem vegetação abundante. Infelizmente, têm uma longa história de guerra com orques, que atacam torugas pacíficos. Mas a maioria dos torugas tende a evitar conflitos e discórdia, valorizando em vez disso a polidez e a hospitalidade — traços que muitos consideram raros na Era das Masmorras.</p><p><strong>Exemplos de nomes:</strong> Sproot, Quoff, Doople, Sheldon, Winkle, Pipli, Spinny, Rondel</p><p><strong>Tamanho:</strong> Pequeno</p><p><strong>Perícias:</strong> +1 Charme, +1 Busca, +1 Sobrevivência (escolha uma); –1 Atletismo, –1 Agilidade, –1 Brio (escolha uma)</p><p><strong>Terras Natais:</strong> The Drippy Downs, The Quagmash, River Country, Scalawag Strand</p><h2>Benefícios</h2><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.YSiuSPyrLK5gbq0l]{Alchemist}</p><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.4dJKzQu5JUY3Z7AP]{Deep Breath}</p><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.VqcbxTjktwEmQzDf]{Hard Shell}</p><h2>Peculiaridades</h2><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.4eMrEG4UwsUAZPJm]{Skittish}</p><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.YEXDsAUXOkgdfoY1]{Slow-Footed}</p>"
+   },
+   "sort": 1000000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!opn0qjTGN1ypheen.Er7KuDsVVccL2LO3",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "9IQyAShBFL9SaftX",
+   "name": "Shryms",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<img src=\"systems/land-of-eem-rpg/assets/art/folk/shrym.webp\" style=\"float:right;max-width:35%;border:none\"><p>Os muçaros são humanoides baixos e peludos que se parecem com musaranhos. Originalmente vindos do reino oriental de Muçara, uma região desértica e inóspita, muitos muçaros migraram para o oeste, para as Terras Cacas, trazendo consigo uma onda de novas e incríveis tecnologias. Na verdade, os muçaros são responsáveis pela invenção da crepitatecnia e da faiscotecnia, e sua cultura frequentemente produz engenheiros e maquinistas habilidosos.</p><p><strong>Exemplos de nomes:</strong> Theodare, Quembly, Shona, Kit, Ferdie, Rooger, Velma, Danathan</p><p><strong>Tamanho:</strong> Pequeno, Médio</p><p><strong>Perícias:</strong> +1 Terras, +1 Gambiarra, +1 Conhecimento (escolha uma); –1 Percepção, –1 Busca, –1 Intimidação (escolha uma)</p><p><strong>Terras Natais:</strong> The Used T'Be Forest, The Drippy Downs, The Quagmash, River Country, Fleabag County, The Underlands, Scalawag Strand</p><h2>Benefícios</h2><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.MVlzprvoBusz5jN9]{Engineer}</p><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.YDZnL5KEIAXbHzcu]{Gadgeteer}</p><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.hOpVCUoaICEX9Xbv]{Antidotal Blood}</p><h2>Peculiaridades</h2><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.9i1sFY5H4RvACR6H]{Age Old Fear}</p><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.UgLFVA4nbz2E6tiM]{Nearsighted}</p>"
+   },
+   "sort": 1100000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!opn0qjTGN1ypheen.9IQyAShBFL9SaftX",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "dgxIyrhkUoQWDLeV",
+   "name": "Skeletons",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<img src=\"systems/land-of-eem-rpg/assets/art/folk/skeleton.webp\" style=\"float:right;max-width:35%;border:none\"><p>Esqueletos sencientes e falantes são extremamente raros. Nas raras ocasiões em que alguém encontra um esqueleto, quase sempre se trata de um lacaio do mal, sem mente e incansável. No entanto, esqueletos que ainda retêm sua alma são como qualquer outro povo (exceto pela camada de pele e o novelo de tripas). Podem não se lembrar de sua vida anterior, mas perseguem desejos e sonhos com fervor. Infelizmente, camponeses e afins tendem a achar qualquer tipo de esqueleto assustador.</p><p><strong>Exemplos de nomes:</strong> Esqueletos raramente lembram seus verdadeiros nomes e frequentemente usam apelidos: Rangeira, Esticado, Magrelo, Pelancudo, Graveto, Comprido, Ossos, Molho</p><p><strong>Tamanho:</strong> Pequeno, Médio, Grande</p><p><strong>Perícias:</strong> +1 Conhecimento, +1 Intimidação, +1 Trapaça (escolha uma); –1 Vitalidade, –1 Inspirar, –1 Charme (escolha uma)</p><p><strong>Terras Natais:</strong> The Underlands</p><h2>Benefícios</h2><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.oyKAn0T326cg93va]{Unfinished Business}</p><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.rM2PddveN5p1bUeK]{Never Hungry}</p><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.qvDQFdbkbBaI4u3F]{Bag of Bones}</p><h2>Peculiaridades</h2><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.LyPTHEufSmLvKRzZ]{Feared}</p><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.H7F0D4AXOGcUd9cO]{Brittle Bones}</p>"
+   },
+   "sort": 1200000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!opn0qjTGN1ypheen.dgxIyrhkUoQWDLeV",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "SVVoIBSc2xq99tMx",
+   "name": "Welkins",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<img src=\"systems/land-of-eem-rpg/assets/art/folk/welkin.webp\" style=\"float:right;max-width:35%;border:none\"><p>Os Alígeros são um povo pássaro cujas penas possuem inúmeras cores e padrões. Famosos por construir a remota e palaciana cidade de Chapéu do Céu ao norte das Terras Cacas, tendem a ser bem viajados e apreciam atividades nas ciências e nas artes. Todos os alígeros podem voar, mas não enquanto seguram qualquer coisa, pois seus braços e mãos são literalmente suas asas. E, como seria de se esperar, voar para os alígeros é como correr para humanos, então eles se cansam relativamente rápido.</p><p><strong>Exemplos de nomes:</strong> Korbinn, Tyra, Jae, Robinn, Peren, Egra, Melody, Hoona</p><p><strong>Tamanho:</strong> Pequeno, Médio</p><p><strong>Perícias:</strong> +1 Terras, +1 Inspirar, +1 Percepção (escolha uma); –1 Potência, –1 Atletismo, –1 Vitalidade (escolha uma)</p><p><strong>Terras Natais:</strong> River Country, Fleabag County, Scalawag Strand</p><h2>Benefícios</h2><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.Y7aXfhhPRvU29Q0W]{Bird Whistle}</p><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.Isv1FZYcflf0LbQD]{Pelikin}</p><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.3jT3IEmYbqDrqk0v]{Prehensile Feet}</p><h2>Peculiaridades</h2><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.Jt3GaWRWrTNKAOZs]{Bird Bones}</p><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.cWngcIkJ588WB0XU]{Featherweight}</p>"
+   },
+   "sort": 1300000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!opn0qjTGN1ypheen.SVVoIBSc2xq99tMx",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "mv3Lbh8KAQOPkvvb",
+   "name": "Whalens",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<img src=\"systems/land-of-eem-rpg/assets/art/folk/whalen.webp\" style=\"float:right;max-width:35%;border:none\"><p>Os Balenos são um povo que navega pelos oceanos e traça sua linhagem até o perdido e antigo reino de Waylore. Suas estruturas robustas e pele grossa e gordurosa os tornam aventureiros resistentes, e eles frequentemente trabalham como marinheiros e exploradores a bordo de navios. Embora poucos se afastem para regiões distantes da água, muitos povos conhecem seu belo e melancólico canto. Na verdade, famílias de balenos são conhecidas por cantar juntas todas as noites antes de dormir.</p><p><strong>Exemplos de nomes:</strong> Werf, Boona, Bayleen, Oomarine, Finlore, Runk, Tarwal, Ebbra</p><p><strong>Tamanho:</strong> Pequeno, Médio, Grande</p><p><strong>Perícias:</strong> +1 Brio, +1 Busca, +1 Vitalidade (escolha uma); –1 Furtividade, –1 Agilidade, –1 Terras (escolha uma)</p><p><strong>Terras Natais:</strong> Scalawag Strand, The Quagmash</p><h2>Benefícios</h2><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.Wcaou37CKSOyTcsG]{Deep Breath}</p><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.tSmg48vPWhBRpkrG]{Thick Skin}</p><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.MxNx3FgVKZ8ThoPP]{Whale Song}</p><h2>Peculiaridades</h2><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.ZIJxHNaMduADOrfk]{Blowhard}</p><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.Z7zL5bEbwvdPBslR]{Stay Hydrated}</p>"
+   },
+   "sort": 1400000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!opn0qjTGN1ypheen.mv3Lbh8KAQOPkvvb",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "AVHSkXkdvO3UO1FU",
+   "name": "Wugs",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<img src=\"systems/land-of-eem-rpg/assets/art/folk/wug.webp\" style=\"float:right;max-width:35%;border:none\"><p>Os pantalões são os primos grandes e fortes dos pantaneiros, com braços longos e musculosos e pés grandes e chatos. Como carregadores e construtores trabalhadores, os pantalões se tornaram a espinha dorsal da Era das Masmorras. Historicamente, os pantalões deixam suas casas ainda jovens e se estabelecem tarde na vida, escolhendo viver de forma bastante independente. Tendem a ser amigos leais e teimosos e possuem um humor bobo que às vezes é confundido com simplicidade. Na verdade, os pantalões são frequentemente muito intuitivos e difíceis de enganar.</p><p><strong>Exemplos de nomes:</strong> Zug, Moosh, Crag, Teeg, Gora, Mundy, Joody, Pam</p><p><strong>Tamanho:</strong> Grande</p><p><strong>Perícias:</strong> +1 Potência, +1 Brio, +1 Atletismo (escolha uma); –1 Busca, –1 Conhecimento, –1 Agilidade (escolha uma)</p><p><strong>Terras Natais:</strong> The Used T'Be Forest, The Drippy Downs, The Quagmash, River Country, Fleabag County, The Underlands, Scalawag Strand</p><h2>Benefícios</h2><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.DQld1kuJkll0vkCF]{Stubborn Mind}</p><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.k29mOHlxOGxaqBG2]{Buff}</p><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.DaA6XVArh2eDh2Yn]{Wide Frame}</p><h2>Peculiaridades</h2><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.HIRoLO0aKlGsKGIn]{Strange Sense of Humor}</p><p>@DisplayPerk[Compendium.eem-patreon.povos.Item.fY2qq3YqF6frmhCc]{Big Eater}</p>"
+   },
+   "sort": 1500000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!opn0qjTGN1ypheen.AVHSkXkdvO3UO1FU",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  }
+ ],
+ "folder": "64ZPgTsIgBpJBiZr",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!journal!opn0qjTGN1ypheen",
+ "categories": []
+}

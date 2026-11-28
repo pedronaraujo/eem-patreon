@@ -1,0 +1,42 @@
+{
+ "_id": "qwBFKjGfexnNkR3o",
+ "name": "Prestidigitation",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "PnvTccfVhJX5q26w",
+ "system": {
+  "description": "<p>@SkillCheck[nimbleness]{Teste de Agilidade}: Uma vez por sessão, faça um truque de prestidigitação que beira a magia de verdade.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Magician (Profissão 1)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "magician",
+   "grau": 1,
+   "auto": {
+    "uso": "sessao",
+    "teste": "nimbleness"
+   }
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!qwBFKjGfexnNkR3o"
+}

@@ -1,0 +1,36 @@
+{
+ "_id": "MV0LUbHbMpWtjoho",
+ "name": "Clammy Handshake",
+ "type": "quirk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/quirk.webp",
+ "folder": "oMW0qyEy7WqmFlPk",
+ "system": {
+  "description": "<p>Desagradável para povos menos anfíbios. O PJ sofre –1 de Charme ao conhecer alguém novo.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "peculiaridade",
+   "povo": "bogrils",
+   "nome_pt": "Aperto Pegajoso"
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!MV0LUbHbMpWtjoho"
+}

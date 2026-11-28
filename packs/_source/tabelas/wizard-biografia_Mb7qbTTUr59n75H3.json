@@ -1,0 +1,119 @@
+{
+ "_id": "Mb7qbTTUr59n75H3",
+ "name": "Wizard: Biografia",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Como você descobriu seus dons mágicos? Crie, role ou escolha uma resposta.</p>",
+ "results": [
+  {
+   "_id": "LifUEWzvJW0cvDDi",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Encontrei um velho livro de feitiços numa torre abandonada e descobri que seus encantamentos antigos vinham naturalmente para mim.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mb7qbTTUr59n75H3.LifUEWzvJW0cvDDi"
+  },
+  {
+   "_id": "LJ8YVFWZCcpew5sf",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Transformei um pão em ouro no meu vilarejo e, de repente, todo mundo queria um pedaço dos meus dons mágicos.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mb7qbTTUr59n75H3.LJ8YVFWZCcpew5sf"
+  },
+  {
+   "_id": "PRwrD6hPWsjj4z9J",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Pesquei uma relíquia estranha que ganhou vida nas minhas mãos e falou de segredos mágicos perdidos escondidos pela Land of Eem.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mb7qbTTUr59n75H3.PRwrD6hPWsjj4z9J"
+  },
+  {
+   "_id": "4DSW4Jy0DPP130rZ",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Antes de fugir, fui aprendiz de um feiticeiro cruel e dominador, obcecado pela busca de poder.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mb7qbTTUr59n75H3.4DSW4Jy0DPP130rZ"
+  },
+  {
+   "_id": "MW50RD6c5U4aMGaX",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Ajudei um velho hedge wizard a sair de uma enrascada e, em troca, ele me ensinou os caminhos perdidos do encantamento.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mb7qbTTUr59n75H3.MW50RD6c5U4aMGaX"
+  },
+  {
+   "_id": "nKiA02YfE9DF3rfA",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Crescendo, sempre soube que havia algo estranho em mim, e minhas suspeitas se confirmaram quando sem querer transformei meu valentão num sapo.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Mb7qbTTUr59n75H3.nKiA02YfE9DF3rfA"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "PPZLGew3dRBKFN1X",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!Mb7qbTTUr59n75H3"
+}

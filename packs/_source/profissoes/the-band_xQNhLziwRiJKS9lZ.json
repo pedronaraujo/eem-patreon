@@ -1,0 +1,38 @@
+{
+ "_id": "xQNhLziwRiJKS9lZ",
+ "name": "The Band",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "CYAXnmYc7OaV4kIK",
+ "system": {
+  "description": "<p>O Musician tem uma banda pronta para tocar e ajudar em qualquer empreitada criativa. Também tem uma equipe de roadies para carregar, montar e desmontar coisas (+2 de Potência para esses fins).</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Musician (Profissão 3)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "musician",
+   "grau": 3
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!xQNhLziwRiJKS9lZ"
+}

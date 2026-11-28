@@ -1,0 +1,104 @@
+{
+ "_id": "PWTqaw6bOCUogKUl",
+ "name": "Sons e Visões: Planktown",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "dUAX21NrLjrMHAD9",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "As tábuas da passarela rangem sob os pés pesados de um guerreiro troll que protege um comerciante.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!PWTqaw6bOCUogKUl.dUAX21NrLjrMHAD9"
+  },
+  {
+   "_id": "VQHsT2R60G1DZCPr",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Vários pescadores finfolk riem e falam de política enquanto lançam linhas no lago.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!PWTqaw6bOCUogKUl.VQHsT2R60G1DZCPr"
+  },
+  {
+   "_id": "6QkzAgcobLgQfk5D",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um flitterfolk tira o chapéu e rola para baixo das tábuas até seu cantinho de dormir escondido.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!PWTqaw6bOCUogKUl.6QkzAgcobLgQfk5D"
+  },
+  {
+   "_id": "3F20T9Hq1GJKygnd",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um trio de caçadores de recompensa passa pela cidade arrastando um dweorg amarrado.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!PWTqaw6bOCUogKUl.3F20T9Hq1GJKygnd"
+  },
+  {
+   "_id": "7ReCx6MTaYkGqfsq",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Uma carroça desgovernada cheia de bagagem dispara por uma passarela inclinada, com um carregador desesperado correndo atrás.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!PWTqaw6bOCUogKUl.7ReCx6MTaYkGqfsq"
+  }
+ ],
+ "formula": "1d5",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "3UuOGZtn64z27cPP",
+ "sort": 6,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!PWTqaw6bOCUogKUl"
+}

@@ -1,0 +1,43 @@
+{
+ "_id": "fIC5WjIq4ungDnzJ",
+ "name": "Sticky Fingers",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "vanX67BxaHSzU3Sh",
+ "system": {
+  "description": "<p>Os dedos do Malandro sempre encontram o que precisam. @SkillCheck[nimbleness]{Teste de Agilidade}: Uma vez por sessão, bata a carteira de um PNJ e invente um Item Mundano.</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> Andando pela masmorra, um mineiro desavisado passa distraído, mal notando o Malandro.</p><p><strong>Solução do PJ.</strong> — Vou bater a carteira dele e pegar a chave daquela porta trancada pela qual passamos antes.</p></blockquote>",
+  "collapsed": true,
+  "level": 1,
+  "source": "Rascal",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "rascal",
+   "nivel": 1,
+   "nome_pt": "Mão Leve",
+   "auto": {
+    "uso": "sessao",
+    "teste": "nimbleness"
+   }
+  }
+ },
+ "sort": 111,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!fIC5WjIq4ungDnzJ"
+}

@@ -1,0 +1,94 @@
+{
+ "_id": "aMczb7yOEy46avPf",
+ "name": "Pitwhistler",
+ "type": "adversary",
+ "img": "systems/land-of-eem-rpg/assets/tokens/adversary.webp",
+ "folder": "JY7t69dAkVhMb2qf",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 2,
+  "class": "bruiser",
+  "courage": {
+   "max": 11,
+   "value": 11
+  },
+  "defense": -1,
+  "description": "<p class=\"eem-fonte\"><em>Under Mucklands Adversaries</em> · Bicho · <strong>Nível</strong> 3–7 · <strong>Classes</strong> B</p><p>Grandes insetoides das cavernas, com carapaças roxo-escuras e uma estranha concha em forma de elmo na cabeça, que lembra enganosamente o rosto de um dweorg. Os rostos não têm olhos nem articulação, mas são sempre máscaras únicas com bigodes cerrados que, na penumbra, parecem um dweorg. Esses predadores de emboscada adotaram um chamado único para atrair presas, muito parecido com um dweorg gritando ou assobiando.</p><p><strong>Nomes:</strong> Hollerhook, Beard Back, Crooked Scowl, Liarface</p><h3>Habilidades</h3><p><strong class=\"ability\">Pit Whistle</strong> O som de um dweorg em apuros ou em festa ecoa de uma caverna. @SkillCheck[perception]{Teste de Percepção} para saber se é real ou uma farsa do pitwhistler.</p><p><strong class=\"ability\">Meat Hooks</strong> Em um Acerto 9+, o alvo fica <a class=\"eem-cond\" data-eem-condicao=\"entangled\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> ENREDADO</a> pelas patas dianteiras em gancho do pitwhistler. O alvo sofre <a class=\"eem-cond\" data-eem-condicao=\"ongoingDread\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> PAVOR CONTÍNUO</a> enquanto é arrastado até o fosso do pitwhistler nas 3 rodadas seguintes.</p><h3>Vulnerabilidades</h3><p>Pitwhistlers secretam da carapaça um icor único, que endurece como resina em contato com água fria. Isso causa grande desconforto, e todo Pavor causado a eles ganha Vantagem.</p><h3>Combate</h3><p>Pitwhistlers atraem a presa para lugares precários, com Aspectos de Local como: escorregadio, instável, desmoronando ou estreito. Isso pode exigir Testes de Agilidade ou Atletismo para se mover. O objetivo é agarrar a presa com as grandes patas em gancho e puxá-la para dentro do fosso.</p><h3>Criação</h3><p><strong>Pitwhistler Ichor.</strong> Essa substância grudenta pode ser moldada como argila num item (2 Espaços por Componente) e endurece na hora quando tocada por água fria.</p>",
+  "dread": "1d10",
+  "dreadDie": "d10",
+  "dreadMod": 0,
+  "keywords": [
+   "Grande",
+   "Solo/Grupo"
+  ],
+  "level": 3,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Pitwhistler",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "systems/land-of-eem-rpg/assets/tokens/adversary.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 15,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-patreon": {
+   "fonte": "Under Mucklands Adversaries",
+   "nivel": "3–7",
+   "classes": [
+    "B"
+   ],
+   "auto": [
+    {
+     "nome": "Pit Whistle",
+     "teste": "perception"
+    },
+    {
+     "nome": "Meat Hooks",
+     "condicoes": [
+      "entangled",
+      "ongoingDread"
+     ]
+    }
+   ]
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!aMczb7yOEy46avPf"
+}

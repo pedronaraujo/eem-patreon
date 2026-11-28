@@ -1,0 +1,177 @@
+{
+ "_id": "369NrCWxgxtZNHju",
+ "name": "Tycoon",
+ "pages": [
+  {
+   "_id": "Iv31065fC6XFRbMr",
+   "name": "Visão geral",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<img src=\"modules/eem-patreon/assets/art/classe-tycoon.webp\" style=\"float:right;max-width:40%;border:none\"><p>Um empreendedor com influência social e os melhores contratados que o dinheiro pode comprar. Carregados de itens e muitas moedas, os Tycoons querem fazer fortuna e um nome para si.</p><p>Jogue de Tycoon se quiser ser um negociador empreendedor com riqueza, itens e uma comitiva de PNJs.</p><p><strong>Coragem:</strong> 11+Tino &nbsp; <strong>Pavor:</strong> 1d4</p><p><em>Fonte: The Tycoon Class Playtest V1 (Patreon)</em></p>"
+   },
+   "sort": 0,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!369NrCWxgxtZNHju.Iv31065fC6XFRbMr",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "umdQ11pS5xfTWC8u",
+   "name": "Benefícios",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Choose a Career Path</h2><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.0JSOPWTg6emVXcGd]{Noble}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.e52rPM03jsrVwEcN]{Merchant}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.4FTIbS7PAkIqYcau]{Magnate}</p><h2>Choose a Wardrobe</h2><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.IvhqZ2O9AkV7XUxo]{Fancy}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.DO3GEEGo3tjGz5iN]{Functional}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.20tLZaSMrlm3Z9Oy]{Formal}</p>"
+   },
+   "sort": 100000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!369NrCWxgxtZNHju.umdQ11pS5xfTWC8u",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "EsV54AghABhwIH4B",
+   "name": "Habilidades",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Nível 1</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.LzbnijWLaC5azKp0]{Handler}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.LWtcdBTU5X8h6u5P]{Items in Stock}</p><h2>Nível 2</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.84YEz92oTxbe7hzm]{Guards}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.JZeLaQdOVUF3Go4e]{Well Connected}</p><h2>Nível 3</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.ku1DLWrvzyXxO4Ew]{Wheel and Deal}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.YDM59epgH6jffMNG]{Hire and Fire}</p><h2>Nível 4</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.Cv791p2kqNRxOztD]{Management Techniques}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.zDzk8psTEaBVQ5pn]{Sellsword}</p><h2>Nível 5</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.EQZot0bWYSyzuqx9]{Have Words!}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.6bZJeNPmAWys40MY]{Transportation}</p><h2>Nível 6</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.6ddlSQ4ehHz5rXlJ]{Hired Help}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.Ldw3RTADuiZlMJxx]{VIP}</p><h2>Nível 7</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.E32eTbcd8pBXnkUX]{High-Powered Lawyer}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.G3IpirXq7bR3orb0]{Plan of Action}</p><h2>Nível 8</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.QxSv90FYLEd8oNfC]{Black Market Deal}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.2SJmMp26IXblHxSz]{Pull Some Strings}</p><h2>Nível 9</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.XLQyLnwymiNhsWjC]{Cache of Items}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.fUDm3OMv8XGWSOj3]{Mercenaries}</p><h2>Nível 10</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.GD2uN0wOmNyz4Q8t]{Politico}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.wn7zNlMMWwQLNUtK]{Headquarters}</p>"
+   },
+   "sort": 200000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!369NrCWxgxtZNHju.EsV54AghABhwIH4B",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "K8wWqToOgPvSmw3R",
+   "name": "História",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Biografia</h2><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.CHfActTdh9Rk3KoV]</p><h2>Ideais</h2><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.IT69QKfdYY6JqHtN]</p><h2>Defeitos</h2><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.ya584jzX1Fz3G4qL]</p><h2>Missão Pessoal</h2><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.pfN3gycJO3Q9xbOp]</p><h2>Relacionamentos</h2><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.h64RBIYdk03Oa9Cf]</p><p><strong>Aliado:</strong> Talvez um colega mercador, um condutor de caravana ou um lojista amigável.</p><p><strong>Rival:</strong> Talvez um tycoon rival, um antigo sócio ou um oficial corrupto.</p>"
+   },
+   "sort": 400000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!369NrCWxgxtZNHju.K8wWqToOgPvSmw3R",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  }
+ ],
+ "folder": "H2ByY0k3WKsQJKep",
+ "sort": 6,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!journal!369NrCWxgxtZNHju",
+ "categories": []
+}

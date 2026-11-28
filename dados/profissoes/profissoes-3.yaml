@@ -1,0 +1,138 @@
+- id: miner
+  nome: Miner
+  graus:
+    - {id: major-miner, nome: Major Miner, texto: "Ganhe Perícia Superior ao Juntar Materiais. Num 12+, também encontre uma gema que vale uma bolsa de Moedas de Cobre."}
+    - {id: tunneler, nome: Tunneler, texto: "Miners e seu grupo viajam um Hexágono extra por dia nos Underlands. Teste de Atletismo: Uma vez por sessão, cave ou perfure um buraco, túnel, trincheira etc. com velocidade incrivelmente eficiente.", auto: {uso: sessao, teste: athletics}}
+    - {id: underlands-knowledge, nome: Underlands Knowledge, texto: "Teste de Terras: Uma vez por sessão, crie uma característica ou detalhe de um local subterrâneo ou de masmorra.", auto: {uso: sessao, teste: realms}}
+- id: monk
+  nome: Monk
+  graus:
+    - {id: pray-to-the-gods, nome: Pray to the Gods, texto: "Uma vez por sessão, ganhe um Ponto de Missão, que também pode ser dado a um aliado.", auto: {uso: sessao, ganhar_pm: 1}}
+    - {id: peaceful-mind, nome: Peaceful Mind, texto: "O Monk não pode ficar Apavorado nem Enfeitiçado, não se abala com pressa e em geral não é afetado por efeitos que alteram a mente.", auto: {imune: [frightened, ensorcelled]}}
+    - {id: great-focus, nome: Great Focus, texto: "Uma vez por sessão, ganhe Vantagem num Teste de Perícia ou Ataque.", auto: {uso: sessao}}
+- id: mountaineer
+  nome: Mountaineer
+  graus:
+    - {id: climber, nome: Climber, texto: "O Mountaineer escala qualquer coisa sem fazer Teste. Aliados ganham Vantagem ao escalar se o Mountaineer tiver tempo suficiente para montar o equipamento."}
+    - {id: hiker, nome: Hiker, texto: "O Mountaineer e seu grupo viajam normalmente por colinas, montanhas e florestas. Nesses terrenos, o Mountaineer ganha +1 em Testes de Viagem e encontra uma Descoberta num 11+."}
+    - {id: high-ground, nome: High Ground, texto: "Teste de Busca: Uma vez por sessão, suba num ponto de observação e invente um local conveniente ao longe. Durante o Combate, sempre que o Mountaineer atacar de um ponto elevado, cause +2 de Pavor.", auto: {uso: sessao, teste: search}}
+- id: musician
+  nome: Musician
+  graus:
+    - id: busking
+      nome: Busking
+      texto: "Teste de Charme: Uma vez por sessão, passe um Turno de Viagem tocando música para quem passa. Em 6–8, escolha uma opção; em 9–11, escolha duas; em 12+, receba as três."
+      opcoes: [Conheça um PNJ interessante., Ganhe uma bolsa de Moedas de Cobre., Ganhe certa fama na região.]
+      auto: {uso: sessao, teste: charm, resultados: {6: "Escolha 1 opção.", 9: "Escolha 2 opções.", 12: "Receba as 3 opções."}}
+    - {id: serenade, nome: Serenade, texto: "Teste de Inspirar ou Trapaça: Uma vez por sessão, fora de Conflito, conquiste um alvo com letras musicais românticas (Desvantagem contra PNJs hostis).", auto: {uso: sessao, teste: [inspire, trickery]}}
+    - {id: the-band, nome: The Band, texto: "O Musician tem uma banda pronta para tocar e ajudar em qualquer empreitada criativa. Também tem uma equipe de roadies para carregar, montar e desmontar coisas (+2 de Potência para esses fins)."}
+- id: mystic
+  nome: Mystic
+  descricao: O Mystic é uma Profissão rara, e quem se mete com essas coisas costuma ser vigiado ou evitado.
+  graus:
+    - {id: mind-magic, nome: Mind Magic, texto: "Teste de Brio: Uma vez por sessão, o Mystic pode mover com a mente um objeto em Média distância ou ter uma conversa telepática com alguém em Curta ou Média distância.", auto: {uso: sessao, teste: mettle}}
+    - {id: magic-ritual, nome: Magic Ritual, texto: "No início de cada sessão, role 2 feitiços da tabela de Feitiços. Uma vez por sessão, o Mystic pode gastar uma hora para lançar um dos feitiços (depois de lançado, se esgota).", auto: {uso: sessao, inicio_sessao: true, tabela: feiticos, tabela_qtd: 2}}
+    - {id: premonition, nome: Premonition, texto: "Teste de Percepção: Uma vez por sessão, num 9+, o Mystic pode declarar que o último momento, ou seja, a última ação específica e seu resultado, foi tudo uma premonição onírica do Mystic. Todos os envolvidos precisam tomar outro curso de ação, apagando o resultado anterior.", auto: {uso: sessao, teste: perception, alvo_min: 9}}
+- id: noble
+  nome: Noble
+  graus:
+    - {id: etiquette, nome: Etiquette, texto: "Teste de Terras: Uma vez por sessão, invente a etiqueta adequada ou o comportamento esperado numa situação social.", auto: {uso: sessao, teste: realms}}
+    - {id: high-society, nome: High Society, texto: "O Noble se enturma naturalmente com nobres, a realeza e executivos. Teste de Charme: Uma vez por sessão, peça um favor a alguém da alta sociedade.", auto: {uso: sessao, teste: charm}}
+    - {id: generational-wealth, nome: Generational Wealth, texto: "Teste de Caça ao Tesouro: A cada sessão, o Noble ganha uma bolsa de Moedas: 1–5 Moedas de Cobre; 6–11 Moedas de Prata; 12+ Moedas de Ouro.", auto: {uso: cada_sessao, teste: treasurehunting, resultados: {1: "Bolsa de Moedas de Cobre.", 3: "Bolsa de Moedas de Cobre.", 6: "Bolsa de Moedas de Prata.", 9: "Bolsa de Moedas de Prata.", 12: "Bolsa de Moedas de Ouro."}}}
+- id: occultist
+  nome: Occultist
+  graus:
+    - {id: weird-lore, nome: Weird Lore, texto: "Ganhe a Proficiência Ocultismo. Teste de Conhecimento: Uma vez por sessão, invente uma Vulnerabilidade de uma criatura.", auto: {uso: sessao, teste: lore, proficiencia: Ocultismo}}
+    - {id: gloom-tongue, nome: Gloom Tongue, texto: "O Occultist pode falar e Negociar com mortos-vivos, incluindo Liches. O Occultist não pode ficar Apavorado, Enfeitiçado nem ser possuído.", auto: {imune: [frightened, ensorcelled]}}
+    - {id: ghost-stories, nome: Ghost Stories, texto: "Teste de Conhecimento: Uma vez por sessão, invente uma lenda oculta ou história de fantasma para influenciar a situação.", auto: {uso: sessao, teste: lore}}
+- id: pilgrim
+  nome: Pilgrim
+  graus:
+    - {id: wayfinder, nome: Wayfinder, texto: "O Pilgrim encontra uma Descoberta num Teste de Viagem 11+. Uma vez por sessão, rerrole um Teste de Viagem, ou deixe um aliado rerrolar o dele.", auto: {uso: sessao, rerrolar: true}}
+    - {id: indefatigable, nome: Indefatigable, texto: "O Pilgrim pode viajar 3 Turnos de Viagem antes de precisar de um Teste de Vitalidade, e o sono normal cura a Condição Cansado para ele. Além disso, o Pilgrim e seu grupo atravessam pântanos e florestas normalmente."}
+    - {id: friends-in-every-corner, nome: Friends In Every Corner, texto: "Teste de Terras: Uma vez por sessão, ao viajar (não num povoado, masmorra etc.), crie um amigo que o Pilgrim encontra por acaso.", auto: {uso: sessao, teste: realms}}
+- id: pilot
+  nome: Pilot
+  graus:
+    - {id: daring-maneuvers, nome: Daring Maneuvers, texto: "O Pilot ganha a Proficiência Pilotagem. Teste de Agilidade: Uma vez por Combate, num 9+, o Pilot pode evitar um Acerto contra si ou seu veículo.", auto: {uso: combate, teste: nimbleness, alvo_min: 9, proficiencia: Pilotagem}}
+    - {id: hot-shot-ace, nome: Hot Shot Ace, texto: "Uma vez por sessão, faça um Teste de Charme no lugar de outra Perícia Social ou de Saber.", auto: {uso: sessao, teste: charm}}
+    - {id: special-modifications, nome: Special Modifications, texto: "Todo veículo que o Pilot controla funciona melhor que o normal. Escolha dois benefícios por veículo (podem ser trocados num Recesso): +10 de Casco; +5 de Casco; viajar um Hexágono extra por dia; adicionar um canhão giratório; +1 em Testes de Pilotagem."}
+- id: pirate
+  nome: Pirate
+  graus:
+    - {id: buckle-some-swash, nome: Buckle Some Swash, texto: "Teste de Atletismo: Uma vez por sessão, faça uma acrobacia atlética, como se balançar numa corda convenientemente posicionada ou saltar de um ponto alto etc. Isso dá ao Pirate Velocidade 2, liberta-o de estar Enredado ou Engolfado e concede Vantagem numa ação ou Ataque seguinte.", auto: {uso: sessao, teste: athletics, curar_condicoes: {6: [entangled, engulfed], 9: [entangled, engulfed], 12: [entangled, engulfed]}}}
+    - {id: plunder, nome: Plunder, texto: "Uma vez por Combate, num Acerto corpo a corpo, roube um item Mundano aleatório do alvo. Num Acerto Crítico, o Pirate pode escolher roubar um item que esteja na mão do alvo.", auto: {uso: combate, tabela: mundano}}
+    - id: blunderbuss
+      nome: Blunderbuss
+      texto: "Uma vez por Combate, o Pirate pode disparar seu bacamarte especial:"
+      auto:
+        uso: combate
+        ataque: true
+        distancia: true
+        resultados: {1: "Saiu pela culatra! Sofra [[/r 1d4]] de Pavor.", 3: "Tiro de Raspão.", 6: "[[/r 2d6]] de Pavor.", 9: "[[/r 2d8]] de Pavor.", 12: "[[/r 2d8]] de Pavor, Acerto Crítico."}
+- id: puppeteer
+  nome: Puppeteer
+  graus:
+    - {id: puppet-show, nome: Puppet Show, texto: "Ganhe a Proficiência Marionetes. O Puppeteer tem os materiais para fazer marionetes elaboradas. Teste de Charme: Uma vez por sessão, apresente um teatro de marionetes. Pode ser para entreter uma plateia, mas também para ilustrar um argumento e convencer um PNJ.", auto: {uso: sessao, teste: charm, proficiencia: Marionetes}}
+    - {id: ventriloquism, nome: Ventriloquism, texto: "Teste de Trapaça: Uma vez por sessão, o Puppeteer pode projetar a voz para que pareça vir de outro lugar ou coisa, mesmo que pareça absurdo.", auto: {uso: sessao, teste: trickery}}
+    - {id: shadow-puppets, nome: Shadow Puppets, texto: "Teste de Agilidade: Uma vez por sessão, crie sombras chinesas para enganar quem vê, fazendo-o pensar que são sombras de algo real.", auto: {uso: sessao, teste: nimbleness}}
+- id: scholar
+  nome: Scholar
+  graus:
+    - {id: well-read, nome: Well-Read, texto: "No início de cada sessão, role um Livro aleatório (veja o Livro Básico); rerrole repetidos. Sempre que o Scholar precisar vasculhar material escrito em busca de respostas, faz isso de forma rápida e precisa.", auto: {uso: inicio_sessao}}
+    - {id: fact-check, nome: Fact Check, texto: "Teste de Conhecimento: Uma vez por sessão, quando o Mestre ou um PNJ estiver descrevendo/explicando algo, invente um detalhe que ele deixou de mencionar.", auto: {uso: sessao, teste: lore}}
+    - {id: the-classics, nome: The Classics, texto: "O Scholar conhece a literatura clássica de todas as eras, incluindo histórias em quadrinhos. Teste de Conhecimento: Uma vez por sessão, cite uma história clássica que se relacione e dê uma percepção sobre a situação atual.", auto: {uso: sessao, teste: lore}}
+- id: sharpshooter
+  nome: Sharpshooter
+  graus:
+    - {id: deadly-aim, nome: Deadly Aim, texto: "Num resultado de Ataque 6–8 (Tiro de Raspão), o Sharpshooter causa 2 de Pavor em vez de 1. Uma vez por sessão, ganhe +3 de bônus num Ataque à distância.", auto: {uso: sessao, ataque: true, distancia: true, bonus_ataque: 3}}
+    - {id: cover-fire, nome: Cover Fire, texto: "Uma vez por Combate, escolha um aliado. Cada vez que o aliado for atacado nesta rodada, o Sharpshooter pode fazer um Contra-ataque à distância contra o atacante.", auto: {uso: combate}}
+    - {id: volley, nome: Volley, texto: "Uma vez por Combate, faça um Ataque à distância contra um alvo e todos em Curta distância dele.", auto: {uso: combate, ataque: true, distancia: true}}
+- id: smuggler
+  nome: Smuggler
+  graus:
+    - {id: hide-it-in-plain-sight, nome: Hide It in Plain Sight, texto: "Teste de Furtividade: Uma vez por sessão, esconda algo da vista, mesmo que pareça impossível: uma pessoa, um grupo de pessoas (exceto o Smuggler), um objeto grande, muitos objetos etc.", auto: {uso: sessao, teste: sneak}}
+    - {id: hidden-pockets, nome: Hidden Pockets, texto: "Ganhe +6 de Inventário. Itens de 0 e 1 Espaço são indetectáveis no corpo do Smuggler.", auto: {efeitos: [{key: system.inventory.max, type: add, value: 6}]}}
+    - {id: illicit-goods, nome: Illicit Goods, texto: "Teste de Terras: Uma vez por sessão, o Smuggler pode revelar um item raro ou incomum do Inventário. Sofra Desvantagem para revelar um item Mágico com propriedade de uso único.", auto: {uso: sessao, teste: realms}}
+- id: spy
+  nome: Spy
+  graus:
+    - {id: eavesdrop, nome: Eavesdrop, texto: "Teste de Percepção: Uma vez por sessão, invente uma conversa que o Spy ouve entre duas pessoas ao alcance do ouvido.", auto: {uso: sessao, teste: perception}}
+    - {id: elaborate-disguises, nome: Elaborate Disguises, texto: "Uma vez por sessão, o Spy pode mudar a aparência usando maquiagem elaborada, próteses e figurino. Um Teste de Trapaça é necessário para se parecer com alguém específico e pode ser preciso para enganar pessoas numa conversa.", auto: {uso: sessao, teste: trickery}}
+    - {id: blend-in, nome: Blend In, texto: "Uma vez por sessão, o Spy pode passar automaticamente num Teste de Furtividade (exceto se exigido por uma Habilidade).", auto: {uso: sessao}}
+- id: squire
+  nome: Squire
+  graus:
+    - {id: equipment-buff, nome: Equipment Buff, texto: "O Squire pode passar um Turno de Viagem lustrando o equipamento de um aliado (mesmo viajando numa Jornada Tranquila). No próximo Combate, a armadura dele ganha +1 de Bloqueio e a arma causa +2 de Pavor.", auto: {efeitos_alvo: [{rotulo: "Equipamento lustrado (+1 Bloqueio, +2 Pavor)", changes: [{key: system.block, type: add, value: 1}, {key: system.dreadMod, type: add, value: 2}], duracao: combate}]}}
+    - {id: shield-bearer, nome: Shield Bearer, texto: "O Squire pode usar o escudo para Bloquear Pavor contra aliados em Curta distância (regras normais de escudo). Uma vez por Combate, dê um golpe de escudo num alvo; num 9+, ele fica Atordoado.", auto: {uso: combate, ataque: true, condicao_alvo: {9: stunned, 12: stunned}}}
+    - {id: flag-bearer, nome: Flag Bearer, texto: "O Squire é uma figura inspiradora em qualquer grupo. A cada sessão, cada outro membro do grupo pode rerrolar um Teste de Perícia de Tino ou de Vigor na presença do Squire.", auto: {uso: cada_sessao}}
+- id: soldier
+  nome: Soldier
+  graus:
+    - {id: battle-tactics, nome: Battle Tactics, texto: "Uma vez por Combate, escolha um Adversário. Se o Soldier e um aliado estiverem flanqueando esse Adversário, ambos ganham +2 de Pavor e o Soldier não pode ser Contra-atacado.", auto: {uso: combate}}
+    - {id: war-buddy, nome: War Buddy, texto: "Teste de Terras: Uma vez por sessão, num povoado, encontre um velho companheiro de guerra que se junta ao grupo pelo resto da sessão, até lutando em Combate. (Ataque: +1, Defesa: +0, Coragem: 10, Pavor: 1d8, Brio: +0)", auto: {uso: sessao, teste: realms, invocar: {nome: War Buddy, ataque: 1, defesa: 0, coragem: 10, pavor: d8}}}
+    - {id: weapons-specialist, nome: Weapons Specialist, texto: "Aumente o Pavor em um passo de dado. Se o Pavor do Soldier já era 1d12, cause +2 de Pavor. Além disso, até 5 armas em posse do Soldier não contam no Inventário.", auto: {passo_pavor: 1}}
+- id: tailor
+  nome: Tailor
+  graus:
+    - {id: size-them-up, nome: Size Them Up, texto: "Com base no tamanho, forma e senso de moda de um Adversário, o Tailor sempre sabe se ele é Capanga, Bruto ou Campeão e quanta Coragem tem. Uma vez por Combate, cause 1d6 de Pavor a um alvo que foi “medido”.", auto: {uso: combate, rolar: [{rotulo: Pavor, formula: 1d6, tipo: pavor}], revelar_alvo: true}}
+    - {id: dress-them-up, nome: Dress Them Up and Dress Them Down, texto: "Um bom alfaiate sabe lidar com personalidades difíceis usando tanto elogio quanto desdém. Teste de Charme: Uma vez por sessão, conquiste ou enfureça um PNJ.", auto: {uso: sessao, teste: charm}}
+    - {id: master-tailor, nome: Master Tailor, texto: "Teste de Gambiarra: Uma vez por sessão, faça rapidamente roupas novas para todo o grupo sem os materiais à mão. Além disso, num Teste de Manufatura 12+ de roupa ou Armadura Leve, o Tailor cria um item [tailor made], que concede o benefício a seguir além de quaisquer outros Traços Magníficos: Roupa: adicione um Traço de Roupa à escolha. Armadura Leve: adicione um Traço de Armadura à escolha.", auto: {uso: sessao, teste: tinker}}
+- id: thief
+  nome: Thief
+  graus:
+    - {id: pickpocketing, nome: Pickpocketing, texto: "Uma vez por sessão, bata a carteira de um Adversário ou de um PNJ desavisado. O Thief pode roubar um item conhecido que o alvo carrega, ou rolar um item Mundano aleatório.", auto: {uso: sessao, tabela: mundano}}
+    - {id: breaking-and-entering, nome: Breaking and Entering, texto: "Ganhe a Proficiência Arrombar Fechaduras. O grupo do Thief sempre começa com 1 Chave numa Masmorra Aleatória. Teste de Busca: Uma vez por sessão, crie uma entrada alternativa para um local.", auto: {uso: sessao, teste: search, proficiencia: Arrombar Fechaduras}}
+    - {id: thieves-guild, nome: Thieves Guild, texto: "O Thief tem acesso a um esconderijo de colegas ladrões — uma cornucópia de personalidades criminosas. O Thief fala a gíria dos ladrões com outros ladrões e ensinou os membros do grupo a entender a linguagem cifrada. Teste de Terras: Uma vez por sessão, crie um rumor do submundo que a guilda descobriu sobre uma pessoa ou facção.", auto: {uso: sessao, teste: realms}}
+- id: tourist
+  nome: Tourist
+  graus:
+    - {id: sightseeing, nome: Sightseeing, texto: "Teste de Viagem: Uma vez por sessão, além do resultado do Teste de Viagem, role também uma Descoberta.", auto: {uso: sessao}}
+    - {id: souvenirs, nome: Souvenirs, texto: "Teste de Busca: Uma vez por sessão, pegue um suvenir de um local. Pode ser usado para “roubar” um item já definido no ambiente ou para conseguir um Item Mundano aleatório.", auto: {uso: sessao, teste: search, tabela: mundano}}
+    - {id: brochures-and-gazetteers, nome: Brochures and Gazetteers, texto: "Teste de Terras: Uma vez por sessão, invente uma característica de um Povoado ou Local.", auto: {uso: sessao, teste: realms}}
+- id: wrestler
+  nome: Wrestler
+  graus:
+    - {id: grapple, nome: Grapple, texto: "Teste de Potência: Uma vez por sessão, deixe Enredado um alvo em Curta distância (Desvantagem contra adversários Enormes).", auto: {uso: sessao, teste: might, condicao_alvo: {6: entangled, 9: entangled, 12: entangled}}}
+    - {id: submission, nome: Submission, texto: "O Wrestler sabe ser bem convincente dentro e fora do combate. Teste de Potência: Uma vez por sessão, convença um PNJ a recuar ou desistir de uma discussão. Uma vez por Combate, em um 6+, faça um Capanga se submeter e se render.", auto: {uso: sessao, uso_extra: combate, teste: might, alvo_min: 6}}
+    - {id: finishing-move, nome: Finishing Move, texto: "Uma vez por Combate, Derrote um alvo com 5 ou menos de Coragem com um golpe acrobático espetacular inventado pelo próprio Wrestler. Exemplo: The Coach Quag Triple Swizzle Power Pounce!", auto: {uso: combate}}

@@ -1,0 +1,149 @@
+{
+ "_id": "cmgHMRpYH6exGcTp",
+ "name": "Unicorn: Relacionamentos",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "et0HHzoz9lcCmnBA",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "___ não faria mal a uma mosca, então vou protegê-lo(a) até meu último suspiro.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!cmgHMRpYH6exGcTp.et0HHzoz9lcCmnBA"
+  },
+  {
+   "_id": "TRHS2xDEDYSRtMd6",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "O mal e a escuridão vão consumir ___ se eu não o(a) guiar.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!cmgHMRpYH6exGcTp.TRHS2xDEDYSRtMd6"
+  },
+  {
+   "_id": "z8H2JIFgZEGuIWii",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Apesar de não concordarmos em tudo, respeito a profundidade das convicções de ___ e admiro sua coragem.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!cmgHMRpYH6exGcTp.z8H2JIFgZEGuIWii"
+  },
+  {
+   "_id": "7wDtWKTqTIX5uKyb",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "___ é bruto(a) e grosseiro(a), então darei conselhos quando puder.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!cmgHMRpYH6exGcTp.7wDtWKTqTIX5uKyb"
+  },
+  {
+   "_id": "aYTMhkDHPQK5gegi",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "___ me faz rir, trazendo alegria e leveza mesmo nos tempos mais sombrios.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!cmgHMRpYH6exGcTp.aYTMhkDHPQK5gegi"
+  },
+  {
+   "_id": "t8vrz8XBu1hmtUB6",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "___ e eu nos cruzamos nos ermos e criamos laços pelo amor à natureza.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!cmgHMRpYH6exGcTp.t8vrz8XBu1hmtUB6"
+  },
+  {
+   "_id": "sSY9uplNJK9nfRM4",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "___ precisa entender que eu não sou o cavalo dele(a)!",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!cmgHMRpYH6exGcTp.sSY9uplNJK9nfRM4"
+  },
+  {
+   "_id": "I65sT2Z5MAMkrbYd",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Não se deve confiar em ___, não até provar seu valor.",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!cmgHMRpYH6exGcTp.I65sT2Z5MAMkrbYd"
+  }
+ ],
+ "formula": "1d8",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "1mqGfo4oo0CpPzFa",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!cmgHMRpYH6exGcTp"
+}

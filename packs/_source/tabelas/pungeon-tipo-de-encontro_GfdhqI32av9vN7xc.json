@@ -1,0 +1,59 @@
+{
+ "_id": "GfdhqI32av9vN7xc",
+ "name": "Pungeon: Tipo de Encontro",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "u6xr8qXmW3UnWeWx",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Criatura: role na tabela de Criaturas da Pungeon.",
+   "weight": 1,
+   "range": [
+    1,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!GfdhqI32av9vN7xc.u6xr8qXmW3UnWeWx"
+  },
+  {
+   "_id": "wV8PzXi8m5nNu5Y8",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Enigma: role na tabela de Enigmas da Pungeon.",
+   "weight": 1,
+   "range": [
+    5,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!GfdhqI32av9vN7xc.wV8PzXi8m5nNu5Y8"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "lrIiWCyHehvhpEdc",
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!GfdhqI32av9vN7xc"
+}

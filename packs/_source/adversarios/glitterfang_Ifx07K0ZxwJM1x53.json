@@ -1,0 +1,91 @@
+{
+ "_id": "Ifx07K0ZxwJM1x53",
+ "name": "Glitterfang",
+ "type": "adversary",
+ "img": "systems/land-of-eem-rpg/assets/tokens/adversary.webp",
+ "folder": "JY7t69dAkVhMb2qf",
+ "system": {
+  "actions": 2,
+  "attack": 1,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p class=\"eem-fonte\"><em>Under Mucklands Adversaries</em> · Bicho · <strong>Nível</strong> 1–5 · <strong>Classes</strong> Cp, B</p><p>Glitterfangs são aranhas famosas pelos aglomerados de olhos coloridos que, à primeira vista, parecem pedras preciosas reluzentes. Esses olhos-joia, porém, são totalmente falsos e servem principalmente para atrair presas. Curiosamente, as glitterfangs tecem teias de vidro rígidas que não grudam, mas são terrivelmente frágeis. O menor toque as estilhaça em cacos afiados como navalhas, que ferem a presa antes que a aranha ataque com as famosas presas.</p><p><strong>Nomes:</strong> Faker, Old Glass Eyes, Diamond Bite, Ragtooth Ruby</p><h3>Habilidades</h3><p><strong class=\"ability\">Shimmering Death</strong> A primeira fase de um Conflito com uma glitterfang é Combate, seguido de Domar, Improvisar e Fugir. A glitterfang ataca primeiro na primeira rodada.</p><p><strong class=\"ability\">Poison Fangs</strong> Num Acerto Crítico, o alvo fica <a class=\"eem-cond\" data-eem-condicao=\"poisoned\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> ENVENENADO</a>.</p><p><strong class=\"ability\">Glassy Web</strong> Uma vez por Combate, a glitterfang pode estilhaçar sua teia de vidro e causar Pavor a todos em Curta e Média distância.</p><p><strong class=\"ability\">Tiny Size (Creeper)</strong> Glitterfangs jovens são rastejantes que andam em enxame. Têm +1 de Ataque e [[/r 1d8]] de Pavor.</p><h3>Vulnerabilidades</h3><p>Glitterfangs estão entre as presas preferidas dos cragnarks e fogem ao menor sinal deles. Além disso, uma glitterfang descuidada pode se ferir na própria teia de vidro.</p><h3>Combate</h3><p>Glitterfangs atraem a presa para as teias de vidro perigosas com a falsa promessa de pedras preciosas. Não se afastam muito das teias.</p><h3>Criação</h3><p><strong>Fool's Jewels.</strong> Componentes: Olhos de Glitterfang + 5 Materiais. Efeito: a joia resultante parece valer uma fortuna, mas perde o brilho bem rápido com o tempo.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Pequeno/Médio",
+   "Solo",
+   "Rápido"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Glitterfang",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/land-of-eem-rpg/assets/tokens/adversary.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 8,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-patreon": {
+   "fonte": "Under Mucklands Adversaries",
+   "nivel": "1–5",
+   "classes": [
+    "G",
+    "B"
+   ],
+   "auto": [
+    {
+     "nome": "Poison Fangs",
+     "condicoes": [
+      "poisoned"
+     ]
+    }
+   ]
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!Ifx07K0ZxwJM1x53"
+}

@@ -1,0 +1,55 @@
+{
+ "_id": "K70KJMrAHd0BdHLT",
+ "name": "Punchline",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "Bft3lLtSPyA30ZTO",
+ "system": {
+  "description": "<p>@SkillCheck[charm]{Teste de Charme}: Uma vez por sessão, em um 6+, incapacite alguém de tanto rir. Em Combate, também cause [[/r 1d4]] de Pavor e o alvo é considerado Paralisado.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Comedian (Profissão 2)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "comedian",
+   "grau": 2,
+   "auto": {
+    "uso": "sessao",
+    "teste": "charm",
+    "alvo_min": 6,
+    "rolar": [
+     {
+      "rotulo": "Pavor",
+      "formula": "1d4",
+      "tipo": "pavor"
+     }
+    ],
+    "condicao_alvo": {
+     "6": "paralyzed",
+     "9": "paralyzed",
+     "12": "paralyzed"
+    }
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!K70KJMrAHd0BdHLT"
+}

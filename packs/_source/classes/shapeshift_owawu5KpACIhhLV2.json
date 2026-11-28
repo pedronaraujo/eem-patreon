@@ -1,0 +1,43 @@
+{
+ "_id": "owawu5KpACIhhLV2",
+ "name": "Shapeshift",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "5D6XSIPSxLKX3NZ0",
+ "system": {
+  "description": "<p>Uma vez por sessão, a Witch pode se transformar em um Bicho ou Rastejante Minúsculo, Pequeno ou Médio por um encontro ou cena. A Witch possui as Habilidades do Bicho ou Rastejante (não o bloco de estatísticas) e pode falar, mas não pode usar nenhuma de suas outras Habilidades ou equipamentos enquanto transformada. Ação Instantânea.</p>",
+  "collapsed": true,
+  "level": 3,
+  "source": "Witch",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "witch",
+   "nivel": 3,
+   "nome_pt": null,
+   "auto": {
+    "uso": "sessao",
+    "instantanea": true
+   }
+  }
+ },
+ "sort": 131,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!owawu5KpACIhhLV2"
+}

@@ -1,0 +1,36 @@
+{
+ "_id": "BlT7wim9iiS1eo1N",
+ "name": "Mucklands Pony",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "1TJ5tyNVkf7yDrS1",
+ "system": {
+  "description": "<p><em>Choose a Steed</em></p><p>Robusto e rápido, com crina desgrenhada e cascos largos. 2 de Velocidade e 6 Espaços de Inventário.</p>",
+  "collapsed": true,
+  "source": "Knight-Errant"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio",
+   "classe": "knight-errant",
+   "grupo": "Choose a Steed"
+  }
+ },
+ "sort": 3,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!BlT7wim9iiS1eo1N"
+}

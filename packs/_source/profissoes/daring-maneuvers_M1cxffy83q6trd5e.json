@@ -1,0 +1,90 @@
+{
+ "_id": "M1cxffy83q6trd5e",
+ "name": "Daring Maneuvers",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "mZ8LDgLdgrYPi0V9",
+ "system": {
+  "description": "<p>O Pilot ganha a Proficiência Pilotagem. @SkillCheck[nimbleness]{Teste de Agilidade}: Uma vez por Combate, num 9+, o Pilot pode evitar um Acerto contra si ou seu veículo.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Pilot (Profissão 1)",
+  "class": ""
+ },
+ "effects": [
+  {
+   "_id": "5tJQ0U3Wxl5onqdm",
+   "name": "Daring Maneuvers: Proficiência",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.proficiencies",
+      "type": "add",
+      "value": "Pilotagem",
+      "priority": null,
+      "phase": "initial"
+     }
+    ]
+   },
+   "disabled": false,
+   "start": null,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "transfer": true,
+   "statuses": [],
+   "showIcon": 1,
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!items.effects!M1cxffy83q6trd5e.5tJQ0U3Wxl5onqdm"
+  }
+ ],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "pilot",
+   "grau": 1,
+   "auto": {
+    "uso": "combate",
+    "teste": "nimbleness",
+    "alvo_min": 9,
+    "proficiencia": "Pilotagem"
+   }
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!M1cxffy83q6trd5e"
+}

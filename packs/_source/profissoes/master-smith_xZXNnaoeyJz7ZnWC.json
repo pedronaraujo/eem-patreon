@@ -1,0 +1,38 @@
+{
+ "_id": "xZXNnaoeyJz7ZnWC",
+ "name": "Master Smith",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "3bdNQt0ExHRxqfG4",
+ "system": {
+  "description": "<p>Num Teste de Manufatura 12+ de uma arma, ferramenta ou armadura, o Blacksmith cria um item [master smith], que concede o benefício a seguir além de quaisquer outros Traços Magníficos: Arma: +1 de Pavor. Armadura: sem Desvantagem em Testes de Furtividade. Ferramenta: adicione um Traço de Ferramenta à escolha.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Blacksmith (Profissão 3)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "blacksmith",
+   "grau": 3
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!xZXNnaoeyJz7ZnWC"
+}

@@ -1,0 +1,209 @@
+{
+ "_id": "qJLD9FQpmzBOR2CQ",
+ "name": "Descobertas: Mushroom Maze",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "8bx2zpLtWSPxpf8e",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um labirinto de riachos e córregos se ramifica do Endless River. Há um barco velho amarrado a uma pedra que contém: um balde, corda, uma vara de pescar e uma barbecuda furiosa.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!qJLD9FQpmzBOR2CQ.8bx2zpLtWSPxpf8e"
+  },
+  {
+   "_id": "lqmyFRjZ3ZRXor6s",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Os PJs acham uma entrada linda e cintilante para as Crystal Caverns.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!qJLD9FQpmzBOR2CQ.lqmyFRjZ3ZRXor6s"
+  },
+  {
+   "_id": "Wi68TWgaE10dcioN",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Há um mushrum velho com um cajado alto andando por um campo de cogumelos. Ele estende a mão fechada para os PJs. Se alguém estender a mão, um @UUID[Compendium.eem-patreon.adversarios.Actor.Ifx07K0ZxwJM1x53]{glitterfang} domesticado chamado Geeba pula nela, e o velho mushrum sorri e vai embora.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!qJLD9FQpmzBOR2CQ.Wi68TWgaE10dcioN"
+  },
+  {
+   "_id": "RYzJ2yGqBbvMQZmc",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Uma centiperson perdida chamada Lorba procura a cidade de Mycelior. Lorba está entregando um pacote de Port Lagoonie, e o emprego dela depende de tudo correr bem.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!qJLD9FQpmzBOR2CQ.RYzJ2yGqBbvMQZmc"
+  },
+  {
+   "_id": "y348FIF0PGFgq1NB",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um ponto alto revela um vislumbre de uma cidade-cogumelo ao longe, dando +2 nos Testes de Viagem se os PJs estiverem indo para Mycelior.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!qJLD9FQpmzBOR2CQ.y348FIF0PGFgq1NB"
+  },
+  {
+   "_id": "TvT92yOBzkSZA0s6",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "No centro de um anel de chapéus-de-sapo há uma poça minúscula de água cintilante. Se bebida, a água cura [[/r 2d6]] de Coragem.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!qJLD9FQpmzBOR2CQ.TvT92yOBzkSZA0s6"
+  },
+  {
+   "_id": "pWJQbim7uP17VGx2",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Há um livro grosso no chão, em perfeito estado, mas escrito em mushrumês. O título se traduz como <em>Os Anais Completos do Lugar em que Estamos Estando</em>.",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!qJLD9FQpmzBOR2CQ.pWJQbim7uP17VGx2"
+  },
+  {
+   "_id": "G5BEyy5BPhciKJ4w",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Os PJs acham uma trilha mushrum que permite viajar um Hexágono a mais.",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!qJLD9FQpmzBOR2CQ.G5BEyy5BPhciKJ4w"
+  },
+  {
+   "_id": "XlyLwVvdhklUQg7X",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Pocket fiddlers simpáticos tocam uma música encantadora que lembra a um PJ a sua infância.",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!qJLD9FQpmzBOR2CQ.XlyLwVvdhklUQg7X"
+  },
+  {
+   "_id": "6Dqnw5QIBNsDR2Fo",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Gara the Guide, a famosa desbravadora do Mushroom Maze, cumprimenta os PJs e pergunta se precisam de ajuda. O primeiro dia é de graça.",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!qJLD9FQpmzBOR2CQ.6Dqnw5QIBNsDR2Fo"
+  },
+  {
+   "_id": "vNb0yJnKaP4s2vta",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um grupo de bardos mushrum toca um instrumento estranho chamado wizzybell, que soa como contas melódicas tilintando nos raios de uma bicicleta.",
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!qJLD9FQpmzBOR2CQ.vNb0yJnKaP4s2vta"
+  },
+  {
+   "_id": "65GVumcN1qJ75REB",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Uma dríade acordando de um longo sono fica feliz de conversar com as primeiras pessoas que encontra em mil anos.",
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!qJLD9FQpmzBOR2CQ.65GVumcN1qJ75REB"
+  }
+ ],
+ "formula": "1d12",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "WQ3VkKCZBBedPxZS",
+ "sort": 15,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!qJLD9FQpmzBOR2CQ"
+}

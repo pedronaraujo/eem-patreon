@@ -1,0 +1,48 @@
+{
+ "_id": "lp36P4ppHvXDe97D",
+ "name": "Meat Shield",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "sinQsnBNH5YOepoZ",
+ "system": {
+  "description": "<p>Uma vez por sessão, Bloqueie [[/r 1d8]] de Pavor contra um aliado em Curta ou Média distância.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Bodyguard (Profissão 2)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "bodyguard",
+   "grau": 2,
+   "auto": {
+    "uso": "sessao",
+    "rolar": [
+     {
+      "rotulo": "Bloqueio",
+      "formula": "1d8",
+      "tipo": "bloqueio"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!lp36P4ppHvXDe97D"
+}

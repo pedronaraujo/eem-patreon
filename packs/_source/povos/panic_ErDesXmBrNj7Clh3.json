@@ -1,0 +1,41 @@
+{
+ "_id": "ErDesXmBrNj7Clh3",
+ "name": "Panic",
+ "type": "quirk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/quirk.webp",
+ "folder": "BJbit7oeg1xhksiQ",
+ "system": {
+  "description": "<p>Gremlins tendem a entrar em histeria. O PJ sempre falha em Testes de Brio para evitar ficar Apavorado.</p>",
+  "collapsed": true,
+  "source": "Cultural"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "peculiaridade",
+   "povo": "gremlin",
+   "nome_pt": null,
+   "auto": {
+    "condicao_alvo": {
+     "6": "frightened"
+    }
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!ErDesXmBrNj7Clh3"
+}

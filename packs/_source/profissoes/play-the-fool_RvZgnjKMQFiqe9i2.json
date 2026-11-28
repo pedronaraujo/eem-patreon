@@ -1,0 +1,47 @@
+{
+ "_id": "RvZgnjKMQFiqe9i2",
+ "name": "Play the Fool",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "B8etKHTnkoBOMDtk",
+ "system": {
+  "description": "<p>@SkillCheck[trickery]{Teste de Trapaça}: Uma vez por sessão, o Jester pode se fazer de bobo e palhaço, provocando uma reação na plateia. Em 6–8, escolha 1 opção; em 9–11, escolha até 2; em 12+, escolha até 3.</p><ul><li>Fazer a plateia acreditar que o Jester é desastrado e inofensivo.</li><li>Distrair a plateia de algo óbvio acontecendo por perto.</li><li>Deixar a plateia extremamente incomodada.</li><li>Deixar a plateia perplexa e confusa.</li></ul>",
+  "collapsed": true,
+  "level": null,
+  "source": "Jester (Profissão 1)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "jester",
+   "grau": 1,
+   "auto": {
+    "uso": "sessao",
+    "teste": "trickery",
+    "resultados": {
+     "6": "Escolha 1 opção.",
+     "9": "Escolha até 2 opções.",
+     "12": "Escolha até 3 opções."
+    }
+   }
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!RvZgnjKMQFiqe9i2"
+}

@@ -1,0 +1,85 @@
+{
+ "_id": "xSf9Z8f34jvCbr6v",
+ "name": "Brine Bats",
+ "type": "adversary",
+ "img": "systems/land-of-eem-rpg/assets/tokens/adversary.webp",
+ "folder": "JY7t69dAkVhMb2qf",
+ "system": {
+  "actions": 1,
+  "attack": 0,
+  "block": 0,
+  "class": "",
+  "courage": {
+   "max": 0,
+   "value": 0
+  },
+  "defense": 0,
+  "description": "<p class=\"eem-fonte\"><em>Under Mucklands Adversaries</em> · Rastejante</p><p>Esses morcegos-enguia anfíbios são feras curiosas que vivem nos oceanos e cursos d'água subterrâneos das Underlands. Seus corpos lisos e viscosos e as asas ondulantes, como barbatanas, tornam nadar e voar igualmente fácil. Usando ecolocalização e um olfato sensível, esses predadores quase cegos caçam em bandos chamados mantos. Às vezes chamados de \"salgadinhos\" pelos habitantes das Underlands, os brine bats são conhecidos por atacar de forma errática.</p><h3>Habilidades</h3><p><strong class=\"ability\">Erratic Dive</strong> A cada rodada, role [[/r 1d6]] para determinar o benefício dos brine bats:</p><ul><li>1–2: ganham Vantagem no Ataque.</li><li>3–4: ganham Vantagem no Pavor.</li><li>5–6: Atacam duas vezes.</li></ul><h3>Vulnerabilidades</h3><p>Acostumados a uma dieta tão salgada e azeda que faria um kraken franzir a boca, os brine bats têm uma aversão extrema a açúcar. Doces são uma experiência tão estranha que eles muitas vezes entram em crises de arrotos involuntários.</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Pequeno",
+   "Aquático"
+  ],
+  "level": 1,
+  "parley": "",
+  "type": "creeper",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Brine Bats",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/land-of-eem-rpg/assets/tokens/adversary.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-patreon": {
+   "fonte": "Under Mucklands Adversaries",
+   "nivel": "",
+   "classes": [],
+   "auto": [
+    {
+     "nome": "Erratic Dive",
+     "rolagem": "1d6"
+    }
+   ]
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!xSf9Z8f34jvCbr6v"
+}

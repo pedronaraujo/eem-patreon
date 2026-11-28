@@ -1,0 +1,44 @@
+{
+ "_id": "befrONx9Nf5CWxw8",
+ "name": "Deadly Aim",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "1Qz3cFJmslmYqoDl",
+ "system": {
+  "description": "<p>Num resultado de Ataque 6–8 (Tiro de Raspão), o Sharpshooter causa 2 de Pavor em vez de 1. Uma vez por sessão, ganhe +3 de bônus num Ataque à distância.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Sharpshooter (Profissão 1)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "sharpshooter",
+   "grau": 1,
+   "auto": {
+    "uso": "sessao",
+    "ataque": true,
+    "distancia": true,
+    "bonus_ataque": 3
+   }
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!befrONx9Nf5CWxw8"
+}

@@ -1,0 +1,39 @@
+{
+ "_id": "FQDaXdbQ8SFyaGBm",
+ "name": "Echolocation",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "CY7cADmXtsR1OxIP",
+ "system": {
+  "description": "<p>Flitterfolk são navegadores experientes nos Underlands e à noite. Uma vez por sessão, ganhe Vantagem num Teste de Viagem em qualquer dessas circunstâncias.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "flitterfolk",
+   "nome_pt": null,
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!FQDaXdbQ8SFyaGBm"
+}

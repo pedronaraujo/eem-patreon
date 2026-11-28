@@ -1,0 +1,91 @@
+{
+ "_id": "15Q8QKaTr1f4AGrJ",
+ "name": "Death Magic",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "5D6XSIPSxLKX3NZ0",
+ "system": {
+  "description": "<p><em>Choose a Craft</em></p><p>Ganhe +2 de Pavor.</p>",
+  "collapsed": true,
+  "source": "Witch"
+ },
+ "effects": [
+  {
+   "_id": "PVJe6zDb6eulr2Pd",
+   "name": "Death Magic",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.dreadMod",
+      "type": "add",
+      "value": "2",
+      "priority": null,
+      "phase": "initial"
+     }
+    ]
+   },
+   "disabled": false,
+   "start": null,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "transfer": true,
+   "statuses": [],
+   "showIcon": 1,
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!items.effects!15Q8QKaTr1f4AGrJ.PVJe6zDb6eulr2Pd"
+  }
+ ],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio",
+   "classe": "witch",
+   "grupo": "Choose a Craft",
+   "auto": {
+    "efeitos": [
+     {
+      "key": "system.dreadMod",
+      "type": "add",
+      "value": 2
+     }
+    ]
+   }
+  }
+ },
+ "sort": 6,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!15Q8QKaTr1f4AGrJ"
+}
