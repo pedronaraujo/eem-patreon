@@ -1,0 +1,104 @@
+{
+ "_id": "ehQnxDNIqdquz7p4",
+ "name": "Intrusos Errantes: Mushroom Maze",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "wGdDVtNBZBdWytUX",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Mushrums</strong>",
+   "weight": 1,
+   "range": [
+    1,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ehQnxDNIqdquz7p4.wGdDVtNBZBdWytUX"
+  },
+  {
+   "_id": "dD1uFkvgKrNZflIc",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Spongosaurs</strong>",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ehQnxDNIqdquz7p4.dD1uFkvgKrNZflIc"
+  },
+  {
+   "_id": "20Jmztd5dZEuZ9xT",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "@UUID[Compendium.eem-patreon.adversarios.Actor.fI1P8RV4gRf1YltD]{Spore Cobras}",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ehQnxDNIqdquz7p4.20Jmztd5dZEuZ9xT"
+  },
+  {
+   "_id": "jhTJk3LnXRsRc8ja",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "@UUID[Compendium.eem-patreon.adversarios.Actor.ssX8pZP5Kmg0Ix84]{Fearbolg}",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ehQnxDNIqdquz7p4.jhTJk3LnXRsRc8ja"
+  },
+  {
+   "_id": "jtEuylVV9RXRkz1s",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Zarakna'rawr</strong>",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ehQnxDNIqdquz7p4.jtEuylVV9RXRkz1s"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "WQ3VkKCZBBedPxZS",
+ "sort": 12,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!ehQnxDNIqdquz7p4"
+}

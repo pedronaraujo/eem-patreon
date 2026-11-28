@@ -1,0 +1,104 @@
+{
+ "_id": "47Y8id3h5xR4pY5V",
+ "name": "Intrusos Errantes: Darkshroom Tangle",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "cZp6XaeosKnA6CLt",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "@UUID[Compendium.eem-patreon.adversarios.Actor.ssX8pZP5Kmg0Ix84]{Fearbolg}",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!47Y8id3h5xR4pY5V.cZp6XaeosKnA6CLt"
+  },
+  {
+   "_id": "ixBqwxgKC9I62Khn",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Bogsnap</strong>",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!47Y8id3h5xR4pY5V.ixBqwxgKC9I62Khn"
+  },
+  {
+   "_id": "yY1Hphu1HE6SCfIJ",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "@UUID[Compendium.eem-patreon.adversarios.Actor.fI1P8RV4gRf1YltD]{Spore Cobras}",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!47Y8id3h5xR4pY5V.yY1Hphu1HE6SCfIJ"
+  },
+  {
+   "_id": "F1xNgJw1aCJf0GB0",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Cultistas",
+   "weight": 1,
+   "range": [
+    4,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!47Y8id3h5xR4pY5V.F1xNgJw1aCJf0GB0"
+  },
+  {
+   "_id": "thMkBgLXwkRz9uzj",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Funghouls</strong>",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!47Y8id3h5xR4pY5V.thMkBgLXwkRz9uzj"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "WQ3VkKCZBBedPxZS",
+ "sort": 8,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!47Y8id3h5xR4pY5V"
+}

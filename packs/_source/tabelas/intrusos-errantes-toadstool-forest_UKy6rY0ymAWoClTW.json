@@ -1,0 +1,119 @@
+{
+ "_id": "UKy6rY0ymAWoClTW",
+ "name": "Intrusos Errantes: Toadstool Forest",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "tt9K8xAJ3nx91BZk",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Mushrums</strong>",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!UKy6rY0ymAWoClTW.tt9K8xAJ3nx91BZk"
+  },
+  {
+   "_id": "7hS8T5EcHV9gnZoH",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Fadas",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!UKy6rY0ymAWoClTW.7hS8T5EcHV9gnZoH"
+  },
+  {
+   "_id": "PH4NIlCYGbCdtZAj",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Spindlestriders",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!UKy6rY0ymAWoClTW.PH4NIlCYGbCdtZAj"
+  },
+  {
+   "_id": "Cuh6L0MQ7imp3kvo",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Merga Toad",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!UKy6rY0ymAWoClTW.Cuh6L0MQ7imp3kvo"
+  },
+  {
+   "_id": "HqbdOBR0Ba2dmHLl",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Pixies",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!UKy6rY0ymAWoClTW.HqbdOBR0Ba2dmHLl"
+  },
+  {
+   "_id": "hm4PhcsEZAvISrVL",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "@UUID[Compendium.eem-patreon.adversarios.Actor.ssX8pZP5Kmg0Ix84]{Fearbolg}",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!UKy6rY0ymAWoClTW.hm4PhcsEZAvISrVL"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "WQ3VkKCZBBedPxZS",
+ "sort": 18,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!UKy6rY0ymAWoClTW"
+}

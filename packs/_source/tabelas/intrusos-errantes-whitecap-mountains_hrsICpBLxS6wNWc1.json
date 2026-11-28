@@ -1,0 +1,119 @@
+{
+ "_id": "hrsICpBLxS6wNWc1",
+ "name": "Intrusos Errantes: Whitecap Mountains",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "Hs8eLdT3UeYV8xYe",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "@UUID[Compendium.eem-patreon.adversarios.Actor.ssX8pZP5Kmg0Ix84]{Fearbolg}",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!hrsICpBLxS6wNWc1.Hs8eLdT3UeYV8xYe"
+  },
+  {
+   "_id": "ip68X8yWezKA96CO",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "@UUID[Compendium.eem-patreon.adversarios.Actor.iQJDrBYrpEShsLc0]{Yeti} Hoog",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!hrsICpBLxS6wNWc1.ip68X8yWezKA96CO"
+  },
+  {
+   "_id": "CnzciEuydDLB3WI0",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "@UUID[Compendium.eem-patreon.adversarios.Actor.iQJDrBYrpEShsLc0]{Yeti} Yeed",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!hrsICpBLxS6wNWc1.CnzciEuydDLB3WI0"
+  },
+  {
+   "_id": "t314kFpLbMc9cl0A",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Spongosaurs</strong>",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!hrsICpBLxS6wNWc1.t314kFpLbMc9cl0A"
+  },
+  {
+   "_id": "QqphlIDAx2hwSsHI",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "@UUID[Compendium.eem-patreon.adversarios.Actor.7ES7Md8JWMs2rfIB]{Eyebats}",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!hrsICpBLxS6wNWc1.QqphlIDAx2hwSsHI"
+  },
+  {
+   "_id": "llwdv0iaq26qp7FO",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "@UUID[Compendium.eem-patreon.adversarios.Actor.OGc0BbzDb5DvoZGm]{Gurblepig}",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!hrsICpBLxS6wNWc1.llwdv0iaq26qp7FO"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "WQ3VkKCZBBedPxZS",
+ "sort": 19,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!hrsICpBLxS6wNWc1"
+}

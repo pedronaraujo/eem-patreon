@@ -1,0 +1,209 @@
+{
+ "_id": "XGiL45N3Ratet3ZO",
+ "name": "Encontros Mortais: Mushroom Maze",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "ksuTov9Fyo4nEGT8",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um campo largo de <strong>funghouls</strong> até onde a vista alcança. Todo mundo sabe que andar sobre ou perto de funghouls é encrenca. Eles mordem e fazem as vítimas dormirem! Há umas pedras enormes caídas que formam um caminho pelo campo, mas os funghouls começaram a crescer nelas também.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XGiL45N3Ratet3ZO.ksuTov9Fyo4nEGT8"
+  },
+  {
+   "_id": "JHwbF8RpFWVnP1Nw",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Uma horda de <strong>spongosaurs</strong> descansa no seu covil fúngico. Estão em alerta máximo para proteger os filhotes se alguém entrar trombando.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XGiL45N3Ratet3ZO.JHwbF8RpFWVnP1Nw"
+  },
+  {
+   "_id": "V8hzDwXW7Om15Vrp",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um <strong>zarakna'rawr</strong> jovem ruge e investe contra os PJs. Ele acabou de lutar com o irmão e venceu. Se o bicho crescer o bastante, será o senhor deste domínio.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XGiL45N3Ratet3ZO.V8hzDwXW7Om15Vrp"
+  },
+  {
+   "_id": "6HRmpZ96UDU2m6Ai",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um @UUID[Compendium.eem-patreon.adversarios.Actor.ssX8pZP5Kmg0Ix84]{fearbolg} voraz segue os PJs, se alimentando dos medos deles sem que percebam no começo. Se um PJ ficar <a class=\"eem-cond\" data-eem-condicao=\"frightened\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> APAVORADO</a>, a criatura vai atrás dele; senão, espera para emboscar no momento certo.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XGiL45N3Ratet3ZO.6HRmpZ96UDU2m6Ai"
+  },
+  {
+   "_id": "pv4y7EVZrLkDgfcu",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Uma patrulha de guardas <strong>mushrum</strong> ataca os PJs assim que os vê, confundindo-os com outro grupo de aventureiros que estava aprontando.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XGiL45N3Ratet3ZO.pv4y7EVZrLkDgfcu"
+  },
+  {
+   "_id": "nvFZ6KCIQXw33xOh",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um grupo de <strong>leadralphers</strong> vaga pelo labirinto, e parecem afligidos por algum tipo de praga que deixa a flora mole e verde por onde passam. Num Acerto de 12+, eles deixam os alvos ENVENENADOS.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XGiL45N3Ratet3ZO.nvFZ6KCIQXw33xOh"
+  },
+  {
+   "_id": "KqPRNaz3sUBaq36C",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Os PJs tropeçam num ninho de @UUID[Compendium.eem-patreon.adversarios.Actor.fI1P8RV4gRf1YltD]{spore cobras}, completamente cercados e fechados por um matagal.",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XGiL45N3Ratet3ZO.KqPRNaz3sUBaq36C"
+  },
+  {
+   "_id": "ueLQHmH0aqaho8Kx",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um reservatório natural de óleo onde moram muckmen. Há uma equipe de agrimensores da Subterranean Pits and Lairs tentando extrair o óleo, mas os muckmen os repeliram.",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XGiL45N3Ratet3ZO.ueLQHmH0aqaho8Kx"
+  },
+  {
+   "_id": "NEbOAbxUHyKaIeak",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Os PJs se veem no meio de uma batalha entre mushrums e cultistas Darkshroom, e os cultistas estão ganhando.",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XGiL45N3Ratet3ZO.NEbOAbxUHyKaIeak"
+  },
+  {
+   "_id": "hsLPqceNud41iKRB",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "O que parecia um atalho de túnel é na verdade um @UUID[Compendium.eem-patreon.adversarios.Actor.xtWgYpgcRPMvVcJy]{cavemaw} faminto!",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XGiL45N3Ratet3ZO.hsLPqceNud41iKRB"
+  },
+  {
+   "_id": "XRRPw8jpo1vjPYD3",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Depois de algumas horas inúteis andando em círculos, os PJs entram numa área ocupada por <strong>bogsnaps</strong>, que lentamente revelam suas caras floridas e horrendas.",
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XGiL45N3Ratet3ZO.XRRPw8jpo1vjPYD3"
+  },
+  {
+   "_id": "yBqjAL4W5k0yBbIh",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "O chão incha com uma substância preta e grudenta, e formas humanoides começam a se juntar, revelando tarkins que querem tomar os itens dos PJs.",
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!XGiL45N3Ratet3ZO.yBqjAL4W5k0yBbIh"
+  }
+ ],
+ "formula": "1d12",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "WQ3VkKCZBBedPxZS",
+ "sort": 14,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!XGiL45N3Ratet3ZO"
+}
