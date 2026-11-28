@@ -6,7 +6,7 @@ Embaixo do brilho colorido de neon do Great Hob, o bairro de Rag Bottom transbor
 - Um goblin de olhos turvos sacode uma caneca de lata para vocês: "Uma moedinha para o ceguinho?"
 - Um goblin maquiado de palhaço dá risadinhas enquanto faz malabarismo com duas facas de arremesso.
 - Um terremoto ronca e sacode as ruas. Uma criança imunda se agarra à perna da calça de um PJ durante o tremor.
-- Dois boggles folheiam seus baralhos de Huzzah, apertando os olhos quando vocês passam.
+- Dois boblins folheiam seus baralhos de Huzzah, apertando os olhos quando vocês passam.
 - Um dweorg velhíssimo amassa latas de Fizzy Wiz e as joga numa carroça bamba.
 - Um moledwerp preocupado bate as venezianas e vocês ouvem um clique quando elas se trancam.
 :::
@@ -17,7 +17,7 @@ Bem atrás de uma cachoeira de água de escoamento, os clientes do Surly Swig pr
 
 ::: tabela Cardápio do Surly Swig | 1d4
 - **The Surly Temple:** um copo de água de linguiça cozida, enfeitado com um ovo cozido de reegaldeek.
-- **Flat Rascal Cider:** tirada de um barril vazando, sem nenhum gás. A coisa tem gosto azedo, mas Bill diz que é de propósito.
+- **Flat Sidra de Malandro:** tirada de um barril vazando, sem nenhum gás. A coisa tem gosto azedo, mas Bill diz que é de propósito.
 - **No Meat, No Bean Chili:** exatamente o que parece. Água de tomate apimentada. Paga mais se quiser bem quente.
 - **The Surly Surprise:** dois itens aleatórios do cardápio acima batidos no liquidificador e servidos numa molheira. Jogue uma moeda. Cara: uma mistura surpreendentemente deliciosa que concede +1 de Coragem Temporária. Coroa: uma mutação vil e uma tragédia culinária que causa 1 de Pavor.
 :::
@@ -33,7 +33,7 @@ Bem atrás de uma cachoeira de água de escoamento, os clientes do Surly Swig pr
 - **Surly Tad Goofwaffle:** depois de uma lesão séria na perna, Surly Tad teve que deixar os dias de exploração para trás e agora toca a pior espelunca de New Delve City. O goblin ranheta não gosta nada de quem o chama de Goofwaffle. Aliás, usar o sobrenome dele é garantia de provocar sua raiva, ou até ser expulso do barzinho vagabundo.
   - *Traços:* ranzinza, azedo, não liga para nada.
   - *Motivação:* passar o tempo e esquecer seu passado glorioso de explorador e aventureiro.
-- **Barb "The Barb" Gozzledale:** conhecida em Rag Bottom como Barb the Barb pela personalidade espinhosa e pelo soco-inglês de latão com espetos. Barb é uma wug contratada com frequência como capanga de várias organizações criminosas de New Delve City. Mas, com a ascensão dos Court Jesters, Surly Tad gastou uma boa grana para contratar Barb como guarda-costas.
+- **Barb "The Barb" Gozzledale:** conhecida em Rag Bottom como Barb the Barb pela personalidade espinhosa e pelo soco-inglês de latão com espetos. Barb é uma pantalão contratada com frequência como capanga de várias organizações criminosas de New Delve City. Mas, com a ascensão dos Court Jesters, Surly Tad gastou uma boa grana para contratar Barb como guarda-costas.
   - *Traços:* pavio curto, objetiva, não entende linguagem floreada.
   - *Motivação:* sem Surly Tad saber, Barb aceitou o serviço porque tem medo de palhaços e prefere se entocar no Swig a arriscar cruzar com algum Court Jester na rua.
 - **Stagwood Creecher:** um ladrão goblin com um cinto dourado e espalhafatoso que ele diz ter roubado de um tirano minotauro de Shrym. Stagwood inventa muitas histórias e costuma receber revirar de olhos dos moradores, que sabem que não devem ouvir suas lorotas.
@@ -47,12 +47,12 @@ Bem atrás de uma cachoeira de água de escoamento, os clientes do Surly Swig pr
   - Se Barb the Barb estiver com o grupo quando confrontarem qualquer Court Jester, ela foge na hora, apavorada, porque tem um medo paralisante de palhaços e só estava no Surly Swig para evitá-los.
   - A Dread Station está tomada por escória criminosa, incluindo Smiley Nick e Frowny Pan, que estão no meio de pintar outra caricatura, dessa vez dos PJs.
   - Se entrarem num conflito, os dois Court Jesters convocam mais membros da gangue para lutar ou disputar o território de algum jeito.
-- **The Lost Map of the Crystal Kingdom (Derring-Do):** uma welkin de cara durona chamada Jyn Jarak viaja há dias desde Port Lagoonie, atrás do boato de um tesouro perdido, o Map of the Crystal Kingdom. Diz a lenda que esse mapa foi feito por um antigo aventureiro que identificou todas as armadilhas, mas nunca completou a incursão para achar o tesouro do castelo. Jyn não é bem uma dungeoneer, mas está disposta a trocar uma Relíquia com quem achar o mapa para ela. Ela tem uma pista de que o mapa foi visto pela última vez em Rag Bottom, o que a faz suspeitar que foi roubado pelos Court Jesters ou talvez pelos Slink Worms da Dread Station.
-  - Jyn Jarak é uma {{Rival Dungeoneer|rival dungeoneer}} com uma equipe agressiva. Ela pretende roubar o mapa, não pagar recompensa nenhuma e usar seus segredos para roubar relíquias inestimáveis das ruínas do Crystal Kingdom.
+- **The Lost Map of the Crystal Kingdom (Derring-Do):** uma alígera de cara durona chamada Jyn Jarak viaja há dias desde Port Lagoonie, atrás do boato de um tesouro perdido, o Map of the Crystal Kingdom. Diz a lenda que esse mapa foi feito por um antigo aventureiro que identificou todas as armadilhas, mas nunca completou a incursão para achar o tesouro do castelo. Jyn não é bem uma masmorreira, mas está disposta a trocar uma Relíquia com quem achar o mapa para ela. Ela tem uma pista de que o mapa foi visto pela última vez em Rag Bottom, o que a faz suspeitar que foi roubado pelos Court Jesters ou talvez pelos Slink Worms da Dread Station.
+  - Jyn Jarak é uma {{Masmorreiro Rival|masmorreiro rival}} com uma equipe agressiva. Ela pretende roubar o mapa, não pagar recompensa nenhuma e usar seus segredos para roubar relíquias inestimáveis das ruínas do Crystal Kingdom.
     - Mas ninguém sabe que o mapa está com Surly Tad Goofwaffle, que foi o aventureiro que o desenhou tantos anos atrás. Depois de perder o parceiro, ele largou aquela vida e virou um recluso raivoso e apático. O mapa está escondido embaixo do balcão.
   - Os Court Jesters logo se interessam em achar o mapa e seguem o grupo à distância, esperando para atacar quando o mapa for encontrado.
   - Os Slink Worms dizem que têm o mapa, mas mentem para atrair o grupo e capturá-lo. Pretendem usar o grupo como isca para extorquir dinheiro e itens da equipe de Jyn.
-  - Por coincidência, os Slink Worms têm um prisioneiro chamado Talboot, um velho bogril que lembra de quando Surly Tad saía em aventuras e desenhava mapas de antigos tesouros.
+  - Por coincidência, os Slink Worms têm um prisioneiro chamado Talboot, um velho bogrílio que lembra de quando Surly Tad saía em aventuras e desenhava mapas de antigos tesouros.
   - Surly Tad nega ter qualquer coisa a ver com o mapa, mas principalmente porque quer esquecer o dia trágico em que perdeu o amigo. Ele pode ser convencido a entregar o mapa, ou o mapa pode ser roubado dele.
   - Se o mapa for entregue a Jyn, ela some atrás do Crystal Kingdom.
 
@@ -77,7 +77,7 @@ Construída na boca de um buraco de sondagem horroroso, a fossa conhecida como G
 - **Tylo Prang:** um artista de rua goblin que tem permissão para continuar se apresentando desde que pague um tributo pesado aos Court Jesters. Tylo é famoso por um teatro de bonecos que retrata pessoas reais de New Delve City.
   - *Traços:* um grande palhaço, malandro das ruas, criativo de coração mole.
   - *Motivação:* usar o teatro de bonecos para fazer comentários políticos de um jeito divertido.
-- **Peewee the Scamp:** um ex-membro da gangue Court Jester, Peewee é um boggle escondido. Vivendo em bueiros e sumindo à vista de todos em Rag Bottom, Peewee foge dos Court Jesters como o diabo da cruz, com medo de ser capturado, preso ou coisa pior por ter tentado sair.
+- **Peewee the Scamp:** um ex-membro da gangue Court Jester, Peewee é um boblin escondido. Vivendo em bueiros e sumindo à vista de todos em Rag Bottom, Peewee foge dos Court Jesters como o diabo da cruz, com medo de ser capturado, preso ou coisa pior por ter tentado sair.
   - *Traços:* furtivo, assustado, bem-intencionado.
   - *Motivação:* juntar provas contra os Court Jesters para convencer alguém a agir.
 
@@ -126,7 +126,7 @@ Se não fosse o apito a vapor a cada meia hora, daria para pensar que a Dread St
 - **The Cursed Courtship (Derring-Do):** Sad Sam nem sempre foi triste. Na verdade, era chamado de Glad Sam ("Sam Alegre") e não era mentiroso. Mas há muito tempo, quando a noiva amada o deixou no altar, ele mudou para sempre. Saindo da masmorra cavernosa bem embaixo da Dread Station, Sam procurou uma vida nova, mas toda tentativa de achar sentido parecia piorar as coisas. Agora ele é uma sombra do que foi: mentiroso, trapaceiro e, quando dá na telha, um verdadeiro canalha. Mas isso pode mudar se ele conseguir contato com o antigo amor e descobrir por que ela o deixou. Encontrem o amor perdido de Sad Sam e contem a ele por que ela o deixou no dia do casamento. Sam conta que o lar de Gwendy era a Fungal Jungle, mais precisamente uma casa de cogumelo na fronteira mais a leste do Mushroom Maze.
   - O amor de Sad Sam se chama Gwendy Inktoes, uma kobold que ia se casar com Sam, mas teve o azar de cruzar com uma bruxa chamada Red Reeba. A bruxa tinha inveja da felicidade de Gwendy e a amaldiçoou, transformando a kobold num lavagog para servir de familiar e guarda-costas.
   - A casa de cogumelo está coberta de poeira e teias de aranha, e há flores mortas num vaso. Embaixo da cama ainda arrumada de Gwendy está seu diário. Diz: "O dia do casamento chegou e estou tão nervosa… MAS tenho que admitir: nunca estive tão apaixonada. Glad Sam é o homem da minha vida e, depois de uma curta viagem de carruagem, vamos nos encontrar e nos casar. Sou a garota mais sortuda de Eem!"
-  - A carruagem que Gwendy menciona é uma lenda que os mushrums locais com certeza conhecem. Os mushrums contam histórias sobre a Red Coach e seu passageiro maligno. Se Gwendy pegou essa carruagem para o casamento, não é surpresa que nunca mais tenha sido vista.
+  - A carruagem que Gwendy menciona é uma lenda que os gogomelos locais com certeza conhecem. Os gogomelos contam histórias sobre a Red Coach e seu passageiro maligno. Se Gwendy pegou essa carruagem para o casamento, não é surpresa que nunca mais tenha sido vista.
     - A lenda da Red Coach conta a história de uma bruxa e de uma caverna cheia de rubis. A bruxa é tão rica que não cobiça nenhuma fortuna: em vez disso, tem inveja de quem é mais feliz que ela.
     - Dizem que contar a lenda da Red Coach dá azar. Viagens nos próximos 2 dias têm –1 para todos os presentes.
   - Gwendy foi levada para The Red Cave, onde Red Reeba a mantém refém no meio de uma fortuna.

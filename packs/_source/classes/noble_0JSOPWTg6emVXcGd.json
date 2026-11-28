@@ -5,7 +5,7 @@
  "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
  "folder": "WJTgqMRPiHzl1QVG",
  "system": {
-  "description": "<p><em>Choose a Career Path</em></p><p>@SkillCheck[charm]{Teste de Charme}: Uma vez por sessão, invente algo impressionante que um PNJ ouviu falar sobre o Tycoon.</p>",
+  "description": "<p><em>Escolha uma Carreira</em></p><p>@SkillCheck[charm]{Teste de Charme}: Uma vez por sessão, invente algo impressionante que um PNJ ouviu falar sobre o Tycoon.</p>",
   "collapsed": true,
   "source": "Tycoon"
  },
@@ -14,7 +14,7 @@
   "eem-patreon": {
    "tipo": "beneficio",
    "classe": "tycoon",
-   "grupo": "Choose a Career Path",
+   "grupo": "Escolha uma Carreira",
    "auto": {
     "uso": "sessao",
     "teste": "charm"

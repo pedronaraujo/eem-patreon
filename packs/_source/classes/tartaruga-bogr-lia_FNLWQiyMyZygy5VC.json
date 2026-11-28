@@ -1,0 +1,36 @@
+{
+ "_id": "FNLWQiyMyZygy5VC",
+ "name": "Tartaruga Bogrília",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "1TJ5tyNVkf7yDrS1",
+ "system": {
+  "description": "<p><em>Escolha uma Montaria</em></p><p>Besta lenta com pele grossa e casco resistente. Pode flutuar confortavelmente na água. Enquanto montado, o Cavaleiro Errante ganha +1 de Bloqueio. 12 Espaços de Inventário</p>",
+  "collapsed": true,
+  "source": "Cavaleiro Errante"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio",
+   "classe": "knight-errant",
+   "grupo": "Escolha uma Montaria"
+  }
+ },
+ "sort": 4,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!FNLWQiyMyZygy5VC"
+}

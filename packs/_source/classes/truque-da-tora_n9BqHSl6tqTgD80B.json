@@ -1,0 +1,43 @@
+{
+ "_id": "n9BqHSl6tqTgD80B",
+ "name": "Truque Da Tora",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "moImMVw87m1wH0Os",
+ "system": {
+  "description": "<p>Torne-se um com as árvores. @SkillCheck[trickery]{Teste de Trapaça}: Uma vez por sessão, transforme um alvo numa pequena tora de madeira por 5 minutos por Nível. O alvo pode ver e ouvir, mas não pode falar. Em Combate, isso dura [[/r 1d4]] rodadas e o alvo afetado não pode atacar nem ser atacado.</p>",
+  "collapsed": true,
+  "level": 4,
+  "source": "Gnomo",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "gnome",
+   "nivel": 4,
+   "nome_pt": null,
+   "auto": {
+    "uso": "sessao",
+    "teste": "trickery"
+   }
+  }
+ },
+ "sort": 141,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!n9BqHSl6tqTgD80B"
+}

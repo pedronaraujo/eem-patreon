@@ -1,6 +1,6 @@
 # New Delve City
 
-A maior cidade das Underlands, New Delve City foi construída há eras pelos primeiros boggarts das Mucklands que migraram da superfície (hoje conhecidos como goblins). Por anos a cidade foi pouco mais que uma vila de mineração, extraindo sal e minerais semipreciosos para vender a comerciantes. Com o passar dos longos séculos, enquanto a nova cultura dos goblins florescia e se adaptava ao mundo subterrâneo, New Delve City também cresceu e evoluiu. E quando o lendário rei Graag Gargoon subiu ao trono, a cidade se transformou numa metrópole agitada. Hoje New Delve City é a joia da civilização goblin, com uma economia em alta, um sistema revolucionário de transporte por sputter-train e uma cultura vibrante, cheia de idas e vindas de povos de todas as Underlands.
+A maior cidade das Subterras, New Delve City foi construída há eras pelos primeiros pantaneiros das Terras Cacas que migraram da superfície (hoje conhecidos como goblins). Por anos a cidade foi pouco mais que uma vila de mineração, extraindo sal e minerais semipreciosos para vender a comerciantes. Com o passar dos longos séculos, enquanto a nova cultura dos goblins florescia e se adaptava ao mundo subterrâneo, New Delve City também cresceu e evoluiu. E quando o lendário rei Graag Gargoon subiu ao trono, a cidade se transformou numa metrópole agitada. Hoje New Delve City é a joia da civilização goblin, com uma economia em alta, um sistema revolucionário de transporte por sputter-train e uma cultura vibrante, cheia de idas e vindas de povos de todas as Subterras.
 
 ## Distritos
 

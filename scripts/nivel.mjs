@@ -8,7 +8,7 @@ export function classeDoAtor(actor) {
   const dados = estado.api.dados
   const id = lerFlag(actor, 'criacao')?.classe
   const nome = (actor.system.class ?? '').trim().toLowerCase()
-  return dados.classes.find((c) => c.id === id) ?? dados.classes.find((c) => [c.nome, c.nome_pt].some((n) => n?.toLowerCase() === nome))
+  return dados.classes.find((c) => c.id === id) ?? dados.classes.find((c) => [c.nome, c.nome_pt, c.nome_en].some((n) => n?.toLowerCase() === nome))
 }
 
 const habsDe = (c, lv) => c.habilidades[lv] ?? c.habilidades[String(lv)] ?? []

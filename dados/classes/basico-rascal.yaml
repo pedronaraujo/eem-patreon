@@ -10,32 +10,38 @@ coragem:
   atributo: vim
 pavor: d6
 beneficios:
-- grupo: Choose a Style
+- grupo: 'Escolha um Estilo'
   escolha: 1
   intro: Forasteiros muitas vezes colocam todos os patifes num mesmo saco, mas Malandros entendem as verdadeiras nuances da profissão.
   itens:
   - id: burglar
     nome: Burglar
+    nome_pt: 'Arrombador'
     texto: O Malandro sempre carrega gazuas e tem Vantagem ao arrombar fechaduras.
   - id: charlatan
     nome: Charlatan
+    nome_pt: 'Charlatão'
     texto: No início de uma sessão, o Malandro pode criar uma identidade falsa elaborada com um kit de disfarce que pode até fazê-lo parecer de
       outro Povo.
   - id: ruffian
     nome: Ruffian
+    nome_pt: 'Bruto'
     texto: 'Teste de Potência: Uma vez por sessão, deixe um Capanga ou Bruto desacordado se ele estiver desprevenido.'
-- grupo: Choose a Hustle
+- grupo: 'Escolha um Corre'
   escolha: 1
   intro: O mundo é duro, e todo Malandro aperfeiçoa um jeito específico de se virar.
   itens:
   - id: fibbing
     nome: Fibbing
+    nome_pt: 'Engambelar'
     texto: Uma vez por sessão, ganhe Vantagem em um Teste de Trapaça.
   - id: gambling
     nome: Gambling
+    nome_pt: 'Jogo de Azar'
     texto: Uma vez por sessão, rerrole um Teste, mas se o resultado for igual ou menor, as consequências ruins são piores que o normal
   - id: pickpocketing
     nome: Pickpocketing
+    nome_pt: 'Punga'
     texto: Uma vez por sessão, roube um item de um alvo desprevenido. Role na tabela de Itens Mundanos (pág. 88) e pegue o item mais próximo que
       ocupe (0) ou (1) Espaço de Item.
 habilidades:

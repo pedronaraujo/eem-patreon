@@ -1,0 +1,36 @@
+{
+ "_id": "HIRoLO0aKlGsKGIn",
+ "name": "Senso de Humor Esquisito",
+ "type": "quirk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/quirk.webp",
+ "folder": "Hd6WNNKNlKD40NJT",
+ "system": {
+  "description": "<p>Pantalões acham graça das coisas mais estranhas. Num momento inoportuno, ria de alguém que não está tentando ser engraçado.</p>",
+  "collapsed": true,
+  "source": "Cultural"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "peculiaridade",
+   "povo": "wugs",
+   "nome_pt": null
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!HIRoLO0aKlGsKGIn"
+}

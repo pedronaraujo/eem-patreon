@@ -1,0 +1,36 @@
+{
+ "_id": "cs1sUjaPr9MW4y7Q",
+ "name": "Visão Subterrânea",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "M0TFActNg2aIu7ze",
+ "system": {
+  "description": "<p>Viver no subsolo por eras aprimorou a visão dos goblins. O PJ consegue ver claramente coisas no escuro em Curta e Média distância.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "goblins",
+   "nome_pt": null
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!cs1sUjaPr9MW4y7Q"
+}

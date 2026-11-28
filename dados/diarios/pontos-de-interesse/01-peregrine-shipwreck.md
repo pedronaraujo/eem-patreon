@@ -30,7 +30,7 @@ Uma câmara espaçosa, com caixas e carga espalhadas por todo o chão.
   - Ripper e Reddak fazem parte do grupo de yowljacks que capturou três tripulantes que buscavam ajuda.
   - Eles também pegaram algumas das peças que a Peregrine devia entregar, mas a maior parte ainda está nas caixas.
   - **Bug Repellent Gun:** causa +1d8 de Pavor a insetoides. Dado de Uso 1d20.
-- No total, há uma dúzia de caixas cheias de peças mecânicas enormes. Teste de Conhecimento ou de Gambiarra para saber que são peças de cave-eaters shrym. Pesam uma tonelada e seriam difíceis de transportar.
+- No total, há uma dúzia de caixas cheias de peças mecânicas enormes. Teste de Conhecimento ou de Gambiarra para saber que são peças de cave-eaters muçaro. Pesam uma tonelada e seriam difíceis de transportar.
 - Sinkworms se contorcem por buracos no chão e já puxaram uma caixa para dentro da terra arenosa.
 - Uma escada leva à Área 4. Componentes da sala de máquinas da Área 5 descem até o nível de baixo do navio, ao lado do compartimento de carga.
 
@@ -40,7 +40,7 @@ Uma área comum com mesa, cadeiras e suprimentos para longas viagens pelo ar.
 
 - A despensa está vazia de comida, a não ser por uma única Ração Normal.
 - Um manifesto encadernado em couro contém a lista da carga e a lista da tripulação da Peregrine.
-  - **Carga:** o navio entregava um carregamento enorme à Subterranean Pits and Lairs LLC de peças de reposição para cave-eaters shrym, os veículos perfuradores que são a espinha dorsal da expansão das Underlands. A SPL pagaria uma bolsa de Moedas Antigas se as peças fossem entregues.
+  - **Carga:** o navio entregava um carregamento enorme à Subterranean Pits and Lairs LLC de peças de reposição para cave-eaters muçaro, os veículos perfuradores que são a espinha dorsal da expansão das Subterras. A SPL pagaria uma bolsa de Moedas Antigas se as peças fossem entregues.
   - **Tripulação:** Captain Kora Dunkin, Senior Engineer Scat Winchell, Pilot Tag Donahoo e Navigator Pert Pelky.
 - Um extintor de incêndio movido a faísca pende do teto. Acioná-lo apaga incêndios com jatos de espuma expansiva.
 - A escada no chão desce para a Área 3. A porta e o chão da Área 5 estão cobertos de mel grudento, que deixa LENTO até ser limpo. Uma porta leva à Área 6.
@@ -60,8 +60,8 @@ A sala de máquinas foi completamente tomada pelas bramblebees, que construíram
 Quatro quartos, dois de cada lado do corredor, com camas e pertences pessoais da tripulação.
 
 - **Quarto 1, do Navegador:** um mapa encharcado das Dustwall Mountains embaixo de um pote de picles quebrado, e uma luneta.
-- **Quarto 2, do Engenheiro:** 10× Materiais, 3× Componentes Elementais aleatórios dos Mucklands e um kit de reparos.
-- **Quarto 3, do Piloto:** a *Dungeoneer Magazine* edição especial *Shane Shandar em Shrym*, e bifes de cobra shrym (Ração Gourmet).
+- **Quarto 2, do Engenheiro:** 10× Materiais, 3× Componentes Elementais aleatórios das Terras Cacas e um kit de reparos.
+- **Quarto 3, do Piloto:** a *Dungeoneer Magazine* edição especial *Shane Shandar em Shrym*, e bifes de cobra muçaro (Ração Gourmet).
 - **Quarto 4 (trancado), do Capitão:** **Magnificent Lightwell Brand Electro-Pistols**, um par de pistolas de latão estilo pederneira com baterias de faísca cintilantes zumbindo nos cabos [true] [quick] [lucky]. Há também um Tesouro Velho.
 - A porta para a Área 7 está levemente barricada pelos gremlins lá dentro.
 

@@ -1,0 +1,36 @@
+{
+ "_id": "ZWaGxn6fjP0Wc7kA",
+ "name": "Povão",
+ "type": "quirk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/quirk.webp",
+ "folder": "Wz9UsHrH08B5hhw6",
+ "system": {
+  "description": "<p>A maioria das pessoas comuns vê nobres e magnatas de alta classe como enfadonhos e desconectados da realidade. O PJ sofre –1 ao Negociar com nobres e PNJs de alta classe.</p>",
+  "collapsed": true,
+  "source": "Cultural"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "peculiaridade",
+   "povo": "boggarts",
+   "nome_pt": null
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!ZWaGxn6fjP0Wc7kA"
+}

@@ -39,7 +39,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Há um mushrum velho com um cajado alto andando por um campo de cogumelos. Ele estende a mão fechada para os PJs. Se alguém estender a mão, um @UUID[Compendium.eem-patreon.adversarios.Actor.Ifx07K0ZxwJM1x53]{glitterfang} domesticado chamado Geeba pula nela, e o velho mushrum sorri e vai embora.",
+   "description": "Há um gogomelo velho com um cajado alto andando por um campo de cogumelos. Ele estende a mão fechada para os PJs. Se alguém estender a mão, um @UUID[Compendium.eem-patreon.adversarios.Actor.Ifx07K0ZxwJM1x53]{glitterfang} domesticado chamado Geeba pula nela, e o velho gogomelo sorri e vai embora.",
    "weight": 1,
    "range": [
     3,
@@ -114,7 +114,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Os PJs acham uma trilha mushrum que permite viajar um Hexágono a mais.",
+   "description": "Os PJs acham uma trilha gogomela que permite viajar um Hexágono a mais.",
    "weight": 1,
    "range": [
     8,
@@ -159,7 +159,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Um grupo de bardos mushrum toca um instrumento estranho chamado wizzybell, que soa como contas melódicas tilintando nos raios de uma bicicleta.",
+   "description": "Um grupo de bardos gogomelo toca um instrumento estranho chamado wizzybell, que soa como contas melódicas tilintando nos raios de uma bicicleta.",
    "weight": 1,
    "range": [
     11,

@@ -1,0 +1,119 @@
+{
+ "_id": "yFV0hGLEYAkBqmaU",
+ "name": "Masmorreiro: Ideais",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "0br48FyIc7nYaaoX",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Resolver um problema com engenhosidade.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!yFV0hGLEYAkBqmaU.0br48FyIc7nYaaoX"
+  },
+  {
+   "_id": "A4K20hXw1yyY0aPI",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Explorar uma masmorra por completo.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!yFV0hGLEYAkBqmaU.A4K20hXw1yyY0aPI"
+  },
+  {
+   "_id": "YMjSuJoi1yfNDGDD",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Expor-se ao perigo por um membro do grupo.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!yFV0hGLEYAkBqmaU.YMjSuJoi1yfNDGDD"
+  },
+  {
+   "_id": "2JKwgC4t3V0eXKVY",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Negociar um acordo.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!yFV0hGLEYAkBqmaU.2JKwgC4t3V0eXKVY"
+  },
+  {
+   "_id": "Zi36MeaHuybzTOk1",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Encontrar um tesouro perdido.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!yFV0hGLEYAkBqmaU.Zi36MeaHuybzTOk1"
+  },
+  {
+   "_id": "jKqEpl4QsaUZIooq",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Interagir com uma criatura rara.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!yFV0hGLEYAkBqmaU.jKqEpl4QsaUZIooq"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "EyssgPyUxxUt7dI1",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!yFV0hGLEYAkBqmaU"
+}

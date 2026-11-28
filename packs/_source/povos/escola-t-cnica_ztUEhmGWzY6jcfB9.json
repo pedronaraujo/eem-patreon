@@ -1,0 +1,36 @@
+{
+ "_id": "ztUEhmGWzY6jcfB9",
+ "name": "Escola Técnica",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "M0TFActNg2aIu7ze",
+ "system": {
+  "description": "<p>A maioria dos goblins se matricula numa escola técnica desde jovem. O PJ pode escolher 3 Proficiências de sua Terra Natal em vez de 2.</p>",
+  "collapsed": true,
+  "source": "Cultural"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "goblins",
+   "nome_pt": null
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!ztUEhmGWzY6jcfB9"
+}

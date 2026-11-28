@@ -30,7 +30,7 @@ beneficios:
         nome: Pure Heart
         texto: Unicorns ganham +1 de Coragem por Nível.
         auto: {efeitos: [{key: system.courage.max, type: add, value: "@level"}]}
-  - grupo: Choose a Hair Color
+  - grupo: 'Escolha uma Cor de Crina'
     escolha: 1
     intro: A crina de um Unicorn é um reflexo de seu espírito interior.
     itens:
@@ -46,7 +46,7 @@ beneficios:
         nome: Dark
         texto: O Unicorn pode perder a quantidade desejada de Coragem para somar a mesma quantidade a uma rolagem de Pavor.
         auto: {transferir_coragem: pavor}
-  - grupo: Choose a Favored Terrain
+  - grupo: 'Escolha um Terreno Favorito'
     escolha: 1
     intro: Unicorns são os guardiões da natureza e se sentem mais à vontade num certo tipo de terreno.
     itens:
@@ -176,7 +176,7 @@ habilidades:
         Teste de Terras: Uma vez por sessão, o Unicorn pode contatar uma pessoa específica (se ela estiver dormindo) ou
         visitar um local pelo reino dos sonhos. O ambiente onírico é nebuloso e imperfeito e dura apenas alguns minutos.
       exemplo:
-        cenario: O grupo está numa missão para salvar sua amiga, uma knight-errant chamada Hada, das entranhas de uma masmorra de Felmog.
+        cenario: O grupo está numa missão para salvar sua amiga, uma cavaleira errante chamada Hada, das entranhas de uma masmorra de Felmog.
         solucao: "“Vou tentar contatar Hada à noite. Quero perguntar se ela descobriu algo sobre os captores e também vou tentar reconhecer o lugar.”"
       auto: {uso: sessao, teste: realms}
     - id: horn-blast
@@ -233,7 +233,7 @@ historia:
     - Falhei em proteger meu território das forças da escuridão e da corrupção, mas um dia voltarei e endireitarei as coisas.
     - Fiz um voto sagrado de desafiar a maldade e derrubar os tiranos que oprimem a Land of Eem.
     - Nunca pretendi sair da Isle of Therafin e estava contente em ficar entre suas belas fronteiras, mas acabei sentindo um forte chamado e a responsabilidade de ajudar o mundo lá fora.
-  aliado: Talvez um gnomo vigilante, um bicho amigável ou um knight-errant andarilho.
+  aliado: Talvez um gnomo vigilante, um bicho amigável ou um cavaleiro errante andarilho.
   rival: Talvez um vilão maligno, um tycoon vil ou uma criatura poderosa.
   ideais:
     - Salvar alguém indefeso do perigo.

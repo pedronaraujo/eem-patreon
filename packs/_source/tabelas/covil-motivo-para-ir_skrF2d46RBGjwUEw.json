@@ -24,7 +24,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Os Bogril Bulwarks nomearam vocês delegados para verificar uma perturbação.",
+   "description": "Os Baluartes nomearam vocês delegados para verificar uma perturbação.",
    "weight": 1,
    "range": [
     3,
@@ -39,7 +39,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Vocês trocaram fiapos do bolso por um mapa do tesouro com um junkmonger bogril.",
+   "description": "Vocês trocaram fiapos do bolso por um mapa do tesouro com um junkmonger bogrílio.",
    "weight": 1,
    "range": [
     5,
@@ -159,7 +159,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Duas crianças boggart perderam o fiel doggart da família e pediram ajuda com toda a educação.",
+   "description": "Duas crianças pantaneiro perderam o fiel pantachorro da família e pediram ajuda com toda a educação.",
    "weight": 1,
    "range": [
     21,
@@ -249,7 +249,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Um taverneiro local contratou vocês para arranjar um barril de rascal cider envelhecido.",
+   "description": "Um taverneiro local contratou vocês para arranjar um barril de sidra de malandro envelhecido.",
    "weight": 1,
    "range": [
     33,
@@ -369,7 +369,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Uma equipe de dungeoneers sumiu aqui há alguns dias, e a empresa quer respostas.",
+   "description": "Uma equipe de masmorreiros sumiu aqui há alguns dias, e a empresa quer respostas.",
    "weight": 1,
    "range": [
     49,
@@ -474,7 +474,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Um simpático casal gnome pediu ajuda para explorar a área e torná-la segura para outros viajantes.",
+   "description": "Um simpático casal gnomo pediu ajuda para explorar a área e torná-la segura para outros viajantes.",
    "weight": 1,
    "range": [
     63,
@@ -609,7 +609,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Um rascal implorou por ajuda para achar o parceiro, que sumiu depois de explorar a área.",
+   "description": "Um malandro implorou por ajuda para achar o parceiro, que sumiu depois de explorar a área.",
    "weight": 1,
    "range": [
     81,
@@ -669,7 +669,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Um inventor shrym contratou vocês para recolher um experimento que \"fugiu\" para cá.",
+   "description": "Um inventor muçaro contratou vocês para recolher um experimento que \"fugiu\" para cá.",
    "weight": 1,
    "range": [
     89,
@@ -684,7 +684,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Um bard viajante cantou uma canção envolvente sobre o misterioso guardião deste lugar e como ele concede desejos.",
+   "description": "Um bardo viajante cantou uma canção envolvente sobre o misterioso guardião deste lugar e como ele concede desejos.",
    "weight": 1,
    "range": [
     91,

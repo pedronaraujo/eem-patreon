@@ -1,0 +1,36 @@
+{
+ "_id": "at1z1bQ5EqNtWE9c",
+ "name": "Artista",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "6XkEx91gF3is2uMX",
+ "system": {
+  "description": "<p><em>Escolha um Talento</em></p><p>Escolha duas Proficiências entre Atuação, Imitação, Dança e Acrobacia.</p>",
+  "collapsed": true,
+  "source": "Bardo"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio",
+   "classe": "bard",
+   "grupo": "Escolha um Talento"
+  }
+ },
+ "sort": 7,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!at1z1bQ5EqNtWE9c"
+}

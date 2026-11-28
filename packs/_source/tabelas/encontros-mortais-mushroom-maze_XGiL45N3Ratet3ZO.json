@@ -69,7 +69,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Uma patrulha de guardas <strong>mushrum</strong> ataca os PJs assim que os vê, confundindo-os com outro grupo de aventureiros que estava aprontando.",
+   "description": "Uma patrulha de guardas <strong>gogomelo</strong> ataca os PJs assim que os vê, confundindo-os com outro grupo de aventureiros que estava aprontando.",
    "weight": 1,
    "range": [
     5,
@@ -129,7 +129,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Os PJs se veem no meio de uma batalha entre mushrums e cultistas Darkshroom, e os cultistas estão ganhando.",
+   "description": "Os PJs se veem no meio de uma batalha entre gogomelos e cultistas Darkshroom, e os cultistas estão ganhando.",
    "weight": 1,
    "range": [
     9,

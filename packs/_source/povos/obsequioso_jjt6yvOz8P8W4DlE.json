@@ -1,0 +1,36 @@
+{
+ "_id": "jjt6yvOz8P8W4DlE",
+ "name": "Obsequioso",
+ "type": "quirk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/quirk.webp",
+ "folder": "fETUusWhUZhMA3Sf",
+ "system": {
+  "description": "<p>Diabretes às vezes perdem a coragem à sombra de algozes. Testes de Brio sofrem Desvantagem contra Campeões e Adversários Enormes.</p>",
+  "collapsed": true,
+  "source": "Cultural"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "peculiaridade",
+   "povo": "imps",
+   "nome_pt": null
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!jjt6yvOz8P8W4DlE"
+}

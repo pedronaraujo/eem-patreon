@@ -1,0 +1,119 @@
+{
+ "_id": "ZDcyrw2WWFcPkZGF",
+ "name": "Bardo: Biografia",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Como você foi inspirado a se tornar um Bardo?</p>",
+ "results": [
+  {
+   "_id": "wZC9TGnKedbNQN8m",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Uma trupe itinerante de bardos sempre visitava minha cidade natal.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ZDcyrw2WWFcPkZGF.wZC9TGnKedbNQN8m"
+  },
+  {
+   "_id": "kBx0ays3aidNp0Jy",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Encontrei um misterioso andarilho de voz melodiosa que me marcou profundamente.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ZDcyrw2WWFcPkZGF.kBx0ays3aidNp0Jy"
+  },
+  {
+   "_id": "2jOXm7mzcPniMxFj",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Encontrei um velho instrumento abandonado numa pilha de lixo.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ZDcyrw2WWFcPkZGF.2jOXm7mzcPniMxFj"
+  },
+  {
+   "_id": "60yqyRTGTfgAPfKN",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Meus pais músicos incutiram em mim o amor pela música e pela alegria desde pequeno.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ZDcyrw2WWFcPkZGF.60yqyRTGTfgAPfKN"
+  },
+  {
+   "_id": "Q6tV0i4Fxj5PsLPF",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Quando criança, entrei escondido numa peça de teatro e sonhei em subir no palco um dia.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ZDcyrw2WWFcPkZGF.Q6tV0i4Fxj5PsLPF"
+  },
+  {
+   "_id": "H8dZnwMzV8iuFJWO",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Não foi fácil. A música era proibida, mas eu praticava secretamente toda noite.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ZDcyrw2WWFcPkZGF.H8dZnwMzV8iuFJWO"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "eGHPV8Jlv7kNYfR6",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!ZDcyrw2WWFcPkZGF"
+}

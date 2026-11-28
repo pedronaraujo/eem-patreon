@@ -1,0 +1,42 @@
+{
+ "_id": "nAUCQ8dQWP2A1Tyy",
+ "name": "Tampar O Buraco",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "4hxR48KFcJu0LIUA",
+ "system": {
+  "description": "<p>O Parça Leal mantém as coisas funcionando quando tudo dá errado. Uma vez por sessão, quando múltiplos aliados precisarem fazer o mesmo Teste de Perícia, faça um único Teste de Perícia para todos.</p>",
+  "collapsed": true,
+  "level": 6,
+  "source": "Parça Leal",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "loyal-chum",
+   "nivel": 6,
+   "nome_pt": null,
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 161,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!nAUCQ8dQWP2A1Tyy"
+}

@@ -1,12 +1,12 @@
 # The Great Hob
 
-Muitas vezes considerado o centro reluzente de todo o mundo goblin, o Great Hob é o coração cultural de New Delve City: um festival agitado e emocionante de luzes neon, restaurantes deliciosos, lojas e multidões. Vendedores enchem cada rua e beco oferecendo milhares de produtos, produzidos e fabricados pelo vasto império industrial que se espalha pelas Under Mucklands e pelas próprias Mucklands. Alguns produtos são obras-primas de engenhosidade e utilidade, mas a maioria são bugigangas e aparelhos baratos e mal montados, de utilidade variada. Apesar da onda de consumismo exagerado, o Great Hob sempre se manteve uma mistura de culturas, onde goblins e boggarts, boggles e wugs aproveitam a riqueza de sua história e tradições em comum.
+Muitas vezes considerado o centro reluzente de todo o mundo goblin, o Great Hob é o coração cultural de New Delve City: um festival agitado e emocionante de luzes neon, restaurantes deliciosos, lojas e multidões. Vendedores enchem cada rua e beco oferecendo milhares de produtos, produzidos e fabricados pelo vasto império industrial que se espalha pelas Under Mucklands e pelas próprias Terras Cacas. Alguns produtos são obras-primas de engenhosidade e utilidade, mas a maioria são bugigangas e aparelhos baratos e mal montados, de utilidade variada. Apesar da onda de consumismo exagerado, o Great Hob sempre se manteve uma mistura de culturas, onde goblins e pantaneiros, boblins e pantalões aproveitam a riqueza de sua história e tradições em comum.
 
 ::: tabela Sons e Visões: The Great Hob | 1d6
 - Adolescentes goblins exibem o auge da moda, com cota de malha rosa-choque e sapatos plataforma de pedras preciosas.
-- Um wug sorve o último fio de macarrão de uma banheira e se declara vencedor do Desafio de Comilança do Sticky Pickle.
-- Um comerciante goblin descarrega caixas de pelúcias de cattypillar da Krog & Sons, Inc.
-- Um boggart do Boggernackle balança um sino e grita: "Voltem ao Bogswain!"
+- Um pantalão sorve o último fio de macarrão de uma banheira e se declara vencedor do Desafio de Comilança do Sticky Pickle.
+- Um comerciante goblin descarrega caixas de pelúcias de gaturana da Krog & Sons, Inc.
+- Um pantaneiro do Boggernackle balança um sino e grita: "Voltem ao Bogswain!"
 - Vendedores dweorg de gemas pechincham com um comprador moledwerp sobre a pureza de uma safira.
 - Um policial parrudo do OCG dá uma mordida enorme numa coxa de grilo gigante e crocante.
 :::
@@ -21,7 +21,7 @@ Os PJs podem comprar uma loot box numa máquina por Moedas de Cobre. Há uma cha
 
 ## Pit Street Exchange
 
-Fundada pela Queen Greda, filha de Graag Gargoon, a Pit Street é menos uma rua e mais uma enorme estrutura de túnel, salpicada de janelas. Centro indiscutível da economia das Underlands, a Pit Street fervilha de comerciantes e especuladores que compram e vendem o destino uns dos outros todos os dias. Aliás, quem é de dentro chama fazer negócios na Pit Street Exchange de "entrar numa Pit Fight", e não estão muito longe da verdade. A Pit Street também abriga o maior banco de toda Eem: uma estrutura enorme e fortificada que desvia o tráfego de pedestres e tem uma segurança tão inexpugnável que dizem que a Unassailable Co. a testou contra fogo de dragão.
+Fundada pela Queen Greda, filha de Graag Gargoon, a Pit Street é menos uma rua e mais uma enorme estrutura de túnel, salpicada de janelas. Centro indiscutível da economia das Subterras, a Pit Street fervilha de comerciantes e especuladores que compram e vendem o destino uns dos outros todos os dias. Aliás, quem é de dentro chama fazer negócios na Pit Street Exchange de "entrar numa Pit Fight", e não estão muito longe da verdade. A Pit Street também abriga o maior banco de toda Eem: uma estrutura enorme e fortificada que desvia o tráfego de pedestres e tem uma segurança tão inexpugnável que dizem que a Unassailable Co. a testou contra fogo de dragão.
 
 ### Boatos
 
@@ -45,12 +45,12 @@ Fundada pela Queen Greda, filha de Graag Gargoon, a Pit Street é menos uma rua 
 - **The Plucky Duckies (Hijinks):** Jero Wink já tem problemas demais tentando garantir que nada saia do controle na Pit Street Exchange, mas ficou sabendo que uma gangue de batedores de carteira chamada Plucky Duckies está depenando o povo na Pit Street. Pior ainda, o OCG não consegue fazer nada a respeito. Por ordem da Chairgoblin Korvex, Jero quer que vocês prendam o máximo possível de Plucky Duckies.
   - Os Plucky Duckies são um grupo novo de ladrões mirins, originalmente de Port Lagoonie. Mas o grupo de New Delve City na verdade trabalha diretamente para uma oficial do OCG, a Captain Helsa Troodan, em High Rock, que os protege da prisão e fica com 90% do lucro.
   - Os Plucky Duckies de New Delve City são comandados por uma criança goblin chamada Peeps, que aceita parar de bater carteiras na Pit Street e sair da cidade se os PJs a ajudarem a escapar da ira de Troodan. Só que eles não sabem o nome verdadeiro de Troodan: só a chamam de Chefona.
-  - Troodan, a Chefona (e a Black Nail), é uma verdadeira chefona do crime, que age em total segredo e constrói um pequeno império de batedores de carteira, malandros, ladrões e assassinos que pretende expandir até Bogtown para rivalizar com as gangues das Mucklands e conquistar seu território.
+  - Troodan, a Chefona (e a Black Nail), é uma verdadeira chefona do crime, que age em total segredo e constrói um pequeno império de batedores de carteira, malandros, ladrões e assassinos que pretende expandir até Bogtown para rivalizar com as gangues das Terras Cacas e conquistar seu território.
   - Troodan faz o papel da boa policial e é adorada por todo mundo no departamento. O único jeito de derrubá-la é provar que ela está ligada a todo o crime de New Delve City. Veja a missão The Black Nail Clan (High Rock).
 - **The Trade Sweep (Hijinks):** Mortimo e Randorf Broom querem treinar o próximo astro da Pit Street Exchange. Os dois estão ficando velhos, nenhum tem herdeiro e nenhum dos Pit Fighters juniores tem garra para continuar o legado da empresa Broom. Vocês parecem o tipo de gente ousada e batalhadora que poderia fazer um nome (e uma fortuna) com a mentoria certa. É a oportunidade de uma vida. O que me dizem?
   - Mortimo e Randorf Broom não estão tramando coisa boa. Eles pretendem passar a perna na Pit Street Exchange e levar uma fortuna enorme, fazendo os PJs roubarem informações e comprarem ações da Spark Industries baratas para vendê-las caras num só dia. Depois pretendem chamar atenção para o que aconteceu e culpar a Chairgoblin Yolanda Korvex por deixar a Pit Street ir para o buraco! Segundo o plano, Korvex seria deposta e os irmãos Broom virariam co-presidentes. Os PJs provavelmente também seriam presos, mas e daí!
   - Os Brooms dão aos PJs três tarefas para ganhar sua fortuna:
-    - **Tarefa 1:** conseguir o relatório de inteligência da Spark Industries. Fácil: o representante da Spark Industries, um shrym chamado Mr. Hopper, está hospedado no Delver's Lodge, aqui mesmo no Great Hob.
+    - **Tarefa 1:** conseguir o relatório de inteligência da Spark Industries. Fácil: o representante da Spark Industries, um muçaro chamado Mr. Hopper, está hospedado no Delver's Lodge, aqui mesmo no Great Hob.
     - **Tarefa 2:** os Brooms dão aos PJs dinheiro para comprar 100 ações da Spark Industries cada um. Na Exchange, os PJs são interrogados por um Jero Wink desconfiado, que fica de olho neles.
     - **Tarefa 3:** mais tarde no mesmo dia, os Brooms mandam os PJs venderem. Mas, para isso, eles vão ter que enfrentar a multidão enquanto o mercado entra em pânico com a Spark Industries.
   - Se os PJs cumprirem as tarefas, são abordados por Korvex, Jero e oficiais do OCG para serem presos, porque os irmãos Broom vazaram que os PJs roubaram o relatório da Spark. Até Mr. Hopper está lá, apontando os culpados. Os Brooms mentem sobre tudo e informam à própria Korvex que ela também está presa por deixar um plano tão estúpido acontecer sob sua liderança.
@@ -73,13 +73,13 @@ Uma taverna barulhenta e movimentada de dois andares, fundada pelo mercenário g
 
 ### Personagens
 
-- **LeRoy Root:** um goblin magricela de um olho só e ex-mercenário. Ostenta um bigodão encerado enorme e um chapéu largo de pena. Antes de virar taverneiro, LeRoy serviu em várias campanhas goblins pelas Underlands e pelas Mucklands, e principalmente numa escaramuça desastrosa com os gnomos de Dingledell, onde perdeu o olho. Mas LeRoy não guarda mágoa: ele sabia dos riscos. E agora pode relaxar num bar local quentinho, seco e querido.
+- **LeRoy Root:** um goblin magricela de um olho só e ex-mercenário. Ostenta um bigodão encerado enorme e um chapéu largo de pena. Antes de virar taverneiro, LeRoy serviu em várias campanhas goblins pelas Subterras e pelas Terras Cacas, e principalmente numa escaramuça desastrosa com os gnomos de Tilin-Vale, onde perdeu o olho. Mas LeRoy não guarda mágoa: ele sabia dos riscos. E agora pode relaxar num bar local quentinho, seco e querido.
   - *Traços:* dá tapinhas nas costas, gargalhada alta, historiador de guerras e batalhas.
   - *Motivação:* viver seus últimos dias com conforto, cercado de clientes que sempre têm uma história de guerra para contar.
 - **Rudamana Rucks:** uma conhecida perturbadora da ordem, Rudamana é uma mandra caverunner e ladra que entra e sai de encrenca com o OCG há anos. No momento, ela está quieta, evitando problemas, e anda há semanas de papo com os frequentadores do Root Cellar, dia e noite.
   - *Traços:* furtiva, bajuladora, suando em bicas.
   - *Motivação:* semanas atrás, Rudamana escondeu um pacote de pergaminhos roubados atrás de um dos dentes do lustre de king delver. Desde então tenta pegá-lo sem ser vista.
-- **Marleena Zarony:** uma mergulhadora profissional de cavernas, Marleena frequenta o Root Cellar nas folgas entre expedições. Contratada com mais frequência pela Subterranean Pits and Lairs LLC, Marleena tem mais horas de mergulho no Under Deep do que qualquer outro dungeoneer das Underlands.
+- **Marleena Zarony:** uma mergulhadora profissional de cavernas, Marleena frequenta o Root Cellar nas folgas entre expedições. Contratada com mais frequência pela Subterranean Pits and Lairs LLC, Marleena tem mais horas de mergulho no Under Deep do que qualquer outro masmorreiro das Subterras.
   - *Traços:* perturbada, especialista no Under Deep, sempre muda de assunto.
   - *Motivação:* encontrar uma equipe para tentar o mergulho mais fundo da história e recuperar uma pérola abissal gigante que vale o bastante para se aposentar.
 - **Captain Hogart:** um mercenário calejado, velho conhecido de LeRoy, mas cujos caminhos se separaram há muito tempo. Esse veterano de guerra com gancho na mão e perna de pau esvazia canecas de sidra e fecha a cara para quem chega perto sem convite.
@@ -95,16 +95,16 @@ Uma taverna barulhenta e movimentada de dois andares, fundada pelo mercenário g
   - Kulpa e Worma só querem os pergaminhos, mas trabalham com os PJs se forem convencidos de que isso vai curar a maldição horrível.
   - Se os trolls se transformarem por completo, saem destruindo tudo no Great Hob, causando pânico e caos.
 - **The Abyssal Pearl (Derring-Do):** Marleena Zarony já esteve em alguns dos cantos mais fundos e escuros do Under Deep. Ela já viu de tudo, na verdade. Lutou contra piratas skash, escapou de monstros marinhos sem olhos, mas a coisa mais incrível que já viu foi a grande pérola abissal: uma gema negra na boca de uma espécie de molusco gigante morto. A pérola é do tamanho de um rebocador, e ela pretende contratar uma equipe de aventureiros para ajudá-la a tirá-la da água e trazê-la de volta a New Delve City de caravana. Ela tem certeza de que a família Gargoon pagaria uma fortuna, o bastante para se aposentar. Ela oferece uma parte do lucro, provavelmente umas 3 bolsas de Moedas de Ouro para cada um, se vocês a acompanharem para garantir a Abyssal Pearl.
-  - Viajar até o Under Deep já é difícil por si só. Em geral há dois pontos de entrada nas Underlands: Goraxia e a Darkwater Breach.
+  - Viajar até o Under Deep já é difícil por si só. Em geral há dois pontos de entrada nas Subterras: Goraxia e a Darkwater Breach.
   - Encontrar a "pérola" é um Teste de Exploração 12+. O artefato está mesmo na boca de um molusco antigo e morto de espécie desconhecida, mas não é uma pérola. É uma bola de cristal negra chamada Obsidiax, perdida por uma antiga bruxa nyad dos recifes (N6-Cm), que ainda a procura e persegue o grupo assim que ela é encontrada.
 - **Mercy for a Mercenary (Doom & Gloom):** o Captain Hogart procura mercenários durões para fazer um serviço para seu patrão secreto. O serviço é simples: vai chegar um carregamento a Port Lagoonie e ele precisa de escoltas resistentes para garantir que nada aconteça com ele. E absolutamente ninguém está autorizado a olhar a mercadoria. O pagamento é em Moedas de Ouro, e vocês partem em três dias.
-  - Embora Hogart tenha dito especificamente para não olhar a mercadoria… o carregamento de Port Lagoonie está cheio de peças de relojoaria e de sputter. São feitas por shryms e extremamente valiosas. Vêm com um conjunto de plantas que parecem servir para montar algum tipo de pessoa-sputter.
-  - Em Port Lagoonie, o carregamento é entregue por um fabricante de brinquedos shrym chamado Tinwhistle, que não dá detalhes, mas parece aflito. Pelo visto ele foi bem pago, mas também coagido a entregar as peças.
+  - Embora Hogart tenha dito especificamente para não olhar a mercadoria… o carregamento de Port Lagoonie está cheio de peças de relojoaria e de sputter. São feitas por muçaros e extremamente valiosas. Vêm com um conjunto de plantas que parecem servir para montar algum tipo de pessoa-sputter.
+  - Em Port Lagoonie, o carregamento é entregue por um fabricante de brinquedos muçaro chamado Tinwhistle, que não dá detalhes, mas parece aflito. Pelo visto ele foi bem pago, mas também coagido a entregar as peças.
   - Quando as peças são entregues ao Captain Hogart, ele as leva ao Boggernackle, provavelmente ao patrão. Isso dá início à missão The New Regent (High Rock).
 
 ## Burdie's Boiled Meat
 
-Essa carrocinha de comida ambulante e fumegante é menos uma carroça e mais um caldeirão sobre rodas. O Burdie's é famoso pelas carnes saborosas cozidas à perfeição num caldo temperado, e é dirigido pela bogril enrugada Burdie Yarlsburger há cinquenta anos. Considerado uma instituição pela maioria do povo do Great Hob: se você quer carne amanteigada que se solta do osso, o Burdie's é a comida de rua para você.
+Essa carrocinha de comida ambulante e fumegante é menos uma carroça e mais um caldeirão sobre rodas. O Burdie's é famoso pelas carnes saborosas cozidas à perfeição num caldo temperado, e é dirigido pela bogrília enrugada Burdie Yarlsburger há cinquenta anos. Considerado uma instituição pela maioria do povo do Great Hob: se você quer carne amanteigada que se solta do osso, o Burdie's é a comida de rua para você.
 
 ### Cardápio (Moedas de Cobre)
 
@@ -114,13 +114,13 @@ Essa carrocinha de comida ambulante e fumegante é menos uma carroça e mais um 
 
 ### Personagens
 
-- **Burdie Yarlsburger:** velha que só ela, a cozinheira enrugada cozinha carne nas ruas do Great Hob há gerações. Já apareceu dezenas de vezes na seção Melhores Comidas das Underlands da Dungeoneer Magazine, e o povo faz fila para almoçar até Burdie esgotar tudo.
+- **Burdie Yarlsburger:** velha que só ela, a cozinheira enrugada cozinha carne nas ruas do Great Hob há gerações. Já apareceu dezenas de vezes na seção Melhores Comidas das Subterras da Dungeoneer Magazine, e o povo faz fila para almoçar até Burdie esgotar tudo.
   - *Traços:* meio surda, humilde, conhece a história local.
   - *Motivação:* pagar os estudos dos netos.
 
 ## Starky's Sticky Pickle
 
-Dirigido pelas irmãs Starky, uma dupla de vendedoras ambulantes boggles. Embora dê para comprá-los por todas as Underlands, o Starky's é outra instituição de comida de rua de New Delve City. O Sticky Pickle em si é uma oferta tipicamente goblin: um pepino em conserva no ácido de pitwhistler e empanado em geleia de mung sovada por quarenta dias. O resultado parece um picles frito com textura rosa, borrachuda, grudenta e fofa, ao mesmo tempo salgada e doce.
+Dirigido pelas irmãs Starky, uma dupla de vendedoras ambulantes boblins. Embora dê para comprá-los por todas as Subterras, o Starky's é outra instituição de comida de rua de New Delve City. O Sticky Pickle em si é uma oferta tipicamente goblin: um pepino em conserva no ácido de pitwhistler e empanado em geleia de mung sovada por quarenta dias. O resultado parece um picles frito com textura rosa, borrachuda, grudenta e fofa, ao mesmo tempo salgada e doce.
 
 ### Cardápio do Starky's Sticky Pickles (Moedas de Cobre)
 
@@ -129,17 +129,17 @@ Dirigido pelas irmãs Starky, uma dupla de vendedoras ambulantes boggles. Embora
 
 ### Ganhe um Little Sticky Grátis
 
-Os PJs podem adivinhar qual irmã boggle é Starla e qual é Belma. Jogue uma moeda: 1 = Belma, 2 = Starla.
+Os PJs podem adivinhar qual irmã boblin é Starla e qual é Belma. Jogue uma moeda: 1 = Belma, 2 = Starla.
 
 ### Personagens
 
-- **Starla e Belma Starky:** gêmeas boggles com talento para fazer sticky pickles. Starla e Belma são idênticas em tudo e muitas vezes fazem um jogo em que o povo ganha um Little Sticky grátis se adivinhar quem é quem.
+- **Starla e Belma Starky:** gêmeas boblins com talento para fazer sticky pickles. Starla e Belma são idênticas em tudo e muitas vezes fazem um jogo em que o povo ganha um Little Sticky grátis se adivinhar quem é quem.
   - *Traços:* animadas, adoram jogos, não gostam de malandragem.
   - *Motivação:* servir a receita de família de sticky pickle com um sorriso.
 
 ## Agatha's Arms
 
-Conhecida pelo atendimento sem rodeios e pela habilidade impecável na forja, Agatha, a ferreira goblin, só trabalha com armas. Sua pequena oficina é um forno, mas Agatha gosta de suar. Numa placa de madeira acima da bancada está escrito: "As Underlands são um lugar perigoso. Melhor ter uma espada em que você confia do que uma espada que enferruja."
+Conhecida pelo atendimento sem rodeios e pela habilidade impecável na forja, Agatha, a ferreira goblin, só trabalha com armas. Sua pequena oficina é um forno, mas Agatha gosta de suar. Numa placa de madeira acima da bancada está escrito: "As Subterras são um lugar perigoso. Melhor ter uma espada em que você confia do que uma espada que enferruja."
 
 ### Loja de Armas
 
@@ -163,7 +163,7 @@ Conhecida pelo atendimento sem rodeios e pela habilidade impecável na forja, Ag
 
 ## Woggle & Woggle, Attorneys at Law
 
-O escritório de advocacia mais antigo de New Delve City, responsável por alguns dos casos mais importantes e malucos a chegar aos salões do Castle Gargoon. Fundado por Velma e Vyran Woggle, o escritório já ajudou milhares de cidadãos a resolver disputas. Os Woggles ficaram famosos por defender o principal suspeito do hoje infame roubo das Joias da Coroa e livrá-lo da acusação. Desde então são o assunto da cidade e procurados por qualquer um nas Underlands que precise de ajuda ou representação.
+O escritório de advocacia mais antigo de New Delve City, responsável por alguns dos casos mais importantes e malucos a chegar aos salões do Castle Gargoon. Fundado por Velma e Vyran Woggle, o escritório já ajudou milhares de cidadãos a resolver disputas. Os Woggles ficaram famosos por defender o principal suspeito do hoje infame roubo das Joias da Coroa e livrá-lo da acusação. Desde então são o assunto da cidade e procurados por qualquer um nas Subterras que precise de ajuda ou representação.
 
 ### Personagens
 
@@ -185,7 +185,7 @@ A maior e mais movimentada estação de bonde de New Delve City. Como o nome sug
 
 ### Personagens
 
-- **Station Agent, Urnist Porgie:** um velho boggart sorridente e banguela, de jeito simpático. O Agente Porgie conhece os melhores lugares para comer, fazer compras e onde estão escondidas todas as loot boxes de New Delve City. É só perguntar!
+- **Station Agent, Urnist Porgie:** um velho pantaneiro sorridente e banguela, de jeito simpático. O Agente Porgie conhece os melhores lugares para comer, fazer compras e onde estão escondidas todas as loot boxes de New Delve City. É só perguntar!
   - *Traços:* sociável, opinativo, troca piadas por boatos.
   - *Motivação:* fazer amizade com todo mundo e garantir que todos se divirtam em New Delve City.
 
@@ -200,6 +200,6 @@ A maior e mais movimentada estação de bonde de New Delve City. Como o nome sug
   - Os pale folk estão vasculhando a cidade atrás da argola de nariz roubada de seu melhor amigo, um gargantua chamado Torly.
   - Stagwood Creecher, do Surly Swig, é o ladrão que a pegou, apesar de contar a todo mundo uma história inventada sobre um tirano minotauro de Shrym. A questão é que Stagwood não roubou exatamente a argola: ele só a achou numa caverna depois que o gargantua a espirrou sem querer. Os pale folk, que até pouco tempo moravam na boca de Torly, a procuram desde então, porque era o objeto favorito do amigo.
   - Os pale folk estão fazendo uma bagunça no Great Hob. Há lixo por toda parte, e esse lixo está atraindo kilorats perigosos de Rag Bottom.
-  - Os pale folk também estão entrando escondidos no Surly Swig e desmontando-o aos poucos: fazem furos nas paredes, desconectam as torneiras de rascal cider, roubam os quadros das paredes e até arrancam portas das dobradiças.
+  - Os pale folk também estão entrando escondidos no Surly Swig e desmontando-o aos poucos: fazem furos nas paredes, desconectam as torneiras de sidra de malandro, roubam os quadros das paredes e até arrancam portas das dobradiças.
   - Stagwood não faz ideia de que eles querem a argola, que ele agora usa como cinto, e parece alheio ao perigo.
   - Descobrir a verdade sobre a argola de Stagwood é difícil. Ele não admite e, se forçado ou pressionado, foge para as ruas, onde kilorats aparecem e o perseguem.

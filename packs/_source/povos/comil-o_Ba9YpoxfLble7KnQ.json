@@ -1,0 +1,36 @@
+{
+ "_id": "Ba9YpoxfLble7KnQ",
+ "name": "Comilão",
+ "type": "quirk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/quirk.webp",
+ "folder": "zlPBAg4Vz309nHdx",
+ "system": {
+  "description": "<p>Bugbears têm um apetite insaciável. O PJ gasta uma Ração inteira numa rolagem de Dado de Uso de 1 a 4, em vez de 1 a 2.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "peculiaridade",
+   "povo": "bugbears",
+   "nome_pt": null
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!Ba9YpoxfLble7KnQ"
+}

@@ -1,0 +1,36 @@
+{
+ "_id": "PDkCxAqnPvpkyaxC",
+ "name": "Detector de Metais",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "0yxRtP7naZDELFu6",
+ "system": {
+  "description": "<p><em>Escolha um Equipamento</em></p><p>Garante +1 em Caça ao Tesouro.</p>",
+  "collapsed": true,
+  "source": "Masmorreiro"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio",
+   "classe": "dungeoneer",
+   "grupo": "Escolha um Equipamento"
+  }
+ },
+ "sort": 4,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!PDkCxAqnPvpkyaxC"
+}

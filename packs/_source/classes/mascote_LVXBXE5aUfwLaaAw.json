@@ -1,0 +1,50 @@
+{
+ "_id": "LVXBXE5aUfwLaaAw",
+ "name": "Mascote",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "4hxR48KFcJu0LIUA",
+ "system": {
+  "description": "<p>O Parça Leal tem um mascote: um bicho de estimação leal de sua escolha que o acompanha aonde quer que vá.  Pantachorro: Pode ser montado por PJs Pequenos e tem 5 Espaços de Inventário. Sabe buscar e nadar. @SkillCheck[wilderness]{Teste de Sobrevivência}: Uma vez por Combate, o pantachorro pode desarmar um Capanga ou Bruto.  Jacaruja: Pode alçar voo e responde perguntas de sim ou não. Uma vez por Combate, o jacaruja pode atacar um alvo, causando [[/r 1d10]] de Pavor; o Parça Leal também pode atacar nessa rodada.  Gaturana: Concede +1 em Caça ao Tesouro e é adepta de espionagem, furtividade e se espremer por frestas pequenas.</p>",
+  "collapsed": true,
+  "level": 7,
+  "source": "Parça Leal",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "loyal-chum",
+   "nivel": 7,
+   "nome_pt": null,
+   "auto": {
+    "uso": "combate",
+    "teste": "wilderness",
+    "rolar": [
+     {
+      "rotulo": "Pavor",
+      "formula": "1d10",
+      "tipo": "pavor"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 171,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!LVXBXE5aUfwLaaAw"
+}

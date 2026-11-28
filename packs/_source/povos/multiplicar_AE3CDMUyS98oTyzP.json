@@ -1,0 +1,36 @@
+{
+ "_id": "AE3CDMUyS98oTyzP",
+ "name": "Multiplicar",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "it9mtS4ZHdb0eJVv",
+ "system": {
+  "description": "<p>Cogumelos não perecem por meios normais. Quando o PJ morrer pela primeira vez, ele continua vivo, dividindo-se em dois gogomelos que compartilham a mesma personalidade, pensamentos e motivações. Mecanicamente, o PJ funciona como antes: eles compartilham a Coragem e uma Ação em um Conflito.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "mushrums",
+   "nome_pt": null
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!AE3CDMUyS98oTyzP"
+}

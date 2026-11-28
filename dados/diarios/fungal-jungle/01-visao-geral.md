@@ -1,16 +1,16 @@
 # The Fungal Jungle
 
-Uma vastidão selvagem e inexplorada, a Fungal Jungle fervilha de todo tipo de cogumelo e chapéu-de-sapo. Esse ambiente denso e perigoso é o lar de colônias isoladas de mushrums, que se adaptaram ao ambiente único e criaram uma cultura própria. O chão da selva é coberto por uma variedade de fungos, de árvores de chapéu-de-sapo altíssimas a milhões de esporos bioluminescentes que brilham numa multidão deslumbrante de cores. Sob a copa, criaturas e bichos fúngicos estranhos disputam a sobrevivência, ora predadores, ora presas.
+Uma vastidão selvagem e inexplorada, a Fungal Jungle fervilha de todo tipo de cogumelo e chapéu-de-sapo. Esse ambiente denso e perigoso é o lar de colônias isoladas de gogomelos, que se adaptaram ao ambiente único e criaram uma cultura própria. O chão da selva é coberto por uma variedade de fungos, de árvores de chapéu-de-sapo altíssimas a milhões de esporos bioluminescentes que brilham numa multidão deslumbrante de cores. Sob a copa, criaturas e bichos fúngicos estranhos disputam a sobrevivência, ora predadores, ora presas.
 
-Quanto mais fundo se avança no desconhecido, mais perigosa a Fungal Jungle fica. Muitos aventureiros perdidos se viram dependendo só da própria esperteza ao se perder no famoso Mushroom Maze, onde perigos sem fim espreitam e grandes feras fúngicas vagam. Os mushrums da Fungal Jungle são conhecidos por serem vigilantes, mas nem sempre prestativos com os forasteiros, que podem não ter a mesma esperteza para lutar ou fugir pela vegetação rasteira de micélio esponjoso.
+Quanto mais fundo se avança no desconhecido, mais perigosa a Fungal Jungle fica. Muitos aventureiros perdidos se viram dependendo só da própria esperteza ao se perder no famoso Mushroom Maze, onde perigos sem fim espreitam e grandes feras fúngicas vagam. Os gogomelos da Fungal Jungle são conhecidos por serem vigilantes, mas nem sempre prestativos com os forasteiros, que podem não ter a mesma esperteza para lutar ou fugir pela vegetação rasteira de micélio esponjoso.
 
 Os forasteiros que se aventuraram na Fungal Jungle costumam ter duas opiniões, na mesma medida. Não existe nada parecido em nenhum outro lugar da Land of Eem, e nenhum outro lugar é tão bonito quanto perigoso, enquanto se caminha sob copas coloridas e por trilhas vibrantes onde até o solo se contorce com a maravilha da vida.
 
 ## Conflitos Centrais
 
-- O Darkshroom Clan está ganhando poder, raptando mushrums inocentes e trabalhando para corromper a região inteira espalhando sua praga.
-- Os mushrums de Mycelior estão num ponto de virada, justo quando um vácuo de poder coincide com a cidade abrindo as portas para relações e comércio com forasteiros.
-- Uma facção de mushrums quer manter os forasteiros fora da Fungal Jungle, enquanto os dungeoneers querem construir infraestrutura para um acesso e uma viagem mais rápidos e fáceis.
+- O Darkshroom Clan está ganhando poder, raptando gogomelos inocentes e trabalhando para corromper a região inteira espalhando sua praga.
+- Os gogomelos de Mycelior estão num ponto de virada, justo quando um vácuo de poder coincide com a cidade abrindo as portas para relações e comércio com forasteiros.
+- Uma facção de gogomelos quer manter os forasteiros fora da Fungal Jungle, enquanto os masmorreiros querem construir infraestrutura para um acesso e uma viagem mais rápidos e fáceis.
 
 ## Assentamentos
 

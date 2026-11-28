@@ -1,0 +1,36 @@
+{
+ "_id": "oyKAn0T326cg93va",
+ "name": "Assuntos Inacabados",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "F00mPsyghcV1gVxQ",
+ "system": {
+  "description": "<p>Esqueletos frequentemente anseiam por amarrar as pontas soltas de seu passado. O PJ tem uma Missão Pessoal adicional relacionada ao seu passado misterioso.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "skeletons",
+   "nome_pt": null
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!oyKAn0T326cg93va"
+}

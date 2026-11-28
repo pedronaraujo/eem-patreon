@@ -5,7 +5,7 @@
  "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
  "folder": "chtIeKLAsfI5UOGu",
  "system": {
-  "description": "<p>@SkillCheck[realms]{Teste de Terras}: Uma vez por sessão, o Unicorn pode contatar uma pessoa específica (se ela estiver dormindo) ou visitar um local pelo reino dos sonhos. O ambiente onírico é nebuloso e imperfeito e dura apenas alguns minutos.</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> O grupo está numa missão para salvar sua amiga, uma knight-errant chamada Hada, das entranhas de uma masmorra de Felmog.</p><p><strong>Solução do PJ.</strong> “Vou tentar contatar Hada à noite. Quero perguntar se ela descobriu algo sobre os captores e também vou tentar reconhecer o lugar.”</p></blockquote>",
+  "description": "<p>@SkillCheck[realms]{Teste de Terras}: Uma vez por sessão, o Unicorn pode contatar uma pessoa específica (se ela estiver dormindo) ou visitar um local pelo reino dos sonhos. O ambiente onírico é nebuloso e imperfeito e dura apenas alguns minutos.</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> O grupo está numa missão para salvar sua amiga, uma cavaleira errante chamada Hada, das entranhas de uma masmorra de Felmog.</p><p><strong>Solução do PJ.</strong> “Vou tentar contatar Hada à noite. Quero perguntar se ela descobriu algo sobre os captores e também vou tentar reconhecer o lugar.”</p></blockquote>",
   "collapsed": true,
   "level": 8,
   "source": "Unicorn",

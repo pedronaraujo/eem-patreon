@@ -1,13 +1,13 @@
 # Far Village
 
-*Fan'wurb'taba.* Essa vila mushrum afastada e sonolenta é um assentamento irmão de Mycelior, fundado depois que um grupo de exploradores decidiu não voltar para a cidade. Lar de agricultores e artesãos, a vila continua desde então uma comunidade pequena, unida e de muitas gerações. Mas com o alvorecer da Era das Masmorras, muitos exploradores dos Under Mucklands, ansiosos para criar relações com os mushrums, acharam na Far Village um ótimo ponto de partida para explorar mais a pouco conhecida Fungal Jungle. Os moradores receberam bem os forasteiros, e muitos dungeoneers acabaram se instalando na Far Village pela beleza e pela comunidade amigável.
+*Fan'wurb'taba.* Essa vila gogomela afastada e sonolenta é um assentamento irmão de Mycelior, fundado depois que um grupo de exploradores decidiu não voltar para a cidade. Lar de agricultores e artesãos, a vila continua desde então uma comunidade pequena, unida e de muitas gerações. Mas com o alvorecer da Era das Masmorras, muitos exploradores dos Under Mucklands, ansiosos para criar relações com os gogomelos, acharam na Far Village um ótimo ponto de partida para explorar mais a pouco conhecida Fungal Jungle. Os moradores receberam bem os forasteiros, e muitos masmorreiros acabaram se instalando na Far Village pela beleza e pela comunidade amigável.
 
 ::: tabela Sons e Visões: Far Village | 1d6
-- Um agricultor mushrum empurra um carrinho com uma pastinaca gigante.
-- Um dungeoneer boggart aposentado acende um cachimbo comprido de madeira enquanto se ajeita numa cadeira de balanço.
-- O juiz de um concurso de cultivo de chapéus-de-sapo prende uma fita azul no colete de um mushrum radiante.
-- Crianças mushrum perseguem com uma rede um spongosaur filhote que estava embaixo de uma varanda.
-- Um dungeoneer moledwerp pede o caminho para as Crystal Caverns a dois mushrums veteranos, que avisam para ele ficar longe.
+- Um agricultor gogomelo empurra um carrinho com uma pastinaca gigante.
+- Um masmorreiro pantaneiro aposentado acende um cachimbo comprido de madeira enquanto se ajeita numa cadeira de balanço.
+- O juiz de um concurso de cultivo de chapéus-de-sapo prende uma fita azul no colete de um gogomelo radiante.
+- Crianças gogomelo perseguem com uma rede um spongosaur filhote que estava embaixo de uma varanda.
+- Um masmorreiro moledwerp pede o caminho para as Crystal Caverns a dois gogomelos veteranos, que avisam para ele ficar longe.
 - Um cartógrafo goblin desenha com todo o cuidado o mapa da Far Village.
 :::
 
@@ -18,7 +18,7 @@
 
 ## Personagens
 
-- **Tyla'lyn'danda'pok:** prefeita da Far Village. A mushrum de meia-idade é dona do maior lote de terra cultivável da comunidade e é famosa pelas pastinacas. Os moradores dizem que ela tem mão boa para plantas, e Tyla atribui isso a uma lenda de que o solo da Far Village é encantado.
+- **Tyla'lyn'danda'pok:** prefeita da Far Village. A gogomela de meia-idade é dona do maior lote de terra cultivável da comunidade e é famosa pelas pastinacas. Os moradores dizem que ela tem mão boa para plantas, e Tyla atribui isso a uma lenda de que o solo da Far Village é encantado.
   - *Traços:* simpática, adora um boato, antipatia forte por tipos guerreiros.
   - *Motivação:* investigar a lenda do solo encantado da Far Village, agora que seu sucesso como agricultora está sob o olhar desconfiado dos vizinhos.
 - **Arfur Shoonk:** um moledwerp de terceira geração na vila, Arfur é um agricultor atarracado, de cara rabugenta, que insiste que Tyla está de algum jeito roubando os nutrientes do solo dos outros agricultores da Far Village.
@@ -29,8 +29,8 @@
   - *Motivação:* fugir das sombras escuras da mente, que ele não faz ideia de que são o Neverwas.
 - **Rek:** parecendo estar em vários lugares ao mesmo tempo, Rek é na verdade o alter ego de vários membros do Darkshroom Clan, um disfarce que usam para manipular as pessoas a causar confusão e semear discórdia. De chapéu preto e sempre se esgueirando nas sombras, Rek criou a Shadowcap Brigade para avançar os objetivos do Darkshroom Clan de jeitos mais sutis que sequestro e canibalismo.
   - *Traços:* misterioso, implacável, olhos mortos.
-  - *Motivação:* manipular mushrums influenciáveis para desmanchar o tecido da sociedade.
-- **Gork:** um wug despretensioso que anda pela vila nos últimos dias. Gork é, na verdade, uma espécie de bruxo que morava nos Mucklands, mas se cansou do excesso de gente e de comércio. Então se retirou para a Fungal Jungle, só para descobrir que dungeoneers e exploradores ameaçam se infiltrar nesse lugar de beleza e solidão. Mesmo não sendo mushrum, Gork foi recrutado pela Shadowcap Brigade, que compartilha da sua ideologia.
+  - *Motivação:* manipular gogomelos influenciáveis para desmanchar o tecido da sociedade.
+- **Gork:** um pantalão despretensioso que anda pela vila nos últimos dias. Gork é, na verdade, uma espécie de bruxo que morava nas Terras Cacas, mas se cansou do excesso de gente e de comércio. Então se retirou para a Fungal Jungle, só para descobrir que masmorreiros e exploradores ameaçam se infiltrar nesse lugar de beleza e solidão. Mesmo não sendo gogomelo, Gork foi recrutado pela Shadowcap Brigade, que compartilha da sua ideologia.
   - *Traços:* desiludido, agitador, ama a natureza.
   - *Motivação:* criar um exército de {{Bogsnap|bogsnaps}} para manter os intrusos fora da Fungal Jungle.
 
@@ -39,7 +39,7 @@
 - **Beneath the Enchanted Ground (Derring-Do):** Tyla nunca acreditou de verdade nos boatos de que sua fazenda ficava num lugar encantado. Mas ultimamente ela passou a acreditar e quer ir a fundo nisso. Ela descobriu uma pequena caverna e pede que alguém mais corajoso a explore e veja se os boatos são verdade.
   - A fazenda de Tyla foi construída sobre uma nascente onde uma pedra mágica chamada Blooming Stone foi parar, e agora ela impregna a propriedade inteira com solo mágico. É tão potente que tudo cresce lindamente, mas o lado ruim é que a pedra suga a energia da vila em volta.
   - A pedra mágica está na masmorra The Enchanted Cave.
-  - Um bruxo wug chamado Gork está atrás da pedra, na esperança de usá-la para cultivar uma safra de {{Bogsnap|bogsnaps}} e defender a Fungal Jungle dos forasteiros. Gork também está juntando um grupo de mushrums que pensam como ele e querem manter gente nova fora da região.
+  - Um bruxo pantalão chamado Gork está atrás da pedra, na esperança de usá-la para cultivar uma safra de {{Bogsnap|bogsnaps}} e defender a Fungal Jungle dos forasteiros. Gork também está juntando um grupo de gogomelos que pensam como ele e querem manter gente nova fora da região.
 - **The Root of All Weevils (Hijinks):** os depósitos de comida da Far Village estão sitiados por um exército literal de gorgulhos. E Arfur Shoonk não faz "a mais pálida ideia!" de onde eles vêm. Ele pede ajuda para exterminá-los e garantir que parem de marchar. Os estoques de comida são preciosos para os moradores e, sem eles, vão passar apuros quando a neve cintilante subir do Shimmering Shar.
   - Os gorgulhos são comuns em tudo, menos na quantidade! Explorar um pouco os arredores revela um barril rachado com a palavra "Gorgulhos" marcada a fogo na madeira.
     - O barril foi trazido por um bruxo chamado Gork, que quer expulsar a população da Fungal Jungle por qualquer meio. Mas Gork sumiu (está na masmorra The Enchanted Cave, cultivando um exército de bogsnaps em Sporespire, ou já foi derrotado). Seja como for, os PJs precisam dar um fim nos gorgulhos.
@@ -68,8 +68,8 @@ Raízes gigantes de pastinaca e teias de micélio de cogumelo pendem do teto com
 
 Uma encosta traiçoeiramente íngreme com pedras serrilhadas que se projetam como degraus, que só uma aranha conseguiria descer com graça.
 
-- Um {{Dungeonous Crab|dungeonous crab}} anda pelo teto, fechando as pinças na direção de um wug que escala.
-- O bruxo wug chamado Gork está sofrendo para descer os degraus. Ele pede ajuda, explicando que está investigando a terra mágica e preocupado que ela possa ser amaldiçoada. É mentira: Gork está atrás da Blooming Stone.
+- Um {{Dungeonous Crab|dungeonous crab}} anda pelo teto, fechando as pinças na direção de um pantalão que escala.
+- O bruxo pantalão chamado Gork está sofrendo para descer os degraus. Ele pede ajuda, explicando que está investigando a terra mágica e preocupado que ela possa ser amaldiçoada. É mentira: Gork está atrás da Blooming Stone.
 - Se Gork for salvo, ele se junta ao grupo dos PJs, a contragosto.
 
 ### Área 4: The Quaking Quag
@@ -87,13 +87,13 @@ Um riacho subterrâneo pequeno e gotejante divide uma câmara larga, vermelha da
 
 - O que parecem pedras no riacho são, na verdade, um par de {{Slagmuncher|slagmunchers}} (N2-B) adormecidos, que pegaram no sono se banqueteando com os ricos depósitos de ferro que escorrem da Área 4.
 - Há 1d6 Componentes Elementais dos dois lados da margem do riacho.
-- Se Gork estiver presente, ele explica que a Fungal Jungle é cheia de lugares maravilhosos como este, uma natureza selvagem de verdade, habitada só por alguns nativos, como os mushrums. Gork odeia dungeoneers, exploradores e magnatas pelo que fizeram com os Mucklands, e diz que pretende impedir que isso aconteça com a Fungal Jungle.
+- Se Gork estiver presente, ele explica que a Fungal Jungle é cheia de lugares maravilhosos como este, uma natureza selvagem de verdade, habitada só por alguns nativos, como os gogomelos. Gork odeia masmorreiros, exploradores e magnatas pelo que fizeram com as Terras Cacas, e diz que pretende impedir que isso aconteça com a Fungal Jungle.
 
 ### Área 6: The Sparkling Spring
 
 Apesar de todo o depósito de ferro enferrujado, uma nascente cristalina faz um som de risadinha ao jorrar do chão para uma piscina na altura do joelho.
 
-- Flores raras da superfície brotam em volta da borda da piscina. Cultivar essas flores nas Underlands, sem sol, seria impossível. A nascente é mágica.
+- Flores raras da superfície brotam em volta da borda da piscina. Cultivar essas flores nas Subterras, sem sol, seria impossível. A nascente é mágica.
 - No centro da nascente há uma pedra prateada reluzente. É a Blooming Stone, e sua presença pode curar terras corrompidas e transformar terras férteis num paraíso superfértil. Mas há um preço: a pedra se alimenta do ambiente em volta para isso, cobrando um preço enorme do ecossistema.
 - Gork corre para a pedra. Se questionado, tenta convencer a todos de que vai levá-la para a Far Village.
   - Se confrontado, Gork tenta pegar a pedra por qualquer meio. Ele revela que veio para a Fungal Jungle fugir das pessoas. Mas agora a população crescente está sujando a natureza. Ele pretende fazer algo a respeito, usando a Blooming Stone para cultivar um exército de {{Bogsnap|bogsnaps}}. O povo vai pensar duas vezes antes de entrar na selva.

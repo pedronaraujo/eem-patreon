@@ -1,0 +1,49 @@
+{
+ "_id": "lG26MbBKU22znKk5",
+ "name": "Presença Vigorante",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "6XkEx91gF3is2uMX",
+ "system": {
+  "description": "<p>A mera presença do Bardo é inspiradora e reconfortante. Vigorar cura +1 de Coragem. Qualquer aliado que precise Desafiar a Morte na presença do Bardo ganha +1 no Teste. A cada sessão, Vigore o grupo inteiro em [[/r 2d6]] de Coragem.</p>",
+  "collapsed": true,
+  "level": 9,
+  "source": "Bardo",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "bard",
+   "nivel": 9,
+   "nome_pt": null,
+   "auto": {
+    "uso": "cada_sessao",
+    "rolar": [
+     {
+      "rotulo": "Cura",
+      "formula": "2d6",
+      "tipo": "cura"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 190,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!lG26MbBKU22znKk5"
+}

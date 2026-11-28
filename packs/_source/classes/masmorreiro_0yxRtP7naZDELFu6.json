@@ -1,0 +1,23 @@
+{
+ "_id": "0yxRtP7naZDELFu6",
+ "name": "Masmorreiro",
+ "type": "Item",
+ "folder": "HiOO4BrovbgldCly",
+ "sorting": "m",
+ "sort": 1,
+ "color": null,
+ "description": "",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!folders!0yxRtP7naZDELFu6"
+}

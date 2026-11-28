@@ -9,7 +9,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Pescadores boggarts remam embaixo de enormes colunas de madeira que sustentam um barraquinho.",
+   "description": "Pescadores pantaneiros remam embaixo de enormes colunas de madeira que sustentam um barraquinho.",
    "weight": 1,
    "range": [
     1,
@@ -24,7 +24,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Um fiscal da Lagoonie Port Authority apita para um boggle que pesca com bananas de dinamite.",
+   "description": "Um fiscal da Lagoonie Port Authority apita para um boblin que pesca com bananas de dinamite.",
    "weight": 1,
    "range": [
     2,

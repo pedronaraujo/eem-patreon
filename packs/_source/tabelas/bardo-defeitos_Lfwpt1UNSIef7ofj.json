@@ -1,0 +1,119 @@
+{
+ "_id": "Lfwpt1UNSIef7ofj",
+ "name": "Bardo: Defeitos",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "6uJQjlDl8xwOHDIJ",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Distrair-se num momento inoportuno.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Lfwpt1UNSIef7ofj.6uJQjlDl8xwOHDIJ"
+  },
+  {
+   "_id": "MClium49gMr7B8Ox",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Deixar o ciúme me vencer.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Lfwpt1UNSIef7ofj.MClium49gMr7B8Ox"
+  },
+  {
+   "_id": "Q9LqMey6flwO9v7T",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Apaixonar-se por um PNJ.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Lfwpt1UNSIef7ofj.Q9LqMey6flwO9v7T"
+  },
+  {
+   "_id": "Cs8DbHTqEf2YmJPs",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Insultar um PNJ importante.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Lfwpt1UNSIef7ofj.Cs8DbHTqEf2YmJPs"
+  },
+  {
+   "_id": "hDqbiZ4Lm2w7VN0A",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Deixar escapar um segredo.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Lfwpt1UNSIef7ofj.hDqbiZ4Lm2w7VN0A"
+  },
+  {
+   "_id": "GLgCEBxAEnYe9zW5",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Falar algo sem pensar.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Lfwpt1UNSIef7ofj.GLgCEBxAEnYe9zW5"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "eGHPV8Jlv7kNYfR6",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!Lfwpt1UNSIef7ofj"
+}

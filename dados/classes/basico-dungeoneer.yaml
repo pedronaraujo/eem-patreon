@@ -11,7 +11,7 @@ coragem:
   atributo: vim
 pavor: d8
 beneficios:
-- grupo: Choose an Underling
+- grupo: 'Escolha um Subordinado'
   escolha: 1
   intro: Masmorreiros têm um subordinado PNJ com nome (também conhecido como estagiário ou novato). O subordinado segue o Masmorreiro por aí e
     (talvez de má vontade) obedece ordens. Ele tem +1 em um Atributo e suas Perícias associadas, mas –3 em todo o resto. Tem 1 de Coragem e não
@@ -19,25 +19,31 @@ beneficios:
   itens:
   - id: brawny
     nome: Brawny
+    nome_pt: 'Fortão'
     texto: +1 Vigor
   - id: sneaky
     nome: Sneaky
+    nome_pt: 'Furtivo'
     texto: +1 Pujança
   - id: brainy
     nome: Brainy
+    nome_pt: 'Cerebral'
     texto: +1 Saber
-- grupo: Choose Gear
+- grupo: 'Escolha um Equipamento'
   escolha: 1
   intro: Todo Masmorreiro leva o equipamento adequado para aventura e exploração.
   itens:
   - id: maps
     nome: Maps
+    nome_pt: 'Mapas'
     texto: Garante +1 em Testes de Viagem.
   - id: metal-detector
     nome: Metal Detector
+    nome_pt: 'Detector de Metais'
     texto: Garante +1 em Caça ao Tesouro.
   - id: delving-tools
     nome: Delving Tools
+    nome_pt: 'Ferramentas de Exploração'
     texto: 'No início da sessão, o Masmorreiro sempre tem equipamento básico de exploração que não ocupa Espaços de Inventário: corda, tocha,
       vara de três metros, pá, picareta.'
 habilidades:

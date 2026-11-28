@@ -1,0 +1,36 @@
+{
+ "_id": "QoHJrgp23FNnkmnP",
+ "name": "Alegrar o Clima",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "4hxR48KFcJu0LIUA",
+ "system": {
+  "description": "<p><em>Escolha um Parça de Verdade</em></p><p>Diga algo engraçado ou gentil para curar o Parça de Verdade em [[/r 1d12]].</p>",
+  "collapsed": true,
+  "source": "Parça Leal"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio",
+   "classe": "loyal-chum",
+   "grupo": "Escolha um Parça de Verdade"
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!QoHJrgp23FNnkmnP"
+}

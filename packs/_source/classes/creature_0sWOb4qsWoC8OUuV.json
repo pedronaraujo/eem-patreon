@@ -5,7 +5,7 @@
  "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
  "folder": "5D6XSIPSxLKX3NZ0",
  "system": {
-  "description": "<p><em>Choose a Familiar</em></p><p>(Pequeno/Povo — imp, kobold, homunculus etc.) Uma vez por sessão, rerrole um @SkillCheck[lore]{Teste de Conhecimento}, Busca ou Gambiarra.</p>",
+  "description": "<p><em>Escolha um Familiar</em></p><p>(Pequeno/Povo — diabrete, kobold, homunculus etc.) Uma vez por sessão, rerrole um @SkillCheck[lore]{Teste de Conhecimento}, Busca ou Gambiarra.</p>",
   "collapsed": true,
   "source": "Witch"
  },
@@ -14,7 +14,7 @@
   "eem-patreon": {
    "tipo": "beneficio",
    "classe": "witch",
-   "grupo": "Choose a Familiar",
+   "grupo": "Escolha um Familiar",
    "auto": {
     "uso": "sessao",
     "rerrolar": true

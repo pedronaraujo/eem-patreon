@@ -5,7 +5,7 @@
  "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
  "folder": "chtIeKLAsfI5UOGu",
  "system": {
-  "description": "<p><em>Choose a Hair Color</em></p><p>O Unicorn pode gastar 5 de Coragem para fazer uma Ação ou Movimento adicional numa rodada de Conflito (uma vez por rodada).</p>",
+  "description": "<p><em>Escolha uma Cor de Crina</em></p><p>O Unicorn pode gastar 5 de Coragem para fazer uma Ação ou Movimento adicional numa rodada de Conflito (uma vez por rodada).</p>",
   "collapsed": true,
   "source": "Unicorn"
  },
@@ -14,7 +14,7 @@
   "eem-patreon": {
    "tipo": "beneficio",
    "classe": "unicorn",
-   "grupo": "Choose a Hair Color",
+   "grupo": "Escolha uma Cor de Crina",
    "auto": {
     "rolar": [
      {

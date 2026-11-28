@@ -31,7 +31,7 @@ beneficios:
           O Wizard pode gastar 2 de Coragem para adicionar uma palavra rúnica a um feitiço além do seu Combo Máximo,
           ou para aumentar em +1 um Teste de feitiço de palavras rúnicas antes da rolagem (bônus máximo de +3).
         auto: {rolar: [{rotulo: "Gastar 2 de Coragem", formula: "2", tipo: gasto_coragem}]}
-  - grupo: Choose an Origin
+  - grupo: 'Escolha uma Origem'
     escolha: 1
     intro: O potencial mágico está dentro de todos os Wizards, mas alguns têm mais ajuda do que outros para despertá-lo.
     itens:
@@ -53,7 +53,7 @@ beneficios:
           O Wizard tem um Aliado mentor adicional que vive num lugar remoto. Escolha uma palavra rúnica Inicial.
           Teste de Conhecimento: Uma vez por sessão, o Wizard pode se lembrar de um ensinamento do mentor para ajudá-lo no presente.
         auto: {uso: sessao, teste: lore}
-  - grupo: Choose a Virtue
+  - grupo: 'Escolha uma Virtude'
     escolha: 1
     intro: O poder de um Wizard de manejar magia vem de uma forte conexão com seu eu interior.
     itens:

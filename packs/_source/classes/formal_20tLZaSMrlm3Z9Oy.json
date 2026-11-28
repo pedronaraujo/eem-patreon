@@ -5,7 +5,7 @@
  "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
  "folder": "WJTgqMRPiHzl1QVG",
  "system": {
-  "description": "<p><em>Choose a Wardrobe</em></p><p>Capangas atacam outros PJs antes do Tycoon, se possível.</p>",
+  "description": "<p><em>Escolha um Guarda-roupa</em></p><p>Capangas atacam outros PJs antes do Tycoon, se possível.</p>",
   "collapsed": true,
   "source": "Tycoon"
  },
@@ -14,7 +14,7 @@
   "eem-patreon": {
    "tipo": "beneficio",
    "classe": "tycoon",
-   "grupo": "Choose a Wardrobe",
+   "grupo": "Escolha um Guarda-roupa",
    "auto": {
     "passivo": true
    }

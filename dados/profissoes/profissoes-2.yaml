@@ -27,7 +27,7 @@
   graus:
     - {id: good-harvest, nome: Good Harvest, texto: "Uma vez por sessão, o Farmer pode alimentar todo o grupo. Além disso, no início de cada sessão, o Farmer rola um Componente de Erva e um de Fera aleatórios.", auto: {uso: sessao}}
     - {id: wrangler, nome: Wrangler, texto: "O Farmer pode tentar Amansar um bicho com Amansar 0. Uma vez por sessão, ganhe Vantagem para Amansar um bicho, OU tente laçar um alvo e deixá-lo Enredado.", auto: {uso: sessao, condicao_alvo: {6: entangled, 9: entangled, 12: entangled}}}
-    - {id: herder, nome: Herder, texto: "O Farmer tem galinhas, ovelhas, cabras, uma mula de carga (+10 de Inventário) e um doggart pastor. Nenhum pode entrar em construções ou masmorras, mas ficam seguros do lado de fora. Todos os animais do grupo são bem alimentados pelo Farmer. Teste de Sobrevivência: Uma vez por sessão, solte o rebanho para causar caos numa área, até dentro de uma construção.", auto: {uso: sessao, teste: wilderness, efeitos: [{key: system.inventory.max, type: add, value: 10}]}}
+    - {id: herder, nome: Herder, texto: "O Farmer tem galinhas, ovelhas, cabras, uma mula de carga (+10 de Inventário) e um pantachorro pastor. Nenhum pode entrar em construções ou masmorras, mas ficam seguros do lado de fora. Todos os animais do grupo são bem alimentados pelo Farmer. Teste de Sobrevivência: Uma vez por sessão, solte o rebanho para causar caos numa área, até dentro de uma construção.", auto: {uso: sessao, teste: wilderness, efeitos: [{key: system.inventory.max, type: add, value: 10}]}}
 - id: fisher
   nome: Fisher
   graus:
@@ -40,7 +40,7 @@
         - "3. Barbecuda. Componente: Barbecuda. BBQ Barbecuda (Culinária): Aguente calor extremo por um dia e ganhe +5 de Bloqueio contra Pavor de fogo e calor por 1 hora."
         - "4. Bubblegoose. Componente: Bubblegoose Venom. Swell Juice (Alquimia): Aplique numa arma. Num Acerto 6+, o membro do alvo incha como um balão; o membro afetado flutua na água e não pode ser usado por 1d4 horas."
         - "5. Lightning Eel. Componente: Lightning Sac. Traço de Arma [Lightning] (Manufatura): Combine com qualquer receita de arma flexível. Efeito: a arma ganha o traço [lightning] — cause +1d4 de Pavor, mas numa Falha Crítica quem empunha sofre 4 de Pavor."
-        - "6. Kraken. Componente: Kraken Ink. Amnesia Soda (Culinária): Combine com rascal cider. Apaga as últimas 2d6 horas de memória de quem bebe."
+        - "6. Kraken. Componente: Kraken Ink. Amnesia Soda (Culinária): Combine com sidra de malandro. Apaga as últimas 2d6 horas de memória de quem bebe."
       auto: {uso: sessao, rolar: [{rotulo: Peixe raro, formula: 1d6, tipo: generico}]}
     - {id: hook-line-and-sinker, nome: "Hook, Line, And Sinker", texto: "Teste de Agilidade: Uma vez por sessão, o Fisher pode fisgar um item (ou Adversário aquático) com a linha de pesca e puxá-lo (até Longa distância). Em Combate, é só até Média distância e o Teste sofre Desvantagem. Adversários fisgados ficam Enredados.", auto: {uso: sessao, teste: nimbleness, condicao_alvo: {6: entangled, 9: entangled, 12: entangled}}}
     - id: strange-find

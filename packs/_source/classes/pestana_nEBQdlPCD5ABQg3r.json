@@ -1,0 +1,51 @@
+{
+ "_id": "nEBQdlPCD5ABQg3r",
+ "name": "Pestana",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "6XkEx91gF3is2uMX",
+ "system": {
+  "description": "<p>O poder de uma performance intensa e virtuosa não é algo com que se brinca. @SkillCheck[intimidate]{Teste de Intimidação}: Uma vez por Combate, em um 6+, cause [[/r 4d4]] de Pavor a um Adversário.</p>",
+  "collapsed": true,
+  "level": 7,
+  "source": "Bardo",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "bard",
+   "nivel": 7,
+   "nome_pt": null,
+   "auto": {
+    "uso": "combate",
+    "teste": "intimidate",
+    "alvo_min": 6,
+    "rolar": [
+     {
+      "rotulo": "Pavor",
+      "formula": "4d4",
+      "tipo": "pavor"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 170,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!nEBQdlPCD5ABQg3r"
+}

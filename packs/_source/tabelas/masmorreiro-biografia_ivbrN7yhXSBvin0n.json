@@ -1,0 +1,119 @@
+{
+ "_id": "ivbrN7yhXSBvin0n",
+ "name": "Masmorreiro: Biografia",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Por que você decidiu se tornar um Masmorreiro?</p>",
+ "results": [
+  {
+   "_id": "3YGFGdXEwLNgaMGO",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Quero ganhar renome como aventureiro, quem sabe até entrar no Hall da Fama da Revista do Masmorreiro um dia.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ivbrN7yhXSBvin0n.3YGFGdXEwLNgaMGO"
+  },
+  {
+   "_id": "1ygiUmXrWCUhFEz5",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Que jeito melhor de descobrir um tesouro perdido e ficar rico? Com certeza é melhor que ter um emprego de verdade!",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ivbrN7yhXSBvin0n.1ygiUmXrWCUhFEz5"
+  },
+  {
+   "_id": "ARHmrkfKXAeK7dM2",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Trabalhei por um tempo na Fossos e Covis Subterrâneos Ltda., mas me cansei da competição acirrada e decidi seguir sozinho.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ivbrN7yhXSBvin0n.ARHmrkfKXAeK7dM2"
+  },
+  {
+   "_id": "l1S0OJzaXPcwsp6w",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Há muitas vistas incríveis para contemplar nas Terras de Eem, e quero vê-las em primeira mão.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ivbrN7yhXSBvin0n.l1S0OJzaXPcwsp6w"
+  },
+  {
+   "_id": "fvcBjNdLt1hQzSOQ",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Há muito a ser aprendido com relíquias antigas, mais do que qualquer livro de história comum pode ensinar.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ivbrN7yhXSBvin0n.fvcBjNdLt1hQzSOQ"
+  },
+  {
+   "_id": "hWdXVTux1ptYUAWh",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Quando criança, me matriculei na Academia de Masmorreiros para aprender a ser um explorador e um dia transmitir meu conhecimento a uma nova geração.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ivbrN7yhXSBvin0n.hWdXVTux1ptYUAWh"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "EyssgPyUxxUt7dI1",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!ivbrN7yhXSBvin0n"
+}

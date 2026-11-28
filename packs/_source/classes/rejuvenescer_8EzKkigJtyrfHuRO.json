@@ -1,0 +1,42 @@
+{
+ "_id": "8EzKkigJtyrfHuRO",
+ "name": "Rejuvenescer",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "moImMVw87m1wH0Os",
+ "system": {
+  "description": "<p>O toque do Gnomo é restaurador. Uma vez por sessão, fora de Conflito, toque alguém para curar [[/r 1d12]] + Nível de Coragem.</p>",
+  "collapsed": true,
+  "level": 8,
+  "source": "Gnomo",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "gnome",
+   "nivel": 8,
+   "nome_pt": null,
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 181,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!8EzKkigJtyrfHuRO"
+}

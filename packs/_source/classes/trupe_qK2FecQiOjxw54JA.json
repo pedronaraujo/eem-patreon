@@ -1,0 +1,43 @@
+{
+ "_id": "qK2FecQiOjxw54JA",
+ "name": "Trupe",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "6XkEx91gF3is2uMX",
+ "system": {
+  "description": "<p>O Bardo já se apresentou por todas as terras, estabelecendo uma rede de colegas artistas. @SkillCheck[realms]{Teste de Terras}: Uma vez por sessão, recrute a ajuda de um bardo PNJ, uma trupe de bardos ou qualquer pessoa ligada ao meio artístico.</p>",
+  "collapsed": true,
+  "level": 5,
+  "source": "Bardo",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "bard",
+   "nivel": 5,
+   "nome_pt": null,
+   "auto": {
+    "uso": "sessao",
+    "teste": "realms"
+   }
+  }
+ },
+ "sort": 151,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!qK2FecQiOjxw54JA"
+}

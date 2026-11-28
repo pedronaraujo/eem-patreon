@@ -5,7 +5,7 @@
  "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
  "folder": "3bdNQt0ExHRxqfG4",
  "system": {
-  "description": "<p>O Blacksmith tem uma forja móvel, como na Habilidade do Loyal Chum. Se um Loyal Chum pegar esta Habilidade e Mobile Forge, a forja ganha +10 Espaços de Inventário para Materiais, e ele pode reduzir em uma hora o tempo de fabricação de um item para cada Turno de Viagem que passar viajando.</p>",
+  "description": "<p>O Blacksmith tem uma forja móvel, como na Habilidade do Parça Leal. Se um Parça Leal pegar esta Habilidade e Mobile Forge, a forja ganha +10 Espaços de Inventário para Materiais, e ele pode reduzir em uma hora o tempo de fabricação de um item para cada Turno de Viagem que passar viajando.</p>",
   "collapsed": true,
   "level": null,
   "source": "Blacksmith (Profissão 2)",

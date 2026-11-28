@@ -5,16 +5,16 @@
  "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
  "folder": "1TJ5tyNVkf7yDrS1",
  "system": {
-  "description": "<p><em>Choose Equipment</em></p><p>[sortudo].</p>",
+  "description": "<p><em>Escolha um Equipamento</em></p><p>[sortudo].</p>",
   "collapsed": true,
-  "source": "Knight-Errant"
+  "source": "Cavaleiro Errante"
  },
  "effects": [],
  "flags": {
   "eem-patreon": {
    "tipo": "beneficio",
    "classe": "knight-errant",
-   "grupo": "Choose Equipment"
+   "grupo": "Escolha um Equipamento"
   }
  },
  "sort": 2,

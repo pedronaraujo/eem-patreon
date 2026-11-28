@@ -1,0 +1,177 @@
+{
+ "_id": "ymDGsmbB8MMxmp8n",
+ "name": "Bardo",
+ "pages": [
+  {
+   "_id": "B6BRA3isNGaJ3kfx",
+   "name": "Visão geral",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<img src=\"systems/land-of-eem-rpg/assets/art/bard.png\" style=\"float:right;max-width:40%;border:none\"><p>Músicos de voz doce, contadores de histórias eloquentes e curandeiros de corações, Bardos sentem-se mais em casa conversando, enganando e inspirando do que trocando aço com Adversários.</p><p>Jogue com um Bardo se você quer ser carismático, criativo e o curandeiro do grupo.</p><p><strong>Coragem:</strong> 12+Tino &nbsp; <strong>Pavor:</strong> 1d4</p><p><em>Fonte: Livro Básico</em></p>"
+   },
+   "sort": 0,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!ymDGsmbB8MMxmp8n.B6BRA3isNGaJ3kfx",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "dx5GotN2sIhHiiFx",
+   "name": "Benefícios",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>A Música do Bardo</h2><p>Todo Bardo compartilha os dois Benefícios a seguir:</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.GB3yRNaZ3yo2rUrt]{Vigorar}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.5yesYDOSosDeFJBP]{Canções de Batalha}</p><h2>Escolha um Instrumento</h2><p>Bardos podem usar qualquer instrumento, mas começam o jogo sendo excepcionais com um tipo específico.</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.Hg5vL22keFLLroma]{Instrumento de Corda}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.EGHfW1jOQJr5SR9q]{Instrumento de Percussão}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.oGq5OuJ0Guz7rpRd]{Instrumento de Sopro (Madeira/Metal)}</p><h2>Escolha um Talento</h2><p>Todo Bardo é excepcional em uma faceta das artes performáticas.</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.gGGRxmudk1BHBDH1]{Músico}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.Jka3dWrrM9Jwxi5H]{Contador de Histórias}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.at1z1bQ5EqNtWE9c]{Artista}</p>"
+   },
+   "sort": 100000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!ymDGsmbB8MMxmp8n.dx5GotN2sIhHiiFx",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "L6jQ0RgxTSbZxPzC",
+   "name": "Habilidades",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Nível 1</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.3TIr0JC7OKtOTPD5]{Narrador}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.YtVpneKwjRJVYgaB]{Cantiga}</p><h2>Nível 2</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.B7ycdzlplqAgjyLI]{Boas-Novas}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.XFtYi7lclr86bzkF]{Fofoca}</p><h2>Nível 3</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.CIleDIzRV8tw0fjO]{Reagrupar}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.ddmpI8MtVhewKBgL]{Zaragateiro}</p><h2>Nível 4</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.XU7pikc6HzXGl5Sl]{Ode}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.krjdK2Z59Ra5ic36]{Amizade Instantânea}</p><h2>Nível 5</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.IsM6sjRxiibca5b3]{Famoso}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.qK2FecQiOjxw54JA]{Trupe}</p><h2>Nível 6</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.jUSeHUP9VMxwKBjR]{Na Ponta Da Língua}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.EmbeDKCjrsBZdSyC]{Canções De Acampamento}</p><h2>Nível 7</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.nEBQdlPCD5ABQg3r]{Pestana}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.xmQWkDv1bnzTI1V6]{Solo Épico}</p><h2>Nível 8</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.WNAZE6AW7IzxXDgU]{Relíquia Das Antigas}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.B2myyO96yucKa5ka]{Grito De Glória}</p><h2>Nível 9</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.lG26MbBKU22znKk5]{Presença Vigorante}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.BmJtmm2GRI8HZTPm]{Canção Das Antigas}</p><h2>Nível 10</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.SfGSTU0MNmz7IV7A]{Tece-Cantos}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.h5AC5Ym0UG93iwVk]{O Conto Do Bardo}</p>"
+   },
+   "sort": 200000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!ymDGsmbB8MMxmp8n.L6jQ0RgxTSbZxPzC",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "x6azI9xSbPHQx5ru",
+   "name": "História",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Biografia</h2><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.ZDcyrw2WWFcPkZGF]</p><h2>Ideais</h2><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.cVaDidzSvBtpmDg5]</p><h2>Defeitos</h2><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.Lfwpt1UNSIef7ofj]</p><h2>Missão Pessoal</h2><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.cs6ITlr745bEpkwc]</p><h2>Relacionamentos</h2><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.hv03QOoNX83oLmsV]</p><p><strong>Aliado:</strong> Talvez um antigo membro da trupe, um charlatão amigável ou um velho amor.</p><p><strong>Rival:</strong> Talvez um artista rival, um amante rejeitado ou um nobre rancoroso.</p>"
+   },
+   "sort": 400000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!ymDGsmbB8MMxmp8n.x6azI9xSbPHQx5ru",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  }
+ ],
+ "folder": "H2ByY0k3WKsQJKep",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!journal!ymDGsmbB8MMxmp8n",
+ "categories": []
+}

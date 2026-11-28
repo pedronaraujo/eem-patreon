@@ -5,7 +5,7 @@
  "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
  "folder": "5D6XSIPSxLKX3NZ0",
  "system": {
-  "description": "<p><em>Choose a Craft</em></p><p>@SkillCheck[charm]{Teste de Charme}: Uma vez por sessão, enamore um PNJ por alguns minutos.</p>",
+  "description": "<p><em>Escolha um Ofício</em></p><p>@SkillCheck[charm]{Teste de Charme}: Uma vez por sessão, enamore um PNJ por alguns minutos.</p>",
   "collapsed": true,
   "source": "Witch"
  },
@@ -14,7 +14,7 @@
   "eem-patreon": {
    "tipo": "beneficio",
    "classe": "witch",
-   "grupo": "Choose a Craft",
+   "grupo": "Escolha um Ofício",
    "auto": {
     "uso": "sessao",
     "teste": "charm"

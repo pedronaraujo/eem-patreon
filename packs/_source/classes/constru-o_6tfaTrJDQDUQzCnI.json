@@ -1,0 +1,36 @@
+{
+ "_id": "6tfaTrJDQDUQzCnI",
+ "name": "Construção",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "4hxR48KFcJu0LIUA",
+ "system": {
+  "description": "<p><em>Escolha um Ofício</em></p><p>Rerrole um Teste ao Criar algo (exceto Alquimia e Culinária).</p>",
+  "collapsed": true,
+  "source": "Parça Leal"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio",
+   "classe": "loyal-chum",
+   "grupo": "Escolha um Ofício"
+  }
+ },
+ "sort": 4,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!6tfaTrJDQDUQzCnI"
+}

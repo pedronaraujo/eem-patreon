@@ -1,0 +1,37 @@
+{
+ "_id": "x5S0oD6LbenXFwoQ",
+ "name": "Escolha uma Praga",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "moImMVw87m1wH0Os",
+ "system": {
+  "description": "<p>Todo Gnomo aventureiro ganhou um título especial que faz referência à sua maior vitória contra um Adversário específico. No entanto, o título é exibido apenas como uma letra maiúscula. Por exemplo, L. Nerman Fuddle significa Lichmórlia Nerman Fuddle. Os títulos são uma medalha de honra e, como os Gnomos são muito modestos, raramente são compartilhados com outros. Gnomos causam [[/r 1d12]] de Pavor contra sua Praga e começam com um Rival de Praga adicional de sua Biografia (pág. 74). Escolha uma criatura ou bicho entre os Adversários (pág. 144) ou do Bestiário Vol. 1 para ser a Praga do Gnomo.</p>",
+  "collapsed": true,
+  "source": "Gnomo"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio",
+   "classe": "gnome",
+   "grupo": "Escolha uma Praga",
+   "livre": true
+  }
+ },
+ "sort": 3,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!x5S0oD6LbenXFwoQ"
+}

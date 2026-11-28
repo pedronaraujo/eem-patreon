@@ -2,8 +2,8 @@
   nome: Miner
   graus:
     - {id: major-miner, nome: Major Miner, texto: "Ganhe Perícia Superior ao Juntar Materiais. Num 12+, também encontre uma gema que vale uma bolsa de Moedas de Cobre."}
-    - {id: tunneler, nome: Tunneler, texto: "Miners e seu grupo viajam um Hexágono extra por dia nos Underlands. Teste de Atletismo: Uma vez por sessão, cave ou perfure um buraco, túnel, trincheira etc. com velocidade incrivelmente eficiente.", auto: {uso: sessao, teste: athletics}}
-    - {id: underlands-knowledge, nome: Underlands Knowledge, texto: "Teste de Terras: Uma vez por sessão, crie uma característica ou detalhe de um local subterrâneo ou de masmorra.", auto: {uso: sessao, teste: realms}}
+    - {id: tunneler, nome: Tunneler, texto: "Miners e seu grupo viajam um Hexágono extra por dia nas Subterras. Teste de Atletismo: Uma vez por sessão, cave ou perfure um buraco, túnel, trincheira etc. com velocidade incrivelmente eficiente.", auto: {uso: sessao, teste: athletics}}
+    - {id: underlands-knowledge, nome: Subterras Knowledge, texto: "Teste de Terras: Uma vez por sessão, crie uma característica ou detalhe de um local subterrâneo ou de masmorra.", auto: {uso: sessao, teste: realms}}
 - id: monk
   nome: Monk
   graus:

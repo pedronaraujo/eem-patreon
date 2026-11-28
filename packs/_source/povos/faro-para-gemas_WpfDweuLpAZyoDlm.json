@@ -1,0 +1,36 @@
+{
+ "_id": "WpfDweuLpAZyoDlm",
+ "name": "Faro para Gemas",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "j6LjVawMTrHnrXgR",
+ "system": {
+  "description": "<p>Na natureza, as gosmas gelatinosas procuram gemas e minérios para comer, então são excelentes caçadoras de tesouros. O PJ ganha +1 em Caça ao Tesouro.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "gelatinous-goos",
+   "nome_pt": null
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!WpfDweuLpAZyoDlm"
+}

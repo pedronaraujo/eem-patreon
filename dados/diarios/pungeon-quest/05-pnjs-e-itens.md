@@ -5,18 +5,18 @@
 Estes pobres PNJs estão presos na Pungeon do Punderlord. Gaste uma Chave para destrancar um aleatório, e ele se junta ao grupo.
 
 ::: tabela Pungeon: PNJs Prisioneiros | 1d12
-- Hal Birdman: um welkin alabardeiro (*halberdman*) durão que ataca uma vez por rodada em combate.
-- E. Normus Beardenstache: um gnome com bigode e barba premiados (*enormous beard and mustache*), de 9 metros e fortes como um cabo de aço.
+- Hal Birdman: um alígero alabardeiro (*halberdman*) durão que ataca uma vez por rodada em combate.
+- E. Normus Beardenstache: um gnomo com bigode e barba premiados (*enormous beard and mustache*), de 9 metros e fortes como um cabo de aço.
 - Sir Render: um cavaleiro humano covarde que se rende (*surrender*) a uma criatura no lugar do grupo.
-- Amanda Lyn: uma bard shrym com um bandolim (*mandolin*) que toca uma melodia calmante para curar 1d6, três vezes na Pungeon.
-- Ms. Chiff Uzz: uma rascal goblin (*mischievous*, travessa) com jeito para abrir fechaduras, bater carteiras e apostar.
-- Seymour Gaggs: um boggart comediante de adereços, hilário (*see more gags*, veja mais piadas), com jeito para distrações e para aliviar a tensão.
+- Amanda Lyn: uma barda muçara com um bandolim (*mandolin*) que toca uma melodia calmante para curar 1d6, três vezes na Pungeon.
+- Ms. Chiff Uzz: uma malandra goblin (*mischievous*, travessa) com jeito para abrir fechaduras, bater carteiras e apostar.
+- Seymour Gaggs: um pantaneiro comediante de adereços, hilário (*see more gags*, veja mais piadas), com jeito para distrações e para aliviar a tensão.
 - Claude Fingerman: um lobisomem brutamontes com garras longas e afiadas (*clawed finger man*) que escala paredes e carrega um PJ nas costas.
-- Darren Doo: um boggle temerário heroico (*daring do*, ousadia) disposto a correr riscos ridiculamente perigosos e a se jogar de cabeça nos problemas.
-- Boaris Cunningham: um espião orch fantasiado de ganso (*boorish cunning*). Deixa o grupo rolar dois encontros e ouvir a primeira frase de cada um antes de escolher que direção seguir.
-- Shelly Beaker: uma alquimista quortle (casco, *shell*, e béquer, *beaker*) que tem uma poção de cura, uma de antídoto e uma poção aleatória.
-- Wanda Rinn: uma bogril sucateira andarilha (*wandering*) que tem quaisquer três itens mundanos que os PJs quiserem.
-- Mike & Olly G.: dois mushrum micólogos (*mycology*) que acham e identificam cogumelos especiais. Duas vezes por aventura, um PJ pode criar o efeito desejado de um cogumelo (ao comê-lo), a critério do MC.
+- Darren Doo: um boblin temerário heroico (*daring do*, ousadia) disposto a correr riscos ridiculamente perigosos e a se jogar de cabeça nos problemas.
+- Boaris Cunningham: um espião orque fantasiado de ganso (*boorish cunning*). Deixa o grupo rolar dois encontros e ouvir a primeira frase de cada um antes de escolher que direção seguir.
+- Shelly Beaker: uma alquimista toruga (casco, *shell*, e béquer, *beaker*) que tem uma poção de cura, uma de antídoto e uma poção aleatória.
+- Wanda Rinn: uma bogrília sucateira andarilha (*wandering*) que tem quaisquer três itens mundanos que os PJs quiserem.
+- Mike & Olly G.: dois gogomelo micólogos (*mycology*) que acham e identificam cogumelos especiais. Duas vezes por aventura, um PJ pode criar o efeito desejado de um cogumelo (ao comê-lo), a critério do MC.
 :::
 
 ## Itens Mágicos

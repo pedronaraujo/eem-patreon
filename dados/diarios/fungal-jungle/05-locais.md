@@ -2,7 +2,7 @@
 
 ## The Lone Delver's Lodge
 
-Antes de tudo uma parada para dweorgs nômades que atravessam as Underlands, o Lone Delver's Lodge também é um lugar onde gente com as mesmas ideias pode organizar caravanas e grupos de missão para se proteger dos incontáveis perigos do reino subterrâneo de Eem. Fica nos penhascos do norte, na fronteira da Fungal Jungle, e a proximidade com os Under Mucklands e com a Dwrg'zag Road faz dele um lugar ideal para exploradores e dungeoneers empreendedores se reunirem antes de uma grande expedição.
+Antes de tudo uma parada para dweorgs nômades que atravessam as Subterras, o Lone Delver's Lodge também é um lugar onde gente com as mesmas ideias pode organizar caravanas e grupos de missão para se proteger dos incontáveis perigos do reino subterrâneo de Eem. Fica nos penhascos do norte, na fronteira da Fungal Jungle, e a proximidade com os Under Mucklands e com a Dwrg'zag Road faz dele um lugar ideal para exploradores e masmorreiros empreendedores se reunirem antes de uma grande expedição.
 
 ### Contratados
 
@@ -36,12 +36,12 @@ Os PJs podem pegar carona numa carroça pela Dwrg'zag Road, descendo até o Shim
   - *Motivação:* convencer todo mundo de que é um aventureiro experiente.
 - **Alice Adderwise:** recém-saída da Dungeoneer Academy e pronta para deixar sua marca no mundo. O único problema é que Alice nunca esteve sozinha de verdade, sem ninguém em quem se apoiar. E está descobrindo rapidinho que o mundo real nem sempre é tão simples quanto a escola.
   - *Traços:* inexperiente, afobada, fala com a língua presa.
-  - *Motivação:* provar que os pais estão errados e virar uma dungeoneer de sucesso.
+  - *Motivação:* provar que os pais estão errados e virar uma masmorreira de sucesso.
 
 ### Missões
 
 - **The B-Team (Derring-Do):** Alice Adderwise está montando uma equipe de elite de exploradores para sua primeira expedição à Fungal Jungle! Ela já tem Nrk the Jerkin, o que ela acha um grande trunfo. Mas cairia bem gente como vocês para completar o time. O objetivo de Alice é mapear as Whitecap Mountains e catalogar os cogumelos de lá. Ela pretende publicar seu primeiro artigo na Dungeoneer Magazine! Ela não pode pagar muito, só Moedas de Cobre. Mas o butim que o grupo achar fica para vocês e Nrk the Jerkin dividirem.
-  - Ninguém mais quis ir com Alice por alguns motivos. Primeiro, ela já recrutou Nrk the Jerkin, de quem ninguém gosta nem respeita. Segundo, Alice é uma dungeoneer novata que paga mal. E os interesses dela são extremamente acadêmicos.
+  - Ninguém mais quis ir com Alice por alguns motivos. Primeiro, ela já recrutou Nrk the Jerkin, de quem ninguém gosta nem respeita. Segundo, Alice é uma masmorreira novata que paga mal. E os interesses dela são extremamente acadêmicos.
   - Alice quer cobrir cada Hexágono das Whitecap Mountains e procurar Componentes Herbais no caminho.
   - Nrk the Jerkin se gaba das próprias proezas o tempo todo, mas quando algo perigoso acontece, ele some de repente. Aparece de novo dizendo que estava fazendo algo crucial que permitiu à equipe ter sucesso. Se os PJs acharem butim, Nrk sempre tenta ficar com os melhores itens.
 - **The Lonely Lodgekeeper (Hijinks):** não é coincidência Brnni ter batizado o lugar de Lone Delver's Lodge. Por trás da personalidade espalhafatosa há um dweorg ansiando por amor e companhia. É irônico, porque Brnni passa boa parte do dia juntando fregueses em grupos de aventura, mas no fim do dia está sempre sozinho. Pouca gente iria querer essa vida isolada, sem falar em lidar todo dia com aventureiros baderneiros. Faz anos que Brnni não tem um relacionamento, nem mesmo um encontro. Vocês por acaso não conhecem ninguém?
@@ -56,11 +56,11 @@ Os PJs podem pegar carona numa carroça pela Dwrg'zag Road, descendo até o Shim
   - Se os PJs conseguirem bancar o cupido, Brnni os trata como reis sempre que visitarem o lodge, com hospedagem e comida de graça.
 - **The Jerk in the Jerkin (Hijinks):** Nrk the Jerkin tem um problema. Uns capangas estão atrás do seu gibão mágico! Depois de uma ida à Far Village, eles o seguiram e perseguiram pela selva. Sem dúvida vão descobrir que Nrk se enfiou no lodge para fugir deles. Vocês têm que ajudá-lo!
   - Todos os outros no lodge só balançam a cabeça e se viram quando Nrk implora por ajuda. Até Brnni dá de ombros e sorri.
-  - Os "capangas" atrás de Nrk são um grupo de aventureiros mushrum que reconheceu Nrk e o gibão de alguns anos atrás. Nrk explorou as Crystal Caverns com eles. Mas depois de um dia terrível, ele decidiu fugir de fininho com o butim no meio da noite. Nrk achou que a essa altura eles estariam mortos!
-  - Os mushrums, {{Rival Dungeoneer|dungeoneers rivais}} (4×N3-B), estão prontos para dar uma surra em Nrk e tomar o gibão e o que ele tiver de valor, mas não pretendem matá-lo.
-  - **Fungal Jerkin:** dá imunidade a esporos fúngicos, toxinas e doenças. Mushrums ganham +2 de Coragem.
-- **The Darkshroom Kidnappers (Doom & Gloom):** uma caravana está sendo montada para descer a Dwrg'zag. O organizador, um mushrum chamado Zam, junta gente há mais de uma semana, só para garantir que seja uma caravana grande e segura. Como há tanta gente, custa só Moedas de Cobre para entrar.
-  - Zam, o mushrum, é na verdade um cultista Darkshroom que leva pessoas ao Darkshroom Tangle para serem sacrificadas em rituais malignos.
+  - Os "capangas" atrás de Nrk são um grupo de aventureiros gogomelo que reconheceu Nrk e o gibão de alguns anos atrás. Nrk explorou as Crystal Caverns com eles. Mas depois de um dia terrível, ele decidiu fugir de fininho com o butim no meio da noite. Nrk achou que a essa altura eles estariam mortos!
+  - Os gogomelos, {{Masmorreiro Rival|masmorreiros rivais}} (4×N3-B), estão prontos para dar uma surra em Nrk e tomar o gibão e o que ele tiver de valor, mas não pretendem matá-lo.
+  - **Fungal Jerkin:** dá imunidade a esporos fúngicos, toxinas e doenças. Gogomelos ganham +2 de Coragem.
+- **The Darkshroom Kidnappers (Doom & Gloom):** uma caravana está sendo montada para descer a Dwrg'zag. O organizador, um gogomelo chamado Zam, junta gente há mais de uma semana, só para garantir que seja uma caravana grande e segura. Como há tanta gente, custa só Moedas de Cobre para entrar.
+  - Zam, o gogomelo, é na verdade um cultista Darkshroom que leva pessoas ao Darkshroom Tangle para serem sacrificadas em rituais malignos.
   - A viagem é normal até a caravana chegar ao Darkshroom Tangle. Há árvores de chapéu-de-sapo caídas bloqueando a estrada, então Zam desvia a caravana da rota.
   - Teste de Percepção para perceber que a caravana está indo cada vez mais para o leste, para dentro do Darkshroom Tangle.
   - Se for confrontado antes de chegar ao Darkshroom Lair, Zam tenta disfarçar. Mas foge se for atacado, esperando encontrar seus colegas cultistas que aguardam sua chegada.
@@ -68,33 +68,33 @@ Os PJs podem pegar carona numa carroça pela Dwrg'zag Road, descendo até o Shim
 
 ## Shrine of the Great Mushrum King
 
-Um marco de grande importância cultural, esse santuário gigante de pedra retrata um mushrum estoico e musculoso segurando uma espada grande: Myko'morga'megalo'mungus, o Great Mushrum King, que reinou sobre a Fungal Jungle no auge da sua história. O ano inteiro, mushrums fazem peregrinação para visitar o santuário e prestar homenagem. A essa altura, Myko'morga'megalo'mungus é como um deus do povo. Até invocar o nome dele é coisa séria, e nunca em vão. O santuário é imaculado, livre de qualquer vegetação, fungo ou sujeira. Presentes de cogumelos, frutas e riquezas se acumulam ao pé do santuário, todos de quem deseja honrar o Rei.
+Um marco de grande importância cultural, esse santuário gigante de pedra retrata um gogomelo estoico e musculoso segurando uma espada grande: Myko'morga'megalo'mungus, o Great Mushrum King, que reinou sobre a Fungal Jungle no auge da sua história. O ano inteiro, gogomelos fazem peregrinação para visitar o santuário e prestar homenagem. A essa altura, Myko'morga'megalo'mungus é como um deus do povo. Até invocar o nome dele é coisa séria, e nunca em vão. O santuário é imaculado, livre de qualquer vegetação, fungo ou sujeira. Presentes de cogumelos, frutas e riquezas se acumulam ao pé do santuário, todos de quem deseja honrar o Rei.
 
 ### Prestando Homenagem
 
-Aventureiros de coração puro e todos os mushrums que fazem um juramento de heroísmo no santuário recebem uma Bênção aleatória. Mas se cometerem um ato de maldade depois de aceitar a Bênção, ficam Amaldiçoados.
+Aventureiros de coração puro e todos os gogomelos que fazem um juramento de heroísmo no santuário recebem uma Bênção aleatória. Mas se cometerem um ato de maldade depois de aceitar a Bênção, ficam Amaldiçoados.
 
 ### Boatos
 
 - O Great Mushrum King ainda vive e concede bênçãos em seu santuário.
-- Muitos mushrums fazem longas jornadas para visitar o santuário, deixando oferendas e presentes.
+- Muitos gogomelos fazem longas jornadas para visitar o santuário, deixando oferendas e presentes.
 - O Darkshroom Clan despreza o Shrine of the Great Mushrum King e quer vê-lo destruído.
 
 ### Personagens
 
-- **The Shrinekeeper:** um mushrum quieto e firme que cuida do santuário há gerações. Não é antipático, mas raramente fala, só acena com a cabeça e oferece ajuda a quem precisa. Sua principal função é manter o santuário limpo e protegê-lo dos hereges. O Shrinekeeper empunha uma pá de haste longa, útil para cuidar do jardim em volta do santuário e para afastar agressores.
+- **The Shrinekeeper:** um gogomelo quieto e firme que cuida do santuário há gerações. Não é antipático, mas raramente fala, só acena com a cabeça e oferece ajuda a quem precisa. Sua principal função é manter o santuário limpo e protegê-lo dos hereges. O Shrinekeeper empunha uma pá de haste longa, útil para cuidar do jardim em volta do santuário e para afastar agressores.
   - *Traços:* vigilante, gentil, não tem medo de lutar.
   - *Motivação:* proteger o santuário do clima e de qualquer mal.
-- **Durgo:** "de fora da cidade", como ele diz, Durgo não é um mushrum típico. Não fala a língua, se assusta quando falam com ele por telepatia e não faz ideia de como andar pela selva como os mushrums nativos. Ele só está aqui para saquear o santuário, porque está desesperado para pagar suas dívidas de jogo com agiotas nos Mucklands.
+- **Durgo:** "de fora da cidade", como ele diz, Durgo não é um gogomelo típico. Não fala a língua, se assusta quando falam com ele por telepatia e não faz ideia de como andar pela selva como os gogomelos nativos. Ele só está aqui para saquear o santuário, porque está desesperado para pagar suas dívidas de jogo com agiotas nas Terras Cacas.
   - *Traços:* travesso, sorrateiro, atrevido.
   - *Motivação:* pagar suas dívidas enormes com a Tricky Toe Gang em Bogtown.
 - **Eldcap Oobra'doo'bee:** morando do outro lado da Fungal Jungle, essa velhinha realmente antiga faz peregrinação ao santuário há quatrocentos anos. Como é eremita, muitos boatos rondam a Eldcap Oobra. Há quem a chame de bruxa, mas ninguém pode negar sua dedicação e convicção em fazer a viagem de novo e de novo nessa idade avançada.
   - *Traços:* inflexível, brigona, esquece gente nova.
-  - *Motivação:* voltar para casa, para seus cattypillars de estimação, e fazer tudo de novo no ano que vem.
+  - *Motivação:* voltar para casa, para seus gaturanas de estimação, e fazer tudo de novo no ano que vem.
 
 ### Missões
 
-- **The Shrine Thief (Hijinks):** um rascal mushrum chamado Durgo anda pelo santuário e se aproxima de vocês com uma proposta. Distraiam o Shrinekeeper, e Durgo surrupia parte do tesouro largado por ali. Está só esperando para ser levado, e vocês vão sair ricos!
+- **The Shrine Thief (Hijinks):** um malandro gogomelo chamado Durgo anda pelo santuário e se aproxima de vocês com uma proposta. Distraiam o Shrinekeeper, e Durgo surrupia parte do tesouro largado por ali. Está só esperando para ser levado, e vocês vão sair ricos!
   - O Shrinekeeper não é bobo. Pode não saber de nenhum acordo novo entre os PJs e Durgo, mas com certeza está de olho em Durgo. Qualquer tentativa de distrair o Shrinekeeper tem Desvantagem e, se ele não for distraído, as tentativas de roubar itens têm Desvantagem.
   - O Shrinekeeper é um guerreiro feroz (N8-Cm), então traí-lo é má ideia.
   - As oferendas no santuário equivalem a um Tesouro Antigo. Mas Durgo pretende dar aos PJs só itens Mundanos e Moedas de Cobre, se conseguir se safar.
@@ -103,8 +103,8 @@ Aventureiros de coração puro e todos os mushrums que fazem um juramento de her
   - Oobra vive esquecendo quem os PJs são, o que deve levá-los a repetir quem são e qual a relação entre eles.
   - Na primeira vez que houver um encontro aleatório com um Adversário, a Eldcap Oobra (Ataque +2, Defesa +1, Coragem 15, Pavor 1d8) mostra suas habilidades de bruxa.
   - Se os PJs a escoltarem até em casa, a Eldcap Oobra os convida a ficar o quanto quiserem. Ela também dá a cada um uma poção aleatória.
-- **Down with the Mushrum King (Doom & Gloom):** chegou a notícia de que o Darkshroom Clan está em movimento, e está perto. Eles pretendem derrubar a estátua do Great Mushrum King no santuário, um ato de malícia e terror. Para a maioria dos mushrums seria uma declaração de guerra e um golpe enorme no ânimo da comunidade da Fungal Jungle. O Shrinekeeper pergunta, com calma, se vocês arriscariam a vida contra os {{Mushrum|mushrums}} malignos.
-  - Uma horda de mushrums Darkshroom malignos (15×N2-Cp, 4×N4-B, 1×N6-Cm) chega em só duas horas. Eles fazem questão de atacar o santuário pelos quatro lados.
+- **Down with the Mushrum King (Doom & Gloom):** chegou a notícia de que o Darkshroom Clan está em movimento, e está perto. Eles pretendem derrubar a estátua do Great Mushrum King no santuário, um ato de malícia e terror. Para a maioria dos gogomelos seria uma declaração de guerra e um golpe enorme no ânimo da comunidade da Fungal Jungle. O Shrinekeeper pergunta, com calma, se vocês arriscariam a vida contra os {{Gogomelo|gogomelos}} malignos.
+  - Uma horda de gogomelos Darkshroom malignos (15×N2-Cp, 4×N4-B, 1×N6-Cm) chega em só duas horas. Eles fazem questão de atacar o santuário pelos quatro lados.
   - Como aliado, o Shrinekeeper (Ataque +2, Defesa –2, Coragem 20, Pavor 1d10) é feroz. Ele nunca foge e morre se a horda tomar a área.
     - Nesse caso, a estátua é derrubada e despedaçada. O culto leva todo o tesouro e picha os escombros de preto e vermelho.
   - **Conquista de Título Heroico:** defender o santuário dos atacantes Darkshroom.
@@ -115,8 +115,8 @@ Aventureiros de coração puro e todos os mushrums que fazem um juramento de her
 O maior e mais alto cogumelo de toda Eem, a Sporespire se ergue sobre a selva como um gigante magricela balançando na névoa. Mas a névoa é, na verdade, uma nuvem constante de esporos, pois a árvore-chapéu-de-sapo gigante solta nuvens e mais nuvens de esporos sobre a paisagem. Acredita-se que a Sporespire, junto com o Sporewell Valley, seja a principal propagadora da Fungal Jungle, e que suas raízes se espalhem por baixo da região inteira.
 
 - **Pouca Visibilidade:** por causa das nuvens de esporos, toda a visibilidade fica turva nos Hexágonos em volta da Sporespire. Testes de Percepção e de Busca têm Desvantagem.
-- **The Hermit's House:** além da importância ecológica, a Sporespire é o lar de uma figura enigmática: um velho mushrum mago eremita chamado Izz'rama'dee'looma. Escadas orgânicas, entalhadas no caule do cogumelo, sobem em espiral cento e cinquenta metros até o chapéu, onde o mago mora num espaço modesto escondido entre as lamelas. Só há espaço para um alojamento espartano e um laboratório de boticário cheio de poções, cogumelos, ervas, livros e pergaminhos.
-  - Izz tem todos os Componentes Herbais e poções do Livro Básico e de The Underlands Sandbox, 10 Livros aleatórios e 10 pergaminhos de Feitiço aleatórios. Ele não vende, mas troca ou dá como recompensa.
+- **The Hermit's House:** além da importância ecológica, a Sporespire é o lar de uma figura enigmática: um velho gogomelo mago eremita chamado Izz'rama'dee'looma. Escadas orgânicas, entalhadas no caule do cogumelo, sobem em espiral cento e cinquenta metros até o chapéu, onde o mago mora num espaço modesto escondido entre as lamelas. Só há espaço para um alojamento espartano e um laboratório de boticário cheio de poções, cogumelos, ervas, livros e pergaminhos.
+  - Izz tem todos os Componentes Herbais e poções do Livro Básico e de As Subterras Sandbox, 10 Livros aleatórios e 10 pergaminhos de Feitiço aleatórios. Ele não vende, mas troca ou dá como recompensa.
 
 ### Boatos
 
@@ -125,7 +125,7 @@ O maior e mais alto cogumelo de toda Eem, a Sporespire se ergue sobre a selva co
 
 ### Personagens
 
-- **Izz'rama'dee'looma:** usado pelos pais mushrum para assustar os mushlings, o mago da Sporespire é uma espécie de lenda na Fungal Jungle. Só por desprezar completamente a sociedade mushrum, Izz é diferente dos outros mushrums e escolheu a vida de eremita. Poucos o viram nos últimos longos anos, e os avistamentos estão cada vez mais raros. Mas de vez em quando gente desesperada ignora os avisos e procura o conselho e a sabedoria do estranho velho mushrum maluco que mora no alto da Sporespire, mesmo que sempre haja um preço a pagar.
+- **Izz'rama'dee'looma:** usado pelos pais gogomelo para assustar os mushlings, o mago da Sporespire é uma espécie de lenda na Fungal Jungle. Só por desprezar completamente a sociedade gogomela, Izz é diferente dos outros gogomelos e escolheu a vida de eremita. Poucos o viram nos últimos longos anos, e os avistamentos estão cada vez mais raros. Mas de vez em quando gente desesperada ignora os avisos e procura o conselho e a sabedoria do estranho velho gogomelo maluco que mora no alto da Sporespire, mesmo que sempre haja um preço a pagar.
   - *Traços:* recluso, antissocial, fala por enigmas.
   - *Motivação:* registrar as histórias e só intervir se necessário.
 
@@ -136,7 +136,7 @@ O maior e mais alto cogumelo de toda Eem, a Sporespire se ergue sobre a selva co
   - Ao longo de muitos anos, o Darkshroom Clan finalmente espalhou seu micélio e estrangulou as raízes da Sporespire, corrompendo seus esporos. Não só a Sporespire vai acabar virando uma torre Darkshroom doente e maligna, como vai espalhar seus esporos malignos pela Fungal Jungle se nada for feito.
     - Como é o cogumelo que mais gera esporos e os espalha pela região inteira, isso acabaria fazendo a maior parte da Fungal Jungle virar algo como o Darkshroom Tangle.
   - O único jeito de resolver o problema é deter a corrupção na fonte, no Darkshroom Lair, matando Annulus the Evergod ou destruindo o micélio em volta do Covil.
-- **The Magician Intervenes (Doom & Gloom):** Izz, o mago, raramente interfere nos assuntos do povo, não só porque detesta conflito, mas também porque teme a sedução do poder. É por isso que vive isolado. Mas chega uma hora em que algo precisa ser feito, e Izz precisa se fazer presente de novo. Há um grande mal espreitando nas Underlands, algo sinistro e sem nome, a não ser por um apelido estranho: The Neverwas. Ele viaja no vento e se infiltra no cérebro. Izz teme que já tenha começado a corromper o povo da Fungal Jungle. Mas com certeza se espalhou para lugares mais povoados. Vão a Mycelior e investiguem se há algum mal em andamento.
+- **The Magician Intervenes (Doom & Gloom):** Izz, o mago, raramente interfere nos assuntos do povo, não só porque detesta conflito, mas também porque teme a sedução do poder. É por isso que vive isolado. Mas chega uma hora em que algo precisa ser feito, e Izz precisa se fazer presente de novo. Há um grande mal espreitando nas Subterras, algo sinistro e sem nome, a não ser por um apelido estranho: The Neverwas. Ele viaja no vento e se infiltra no cérebro. Izz teme que já tenha começado a corromper o povo da Fungal Jungle. Mas com certeza se espalhou para lugares mais povoados. Vão a Mycelior e investiguem se há algum mal em andamento.
   - Isso leva às missões Shadow of the Coomaster e The Shadows Within, em Mycelior.
 - **Compensation for Components (Derring-Do):** Izz, o mago, sempre precisa de mais Componentes Herbais para sua alquimia. A cada 10 Componentes Herbais, Izz deixa vocês escolherem uma destas recompensas:
   - Usar seus paraquedas mágicos de chapéu-de-sapo para voar nos esporos pela Fungal Jungle. Eles voam 10 Hexágonos por Turno de Viagem, até 20 Hexágonos antes de precisar pousar.

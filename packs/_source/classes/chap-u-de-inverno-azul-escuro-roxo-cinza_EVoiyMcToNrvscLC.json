@@ -1,0 +1,39 @@
+{
+ "_id": "EVoiyMcToNrvscLC",
+ "name": "Chapéu de Inverno (Azul-escuro, Roxo, Cinza ou Branco)",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "moImMVw87m1wH0Os",
+ "system": {
+  "description": "<p><em>Escolha um Chapéu</em></p><p>Uma vez por sessão, aqueça algo com seu toque.</p>",
+  "collapsed": true,
+  "source": "Gnomo"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio",
+   "classe": "gnome",
+   "grupo": "Escolha um Chapéu",
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!EVoiyMcToNrvscLC"
+}

@@ -1,6 +1,6 @@
 # Chefe do Covil
 
-Role em cada coluna para criar um chefe, como uma Manticore chamada Pelgar the Boneclaw: o primeiro nome junta Início e Fim, e a alcunha junta Início e Fim depois de "the".
+Role em cada coluna para criar um chefe, como uma Mantícora chamada Pelgar the Boneclaw: o primeiro nome junta Início e Fim, e a alcunha junta Início e Fim depois de "the".
 
 
 ::: tabela Covil: Chefe, Início do Nome | 1d100
@@ -230,22 +230,22 @@ Role em cada coluna para criar um chefe, como uma Manticore chamada Pelgar the B
 - [23-24] Gangster
 - [25-26] Gator
 - [27-28] Giant
-- [29-30] Giant Inkpot Spider
+- [29-30] Aranha Tinteira
 - [31-32] Gwarglebeast
 - [33-34] Humongoose
 - [35-36] Hydreel
 - [37-38] Kobold
 - [39-40] Krabrak
 - [41-42] Kraken
-- [43-44] Manticore
+- [43-44] Mantícora
 - [45-46] Mercenary
 - [47-48] Mung
-- [49-50] Orch
+- [49-50] Orque
 - [51-52] Phantasm
 - [53-54] Pirate
 - [55-56] Punkin
 - [57-58] Reef Nyad
-- [59-60] Rival Dungeoneer
+- [59-60] Masmorreiro Rival
 - [61-62] Riversaur
 - [63-64] Sargog
 - [65-66] Sarpathi Hierophant

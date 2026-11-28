@@ -14,10 +14,10 @@ Um relicário de Epoli perdido há muito tempo, escondido atrás de uma cachoeir
 - **Bellauran:** uma Ember Knight de meia-idade (Ataque +0, Defesa –1, Coragem 15, Pavor 1d10, Bloqueio 1, Brio +2) de olhar duro. Ela tem um mapa rudimentar do relicário, guardado por séculos pelos anciões da Order of the Ember.
   - *Traços:* ar nobre, demora a confiar, tatuada de juramentos.
   - *Motivação:* recuperar as relíquias e usá-las na luta contra o Gloom King.
-- **Slinks, Slinger e Sloop:** ladrões boggle (3×N7-Cp) de fama nefasta, vestidos com macacões escuros de corpo inteiro, que trabalham quase só para o poderoso magnata do dungeoneering Krog, da Krog & Sons, Inc.
+- **Slinks, Slinger e Sloop:** ladrões boblin (3×N7-Cp) de fama nefasta, vestidos com macacões escuros de corpo inteiro, que trabalham quase só para o poderoso magnata do dungeoneering Krog, da Krog & Sons, Inc.
   - *Traços:* sorrateiros, armam armadilhas, vivem discutindo.
   - *Motivação:* saquear o tesouro para Krog.
-- **"Padfoot" Pumpernell:** um goblin {{Rival Dungeoneer|dungeoneer rival}} (N1-Cm) com uma equipe de três (3×N3-Cp), que soube do tesouro quando os boggles discutiam em Port Lagoonie.
+- **"Padfoot" Pumpernell:** um goblin {{Masmorreiro Rival|masmorreiro rival}} (N1-Cm) com uma equipe de três (3×N3-Cp), que soube do tesouro quando os boblins discutiam em Port Lagoonie.
   - *Traços:* oportunista, além da sua capacidade, ri de nervoso.
   - *Motivação:* sair do relicário com butim suficiente para comprar uma propriedade em Conch.
 - **Renalia the Executrix:** uma cavaleira felmog (N5-Cm) de nascimento nobre, jurada à Order of the Black Candle e acompanhada de Thrakmarl, sua manticora "de estimação" (N5-B).
@@ -29,7 +29,7 @@ Um relicário de Epoli perdido há muito tempo, escondido atrás de uma cachoeir
 Bem atrás de uma cachoeira estrondosa, descendo um túnel molhado e gotejante que brilha com veios de quartzo marfim, há uma porta sólida e manchada com um motivo ornamentado de grifo.
 
 - A porta pesada está entreaberta. Teste de Potência para empurrá-la até o fim. Falhas e Reviravoltas podem alertar Slinks, Slinger e Sloop perto da Área 4.
-- Os boggles espalharam estrepes logo depois da entrada. Teste de Percepção para notar e Teste de Agilidade para evitar. Senão, os estrepes deixam LENTO e causam 1d4 de Pavor.
+- Os boblins espalharam estrepes logo depois da entrada. Teste de Percepção para notar e Teste de Agilidade para evitar. Senão, os estrepes deixam LENTO e causam 1d4 de Pavor.
 - A porta em si vale duas bolsas de Moedas Antigas, mas pesa quase meia tonelada.
 
 ## Área 2: The Dwelling Place
@@ -56,7 +56,7 @@ Diferente do resto do relicário, esta câmara é feita de blocos de pedra ental
 
 - Slinks, Slinger e Sloop vasculham o cofre vazio enquanto discutem sem parar.
   - Slinks está convencido de que deve haver um alçapão escondido com mais tesouro.
-  - Slinger acha que deviam "atacar os dungeoneers goblins".
+  - Slinger acha que deviam "atacar os masmorreiros goblins".
   - Sloop está preocupado que "Krog vai ficar bravo se voltarem de mãos abanando".
 - De fato, há uma sala escondida com mais tesouro. Se o juramento dos Wing-Knights (da tapeçaria na Área 2) for dito em voz alta, a parede esquerda inteira sobe, revelando um Tesouro Mítico.
 

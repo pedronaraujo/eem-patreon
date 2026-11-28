@@ -5,7 +5,7 @@
  "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
  "folder": "ThPTuahMUQwRm3VR",
  "system": {
-  "description": "<p><em>Choose a Virtue</em></p><p>Ganhe +1 de Coragem. No Nível 5, ganhe de graça o Impulso de Estatística de +5 de Coragem.</p>",
+  "description": "<p><em>Escolha uma Virtude</em></p><p>Ganhe +1 de Coragem. No Nível 5, ganhe de graça o Impulso de Estatística de +5 de Coragem.</p>",
   "collapsed": true,
   "source": "Wizard"
  },
@@ -60,7 +60,7 @@
   "eem-patreon": {
    "tipo": "beneficio",
    "classe": "wizard",
-   "grupo": "Choose a Virtue",
+   "grupo": "Escolha uma Virtude",
    "auto": {
     "efeitos": [
      {

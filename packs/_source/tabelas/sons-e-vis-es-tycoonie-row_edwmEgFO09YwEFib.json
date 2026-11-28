@@ -24,7 +24,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Dois batedores de carteira boggarts fogem de um guarda da cidade, rindo felizes.",
+   "description": "Dois batedores de carteira pantaneiros fogem de um guarda da cidade, rindo felizes.",
    "weight": 1,
    "range": [
     2,
@@ -39,7 +39,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Um comerciante bogril examina uma gema dweorg com uma lupa gigante.",
+   "description": "Um comerciante bogrília examina uma gema dweorg com uma lupa gigante.",
    "weight": 1,
    "range": [
     3,
@@ -84,7 +84,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Um capitão mushrum de barco fluvial grita: \"Todos a bordo para o Under Deep!\"",
+   "description": "Um capitão gogomelo de barco fluvial grita: \"Todos a bordo para o Under Deep!\"",
    "weight": 1,
    "range": [
     6,

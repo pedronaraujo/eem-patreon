@@ -5,7 +5,7 @@
  "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
  "folder": "5D6XSIPSxLKX3NZ0",
  "system": {
-  "description": "<p><em>Choose a Craft</em></p><p>Ganhe +2 de Pavor.</p>",
+  "description": "<p><em>Escolha um Ofício</em></p><p>Ganhe +2 de Pavor.</p>",
   "collapsed": true,
   "source": "Witch"
  },
@@ -60,7 +60,7 @@
   "eem-patreon": {
    "tipo": "beneficio",
    "classe": "witch",
-   "grupo": "Choose a Craft",
+   "grupo": "Escolha um Ofício",
    "auto": {
     "efeitos": [
      {

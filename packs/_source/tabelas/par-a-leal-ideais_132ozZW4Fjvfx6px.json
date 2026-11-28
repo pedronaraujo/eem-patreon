@@ -1,0 +1,119 @@
+{
+ "_id": "132ozZW4Fjvfx6px",
+ "name": "Parça Leal: Ideais",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "8rQmafbJ6ZROhSss",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Fazer um novo amigo.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!132ozZW4Fjvfx6px.8rQmafbJ6ZROhSss"
+  },
+  {
+   "_id": "jEbEGzRglASKlMyl",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Arriscar a vida por um membro do grupo.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!132ozZW4Fjvfx6px.jEbEGzRglASKlMyl"
+  },
+  {
+   "_id": "eh8k8mQXenKQJYDy",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Ser o primeiro a se jogar no perigo.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!132ozZW4Fjvfx6px.eh8k8mQXenKQJYDy"
+  },
+  {
+   "_id": "Ucs0rU1vb80d1iW5",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Acalmar uma briga quando a violência é iminente.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!132ozZW4Fjvfx6px.Ucs0rU1vb80d1iW5"
+  },
+  {
+   "_id": "svJE45euEuf0s3VK",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Assumir o fardo de outra pessoa.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!132ozZW4Fjvfx6px.svJE45euEuf0s3VK"
+  },
+  {
+   "_id": "y2GVeupOxtiMyYeP",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Defender alguém mais fraco.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!132ozZW4Fjvfx6px.y2GVeupOxtiMyYeP"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "1Tf5tEE5YJfQpWJb",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!132ozZW4Fjvfx6px"
+}

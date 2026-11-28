@@ -29,7 +29,7 @@ Se isso durar demais, a escada ganha vida e tenta engolir os PJs inteiros. Ficar
 
 > *Há uma sala com uma única porta trancada, onde está escrito "Left" (esquerda). Ela não abre de jeito nenhum. Enquanto vocês examinam a sala vazia, um fantasma translúcido aparece do nada.*
 
-O fantasma começa a contar um monte de mentiras descaradas, como "Eu sou o rei dos Mucklands!" e "Sabiam que fui eu que inventei o fogo?". Deixe claro que nada daquilo pode ser verdade. E finalize com: "Essa porta trancada é a única da sala, e não há outra saída!"
+O fantasma começa a contar um monte de mentiras descaradas, como "Eu sou o rei das Terras Cacas!" e "Sabiam que fui eu que inventei o fogo?". Deixe claro que nada daquilo pode ser verdade. E finalize com: "Essa porta trancada é a única da sala, e não há outra saída!"
 
 **Resposta:** se alguém chamar o fantasma de mentiroso, verá a porta "Right" (direita) na parede, olhando através do corpo translúcido do fantasma. Afinal, ele é um péssimo mentiroso: dá para ver a verdade ("right", certo) através dele.
 

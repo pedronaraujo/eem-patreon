@@ -9,7 +9,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Um agricultor mushrum empurra um carrinho com uma pastinaca gigante.",
+   "description": "Um agricultor gogomelo empurra um carrinho com uma pastinaca gigante.",
    "weight": 1,
    "range": [
     1,
@@ -24,7 +24,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Um dungeoneer boggart aposentado acende um cachimbo comprido de madeira enquanto se ajeita numa cadeira de balanço.",
+   "description": "Um masmorreiro pantaneiro aposentado acende um cachimbo comprido de madeira enquanto se ajeita numa cadeira de balanço.",
    "weight": 1,
    "range": [
     2,
@@ -39,7 +39,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "O juiz de um concurso de cultivo de chapéus-de-sapo prende uma fita azul no colete de um mushrum radiante.",
+   "description": "O juiz de um concurso de cultivo de chapéus-de-sapo prende uma fita azul no colete de um gogomelo radiante.",
    "weight": 1,
    "range": [
     3,
@@ -54,7 +54,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Crianças mushrum perseguem com uma rede um spongosaur filhote que estava embaixo de uma varanda.",
+   "description": "Crianças gogomelo perseguem com uma rede um spongosaur filhote que estava embaixo de uma varanda.",
    "weight": 1,
    "range": [
     4,
@@ -69,7 +69,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Um dungeoneer moledwerp pede o caminho para as Crystal Caverns a dois mushrums veteranos, que avisam para ele ficar longe.",
+   "description": "Um masmorreiro moledwerp pede o caminho para as Crystal Caverns a dois gogomelos veteranos, que avisam para ele ficar longe.",
    "weight": 1,
    "range": [
     5,

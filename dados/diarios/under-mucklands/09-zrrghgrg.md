@@ -1,6 +1,6 @@
 # Zrr'ghgrg
 
-O centro de viagens subterrâneo dos dweorgs nômades, e cidade-irmã de Yrr'ghgrg, no mundo da superfície. Pronuncia-se ZUR-gâ-gurg (mais ou menos "ponto de parada das Underlands"), e a cidade tem, ao que tudo indica, a maior população de dweorgs da Land of Eem. E tem uma tradição antiga de formar alguns dos maiores rastreadores de gemas e de feras de todas as Underlands.
+O centro de viagens subterrâneo dos dweorgs nômades, e cidade-irmã de Yrr'ghgrg, no mundo da superfície. Pronuncia-se ZUR-gâ-gurg (mais ou menos "ponto de parada das Subterras"), e a cidade tem, ao que tudo indica, a maior população de dweorgs da Land of Eem. E tem uma tradição antiga de formar alguns dos maiores rastreadores de gemas e de feras de todas as Subterras.
 
 ## Boatos
 
@@ -13,24 +13,24 @@ O centro de viagens subterrâneo dos dweorgs nômades, e cidade-irmã de Yrr'ghg
 - **Eeshar Odryn:** da realeza, ela consegue traçar sua linhagem até o grande reino do Crystal Kingdom. Eeshar é a Krg e líder de fato dos dweorgs de Zrr'gh'grg. Como Krg, é seu dever resolver as muitas disputas que chegam até ela, e ela o faz com imparcialidade. Exceto, talvez, quando se trata de atender aos desejos políticos de Krol, Prince of Gems, título que ela mesma concedeu oficialmente ao minerador. Na verdade, Eeshar ama Krol, mas nunca demonstraria.
   - *Traços:* paciente, sobrecarregada, esfrega o queixo.
   - *Motivação:* honrar a família e encontrar o Heart of Odryn, a gema sagrada dos antigos reis dweorg.
-- **Krol, Prince of Gems:** famoso entre os mineradores de toda a Land of Eem. Krol é o maior rastreador de gemas do mundo, e sua fortuna rivaliza com a das grandes empresas de exploração das Mucklands, embora ninguém diga. Krol é conhecido por fazer parceria com gelatinous goos, em vez de capturá-los, para ajudá-lo a minerar gemas, o que o tornou uma espécie de celebridade entre os dweorgs.
+- **Krol, Prince of Gems:** famoso entre os mineradores de toda a Land of Eem. Krol é o maior rastreador de gemas do mundo, e sua fortuna rivaliza com a das grandes empresas de exploração das Terras Cacas, embora ninguém diga. Krol é conhecido por fazer parceria com gosmas gelatinosas, em vez de capturá-los, para ajudá-lo a minerar gemas, o que o tornou uma espécie de celebridade entre os dweorgs.
   - *Traços:* dissimulado, sedento de poder, obcecado por gemas.
   - *Motivação:* riqueza pela riqueza.
 - **Wedge the Sniffmaster:** o mestre farejador de gemas de Krol, Wedge é o melhor goo farejador de gemas do mundo e responsável por um programa de treinamento que ensina goos jovens a usar seus dons para farejar gemas como cães de caça.
   - *Traços:* empreendedor, animado, fareja as pessoas.
-  - *Motivação:* acabar com a rixa frequente entre dweorgs e gelatinous goos para que trabalhem juntos e prosperem.
+  - *Motivação:* acabar com a rixa frequente entre dweorgs e gosmas gelatinosas para que trabalhem juntos e prosperem.
 
 ## Missões
 
-- **The Heart of Odryn (Derring-Do):** Eeshar Odryn quer contratar um grupo de aventureiros em quem possa confiar. Ela soube que as portas do Crystal Kingdom foram abertas, atraindo dungeoneers, caçadores de tesouro e outros oportunistas para saquear suas riquezas e segredos. O Crystal Kingdom é uma antiga fortaleza dweorg onde a família Odryn reinou, gerações atrás. O símbolo do seu poder se chamava Heart of Odryn, uma gema que brilhava com luz própria e ficava presa a um cetro. Eeshar pede que a gema seja recuperada, para que ela consolide seu poder e governe Zrr'ghgrg. Ela promete Moedas de Ouro e títulos de nobreza.
-  - O Heart of Odryn é uma gema mágica: na verdade, o coração de um antigo rei chromadyte morto pela Queen Shara Odryn, Mistress of the Crystal Caverns. A gema agora está dentro do Crystal Kingdom, mas é procurada em segredo por Krol, Prince of Gems, numa tentativa de usurpar o direito de Eeshar ao trono. O caminho para o Crystal Kingdom está cheio de inimigos, como dweorgs, lorgads e {{Rival Dungeoneer|rival dungeoneers}} que respondem a Krol.
+- **The Heart of Odryn (Derring-Do):** Eeshar Odryn quer contratar um grupo de aventureiros em quem possa confiar. Ela soube que as portas do Crystal Kingdom foram abertas, atraindo masmorreiros, caçadores de tesouro e outros oportunistas para saquear suas riquezas e segredos. O Crystal Kingdom é uma antiga fortaleza dweorg onde a família Odryn reinou, gerações atrás. O símbolo do seu poder se chamava Heart of Odryn, uma gema que brilhava com luz própria e ficava presa a um cetro. Eeshar pede que a gema seja recuperada, para que ela consolide seu poder e governe Zrr'ghgrg. Ela promete Moedas de Ouro e títulos de nobreza.
+  - O Heart of Odryn é uma gema mágica: na verdade, o coração de um antigo rei chromadyte morto pela Queen Shara Odryn, Mistress of the Crystal Caverns. A gema agora está dentro do Crystal Kingdom, mas é procurada em segredo por Krol, Prince of Gems, numa tentativa de usurpar o direito de Eeshar ao trono. O caminho para o Crystal Kingdom está cheio de inimigos, como dweorgs, lorgads e {{Masmorreiro Rival|masmorreiros rivais}} que respondem a Krol.
   - Krol acredita que, com toda a turbulência na família real de New Delve City, é a hora perfeita para largar as velhas tradições e tomar Zrr'ghgrg como seu pequeno reino.
   - O Heart of Odryn fica na Sala do Trono, bem no fundo do Crystal Kingdom.
-  - Se os PJs recuperarem a gema, Krol tenta roubá-la deles, liderando um grupo de dweorgs e mung. Krol também diz que é o indivíduo mais rico de todas as Underlands e que seria um governante benevolente. Se receber a gema, revela a mentira e manda os capangas darem cabo dos PJs.
+  - Se os PJs recuperarem a gema, Krol tenta roubá-la deles, liderando um grupo de dweorgs e mung. Krol também diz que é o indivíduo mais rico de todas as Subterras e que seria um governante benevolente. Se receber a gema, revela a mentira e manda os capangas darem cabo dos PJs.
   - Se Eeshar ficar com a gema, o povo se inspira e a procura para liderá-lo, rejeitando Krol pelas tentativas desenfreadas de liderá-lo com dinheiro e influência.
   - **Conquista de Título Heroico:** entregar o Heart of Odryn a Eeshar Odryn.
     - **Título Heroico: Vassal of Odryn.** Todos os PJs são considerados vassalos de confiança de Eeshar Odryn, e ela oferece conselho e ajuda financeira em troca.
-- **The Merciless Mung (Hijinks):** Wedge the Sniffmaster está sendo deixado de lado, porque recentemente Krol começou a treinar mung para farejar gemas por pouco. Gelatinous goos como Wedge, que tinham boas parcerias com os dweorgs de Zrr'ghgrg, estão ficando sem trabalho porque os mung fazem por menos. Os mung, por outro lado, estão adorando a relação, porque veem nela um jeito de provocar seus velhos adversários, os goos. Wedge não sabe qual é a solução, mas pede que vocês falem com Krol, Grol ou Eeshar para chegar a um acordo viável.
+- **The Merciless Mung (Hijinks):** Wedge the Sniffmaster está sendo deixado de lado, porque recentemente Krol começou a treinar mung para farejar gemas por pouco. Gosmas gelatinosas como Wedge, que tinham boas parcerias com os dweorgs de Zrr'ghgrg, estão ficando sem trabalho porque os mung fazem por menos. Os mung, por outro lado, estão adorando a relação, porque veem nela um jeito de provocar seus velhos adversários, os goos. Wedge não sabe qual é a solução, mas pede que vocês falem com Krol, Grol ou Eeshar para chegar a um acordo viável.
   - Os mung, em segredo, trabalham com Krol para se infiltrar na sociedade de Zrr'ghgrg e expulsar os goos. Os mung sabem que o salário é baixo demais para viver, mas pretendem forçar os goos a deixar a cidade de vez.
 
 ## The Menagerie
@@ -58,7 +58,7 @@ Todos os itens Mundanos do Livro Básico, mais o seguinte equipamento dweorg:
 
 ### Minerais
 
-Componentes Elementais das Underlands e das Mucklands por Moedas de Prata.
+Componentes Elementais das Subterras e das Terras Cacas por Moedas de Prata.
 
 ### Engastadores de Gemas
 
@@ -84,9 +84,9 @@ Todas as feras precisam ser alimentadas com regularidade, senão ficam desconten
 | Winky spoiler | Só come metal, enferrujando-o. |
 | Stalag Mite | Nada simpático, dorme quase o tempo todo. |
 | Moppet Spider | +4 de Inventário. Tece teia sem parar. Moedas de Prata ×2. |
-| Owligator | Voa, tem dentes afiados e um chamado característico que parece uma pessoa. |
-| Cattypillar | Muito independente. Come rastejantes pequenos. |
-| Doggart | Amigo leal e latido feroz. |
+| Jacaruja | Voa, tem dentes afiados e um chamado característico que parece uma pessoa. |
+| Gaturana | Muito independente. Come rastejantes pequenos. |
+| Pantachorro | Amigo leal e latido feroz. |
 | Spore Cobra | Surpreendentemente amigável com o dono, e malvada com os outros. |
 | Blorp | Metamorfo enigmático. |
 | Gurblepig | Feliz desde que receba 2 porções de rações por dia. |

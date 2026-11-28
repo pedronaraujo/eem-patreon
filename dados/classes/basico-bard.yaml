@@ -10,43 +10,51 @@ coragem:
   atributo: vim
 pavor: d4
 beneficios:
-- grupo: The Bard's Music
+- grupo: 'A Música do Bardo'
   escolha: todos
   intro: 'Todo Bardo compartilha os dois Benefícios a seguir:'
   itens:
   - id: invigorate
     nome: Invigorate
+    nome_pt: 'Vigorar'
     texto: Vigorar é o termo que o Bardo usa para curar Coragem com sua música. Duas vezes por sessão, quando fora de Conflito, o Bardo pode Vigorar
       um alvo, recuperando 1d6 de Coragem.
   - id: battle-songs
     nome: Battle Songs
+    nome_pt: 'Canções de Batalha'
     texto: A música do Bardo também pode ser épica e emocionante, criando uma ótima trilha sonora para a luta. Durante Combate, o instrumento
       do Bardo conta como uma arma à distância e causa Pavor não letal que não pode ser Bloqueado por armadura.
-- grupo: Choose an Instrument
+- grupo: 'Escolha um Instrumento'
   escolha: 1
   intro: Bardos podem usar qualquer instrumento, mas começam o jogo sendo excepcionais com um tipo específico.
   itens:
   - id: string-instrument
     nome: String Instrument
+    nome_pt: 'Instrumento de Corda'
     texto: Vigorar cura +1 de Coragem.
   - id: percussion-instrument
     nome: Percussion Instrument
+    nome_pt: 'Instrumento de Percussão'
     texto: Garante +1 de Pavor.
   - id: brass-woodwind-instrument
     nome: Brass/Woodwind Instrument
+    nome_pt: 'Instrumento de Sopro (Madeira/Metal)'
     texto: Uma vez por sessão, ganha Vantagem em um Teste para Inspirar.
-- grupo: Choose a Talent
+- grupo: 'Escolha um Talento'
   escolha: 1
   intro: Todo Bardo é excepcional em uma faceta das artes performáticas.
   itens:
   - id: musician
     nome: Musician
+    nome_pt: 'Músico'
     texto: Ganha Vantagem em rolagens de Vigorar.
   - id: storyteller
     nome: Storyteller
+    nome_pt: 'Contador de Histórias'
     texto: Uma vez por sessão, após o Bardo contar uma história, todos os aliados que ouvirem recuperam um Ponto de Missão.
   - id: performer
     nome: Performer
+    nome_pt: 'Artista'
     texto: Escolha duas Proficiências entre Atuação, Imitação, Dança e Acrobacia.
 habilidades:
   1:

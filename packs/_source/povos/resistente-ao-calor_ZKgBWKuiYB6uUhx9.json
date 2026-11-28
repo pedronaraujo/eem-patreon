@@ -1,0 +1,40 @@
+{
+ "_id": "ZKgBWKuiYB6uUhx9",
+ "name": "Resistente ao Calor",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "j6LjVawMTrHnrXgR",
+ "system": {
+  "description": "<p>Gosmas não se abalam com o calor do magma derretido. @SkillCheck[vitality]{Teste de Vitalidade}: Uma vez por sessão, Bloqueie essa quantidade de Pavor de fogo ou calor.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "gelatinous-goos",
+   "nome_pt": null,
+   "auto": {
+    "uso": "sessao",
+    "teste": "vitality"
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!ZKgBWKuiYB6uUhx9"
+}

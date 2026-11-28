@@ -1,0 +1,36 @@
+{
+ "_id": "YDZnL5KEIAXbHzcu",
+ "name": "Bugigangueiro",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "rlbEi3uvxB4cNx6q",
+ "system": {
+  "description": "<p>É comum que muçaros tenham um certo equipamento muito querido. O PJ possui um item ferramenta de 0 a 3 Espaços à sua escolha com um traço Magnífico aleatório.</p>",
+  "collapsed": true,
+  "source": "Cultural"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "shryms",
+   "nome_pt": null
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!YDZnL5KEIAXbHzcu"
+}

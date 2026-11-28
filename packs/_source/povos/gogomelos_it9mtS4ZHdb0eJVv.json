@@ -1,0 +1,23 @@
+{
+ "_id": "it9mtS4ZHdb0eJVv",
+ "name": "Gogomelos",
+ "type": "Item",
+ "folder": "ofXI0AU6xVXIWLNI",
+ "sorting": "m",
+ "sort": 9,
+ "color": null,
+ "description": "",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!folders!it9mtS4ZHdb0eJVv"
+}

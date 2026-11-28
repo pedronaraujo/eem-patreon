@@ -1,0 +1,36 @@
+{
+ "_id": "9i1sFY5H4RvACR6H",
+ "name": "Medo Ancestral",
+ "type": "quirk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/quirk.webp",
+ "folder": "rlbEi3uvxB4cNx6q",
+ "system": {
+  "description": "<p>Muçaros têm uma fobia de cobras que remonta a milhares de anos. O PJ sofre Desvantagem em Testes de Brio contra cobras e Adversários similares a cobras.</p>",
+  "collapsed": true,
+  "source": "Cultural"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "peculiaridade",
+   "povo": "shryms",
+   "nome_pt": null
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!9i1sFY5H4RvACR6H"
+}

@@ -24,7 +24,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Um wug sorve o último fio de macarrão de uma banheira e se declara vencedor do Desafio de Comilança do Sticky Pickle.",
+   "description": "Um pantalão sorve o último fio de macarrão de uma banheira e se declara vencedor do Desafio de Comilança do Sticky Pickle.",
    "weight": 1,
    "range": [
     2,
@@ -39,7 +39,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Um comerciante goblin descarrega caixas de pelúcias de cattypillar da Krog &amp; Sons, Inc.",
+   "description": "Um comerciante goblin descarrega caixas de pelúcias de gaturana da Krog &amp; Sons, Inc.",
    "weight": 1,
    "range": [
     3,
@@ -54,7 +54,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Um boggart do Boggernackle balança um sino e grita: \"Voltem ao Bogswain!\"",
+   "description": "Um pantaneiro do Boggernackle balança um sino e grita: \"Voltem ao Bogswain!\"",
    "weight": 1,
    "range": [
     4,

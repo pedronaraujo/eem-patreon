@@ -7,7 +7,7 @@
   nomes: Edra'Va, Geeza, Shama'Ko, Palo, Symar, Lorsha, Yarev, Zar'Kun
   tamanho: [medium, big]
   pericias: {bonus: [wilderness, athletics, nimbleness], penalidade: [perception, vitality, realms]}
-  terras_natais: [Scalawag Strand]
+  terras_natais: [Costa dos Velhacos]
   beneficios:
     - {id: net-trap, nome: Net Trap, tipo: Cultural, texto: "Nyads aprendem a manejar redes desde jovens. Uma vez por Combate, num Acerto 9+, um alvo Grande ou menor fica Enredado.", auto: {uso: combate, ataque: true, condicao_alvo: {9: entangled, 12: entangled}}}
     - {id: aquatic-friends, nome: Aquatic Friends, tipo: Ancestral, texto: "Teste de Sobrevivência: Uma vez por sessão, num oceano, rio ou lago, o PJ pode convocar a ajuda de peixinhos.", auto: {uso: sessao, teste: wilderness}}
@@ -17,16 +17,16 @@
     - {id: ocean-dweller, nome: Ocean Dweller, tipo: Ancestral, texto: "Viver fora d'água o tempo todo dá sede. O PJ precisa molhar a pele todo dia (pode usar uma Ração para isso). Se não fizer, fica Enfraquecido até conseguir.", auto: {condicao_propria_botao: weakened}}
 
 - id: orch
-  nome: Orch
+  nome: Orque
   descricao: >-
-    Orches (rima com “torches”) são criaturas supersticiosas que vivem no fundo dos pântanos e áreas alagadas dos Mucklands.
-    Orches são conhecidos por sua ferocidade e implacabilidade em batalha, além de suas habilidades de caça. Respeitam a
+    Orques (rima com “torches”) são criaturas supersticiosas que vivem no fundo dos pântanos e áreas alagadas das Terras Cacas.
+    Orques são conhecidos por sua ferocidade e implacabilidade em batalha, além de suas habilidades de caça. Respeitam a
     força física acima de todos os outros atributos, tanto que sua estrutura social se baseia em servir e seguir os maiores
-    orches de uma aldeia.
+    orques de uma aldeia.
   nomes: Sklunch, Skeeb, Roik, Gorch, Oing, Squotch, Glunk, Oronch
   tamanho: [small, medium, big]
   pericias: {bonus: [intimidate, wilderness, athletics], penalidade: [inspire, trickery, lore]}
-  terras_natais: [The Quagmash, River Country, The Underlands, Grimly Wood]
+  terras_natais: [O Lamaçal, Terras Fluviais, As Subterras, Grimly Wood]
   beneficios:
     - {id: eat-anything, nome: Eat Anything, tipo: Ancestral, texto: "O PJ pode comer qualquer comida caçada, ou qualquer Componente de Fera, Erva ou Peixe, sem cozinhar."}
     - {id: trapper, nome: Trapper, tipo: Cultural, texto: "Ganhe +1 em Gambiarra para armar armadilhas e +1 em Testes de Caça."}
@@ -44,7 +44,7 @@
   nomes: ""
   tamanho: [medium, big]
   pericias: {bonus: [mettle, trickery, intimidate], penalidade: [charm, inspire, vitality]}
-  terras_natais: [The Underlands]
+  terras_natais: [As Subterras]
   beneficios:
     - {id: slither, nome: Slither, tipo: Ancestral, texto: O PJ nunca sofre Desvantagem em Testes de Furtividade para se mover em silêncio.}
     - {id: unyielding, nome: Unyielding, tipo: Cultural, texto: "Uma vez por sessão, rerrole um Teste de Brio ou Vitalidade.", auto: {uso: sessao, rerrolar: true}}
@@ -58,11 +58,11 @@
   descricao: >-
     Conhecidos como marinheiros brilhantes, esse povo-foca ganhou fama por embarcar em expedições angustiantes para pescar
     kraken e outras presas perigosas. Vivendo principalmente em enormes navios-colônia que atravessam os grandes oceanos do
-    mundo, cada vez mais selkies migram para as costas dos Mucklands para comerciar com povos como whalens, finfolk, nyads e krabraks.
+    mundo, cada vez mais selkies migram para as costas das Terras Cacas para comerciar com povos como balenos, finfolk, nyads e krabraks.
   nomes: Loney, Harbo, Kelsea, Lyon, Sealick, Flippa, Pinnley, Arp
   tamanho: [small, medium]
   pericias: {bonus: [charm, perception, tinker], penalidade: [trickery, athletics, nimbleness]}
-  terras_natais: [Scalawag Strand]
+  terras_natais: [Costa dos Velhacos]
   beneficios:
     - {id: heavy-artillery, nome: Heavy Artillery, tipo: Cultural, texto: Ganhe +1 de Ataque com armas de artilharia.}
     - {id: sailor, nome: Sailor, tipo: Cultural, texto: "Uma vez por sessão, o PJ pode rerrolar um Teste de Terras no mar.", auto: {uso: sessao, rerrolar: true}}
@@ -80,7 +80,7 @@
   nomes: Rooka, Nurza, Meyko, Zandrella
   tamanho: [small, medium, big]
   pericias: {bonus: [vitality, intimidate, search], penalidade: [inspire, nimbleness, tinker]}
-  terras_natais: [Scalawag Strand]
+  terras_natais: [Costa dos Velhacos]
   beneficios:
     - {id: blood-in-the-water, nome: Blood in the Water, tipo: Cultural, texto: "Teste de Intimidação: A cada sessão, aponte uma fraqueza de um PNJ ou Capanga.", auto: {uso: cada_sessao, teste: intimidate}}
     - {id: jaws, nome: Jaws, tipo: Ancestral, texto: "Uma vez por sessão, faça um Ataque de Jaws. Num 9+, quebre uma arma ou objeto (que caiba numa boca de tubarão).", auto: {uso: sessao, ataque: true}}
@@ -92,13 +92,13 @@
 - id: spithra
   nome: Spithra
   descricao: >-
-    Vindos do reino de Shrym, esse povo-aranha está atravessando as montanhas rumo aos Mucklands, mas poucos entraram na
+    Vindos do reino de Shrym, esse povo-aranha está atravessando as montanhas rumo às Terras Cacas, mas poucos entraram na
     sociedade em geral. Os spithra são conhecidos por muitos como pensadores profundos e de grande paciência. Muitos são
     tecelões, filósofos, engenheiros e bardos famosos pelas histórias mais longas e detalhadas de Eem.
   nomes: Chitring, Zaz, Palpi, Morax, Gandrila, Maxilla, Abarak, Gossam
   tamanho: [medium, big]
   pericias: {bonus: [tinker, vitality, sneak], penalidade: [realms, charm, nimbleness]}
-  terras_natais: [Shrym, Fleabag County, The Underlands]
+  terras_natais: [Shrym, Condado Pulguento, As Subterras]
   beneficios:
     - {id: multidextrous-spithra, nome: Multidextrous, tipo: Ancestral, texto: "Uma vez por Conflito, o PJ tem 2 Ações numa rodada.", auto: {uso: combate}}
     - {id: gossamer-thread, nome: Gossamer Thread, tipo: Ancestral, texto: "O PJ produz teia adesiva pegajosa. Uma vez por Combate, deixe Enredado um alvo em Média distância.", auto: {uso: combate, condicao_alvo: {1: entangled}}}
@@ -112,14 +112,14 @@
   descricao: >-
     Um avanço da tecnologia sputter de Shrym, os sputter-people são povos mecânicos programados, geralmente construídos para
     ajudar outros no dia a dia ou como guardas por toda Eem. Caros e complexos, poucos fora das grandes corporações, dos
-    tycoons industriais e dos próprios shryms conseguem mantê-los. A maioria é limitada em sua capacidade de funcionar como
+    tycoons industriais e dos próprios muçaros conseguem mantê-los. A maioria é limitada em sua capacidade de funcionar como
     pessoa livre e autônoma, mas alguns modelos, antigos e novos, são bem avançados. Sputter-people não comem, mas precisam
     descansar. Não podem ser curados, mas podem ser consertados por um aliado que faça um Teste de Gambiarra e gaste um
     Turno de Viagem e 2 Materiais. Em 6–11, o PJ recupera 1d6 de Coragem. Em 12+, recupera 2d6 de Coragem.
   nomes: Victor Seven, Automatic Dan, Zee-Dee-Bee, R-12, Unit 6, SG-40, Arcano-500, Robo Nine-Nine
   tamanho: [medium, big]
   pericias: {bonus: [lore, vitality, might], penalidade: [inspire, sneak, trickery]}
-  terras_natais: [Fleabag County, Shrym]
+  terras_natais: [Condado Pulguento, Shrym]
   equipamento_extra: Em vez de cantil e rações, o PJ começa com 4 Materiais.
   beneficios:
     - {id: servo-power, nome: Servo Power, tipo: Ancestral, texto: "Ganhe a Proficiência Resistência. O PJ não fica Cansado ao viajar um 3º Turno de Viagem no dia.", auto: {proficiencia: Resistência}}
@@ -134,12 +134,12 @@
   nome: Troll
   descricao: >-
     Tradicionalmente, muitos trolls moram debaixo de pontes, cobrando pedágio dos viajantes em troca de manter a ponte segura
-    e conservada. A cidade de Dunk, nos Drippy Downs, é infame por suas tradições rígidas e pedágios extremos. Trolls mais
-    velhos costumam ser meticulosos e rabugentos, mas uma nova geração de trolls adotou a cultura dos boggarts e goblins.
+    e conservada. A cidade de Dunk, nos Colinas Pingantes, é infame por suas tradições rígidas e pedágios extremos. Trolls mais
+    velhos costumam ser meticulosos e rabugentos, mas uma nova geração de trolls adotou a cultura dos pantaneiros e goblins.
   nomes: Mumpworth, Dennis, Elga, Haroomph, Argamel, Dunkly, Vera, Shmuckles
   tamanho: [big]
   pericias: {bonus: [might, intimidate, lore], penalidade: [nimbleness, charm, realms]}
-  terras_natais: [Grimly Wood, The Drippy Downs, The Used T'Be Forest, The Quagmash, River Country, The Underlands]
+  terras_natais: [Grimly Wood, As Colinas Pingantes, Já Foiresta, O Lamaçal, Terras Fluviais, As Subterras]
   beneficios:
     - {id: toll-pass, nome: Toll Pass, tipo: Cultural, texto: O PJ e seu grupo nunca precisam pagar pedágios.}
     - {id: heckle, nome: Heckle, tipo: Cultural, texto: "Trolls valorizam a réplica e a zoeira. Uma vez por sessão, o PJ pode impor –1 numa rolagem do Mestre antes de ela ser feita.", auto: {uso: sessao}}
@@ -153,12 +153,12 @@
   descricao: >-
     Povo-vespa que vive em planícies áridas e cordilheiras. Moram em grandes ninhos-fortaleza onde servem a uma rainha como
     guardas, batedores e saqueadores, atormentando povoados próximos para roubar comida e outros recursos. Raramente, warsps
-    exilados se integram às margens da sociedade dos Mucklands, trabalhando como bandidos ou mercenários autônomos. Todos os
+    exilados se integram às margens da sociedade das Terras Cacas, trabalhando como bandidos ou mercenários autônomos. Todos os
     warsps voam, mas voar para eles é como correr para humanos, então se cansam relativamente rápido.
   nomes: Ryza, Guza, Urzur, Zish, Zymph, Ikthiz, Azarize, Bozz
   tamanho: [small, medium]
   pericias: {bonus: [athletics, nimbleness, tinker], penalidade: [mettle, sneak, lore]}
-  terras_natais: [Shrym, The Used T'Be Forest, Grimly Wood]
+  terras_natais: [Shrym, Já Foiresta, Grimly Wood]
   beneficios:
     - {id: stinger, nome: Stinger, tipo: Ancestral, texto: "Uma vez por Combate, num Acerto Crítico, Envenene um alvo.", auto: {uso: combate, condicao_alvo: {12: poisoned}}}
     - {id: coordinated-action, nome: Coordinated Action, tipo: Cultural, texto: "Uma vez por Conflito, o PJ e até dois aliados podem combinar suas Ações para dar Vantagem a um único Teste ou Ataque.", auto: {uso: combate}}
@@ -178,7 +178,7 @@
   nomes: Kodar, Hekk, Yip-Yip, Bowran, Mangie, Rowla, Valka, Heesh
   tamanho: [small, medium, big]
   pericias: {bonus: [perception, trickery, athletics], penalidade: [lore, tinker, mettle]}
-  terras_natais: [The Used T'Be Forest, The Drippy Downs, The Underlands]
+  terras_natais: [Já Foiresta, As Colinas Pingantes, As Subterras]
   beneficios:
     - {id: bushwack, nome: Bushwack, tipo: Cultural, texto: O PJ pode agir primeiro na primeira rodada de Combate sem rolar iniciativa.}
     - {id: eye-for-treasure, nome: Eye For Treasure, tipo: Cultural, texto: O PJ ganha +1 em Testes de Conhecimento ao identificar itens.}

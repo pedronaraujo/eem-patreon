@@ -1,0 +1,44 @@
+{
+ "_id": "3t7Abpp1uNgJkd6X",
+ "name": "História Local",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "4hxR48KFcJu0LIUA",
+ "system": {
+  "description": "<p>História nem sempre se aprende em livros e tumbas antigas. @SkillCheck[realms]{Teste de Terras}: Uma vez por sessão, invente um boato sobre a história recente ou eventos de um lugar dentro do Aglomerado de Hexágonos atual. Ação Instantânea</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> Um aliado precisa dos serviços de uma bruxa para remover uma maldição antes que ela se torne permanente!</p><p><strong>Solução do PJ.</strong> — Me lembro de uma bruxa velha que morava por essas bandas, e os moradores locais expulsaram-na para dentro do pântano.</p></blockquote>",
+  "collapsed": true,
+  "level": 4,
+  "source": "Parça Leal",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "loyal-chum",
+   "nivel": 4,
+   "nome_pt": null,
+   "auto": {
+    "uso": "sessao",
+    "teste": "realms",
+    "instantanea": true
+   }
+  }
+ },
+ "sort": 141,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!3t7Abpp1uNgJkd6X"
+}

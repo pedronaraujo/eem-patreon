@@ -9,7 +9,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Hal Birdman: um welkin alabardeiro (<em>halberdman</em>) durão que ataca uma vez por rodada em combate.",
+   "description": "Hal Birdman: um alígero alabardeiro (<em>halberdman</em>) durão que ataca uma vez por rodada em combate.",
    "weight": 1,
    "range": [
     1,
@@ -24,7 +24,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "E. Normus Beardenstache: um gnome com bigode e barba premiados (<em>enormous beard and mustache</em>), de 9 metros e fortes como um cabo de aço.",
+   "description": "E. Normus Beardenstache: um gnomo com bigode e barba premiados (<em>enormous beard and mustache</em>), de 9 metros e fortes como um cabo de aço.",
    "weight": 1,
    "range": [
     2,
@@ -54,7 +54,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Amanda Lyn: uma bard shrym com um bandolim (<em>mandolin</em>) que toca uma melodia calmante para curar [[/r 1d6]], três vezes na Pungeon.",
+   "description": "Amanda Lyn: uma barda muçara com um bandolim (<em>mandolin</em>) que toca uma melodia calmante para curar [[/r 1d6]], três vezes na Pungeon.",
    "weight": 1,
    "range": [
     4,
@@ -69,7 +69,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Ms. Chiff Uzz: uma rascal goblin (<em>mischievous</em>, travessa) com jeito para abrir fechaduras, bater carteiras e apostar.",
+   "description": "Ms. Chiff Uzz: uma malandra goblin (<em>mischievous</em>, travessa) com jeito para abrir fechaduras, bater carteiras e apostar.",
    "weight": 1,
    "range": [
     5,
@@ -84,7 +84,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Seymour Gaggs: um boggart comediante de adereços, hilário (<em>see more gags</em>, veja mais piadas), com jeito para distrações e para aliviar a tensão.",
+   "description": "Seymour Gaggs: um pantaneiro comediante de adereços, hilário (<em>see more gags</em>, veja mais piadas), com jeito para distrações e para aliviar a tensão.",
    "weight": 1,
    "range": [
     6,
@@ -114,7 +114,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Darren Doo: um boggle temerário heroico (<em>daring do</em>, ousadia) disposto a correr riscos ridiculamente perigosos e a se jogar de cabeça nos problemas.",
+   "description": "Darren Doo: um boblin temerário heroico (<em>daring do</em>, ousadia) disposto a correr riscos ridiculamente perigosos e a se jogar de cabeça nos problemas.",
    "weight": 1,
    "range": [
     8,
@@ -129,7 +129,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Boaris Cunningham: um espião orch fantasiado de ganso (<em>boorish cunning</em>). Deixa o grupo rolar dois encontros e ouvir a primeira frase de cada um antes de escolher que direção seguir.",
+   "description": "Boaris Cunningham: um espião orque fantasiado de ganso (<em>boorish cunning</em>). Deixa o grupo rolar dois encontros e ouvir a primeira frase de cada um antes de escolher que direção seguir.",
    "weight": 1,
    "range": [
     9,
@@ -144,7 +144,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Shelly Beaker: uma alquimista quortle (casco, <em>shell</em>, e béquer, <em>beaker</em>) que tem uma poção de cura, uma de antídoto e uma poção aleatória.",
+   "description": "Shelly Beaker: uma alquimista toruga (casco, <em>shell</em>, e béquer, <em>beaker</em>) que tem uma poção de cura, uma de antídoto e uma poção aleatória.",
    "weight": 1,
    "range": [
     10,
@@ -159,7 +159,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Wanda Rinn: uma bogril sucateira andarilha (<em>wandering</em>) que tem quaisquer três itens mundanos que os PJs quiserem.",
+   "description": "Wanda Rinn: uma bogrília sucateira andarilha (<em>wandering</em>) que tem quaisquer três itens mundanos que os PJs quiserem.",
    "weight": 1,
    "range": [
     11,
@@ -174,7 +174,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Mike &amp; Olly G.: dois mushrum micólogos (<em>mycology</em>) que acham e identificam cogumelos especiais. Duas vezes por aventura, um PJ pode criar o efeito desejado de um cogumelo (ao comê-lo), a critério do MC.",
+   "description": "Mike &amp; Olly G.: dois gogomelo micólogos (<em>mycology</em>) que acham e identificam cogumelos especiais. Duas vezes por aventura, um PJ pode criar o efeito desejado de um cogumelo (ao comê-lo), a critério do MC.",
    "weight": 1,
    "range": [
     12,

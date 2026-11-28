@@ -1,0 +1,43 @@
+{
+ "_id": "3TIr0JC7OKtOTPD5",
+ "name": "Narrador",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "6XkEx91gF3is2uMX",
+ "system": {
+  "description": "<p>Os Bardos tendem a cantar sobre a ação ao seu redor. @SkillCheck[inspire]{Teste de Inspirar}: Uma vez por sessão, narre um desfecho desejado para uma única ação ou situação, começando com a frase “E então…” (com um bônus de +1 se rimar), para fazê-lo acontecer. Esta Habilidade não pode afetar Combate ou resolver instantaneamente algo muito complicado; o Mestre deve aplicar a regra de Resultado Limitado se for usada de forma muito ampla.</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> Um companheiro está preso do outro lado de um abismo profundo.</p><p><strong>Solução do PJ.</strong> — E então… Zé deu um salto como um veado. Num instante ele estava lá, e agora está aqui do meu lado!</p></blockquote>",
+  "collapsed": true,
+  "level": 1,
+  "source": "Bardo",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "bard",
+   "nivel": 1,
+   "nome_pt": null,
+   "auto": {
+    "uso": "sessao",
+    "teste": "inspire"
+   }
+  }
+ },
+ "sort": 110,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!3TIr0JC7OKtOTPD5"
+}

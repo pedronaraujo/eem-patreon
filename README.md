@@ -4,8 +4,8 @@ Módulo de Foundry VTT (v14) para o sistema **Land of Eem (Unofficial)** 2.2+. U
 
 ## O que tem
 
-- **Classes**: Witch, Wizard, Unicorn e Tycoon (Patreon) e as 6 do Livro Básico (Bard, Knight-Errant, Gnome, Rascal, Dungeoneer, Loyal Chum), com todos os Benefícios e as Habilidades dos Níveis 1 a 10.
-- **Povos**: 30 povos novos do Patreon e os 16 do Livro Básico, com Benefícios e Peculiaridades. Unicorn e Gnome são Classe e Povo ao mesmo tempo.
+- **Classes**: Witch, Wizard, Unicorn e Tycoon (Patreon) e as 6 do Livro Básico (Bardo, Cavaleiro Errante, Gnomo, Malandro, Masmorreiro, Parça Leal), com todos os Benefícios e as Habilidades dos Níveis 1 a 10.
+- **Povos**: 30 povos novos do Patreon e os 16 do Livro Básico, com Benefícios e Peculiaridades. Unicorn e Gnomo são Classe e Povo ao mesmo tempo.
 - **Terras Natais**: as 8 do Livro Básico, Grimly Wood, Shrym e Thalatos.
 - **Profissões**: as 56 Profissões (168 Habilidades), com as regras.
 - **Tabelas**: Bênçãos, Receitas Alquímicas, palavras rúnicas do Wizard e as tabelas de História (Biografia, Ideais, Defeitos, Missão Pessoal, Relacionamentos) de cada Classe.
@@ -18,7 +18,7 @@ Módulo de Foundry VTT (v14) para o sistema **Land of Eem (Unofficial)** 2.2+. U
   - **Gerador de Covis**: nomes, motivos, salas, armadilhas e chefes.
 - **Mapas e Cenas**: o mapa hexagonal do Underlands (com e sem a Fungal Jungle) e os mapas em branco dos 3 Pontos de Interesse, prontos para importar como Cenas.
 
-Os nomes (classes, povos, habilidades, lugares, criaturas) ficam no original em inglês. As regras usam os termos do Livro Básico em português.
+O que vem do Livro Básico usa a tradução oficial em português (classes, povos, habilidades, terras natais, lugares e adversários). Os nomes que só existem no Patreon ficam no original em inglês, porque ainda não têm tradução oficial.
 
 ## Ferramentas
 
