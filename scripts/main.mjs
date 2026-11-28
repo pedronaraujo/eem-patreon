@@ -6,6 +6,7 @@ import { SubirNivel } from './nivel.mjs'
 import { PainelMestre, novaSessao, rolarRunas } from './mestre.mjs'
 
 const hooks = []
+const cfg = (k, def) => (game.settings.settings.has(`${ID}.${k}`) ? game.settings.get(ID, k) : def)
 const on = (nome, fn) => hooks.push([nome, Hooks.on(nome, fn)])
 
 const api = {
@@ -99,7 +100,7 @@ function registrarHooks() {
     if (!game.user.isActiveGM) return
     const atores = combat.combatants.map((c) => c.actor).filter(Boolean)
     zerarUsos(atores.filter((a) => a.type === 'player'), { sessao: false, combate: true })
-    if (game.settings.get(ID, 'limparEfeitosCombate')) limparEfeitos(atores, 'combate')
+    if (cfg('limparEfeitosCombate', true)) limparEfeitos(atores, 'combate')
   })
   // Imunidades a Condições
   on('preCreateActiveEffect', (effect) => {
@@ -124,7 +125,7 @@ function registrarHooks() {
 }
 
 function decorarFicha(app, element) {
-  if (!game.settings.get(ID, 'botoesFicha')) return
+  if (!cfg('botoesFicha', true)) return
   const actor = app.document
   const root = element instanceof HTMLElement ? element : element[0]
   if (!root || !actor?.isOwner) return
