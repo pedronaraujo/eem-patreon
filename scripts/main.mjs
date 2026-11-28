@@ -23,7 +23,9 @@ const api = {
 
 async function carregarDados() {
   const r = await fetch(`${estado.base}/data/criacao.json`)
-  api.dados = await r.json()
+  let txt = await r.text()
+  if (estado.dev) txt = txt.replaceAll(`modules/${ID}/assets`, `${estado.base}/assets`)
+  api.dados = JSON.parse(txt)
 }
 
 estado.api = api
