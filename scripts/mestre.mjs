@@ -15,7 +15,7 @@ const RAPIDAS = [
 /** Começo de sessão: zera usos e rola o que as habilidades pedem no início da sessão. */
 export async function novaSessao({ rolarInicio = true } = {}) {
   if (!game.user.isGM) return ui.notifications.warn('Só o Mestre pode iniciar uma nova sessão.')
-  const pjs = game.actors.filter((a) => a.type === 'player' && a.hasPlayerOwner)
+  const pjs = game.actors.filter((a) => a.type === 'player')
   await zerarUsos(pjs, { sessao: true, combate: true })
   const inicio = []
   if (rolarInicio) {

@@ -106,7 +106,7 @@ function registrarHooks() {
   on('preCreateActiveEffect', (effect) => {
     const actor = effect.parent
     if (!(actor instanceof Actor)) return
-    const imunes = new Set(actor.items.flatMap((i) => autoDe(i)?.imune ?? []))
+    const imunes = new Set(actor.items.contents.flatMap((i) => autoDe(i)?.imune ?? []))
     const st = [...(effect.statuses ?? [])].find((s) => imunes.has(s))
     if (st) {
       ui.notifications.info(`${actor.name} é imune a ${CONDICOES[st] ?? st}.`)
