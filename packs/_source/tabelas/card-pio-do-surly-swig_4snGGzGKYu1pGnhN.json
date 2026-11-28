@@ -1,0 +1,89 @@
+{
+ "_id": "4snGGzGKYu1pGnhN",
+ "name": "Cardápio do Surly Swig",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "5CQqGlRp2i4ibo29",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>The Surly Temple:</strong> um copo de água de linguiça cozida, enfeitado com um ovo cozido de reegaldeek.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!4snGGzGKYu1pGnhN.5CQqGlRp2i4ibo29"
+  },
+  {
+   "_id": "5KR6gSPTq12SSBTu",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Flat Rascal Cider:</strong> tirada de um barril vazando, sem nenhum gás. A coisa tem gosto azedo, mas Bill diz que é de propósito.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!4snGGzGKYu1pGnhN.5KR6gSPTq12SSBTu"
+  },
+  {
+   "_id": "LJlGJhtzUGdSHNuM",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>No Meat, No Bean Chili:</strong> exatamente o que parece. Água de tomate apimentada. Paga mais se quiser bem quente.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!4snGGzGKYu1pGnhN.LJlGJhtzUGdSHNuM"
+  },
+  {
+   "_id": "GnvNZhXs1cxyNLAH",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>The Surly Surprise:</strong> dois itens aleatórios do cardápio acima batidos no liquidificador e servidos numa molheira. Jogue uma moeda. Cara: uma mistura surpreendentemente deliciosa que concede +1 de Coragem Temporária. Coroa: uma mutação vil e uma tragédia culinária que causa 1 de Pavor.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!4snGGzGKYu1pGnhN.GnvNZhXs1cxyNLAH"
+  }
+ ],
+ "formula": "1d4",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "3UuOGZtn64z27cPP",
+ "sort": 5,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!4snGGzGKYu1pGnhN"
+}

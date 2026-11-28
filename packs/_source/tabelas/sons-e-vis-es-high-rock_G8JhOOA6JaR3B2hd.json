@@ -1,0 +1,119 @@
+{
+ "_id": "G8JhOOA6JaR3B2hd",
+ "name": "Sons e Visões: High Rock",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "ZCM9ZCeddqe0eymg",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Goblins em trajes de gala e perucas empoadas rodopiam na rua exibindo a última moda.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!G8JhOOA6JaR3B2hd.ZCM9ZCeddqe0eymg"
+  },
+  {
+   "_id": "UxkRjTtyeG4V3cwk",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Monges do Boggernackle murmuram hinos para si mesmos enquanto andam devotos pelo passeio.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!G8JhOOA6JaR3B2hd.UxkRjTtyeG4V3cwk"
+  },
+  {
+   "_id": "DmnFBHZCnmS3k5as",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Guardas do OCG lustram as alabardas com trapos oleosos e apertam os olhos para vocês quando passam.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!G8JhOOA6JaR3B2hd.DmnFBHZCnmS3k5as"
+  },
+  {
+   "_id": "JxBYJElJfJiYb6ih",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Uma nobre dama goblin desce de uma carruagem num tapete verde que atendentes boggles de terninho minúsculo vão desenrolando.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!G8JhOOA6JaR3B2hd.JxBYJElJfJiYb6ih"
+  },
+  {
+   "_id": "bVUQJB6nYT1lsZJE",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um mensageiro agarrado a uma longa fita de cotações corre para a Scratch Street gritando: \"Vendam SPL, comprem Unassailable Co.!\"",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!G8JhOOA6JaR3B2hd.bVUQJB6nYT1lsZJE"
+  },
+  {
+   "_id": "zVndjmsY4qtjdJ9w",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um arauto sopra um trompete e proclama: \"Ouçam, ouçam! Por decreto real de Sua Majestade, os impostos venceram!\"",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!G8JhOOA6JaR3B2hd.zVndjmsY4qtjdJ9w"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "3UuOGZtn64z27cPP",
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!G8JhOOA6JaR3B2hd"
+}

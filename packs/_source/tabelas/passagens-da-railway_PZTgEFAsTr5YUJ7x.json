@@ -1,0 +1,104 @@
+{
+ "_id": "PZTgEFAsTr5YUJ7x",
+ "name": "Passagens da Railway",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "eHsdgGYlOpbz0EKw",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Beco sem saída, teto instável.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!PZTgEFAsTr5YUJ7x.eHsdgGYlOpbz0EKw"
+  },
+  {
+   "_id": "FWtudadzQnf8CQ2i",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Engavetamento de carrinhos de mina. O caminho está bloqueado.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!PZTgEFAsTr5YUJ7x.FWtudadzQnf8CQ2i"
+  },
+  {
+   "_id": "CE0pX2KI62PXaOuE",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Uma dúzia de barris de explosivo, ainda armados.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!PZTgEFAsTr5YUJ7x.CE0pX2KI62PXaOuE"
+  },
+  {
+   "_id": "LVWqQzW8eO8QCl2s",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um alojamento dweorg com um Tesouro Antigo e 5 Bolsas de Brinebat Jerky (Rações Normais).",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!PZTgEFAsTr5YUJ7x.LVWqQzW8eO8QCl2s"
+  },
+  {
+   "_id": "TP36nCTrfwi6rhPO",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Depois de um tempo as rochas parecem virar vidro, levando às Glass Passages.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!PZTgEFAsTr5YUJ7x.TP36nCTrfwi6rhPO"
+  }
+ ],
+ "formula": "1d5",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "3UuOGZtn64z27cPP",
+ "sort": 11,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!PZTgEFAsTr5YUJ7x"
+}

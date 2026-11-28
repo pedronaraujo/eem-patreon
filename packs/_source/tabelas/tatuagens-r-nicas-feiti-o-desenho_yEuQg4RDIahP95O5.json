@@ -1,0 +1,239 @@
+{
+ "_id": "yEuQg4RDIahP95O5",
+ "name": "Tatuagens Rúnicas (Feitiço: desenho)",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "UmR0EuaidcAekWnV",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Bone Armor:</strong> ossos cruzados.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!yEuQg4RDIahP95O5.UmR0EuaidcAekWnV"
+  },
+  {
+   "_id": "QuEIFYCOjbZCqbuH",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Curse:</strong> caveira com uma cobra na boca.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!yEuQg4RDIahP95O5.QuEIFYCOjbZCqbuH"
+  },
+  {
+   "_id": "Ur1kM3ukLXHUTlaK",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Dazzle:</strong> estrelas cintilantes.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!yEuQg4RDIahP95O5.Ur1kM3ukLXHUTlaK"
+  },
+  {
+   "_id": "P0Ja5mycFqw3dwCK",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Dragon's Greed:</strong> um dragão enrolado.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!yEuQg4RDIahP95O5.P0Ja5mycFqw3dwCK"
+  },
+  {
+   "_id": "z4pE05WBBmSDKj6g",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Embiggen:</strong> um gigante desajeitado.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!yEuQg4RDIahP95O5.z4pE05WBBmSDKj6g"
+  },
+  {
+   "_id": "wI3L9dVaDvCm6Ubt",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Fish Walk:</strong> peixes vermelhos e dourados.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!yEuQg4RDIahP95O5.wI3L9dVaDvCm6Ubt"
+  },
+  {
+   "_id": "dTTMZ93QhoYcBl4z",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Flabisham's Armored Squire:</strong> uma armadura completa.",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!yEuQg4RDIahP95O5.dTTMZ93QhoYcBl4z"
+  },
+  {
+   "_id": "C3DvecA6mcN35naJ",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Fright:</strong> um fantasma macabro.",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!yEuQg4RDIahP95O5.C3DvecA6mcN35naJ"
+  },
+  {
+   "_id": "PWnsdKwMe1FxGfNa",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Grasping Hand:</strong> uma mão aberta com um olho na palma.",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!yEuQg4RDIahP95O5.PWnsdKwMe1FxGfNa"
+  },
+  {
+   "_id": "gV4loC3Yn6v4l7Ca",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Melt:</strong> um rosto derretendo.",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!yEuQg4RDIahP95O5.gV4loC3Yn6v4l7Ca"
+  },
+  {
+   "_id": "f2PQwkXRXEvpFiEC",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Orlin's Gambit:</strong> um par de dados.",
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!yEuQg4RDIahP95O5.f2PQwkXRXEvpFiEC"
+  },
+  {
+   "_id": "AlKvt0dk4sZkHeN2",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Rune Tongue:</strong> uma boca sorridente com a língua de fora.",
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!yEuQg4RDIahP95O5.AlKvt0dk4sZkHeN2"
+  },
+  {
+   "_id": "KLlAEpT2XbAlWqiM",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Shrinkage:</strong> uma fadinha minúscula.",
+   "weight": 1,
+   "range": [
+    13,
+    13
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!yEuQg4RDIahP95O5.KLlAEpT2XbAlWqiM"
+  },
+  {
+   "_id": "beSF4olCLc5pUgKD",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Ward:</strong> um escudo.",
+   "weight": 1,
+   "range": [
+    14,
+    14
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!yEuQg4RDIahP95O5.beSF4olCLc5pUgKD"
+  }
+ ],
+ "formula": "1d14",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "3UuOGZtn64z27cPP",
+ "sort": 7,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!yEuQg4RDIahP95O5"
+}

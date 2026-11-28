@@ -1,0 +1,119 @@
+{
+ "_id": "zr9sYRNm2uh7v6lF",
+ "name": "Sons e Visões: Rag Bottom",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "H8VF4wACuCmmnN5J",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um goblin de olhos turvos sacode uma caneca de lata para vocês: \"Uma moedinha para o ceguinho?\"",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zr9sYRNm2uh7v6lF.H8VF4wACuCmmnN5J"
+  },
+  {
+   "_id": "kCPgXqPwjCSJWOsP",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um goblin maquiado de palhaço dá risadinhas enquanto faz malabarismo com duas facas de arremesso.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zr9sYRNm2uh7v6lF.kCPgXqPwjCSJWOsP"
+  },
+  {
+   "_id": "8Miig7TElFqRpIXO",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um terremoto ronca e sacode as ruas. Uma criança imunda se agarra à perna da calça de um PJ durante o tremor.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zr9sYRNm2uh7v6lF.8Miig7TElFqRpIXO"
+  },
+  {
+   "_id": "3dsmKCprxJxGeoOc",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Dois boggles folheiam seus baralhos de Huzzah, apertando os olhos quando vocês passam.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zr9sYRNm2uh7v6lF.3dsmKCprxJxGeoOc"
+  },
+  {
+   "_id": "OtEWzbJJkySgpQcL",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um dweorg velhíssimo amassa latas de Fizzy Wiz e as joga numa carroça bamba.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zr9sYRNm2uh7v6lF.OtEWzbJJkySgpQcL"
+  },
+  {
+   "_id": "dmrC5HwxDDbDrjoF",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um moledwerp preocupado bate as venezianas e vocês ouvem um clique quando elas se trancam.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zr9sYRNm2uh7v6lF.dmrC5HwxDDbDrjoF"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "3UuOGZtn64z27cPP",
+ "sort": 4,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!zr9sYRNm2uh7v6lF"
+}

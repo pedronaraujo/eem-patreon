@@ -1,0 +1,119 @@
+{
+ "_id": "dlDzkLPJJTbZJKBy",
+ "name": "Sons e Visões: Salty Town",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "eJJjByj5YtDbniyz",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um dungeoneer cansado da estrada amarra seu rootersnoop na frente da Free Delver's Union Headquarters.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!dlDzkLPJJTbZJKBy.eJJjByj5YtDbniyz"
+  },
+  {
+   "_id": "Fjklh9YSarMb1XmF",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um minerador dweorg lustra com cuspe uma gema verde enorme, com olhar desconfiado.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!dlDzkLPJJTbZJKBy.Fjklh9YSarMb1XmF"
+  },
+  {
+   "_id": "ICXXfWoWVrwrU5kH",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Trabalhadores goblins do moinho de seda tiram teias de aranha das roupas uns dos outros.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!dlDzkLPJJTbZJKBy.ICXXfWoWVrwrU5kH"
+  },
+  {
+   "_id": "BNYQlQ1q9GO0oF7v",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um flitterfolk pechincha com um bugbear o preço de um carrinho de mina.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!dlDzkLPJJTbZJKBy.BNYQlQ1q9GO0oF7v"
+  },
+  {
+   "_id": "pUk9bK9bUVAqnClc",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Dois guardas do castelo mastigam talos de cogumelo e cospem catarro amarelo na rua.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!dlDzkLPJJTbZJKBy.pUk9bK9bUVAqnClc"
+  },
+  {
+   "_id": "KpFHUU1KfiuTm9cY",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um grupo de dungeoneers em protesto agita cartazes que dizem: \"Chega de Licenças para o FDU!\"",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!dlDzkLPJJTbZJKBy.KpFHUU1KfiuTm9cY"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "3UuOGZtn64z27cPP",
+ "sort": 3,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!dlDzkLPJJTbZJKBy"
+}

@@ -1,0 +1,119 @@
+{
+ "_id": "xqpM6spT2TQUSPMS",
+ "name": "Sons e Visões: Spoony Lagoon",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "kZUou7GCc64FnaaW",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Pescadores boggarts remam embaixo de enormes colunas de madeira que sustentam um barraquinho.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!xqpM6spT2TQUSPMS.kZUou7GCc64FnaaW"
+  },
+  {
+   "_id": "pVThS0gbnwUcd96t",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um fiscal da Lagoonie Port Authority apita para um boggle que pesca com bananas de dinamite.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!xqpM6spT2TQUSPMS.pVThS0gbnwUcd96t"
+  },
+  {
+   "_id": "qqKABvebuzBCUM9x",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Uma velhinha bate um tapete com o lado chato de uma espada de duas mãos, cobrindo os PJs de poeira.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!xqpM6spT2TQUSPMS.qqKABvebuzBCUM9x"
+  },
+  {
+   "_id": "EtvxMiQzibAPzpta",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um pato distraído boiando na água é engolido por um braying saberfish, que solta um arroto satisfeito.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!xqpM6spT2TQUSPMS.EtvxMiQzibAPzpta"
+  },
+  {
+   "_id": "6mhFnc5JSFYCaV0I",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um enorme rebocador mercante toca a buzina ensurdecedora, abrindo caminho para entrar na Breaching Cave.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!xqpM6spT2TQUSPMS.6mhFnc5JSFYCaV0I"
+  },
+  {
+   "_id": "yPhBxpEPkqDZq4D2",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Crianças goblins acenam animadas enquanto baixam linhas de pesca na lagoa.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!xqpM6spT2TQUSPMS.yPhBxpEPkqDZq4D2"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "3UuOGZtn64z27cPP",
+ "sort": 8,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!xqpM6spT2TQUSPMS"
+}

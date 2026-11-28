@@ -1,0 +1,119 @@
+{
+ "_id": "r4WGglGMhulVytz2",
+ "name": "Sons e Visões: The Great Hob",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "MMBYrLXSfbRafh2m",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Adolescentes goblins exibem o auge da moda, com cota de malha rosa-choque e sapatos plataforma de pedras preciosas.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!r4WGglGMhulVytz2.MMBYrLXSfbRafh2m"
+  },
+  {
+   "_id": "LH784qSuu6GAJzFa",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um wug sorve o último fio de macarrão de uma banheira e se declara vencedor do Desafio de Comilança do Sticky Pickle.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!r4WGglGMhulVytz2.LH784qSuu6GAJzFa"
+  },
+  {
+   "_id": "ENEDcyNhiDZujhvi",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um comerciante goblin descarrega caixas de pelúcias de cattypillar da Krog &amp; Sons, Inc.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!r4WGglGMhulVytz2.ENEDcyNhiDZujhvi"
+  },
+  {
+   "_id": "Exzo17Kic3s5E19Y",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um boggart do Boggernackle balança um sino e grita: \"Voltem ao Bogswain!\"",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!r4WGglGMhulVytz2.Exzo17Kic3s5E19Y"
+  },
+  {
+   "_id": "4cx1NQWJW0oNhYKv",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Vendedores dweorg de gemas pechincham com um comprador moledwerp sobre a pureza de uma safira.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!r4WGglGMhulVytz2.4cx1NQWJW0oNhYKv"
+  },
+  {
+   "_id": "sl2B2QSkgl3PSnUR",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um policial parrudo do OCG dá uma mordida enorme numa coxa de grilo gigante e crocante.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!r4WGglGMhulVytz2.sl2B2QSkgl3PSnUR"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "3UuOGZtn64z27cPP",
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!r4WGglGMhulVytz2"
+}

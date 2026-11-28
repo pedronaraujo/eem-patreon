@@ -1,0 +1,119 @@
+{
+ "_id": "edwmEgFO09YwEFib",
+ "name": "Sons e Visões: Tycoonie Row",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "VmAMt4YE6tSwZfGc",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um mestre do porto apita, liberando uma enorme barcaça da Krog &amp; Sons, Inc. para zarpar rumo à Spoony Lagoon.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!edwmEgFO09YwEFib.VmAMt4YE6tSwZfGc"
+  },
+  {
+   "_id": "fv44nzTbKCuL9gwz",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Dois batedores de carteira boggarts fogem de um guarda da cidade, rindo felizes.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!edwmEgFO09YwEFib.fv44nzTbKCuL9gwz"
+  },
+  {
+   "_id": "g4TJOOv6zE2l2jiW",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um comerciante bogril examina uma gema dweorg com uma lupa gigante.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!edwmEgFO09YwEFib.g4TJOOv6zE2l2jiW"
+  },
+  {
+   "_id": "gB8OnlpNeiyZ87Ui",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um guindaste descarregando uma caixa marcada SPL TNT estremece, e os trabalhadores lá embaixo se jogam no chão!",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!edwmEgFO09YwEFib.gB8OnlpNeiyZ87Ui"
+  },
+  {
+   "_id": "6BP8tCJDi2dTAWTY",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Guardas contêm curiosos que espiam um comerciante rico entrando no prédio da Merchant Exchange.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!edwmEgFO09YwEFib.6BP8tCJDi2dTAWTY"
+  },
+  {
+   "_id": "NRXDep9dk1cpleBi",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um capitão mushrum de barco fluvial grita: \"Todos a bordo para o Under Deep!\"",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!edwmEgFO09YwEFib.NRXDep9dk1cpleBi"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "3UuOGZtn64z27cPP",
+ "sort": 9,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!edwmEgFO09YwEFib"
+}

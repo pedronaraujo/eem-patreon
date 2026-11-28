@@ -586,29 +586,150 @@ def cond_links(h):
                        f'data-tooltip="Aplicar nos alvos (Shift: remover)"><i class="fas fa-bolt"></i> {m.group(1)}</a>', h)
 
 
-def md(txt):
-    """Parágrafos, listas com '- ', **negrito** e *itálico*, com testes e rolagens clicáveis."""
-    if not txt:
-        return ''
-    out = []
-    for bloco in str(txt).strip().split('\n\n'):
-        linhas = [l for l in bloco.split('\n') if l.strip()]
-        if not linhas:
-            continue
-        itens, texto = [], []
-        for l in linhas:
-            if l.lstrip().startswith('- '):
-                itens.append(l.lstrip()[2:])
-            elif itens and l.startswith('  '):
-                itens[-1] += ' ' + l.strip()
+ATORES = {}   # nome do adversário -> uuid (preenchido por build_adversarios)
+
+
+def inline(x):
+    x = enrich(x)
+    x = re.sub(r'\*\*([^*]+)\*\*', r'<strong>\1</strong>', x)
+    x = re.sub(r'(?<![\w*])\*([^*\n]+)\*(?![\w*])', r'<em>\1</em>', x)
+
+    def ator(m):
+        nome, rot = m.group(1), m.group(2) or m.group(1)
+        u = ATORES.get(nome.lower())
+        return f'@UUID[{u}]{{{rot}}}' if u else f'<strong>{rot}</strong>'
+    x = re.sub(r'\{\{([^}|]+)(?:\|([^}]+))?\}\}', ator, x)
+    return cond_links(x)
+
+
+class Md:
+    """Markdown simples para diários: #/##/### títulos, listas aninhadas (- com 2 espaços por nível),
+    tabelas com |, citações com >, e blocos de tabela rolável:
+        ::: tabela Nome da Tabela | 1d6
+        - resultado 1
+        - [2-3] resultado de faixa
+        :::
+    Cada bloco ::: vira uma RollTable (via self.tabela) e um link no texto."""
+
+    def __init__(self, tabela=None):
+        self.tabela = tabela   # fn(nome, formula, linhas) -> uuid
+
+    def render(self, txt):
+        if not txt:
+            return ''
+        linhas = str(txt).replace('\r', '').split('\n')
+        out, par, lst, tab, quote = [], [], [], [], []
+        i = 0
+
+        def flush_par():
+            if par:
+                out.append(f'<p>{inline(" ".join(par))}</p>')
+                par.clear()
+
+        def flush_lst():
+            if not lst:
+                return
+            html_, pilha = '', []
+            for nivel, item in lst:
+                while len(pilha) > nivel + 1:
+                    html_ += '</li></ul>'
+                    pilha.pop()
+                if len(pilha) == nivel + 1:
+                    html_ += '</li>'
+                while len(pilha) < nivel + 1:
+                    html_ += '<ul>'
+                    pilha.append(1)
+                html_ += f'<li>{inline(item)}'
+            html_ += '</li></ul>' * len(pilha)
+            out.append(html_.replace('<ul></li>', '<ul>'))
+            lst.clear()
+
+        def flush_tab():
+            if not tab:
+                return
+            rows = [[c.strip() for c in r.strip().strip('|').split('|')] for r in tab if not re.match(r'^\|?\s*:?-{2,}', r.strip())]
+            h = '<table class="eem-tabela"><thead><tr>' + ''.join(f'<th>{inline(c)}</th>' for c in rows[0]) + '</tr></thead><tbody>'
+            h += ''.join('<tr>' + ''.join(f'<td>{inline(c)}</td>' for c in r) + '</tr>' for r in rows[1:]) + '</tbody></table>'
+            out.append(h)
+            tab.clear()
+
+        def flush_quote():
+            if quote:
+                out.append('<blockquote>' + Md(self.tabela).render('\n'.join(quote)) + '</blockquote>')
+                quote.clear()
+
+        def flush():
+            flush_par(); flush_lst(); flush_tab(); flush_quote()
+
+        while i < len(linhas):
+            l = linhas[i]
+            st = l.strip()
+            m = re.match(r'^:::\s*tabela\s+(.+?)(?:\s*\|\s*(\S+))?\s*$', st)
+            if m:
+                flush()
+                nome, formula = m.group(1).strip(), m.group(2)
+                itens = []
+                i += 1
+                while i < len(linhas) and linhas[i].strip() != ':::':
+                    x = linhas[i].strip()
+                    if x.startswith('- '):
+                        itens.append(x[2:])
+                    elif x and itens:
+                        itens[-1] += ' ' + x
+                    i += 1
+                rows, n = [], 0
+                for it in itens:
+                    mm = re.match(r'^\[(\d+)(?:[-–](\d+))?\]\s*(.*)$', it)
+                    if mm:
+                        lo = int(mm.group(1)); hi = int(mm.group(2) or lo); it = mm.group(3)
+                    else:
+                        lo = hi = n + 1
+                    n = hi
+                    rows.append((lo, hi, it))
+                formula = formula or f'1d{n}'
+                u = self.tabela(nome, formula, rows) if self.tabela else None
+                cab = f'<p class="eem-rolavel"><strong>{html.escape(nome)}</strong> ({formula})'
+                cab += f' @UUID[{u}]{{Rolar}}</p>' if u else '</p>'
+                corpo = '<table class="eem-tabela"><tbody>' + ''.join(
+                    f'<tr><td class="eem-faixa">{lo if lo == hi else f"{lo}–{hi}"}</td><td>{inline(t)}</td></tr>' for lo, hi, t in rows) + '</tbody></table>'
+                out.append(cab + corpo)
+                i += 1
+                continue
+            if not st:
+                flush_par(); flush_tab(); flush_quote()
+                # lista continua depois de linha em branco só se a próxima for item
+                j = i + 1
+                if not (j < len(linhas) and re.match(r'^\s*- ', linhas[j])):
+                    flush_lst()
+                i += 1
+                continue
+            mh = re.match(r'^(#{1,4})\s+(.*)$', st)
+            if mh:
+                flush()
+                n = min(len(mh.group(1)) + 1, 5)
+                out.append(f'<h{n}>{inline(mh.group(2))}</h{n}>')
+            elif st.startswith('|'):
+                flush_par(); flush_lst(); flush_quote()
+                tab.append(st)
+            elif st.startswith('>'):
+                flush_par(); flush_lst(); flush_tab()
+                quote.append(st[1:].lstrip())
+            elif re.match(r'^\s*- ', l):
+                flush_par(); flush_tab(); flush_quote()
+                ind = len(l) - len(l.lstrip())
+                lst.append([ind // 2, l.lstrip()[2:]])
+            elif lst and l.startswith(' '):
+                lst[-1][1] += ' ' + st
             else:
-                texto.append(l)
-        fmt = lambda x: cond_links(re.sub(r'\*([^*]+)\*', r'<em>\1</em>', re.sub(r'\*\*([^*]+)\*\*', r'<strong>\1</strong>', enrich(x))))
-        if texto:
-            out.append(f'<p>{fmt(" ".join(texto))}</p>')
-        if itens:
-            out.append('<ul>' + ''.join(f'<li>{fmt(i)}</li>' for i in itens) + '</ul>')
-    return ''.join(out)
+                flush_lst(); flush_tab(); flush_quote()
+                par.append(st)
+            i += 1
+        flush()
+        return ''.join(out)
+
+
+def md(txt):
+    return Md().render(txt)
 
 
 # ---------------------------------------------------------------- adversários
@@ -690,7 +811,43 @@ def build_adversarios(P_adv, criacao):
                 '_stats': STATS, '_key': f'!actors!{aid}',
             }
             P_adv.add(actor)
+            ATORES[a['nome'].lower()] = uuid('adversarios', 'Actor', aid)
             criacao['adversarios'].append({'nome': a['nome'], 'uuid': uuid('adversarios', 'Actor', aid), 'fonte': dados['fonte']})
+
+
+# ------------------------------------------------- diários escritos em Markdown
+def build_diarios_md(P_jr, P_tab, criacao):
+    """dados/diarios/<pasta>/_diario.yaml + NN-*.md -> um JournalEntry por pasta, uma página por arquivo.
+    Blocos '::: tabela' viram RollTables na pasta de tabelas do diário."""
+    criacao.setdefault('diarios', [])
+    raiz = P_jr.add(folder('diarios', 'aventuras', 'Cenários e Aventuras', 'JournalEntry', sort=5))
+    traiz = P_tab.add(folder('tabelas', 'aventuras', 'Cenários e Aventuras', 'RollTable', sort=5))
+    for n, d in enumerate(sorted(glob.glob(str(DADOS / 'diarios' / '*' / '_diario.yaml')))):
+        base = pathlib.Path(d).parent
+        meta = load(d)
+        jid = gid('diarios', 'md', base.name)
+        tfold = P_tab.add(folder('tabelas', f'md/{base.name}', meta['nome'], 'RollTable', parent=traiz['_id'], sort=n))
+        cont = [0]
+
+        def tabela(nome, formula, rows, _b=base.name, _f=tfold['_id']):
+            cont[0] += 1
+            key = f'md/{_b}/{nome}'
+            linhas = [{'faixa': [lo, hi], 'texto': t} for lo, hi, t in rows]
+            tb = rolltable('tabelas', key, nome, linhas, _f, formula=formula, sort=cont[0])
+            for r, (_, _, t) in zip(tb['results'], rows):
+                r['description'] = inline(t)
+            P_tab.add(tb)
+            return uuid('tabelas', 'RollTable', tb['_id'])
+        r = Md(tabela)
+        pages = []
+        for i, f in enumerate(sorted(base.glob('*.md'))):
+            txt = f.read_text(encoding='utf-8')
+            m = re.match(r'^#\s+(.+)\n', txt)
+            nome = m.group(1).strip() if m else f.stem
+            corpo = txt[m.end():] if m else txt
+            pages.append(jpage(jid, f.stem, nome, r.render(corpo), i))
+        P_jr.add(journal(jid, meta['nome'], pages, raiz['_id'], n))
+        criacao['diarios'].append({'nome': meta['nome'], 'uuid': uuid('diarios', 'JournalEntry', jid)})
 
 
 MACROS = [
@@ -732,6 +889,7 @@ def main():
     P['diarios'].add(build_terras(P['diarios'], criacao))
     build_profissoes(P['profissoes'], P['diarios'], criacao)
     build_adversarios(P['adversarios'], criacao)
+    build_diarios_md(P['diarios'], P['tabelas'], criacao)
     for p in P.values():
         p.write()
         print(p.name, len(p.docs))
