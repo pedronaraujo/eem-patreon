@@ -33,6 +33,7 @@ async function carregarDados() {
   let txt = await r.text()
   if (estado.dev) txt = txt.replaceAll(`modules/${ID}/assets`, `${estado.base}/assets`)
   api.dados = JSON.parse(txt)
+  try { api.icones = await (await fetch(`${estado.base}/data/icones.json`)).json() } catch (err) { api.icones = {}; console.warn(ID, err) }
 }
 
 estado.api = api

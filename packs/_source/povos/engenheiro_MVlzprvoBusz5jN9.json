@@ -2,7 +2,7 @@
  "_id": "MVlzprvoBusz5jN9",
  "name": "Engenheiro",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/engrenagem.svg",
  "folder": "rlbEi3uvxB4cNx6q",
  "system": {
   "description": "<p>Muçaros aprendem mecânica e engenharia desde jovens. O PJ tem Proficiência em Mecânica.</p>",

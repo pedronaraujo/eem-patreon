@@ -2,7 +2,7 @@
  "_id": "TzuFNsdj7hPr64YH",
  "name": "Punhalada Nas Costas",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/adaga_costas.svg",
  "folder": "vanX67BxaHSzU3Sh",
  "system": {
   "description": "<p>Nunca fique frente a frente com um inimigo! Ataque: Uma vez por Combate, apunhale um Adversário desprevenido pelas costas: 1–2 Errou! 3–5 Acertou! 6–8 Acertou com Pavor ×2! 9–11 Acertou com Pavor ×3! 12+ Acertou com Pavor ×3 com o resultado máximo!</p>",

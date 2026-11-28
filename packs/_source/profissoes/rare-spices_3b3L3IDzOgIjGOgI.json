@@ -2,7 +2,7 @@
  "_id": "3b3L3IDzOgIjGOgI",
  "name": "Rare Spices",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/erva.svg",
  "folder": "MGDwPeUVuId8emDZ",
  "system": {
   "description": "<p>@SkillCheck[tinker]{Teste de Gambiarra}: Uma vez por sessão, crie um prato especial com um efeito desejado. Pratos mais poderosos são difíceis de fazer — sofra Desvantagem no Teste.</p>",

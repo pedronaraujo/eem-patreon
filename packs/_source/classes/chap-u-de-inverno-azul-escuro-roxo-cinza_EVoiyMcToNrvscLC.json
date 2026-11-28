@@ -2,7 +2,7 @@
  "_id": "EVoiyMcToNrvscLC",
  "name": "Chapéu de Inverno (Azul-escuro, Roxo, Cinza ou Branco)",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/olhos_escuro.svg",
  "folder": "moImMVw87m1wH0Os",
  "system": {
   "description": "<p><em>Escolha um Chapéu</em></p><p>Uma vez por sessão, aqueça algo com seu toque.</p>",

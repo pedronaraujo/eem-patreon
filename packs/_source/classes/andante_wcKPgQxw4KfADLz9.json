@@ -2,7 +2,7 @@
  "_id": "wcKPgQxw4KfADLz9",
  "name": "Andante",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/mapa.svg",
  "folder": "1TJ5tyNVkf7yDrS1",
  "system": {
   "description": "<p>O Cavaleiro Errante já percorreu Eem de ponta a ponta. @SkillCheck[realms]{Teste de Terras}: Uma vez por sessão, invente algo sobre um lugar, ponto de referência ou ponto de interesse. Ação Instantânea</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> Com a noite se aproximando, os PJs precisam acampar, mas perderam todos os suprimentos ao atravessar o pântano fétido.</p><p><strong>Solução do PJ.</strong> — Os Baluartes bogrílios costumavam morar aqui e fazer vigia. Podemos encontrar alguns suprimentos velhos.</p></blockquote>",

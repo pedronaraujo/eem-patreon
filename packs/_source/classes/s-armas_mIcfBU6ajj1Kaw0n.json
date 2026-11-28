@@ -2,7 +2,7 @@
  "_id": "mIcfBU6ajj1Kaw0n",
  "name": "Às Armas!",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/grito.svg",
  "folder": "4hxR48KFcJu0LIUA",
  "system": {
   "description": "<p>Fortaleça os aliados com um chamado ardente à ação. Uma vez por Combate, todos os aliados causam +[[/r 1d6]] de Pavor por 2 rodadas.</p>",

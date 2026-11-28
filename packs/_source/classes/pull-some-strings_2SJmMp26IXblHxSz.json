@@ -2,7 +2,7 @@
  "_id": "2SJmMp26IXblHxSz",
  "name": "Pull Some Strings",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/suborno.svg",
  "folder": "WJTgqMRPiHzl1QVG",
  "system": {
   "description": "<p>@SkillCheck[inspire]{Teste de Inspirar}: Uma vez por sessão, consiga um favor substancial de um PNJ ou facção. Dependendo da magnitude do favor, o PNJ ou facção pode esperar um favor em troca mais adiante.</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> O grupo quer forjar uma aliança com a gangue rival da Tricky Toe Gang para se unir contra os Tricky Toes.</p><p><strong>Solução do PJ.</strong> Digo ao líder da gangue que, se ele mandar a gangue causar um tumulto do outro lado da cidade, a gente cuida do resto.</p></blockquote>",

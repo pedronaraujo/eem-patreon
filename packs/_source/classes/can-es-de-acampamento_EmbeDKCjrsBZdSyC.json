@@ -2,7 +2,7 @@
  "_id": "EmbeDKCjrsBZdSyC",
  "name": "Canções De Acampamento",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/tenda.svg",
  "folder": "6XkEx91gF3is2uMX",
  "system": {
   "description": "<p>A música do Bardo anima qualquer acampamento, alegrando o humor de todos ao redor. @SkillCheck[charm]{Teste de Charme}: Uma vez por sessão, em um 6 a 8, escolha 1 opção abaixo. Em um 9 a 11, escolha duas. Num 12+, receba todas as três:  Um aliado pode remover uma Condição (exceto Envenenado ou Ferido) após se alimentar e descansar.  Todos os aliados recuperam [Nível] de Coragem após se alimentar e descansar.  Em vez de alguém perigoso, um Intruso Errante de disposição amigável visita o acampamento.</p>",

@@ -2,7 +2,7 @@
  "_id": "9drY5TUiXgEiUfk7",
  "name": "Fora!",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/grito.svg",
  "folder": "moImMVw87m1wH0Os",
  "system": {
   "description": "<p>Exclame o poder da magia e repila as forças do mal! Ataque: Uma vez por Combate, cause [[/r 3d6]] de Pavor a um Adversário. Com 13+ de Pavor, o Adversário sofre –1 em Ataque e Pavor pelo resto do Combate.</p>",

@@ -2,7 +2,7 @@
  "_id": "iwh5vmHNwO8pfYG0",
  "name": "Mago",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/cajado.svg",
  "folder": "moImMVw87m1wH0Os",
  "system": {
   "description": "<p>O Gnomo pode invocar poderosos sortilégios como os magos de antigamente. @SkillCheck[mettle]{Teste de Brio}: Uma vez por sessão, lance um feitiço para fazer coisas como evocar um raio, ficar invisível, voar e outros efeitos igualmente potentes. Feitiços são limitados apenas pela imaginação, mas a intenção do feitiço deve ser claramente declarada. Os feitiços nunca causam Pavor a Adversários, mas podem causar dano narrativamente.</p>",

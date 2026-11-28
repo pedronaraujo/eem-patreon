@@ -2,7 +2,7 @@
  "_id": "uc2FUYct2GQTH0oA",
  "name": "Palavras De Ânimo",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/fala.svg",
  "folder": "4hxR48KFcJu0LIUA",
  "system": {
   "description": "<p>As palavras de um Parça Leal podem acender uma centelha de esperança. @SkillCheck[inspire]{Teste de Inspirar}: Duas vezes por sessão, em um 6+, escolha uma das seguintes opções:  Conceda a um aliado um Ponto de Missão gratuito para uso imediato.  Conceda a um aliado Vantagem antes de um Teste.  Cure um aliado em [[/r 1d6]].</p>",

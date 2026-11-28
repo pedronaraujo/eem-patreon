@@ -2,7 +2,7 @@
  "_id": "OU2gR2gomgusuFJa",
  "name": "Péssimo com Dinheiro",
  "type": "quirk",
- "img": "systems/land-of-eem-rpg/assets/tokens/quirk.webp",
+ "img": "modules/eem-patreon/assets/icones/bolsa_moedas.svg",
  "folder": "it9mtS4ZHdb0eJVv",
  "system": {
   "description": "<p>Colônias de gogomelos não usam dinheiro e não estão acostumadas à frugalidade. Num resultado de Dado de Uso de 1 a 4 (em vez de 1 a 2), o PJ gasta a bolsa inteira de Moedas.</p>",

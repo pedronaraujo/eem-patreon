@@ -2,7 +2,7 @@
  "_id": "CIleDIzRV8tw0fjO",
  "name": "Reagrupar",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/grito.svg",
  "folder": "6XkEx91gF3is2uMX",
  "system": {
   "description": "<p>Cante uma canção de esperança e bravura, encorajando alguém em batalha. Uma vez por Combate, Vigore um alvo em [[/r 1d6]] de Coragem. Pelas 2 rodadas seguintes, ele é Vigorado em mais [[/r 1d6]] de Coragem. Além disso, sempre que o Bardo causar Pavor com seu instrumento, Vigore um aliado em 1 de Coragem.</p>",

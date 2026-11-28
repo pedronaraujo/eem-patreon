@@ -2,7 +2,7 @@
  "_id": "UHmBm0LRVgRKA7vp",
  "name": "Briga Com Quem É De Briga",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/punho.svg",
  "folder": "4hxR48KFcJu0LIUA",
  "system": {
   "description": "<p>O que falta ao Parça Leal em perícia marcial, sobra em coragem. Uma vez por Combate, provoque um Adversário para que ele ataque o Parça Leal em vez de qualquer aliado por 2 rodadas (e ganhe –2 de Defesa durante o período).</p>",

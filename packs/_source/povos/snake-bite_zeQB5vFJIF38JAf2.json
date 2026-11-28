@@ -2,7 +2,7 @@
  "_id": "zeQB5vFJIF38JAf2",
  "name": "Snake Bite",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/cobra.svg",
  "folder": "1jw6eLYIpTL90fgf",
  "system": {
   "description": "<p>Uma vez por Combate, o PJ pode fazer um ataque de Snake Bite. Num 9+, o alvo fica Envenenado.</p>",

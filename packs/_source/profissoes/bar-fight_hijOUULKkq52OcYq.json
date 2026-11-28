@@ -2,7 +2,7 @@
  "_id": "hijOUULKkq52OcYq",
  "name": "Bar Fight!",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/espadas_cruzadas.svg",
  "folder": "agqTkixz91ubDKrG",
  "system": {
   "description": "<p>@SkillCheck[intimidate]{Teste de Intimidação}: Uma vez por sessão, no meio de uma multidão, faça estourar uma briga caótica.</p>",

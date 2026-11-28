@@ -2,7 +2,7 @@
  "_id": "n9BqHSl6tqTgD80B",
  "name": "Truque Da Tora",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/arvore.svg",
  "folder": "moImMVw87m1wH0Os",
  "system": {
   "description": "<p>Torne-se um com as árvores. @SkillCheck[trickery]{Teste de Trapaça}: Uma vez por sessão, transforme um alvo numa pequena tora de madeira por 5 minutos por Nível. O alvo pode ver e ouvir, mas não pode falar. Em Combate, isso dura [[/r 1d4]] rodadas e o alvo afetado não pode atacar nem ser atacado.</p>",

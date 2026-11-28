@@ -2,7 +2,7 @@
  "_id": "Z7zL5bEbwvdPBslR",
  "name": "Manter-se Hidratado",
  "type": "quirk",
- "img": "systems/land-of-eem-rpg/assets/tokens/quirk.webp",
+ "img": "modules/eem-patreon/assets/icones/gota.svg",
  "folder": "D4sAZXbUZpk3U5xA",
  "system": {
   "description": "<p>Viver acima da água o tempo todo é um trabalho que dá sede. O PJ deve molhar a pele na água todos os dias (pode usar uma Ração para isso). Se não o fizer, fica Cansado até conseguir.</p>",

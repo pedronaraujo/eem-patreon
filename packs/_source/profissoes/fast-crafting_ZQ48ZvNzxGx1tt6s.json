@@ -2,7 +2,7 @@
  "_id": "ZQ48ZvNzxGx1tt6s",
  "name": "Fast Crafting",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/martelo.svg",
  "folder": "SrpmNNonKrG50Tdy",
  "system": {
   "description": "<p>Reduza toda manufatura em uma hora, dia ou semana, conforme o tipo do item (mínimo 1). Uma vez por sessão, fabrique ou conserte algo sem ter os Materiais à mão.</p>",

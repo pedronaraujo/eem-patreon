@@ -2,7 +2,7 @@
  "_id": "HKDQqQg5KKatWuLz",
  "name": "Iron Stomach",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/comida.svg",
  "folder": "BJbit7oeg1xhksiQ",
  "system": {
   "description": "<p>O PJ consegue comer praticamente qualquer coisa, até explosivos. @SkillCheck[vitality]{Teste de Vitalidade}: num 2–, sofra Pavor.</p>",

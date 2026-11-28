@@ -2,7 +2,7 @@
  "_id": "tvXs5RbmEehjSmNl",
  "name": "Muse",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/fala.svg",
  "folder": "ZIBX2gqLgyi0ISEL",
  "system": {
   "description": "<p>Escolha um membro do grupo para ser a Musa. O Artist e a Musa ganham +1 Ponto de Missão cada. Uma vez por sessão, na presença da Musa, o Artist pode rerrolar uma rolagem.</p>",

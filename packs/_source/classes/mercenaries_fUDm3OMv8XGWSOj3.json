@@ -2,7 +2,7 @@
  "_id": "fUDm3OMv8XGWSOj3",
  "name": "Mercenaries",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/espadas_cruzadas.svg",
  "folder": "WJTgqMRPiHzl1QVG",
  "system": {
   "description": "<p>Uma vez por sessão, chame um grupo de mercenários armados para completar uma tarefa ou até entrar num Combate, depois do qual vão embora. Em Combate, os mercenários agem como uma unidade e têm uma Ação (Ataque: +2, Defesa: –1, Coragem: 15, Pavor: [[/r 1d10]]).</p>",

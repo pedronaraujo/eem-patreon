@@ -2,7 +2,7 @@
  "_id": "K70KJMrAHd0BdHLT",
  "name": "Punchline",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/teatro.svg",
  "folder": "Bft3lLtSPyA30ZTO",
  "system": {
   "description": "<p>@SkillCheck[charm]{Teste de Charme}: Uma vez por sessão, em um 6+, incapacite alguém de tanto rir. Em Combate, também cause [[/r 1d4]] de Pavor e o alvo é considerado Paralisado.</p>",

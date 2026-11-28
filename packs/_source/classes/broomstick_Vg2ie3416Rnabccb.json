@@ -2,7 +2,7 @@
  "_id": "Vg2ie3416Rnabccb",
  "name": "Broomstick",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/vassoura.svg",
  "folder": "5D6XSIPSxLKX3NZ0",
  "system": {
   "description": "<p>Uma vez por sessão, a Witch pode voar em sua vassoura durante um encontro ou cena inteira. Ela pode levar +1 passageiro, tem Velocidade 2 e –1 de Defesa. Testes de Agilidade são necessários para pilotar a vassoura sob pressão.</p>",

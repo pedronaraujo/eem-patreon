@@ -2,7 +2,7 @@
  "_id": "gGGRxmudk1BHBDH1",
  "name": "Músico",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/nota_musical.svg",
  "folder": "6XkEx91gF3is2uMX",
  "system": {
   "description": "<p><em>Escolha um Talento</em></p><p>Ganha Vantagem em rolagens de Vigorar.</p>",

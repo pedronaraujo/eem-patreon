@@ -2,7 +2,7 @@
  "_id": "WNAZE6AW7IzxXDgU",
  "name": "Relíquia Das Antigas",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/gema.svg",
  "folder": "6XkEx91gF3is2uMX",
  "system": {
   "description": "<p>O Bardo é um amante da história e de artefatos antigos. Ganhe +1 em Caça ao Tesouro. @SkillCheck[lore]{Teste de Conhecimento}: Uma vez por sessão, em um 6+, escolha uma das seguintes melhorias de item ao identificar um item Mágico ou Relíquia:  “Uma vez por sessão” se torna “duas vezes por sessão”.  +10 Cargas  +2 de Coragem  +2 de Pavor a uma arma  +1 de Ataque a uma arma  –1 de Defesa a uma peça de armadura</p>",

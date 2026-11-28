@@ -2,7 +2,7 @@
  "_id": "gzDoTSMRwA2kQloY",
  "name": "Herbs Collector",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/erva.svg",
  "folder": "kVBvXadNWeTygrsN",
  "system": {
   "description": "<p>A cada sessão, escolha um Componente de Erva de qualquer região.</p>",

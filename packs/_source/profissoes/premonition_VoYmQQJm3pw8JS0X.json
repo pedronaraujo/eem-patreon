@@ -2,7 +2,7 @@
  "_id": "VoYmQQJm3pw8JS0X",
  "name": "Premonition",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/lua_estrelas.svg",
  "folder": "PtOHmzOHmfgFiPrK",
  "system": {
   "description": "<p>@SkillCheck[perception]{Teste de Percepção}: Uma vez por sessão, num 9+, o Mystic pode declarar que o último momento, ou seja, a última ação específica e seu resultado, foi tudo uma premonição onírica do Mystic. Todos os envolvidos precisam tomar outro curso de ação, apagando o resultado anterior.</p>",

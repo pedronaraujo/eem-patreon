@@ -2,7 +2,7 @@
  "_id": "G1ECeZYSd8fnVqkl",
  "name": "Assovio Amigo",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/aperto_mao.svg",
  "folder": "moImMVw87m1wH0Os",
  "system": {
   "description": "<p>Poderosos amigos da floresta atendem ao assovio do Gnomo. @SkillCheck[wilderness]{Teste de Sobrevivência}: Uma vez por sessão, invoque o amigo mágico mais próximo para ajudar: 1–2 Um Intruso Errante hostil! 3–5 Ninguém responde. 6–8 Um Unicórnio angustiado, que só ajuda após o Gnomo completar uma tarefa ou Encontro Aleatório. 9–11 Um pardal-sprite que oferece ajuda ou conselho. 12+ Um poderoso Unicórnio, que ajuda o Gnomo em qualquer tarefa ou o carrega para qualquer local na mesma região.</p>",

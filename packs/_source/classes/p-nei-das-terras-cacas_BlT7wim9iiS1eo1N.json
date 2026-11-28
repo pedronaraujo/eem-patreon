@@ -2,7 +2,7 @@
  "_id": "BlT7wim9iiS1eo1N",
  "name": "Pônei das Terras Cacas",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/ponei.svg",
  "folder": "1TJ5tyNVkf7yDrS1",
  "system": {
   "description": "<p><em>Escolha uma Montaria</em></p><p>Robusto e rápido, com crina desgrenhada e cascos largos. 2 de Velocidade e 6 Espaços de Inventário.</p>",

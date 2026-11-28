@@ -2,7 +2,7 @@
  "_id": "Ldw3RTADuiZlMJxx",
  "name": "VIP",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/coroa.svg",
  "folder": "WJTgqMRPiHzl1QVG",
  "system": {
   "description": "<p>@SkillCheck[charm]{Teste de Charme}: Uma vez por sessão, consiga uma audiência com alguém importante ou acesso a lugares fechados.</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> Ninguém pode ver a Countess, muito menos vagabundos quaisquer.</p><p><strong>Solução do PJ.</strong> “Deixa eu falar com os guardas. A Countess vai praticamente implorar para falar com a gente!”</p></blockquote>",

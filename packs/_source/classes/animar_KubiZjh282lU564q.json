@@ -2,7 +2,7 @@
  "_id": "KubiZjh282lU564q",
  "name": "Animar",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/estrela_magica.svg",
  "folder": "moImMVw87m1wH0Os",
  "system": {
   "description": "<p>Com uma pitada de magia, o Gnomo pode fazer objetos ganharem vida. @SkillCheck[mettle]{Teste de Brio}: Uma vez por sessão, anime um objeto inanimado, que ganha membros cartunescos para se locomover e segurar coisas. Ele não pode falar nem lutar em Combate, mas segue os comandos do Gnomo pelo resto da sessão.</p>",

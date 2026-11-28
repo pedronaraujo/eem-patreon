@@ -2,7 +2,7 @@
  "_id": "hdeMfA6nHvpTZbaJ",
  "name": "Reconhecer",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/tatica.svg",
  "folder": "0yxRtP7naZDELFu6",
  "system": {
   "description": "<p>O Masmorreiro é um explorador astuto e está sempre atualizado com as últimas informações. @SkillCheck[realms]{Teste de Terras}: Uma vez por sessão, invente um fato ou rumor sobre um lugar ou um grupo que está lá. Ação Instantânea</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> Ao se aproximar do posto avançado, o Masmorreiro é parado por duas pessoas ameaçadoras em robes; claramente cultistas dos Olhos de Ehk.</p><p><strong>Solução do PJ.</strong> — Esses cultistas dos Olhos de Ehk têm um aperto de mão secreto, acredite se quiser. Assim ó!</p></blockquote>",

@@ -2,7 +2,7 @@
  "_id": "ARhQktzBezE0E1V6",
  "name": "Good Harvest",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/trigo.svg",
  "folder": "XwzEztnXc8O8f9kX",
  "system": {
   "description": "<p>Uma vez por sessão, o Farmer pode alimentar todo o grupo. Além disso, no início de cada sessão, o Farmer rola um Componente de Erva e um de Fera aleatórios.</p>",

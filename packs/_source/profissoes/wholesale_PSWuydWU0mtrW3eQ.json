@@ -2,7 +2,7 @@
  "_id": "PSWuydWU0mtrW3eQ",
  "name": "Wholesale",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/cartola.svg",
  "folder": "3FyBe4g6J2ot1irO",
  "system": {
   "description": "<p>Uma vez por sessão, o Merchant pode vender 3 itens de mesmo custo em Moedas a um vendedor num povoado. Em troca, recebe uma bolsa da mesma Moeda.</p>",

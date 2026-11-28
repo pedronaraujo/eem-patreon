@@ -2,7 +2,7 @@
  "_id": "MxNx3FgVKZ8ThoPP",
  "name": "Canto de Baleia",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/nota_musical.svg",
  "folder": "D4sAZXbUZpk3U5xA",
  "system": {
   "description": "<p>As canções dos balenos são belas e calmantes. Uma vez por sessão, enquanto acampa à noite, o PJ pode cantar uma canção de baleia para curar [[/r 1d4]] de Coragem em todos os aliados.</p>",

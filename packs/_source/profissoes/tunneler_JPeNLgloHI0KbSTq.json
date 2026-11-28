@@ -2,7 +2,7 @@
  "_id": "JPeNLgloHI0KbSTq",
  "name": "Tunneler",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/caverna.svg",
  "folder": "8zLtrHvnkpa02hni",
  "system": {
   "description": "<p>Miners e seu grupo viajam um Hexágono extra por dia nas Subterras. @SkillCheck[athletics]{Teste de Atletismo}: Uma vez por sessão, cave ou perfure um buraco, túnel, trincheira etc. com velocidade incrivelmente eficiente.</p>",

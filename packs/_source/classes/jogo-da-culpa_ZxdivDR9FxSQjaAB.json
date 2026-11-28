@@ -2,7 +2,7 @@
  "_id": "ZxdivDR9FxSQjaAB",
  "name": "Jogo Da Culpa",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/sussurro.svg",
  "folder": "vanX67BxaHSzU3Sh",
  "system": {
   "description": "<p>Se o Malandro acredita nisso, bom, ainda é mentira — mas pode funcionar. @SkillCheck[trickery]{Teste de Trapaça}: Uma vez por sessão, invente uma história acusando alguém (ou algo) de um delito, maldade ou acidente, mesmo que seja absurdo.</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> Depois de se infiltrar no covil de um dragão para roubar seu tesouro, o Malandro é descoberto pelo dragão furioso.</p><p><strong>Solução do PJ.</strong> — Ei, não olha para mim! Ouvi um boato de que a Gangue do Pé Torto estava planejando um roubo. Só vim aqui para avisar o senhor sobre os verdadeiros ladrões!</p></blockquote>",

@@ -2,7 +2,7 @@
  "_id": "bYYg1xgFLhEYjeaf",
  "name": "The Classics",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/livro.svg",
  "folder": "S2uLOPoQboi2lI0Y",
  "system": {
   "description": "<p>O Scholar conhece a literatura clássica de todas as eras, incluindo histórias em quadrinhos. @SkillCheck[lore]{Teste de Conhecimento}: Uma vez por sessão, cite uma história clássica que se relacione e dê uma percepção sobre a situação atual.</p>",

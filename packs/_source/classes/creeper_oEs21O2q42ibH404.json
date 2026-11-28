@@ -2,7 +2,7 @@
  "_id": "oEs21O2q42ibH404",
  "name": "Creeper",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/objeto_estranho.svg",
  "folder": "5D6XSIPSxLKX3NZ0",
  "system": {
   "description": "<p><em>Escolha um Familiar</em></p><p>(Minúsculo/Pequeno — moonrat, Terras Cacas bat, singe viper etc.) Uma vez por sessão, o familiar rastejante pode se esgueirar, espionar ou fazer reconhecimento sem ser visto em um local fechado.</p>",

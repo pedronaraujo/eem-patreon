@@ -2,7 +2,7 @@
  "_id": "0JSOPWTg6emVXcGd",
  "name": "Noble",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/coroa.svg",
  "folder": "WJTgqMRPiHzl1QVG",
  "system": {
   "description": "<p><em>Escolha uma Carreira</em></p><p>@SkillCheck[charm]{Teste de Charme}: Uma vez por sessão, invente algo impressionante que um PNJ ouviu falar sobre o Tycoon.</p>",

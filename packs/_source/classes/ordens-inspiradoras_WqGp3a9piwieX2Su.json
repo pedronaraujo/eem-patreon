@@ -2,7 +2,7 @@
  "_id": "WqGp3a9piwieX2Su",
  "name": "Ordens Inspiradoras",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/fala.svg",
  "folder": "1TJ5tyNVkf7yDrS1",
  "system": {
   "description": "<p>Aliados olham para o Cavaleiro Errante em busca de orientação e liderança. @SkillCheck[inspire]{Teste de Inspirar}: Duas vezes por sessão, em um 6+, escolha uma das seguintes opções:  Conceda +1 em todas as rolagens dos aliados durante uma fase de um Conflito.  Conceda +2 a um Teste de um aliado antes de rolar.  Cure um aliado em [[/r 1d6]] de Coragem.</p>",

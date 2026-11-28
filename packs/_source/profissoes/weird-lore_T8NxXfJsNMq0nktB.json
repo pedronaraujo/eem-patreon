@@ -2,7 +2,7 @@
  "_id": "T8NxXfJsNMq0nktB",
  "name": "Weird Lore",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/livro.svg",
  "folder": "kfHM7uPdeqXce10q",
  "system": {
   "description": "<p>Ganhe a Proficiência Ocultismo. @SkillCheck[lore]{Teste de Conhecimento}: Uma vez por sessão, invente uma Vulnerabilidade de uma criatura.</p>",

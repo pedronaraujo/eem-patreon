@@ -2,7 +2,7 @@
  "_id": "jSiNg3cjcfabGLlz",
  "name": "Mischievous",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/brinquedo.svg",
  "folder": "XaN50MHaO4c5BA97",
  "system": {
   "description": "<p>Após um @SkillCheck[trickery]{Teste de Trapaça} 9+, a critério do Mestre, cure 1 de Coragem.</p>",

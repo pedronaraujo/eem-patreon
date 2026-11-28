@@ -2,7 +2,7 @@
  "_id": "2GQeEiwS0oR8SRNu",
  "name": "Healing Hands",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/mao_cura.svg",
  "folder": "8ussHLGMnw4lJvk6",
  "system": {
   "description": "<p>Duas vezes por sessão, cure [[/r 1d6]] de Coragem de um aliado em Curta distância.</p>",

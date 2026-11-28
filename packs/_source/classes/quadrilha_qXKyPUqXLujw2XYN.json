@@ -2,7 +2,7 @@
  "_id": "qXKyPUqXLujw2XYN",
  "name": "Quadrilha",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/capuz.svg",
  "folder": "vanX67BxaHSzU3Sh",
  "system": {
   "description": "<p>O Malandro pode reunir uma gangue de outros malandros. @SkillCheck[realms]{Teste de Terras}: Uma vez por sessão, convoque um grupo de outros malandros para ajudar com uma tarefa. Eles são especialmente adeptos de roubos, intimidações e tramoias em geral.</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> Os PJs precisam se infiltrar em um cassino clandestino, mas chegar com um Gnomo e um Parça Leal não vai funcionar.</p><p><strong>Solução do PJ.</strong> — Olha, aqui é o território do Dragão Roxo, e eles me devem um favor. Com eles do nosso lado, ninguém vai estranhar.</p></blockquote>",

@@ -2,7 +2,7 @@
  "_id": "Hg5vL22keFLLroma",
  "name": "Instrumento de Corda",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/alaude.svg",
  "folder": "6XkEx91gF3is2uMX",
  "system": {
   "description": "<p><em>Escolha um Instrumento</em></p><p>Vigorar cura +1 de Coragem.</p>",

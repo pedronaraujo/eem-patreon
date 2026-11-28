@@ -2,7 +2,7 @@
  "_id": "gEA4uUsWTsSyjItr",
  "name": "Juntar Coragem",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/coracao_bravo.svg",
  "folder": "4hxR48KFcJu0LIUA",
  "system": {
   "description": "<p>Fortaleça os aliados com palavras de encorajamento. A Cada Sessão, cure todos os aliados em [[/r 3d6]] de Coragem.</p>",

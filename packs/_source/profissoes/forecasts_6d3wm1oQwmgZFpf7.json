@@ -2,7 +2,7 @@
  "_id": "6d3wm1oQwmgZFpf7",
  "name": "Forecasts",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/lua_estrelas.svg",
  "folder": "5dDvQSaZU8z7dTcM",
  "system": {
   "description": "<p>@SkillCheck[lore]{Teste de Conhecimento}: Uma vez por sessão, preveja o resultado de uma ação ou evento futuro. O resultado não dita exatamente o desfecho do evento, mas deve influenciá-lo de alguma forma (a critério do Mestre).</p>",

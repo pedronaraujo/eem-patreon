@@ -2,7 +2,7 @@
  "_id": "VqcbxTjktwEmQzDf",
  "name": "Carapaça Dura",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/armadura.svg",
  "folder": "zIKb1HTCZwSk4mfq",
  "system": {
   "description": "<p>A carapaça do toruga é mais resistente do que parece. O PJ ganha +1 em Bloqueio.</p>",

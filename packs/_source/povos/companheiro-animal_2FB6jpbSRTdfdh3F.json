@@ -2,7 +2,7 @@
  "_id": "2FB6jpbSRTdfdh3F",
  "name": "Companheiro Animal",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/aperto_mao.svg",
  "folder": "pN5EPpvnUWnlYk3S",
  "system": {
   "description": "<p>Gnomos mantêm muitos companheiros animais ao longo de suas vidas. O PJ tem um amigo animal minúsculo, como um pássaro canoro, esquilo ou coelho. O animal é comum, mas pode seguir comandos simples.</p>",

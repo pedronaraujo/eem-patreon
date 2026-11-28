@@ -2,7 +2,7 @@
  "_id": "hWfNEeDhjsGLKr02",
  "name": "Ransack",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/mao_leve.svg",
  "folder": "1mNxrIhADfWp6Duq",
  "system": {
   "description": "<p>@SkillCheck[search]{Teste de Busca}: Uma vez por sessão, saqueie um Adversário derrotado.</p>",

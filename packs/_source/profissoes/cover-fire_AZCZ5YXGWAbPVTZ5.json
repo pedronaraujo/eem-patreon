@@ -2,7 +2,7 @@
  "_id": "AZCZ5YXGWAbPVTZ5",
  "name": "Cover Fire",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/bacamarte.svg",
  "folder": "1Qz3cFJmslmYqoDl",
  "system": {
   "description": "<p>Uma vez por Combate, escolha um aliado. Cada vez que o aliado for atacado nesta rodada, o Sharpshooter pode fazer um Contra-ataque à distância contra o atacante.</p>",

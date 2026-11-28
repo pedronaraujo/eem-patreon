@@ -2,7 +2,7 @@
  "_id": "oRsCpsE7y5Jh2zkv",
  "name": "Unbelievable Discovery",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/lupa.svg",
  "folder": "Jxx1ltHS0xLLMSq5",
  "system": {
   "description": "<p>@SkillCheck[wilderness]{Teste de Sobrevivência}: Uma vez por sessão, invente e encontre um bicho único na Land of Eem. Em um 6+, descreva o bicho e role na tabela de Reação do Intruso Errante para determinar sua disposição. Num 5–, role um encontro aleatório.</p>",

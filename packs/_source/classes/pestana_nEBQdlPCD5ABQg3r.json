@@ -2,7 +2,7 @@
  "_id": "nEBQdlPCD5ABQg3r",
  "name": "Pestana",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/sono.svg",
  "folder": "6XkEx91gF3is2uMX",
  "system": {
   "description": "<p>O poder de uma performance intensa e virtuosa não é algo com que se brinca. @SkillCheck[intimidate]{Teste de Intimidação}: Uma vez por Combate, em um 6+, cause [[/r 4d4]] de Pavor a um Adversário.</p>",

@@ -2,7 +2,7 @@
  "_id": "jUSeHUP9VMxwKBjR",
  "name": "Na Ponta Da Língua",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/fala.svg",
  "folder": "6XkEx91gF3is2uMX",
  "system": {
   "description": "<p>O Bardo tem um jeito com as palavras que muitas vezes lhe dá segundas chances. Uma vez por sessão, se um Adversário tem Negociar 0, tente Negociar com ele novamente (limite de uma vez por Adversário). @SkillCheck[charm]{Teste de Charme}: Uma vez por Combate, solte uma piada para atrapalhar um Adversário que esteja atacando até Longa distância. Em um 6+, o Ataque do Adversário sofre Desvantagem.</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> O troll da ponte está suficientemente enfurecido e prestes a atacar!</p><p><strong>Solução do PJ.</strong> — Desculpa interromper, mas essa gravata é simplesmente horrível…</p></blockquote>",

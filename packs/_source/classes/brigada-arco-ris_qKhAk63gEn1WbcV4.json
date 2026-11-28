@@ -2,7 +2,7 @@
  "_id": "qKhAk63gEn1WbcV4",
  "name": "Brigada Arco-Íris",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/arco_iris.svg",
  "folder": "moImMVw87m1wH0Os",
  "system": {
   "description": "<p>O Gnomo se torna um membro da Brigada Arco-Íris, a famosa força de defesa gnômica, e empunha um escudo Mágico. Uma vez por sessão, escolha uma das seguintes opções:  Um cervo mágico emerge do escudo. Pode carregar até cinco PJs. Uma vez por Combate, pode pisotear inimigos, causando [[/r 1d10]] de Pavor a [[/r 1d6]] Adversários.  Uma poderosa explosão de energia arco-íris pacifica todas as criaturas e bichos hostis em Média distância (exceto mortos-vivos) por 10 minutos.  Quando sofrer um Acerto, não sofra Pavor, e o escudo reflete o Pavor de volta ao atacante.</p>",

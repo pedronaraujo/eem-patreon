@@ -2,7 +2,7 @@
  "_id": "lNbjOLoGDJoIPybH",
  "name": "Rock Jock",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/montanha.svg",
  "folder": "CY7cADmXtsR1OxIP",
  "system": {
   "description": "<p>Flitterfolk são escaladores talentosos. O PJ ganha a Proficiência Escalar. Se houver apoios para os pés, pode andar de cabeça para baixo no teto.</p>",

@@ -2,7 +2,7 @@
  "_id": "DrPXrAjY05bFamSM",
  "name": "Horticulture",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/flor_jardim.svg",
  "folder": "1lrSPNUmrf3Kj7Dr",
  "system": {
   "description": "<p>Ao Colher Ervas, o PJ sempre pode escolher as Ervas em vez de rolar aleatoriamente.</p>",

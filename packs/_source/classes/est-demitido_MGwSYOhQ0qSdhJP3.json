@@ -2,7 +2,7 @@
  "_id": "MGwSYOhQ0qSdhJP3",
  "name": "Está Demitido",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/contrato.svg",
  "folder": "0yxRtP7naZDELFu6",
  "system": {
   "description": "<p>O Masmorreiro é um chefe muito convincente. @SkillCheck[intimidate]{Teste de Intimidação} ou Trapaça: Uma vez por sessão, dispense PNJ(s) de seu trabalho ou posto. Em Combate, dispense um Capanga, que imediatamente sai de cena cabisbaixo. O Masmorreiro também pode despedir seu Subordinado (que sai pelo resto da sessão) para recuperar [[/r 1d6]] de Coragem.</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> Os PJs precisam passar pelo portão principal de uma torre, mas dois guardas bloqueiam o caminho.</p><p><strong>Solução do PJ.</strong> — Já chega! Estão despedidos, os dois. Tô farto desses intervalos de almoço longos! Agora me deem essas lanças e comecem a andar. O pagamento tá no correio!</p></blockquote>",

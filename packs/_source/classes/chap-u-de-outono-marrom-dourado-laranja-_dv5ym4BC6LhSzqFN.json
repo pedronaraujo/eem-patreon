@@ -2,7 +2,7 @@
  "_id": "dv5ym4BC6LhSzqFN",
  "name": "Chapéu de Outono (Marrom, Dourado, Laranja ou Vermelho)",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/chapeu.svg",
  "folder": "moImMVw87m1wH0Os",
  "system": {
   "description": "<p><em>Escolha um Chapéu</em></p><p>Uma vez por sessão, mude a cor de algo.</p>",

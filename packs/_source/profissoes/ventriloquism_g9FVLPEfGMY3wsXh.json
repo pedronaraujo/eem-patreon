@@ -2,7 +2,7 @@
  "_id": "g9FVLPEfGMY3wsXh",
  "name": "Ventriloquism",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/fantoche.svg",
  "folder": "4uN6Ipa41IznWWpQ",
  "system": {
   "description": "<p>@SkillCheck[trickery]{Teste de Trapaça}: Uma vez por sessão, o Puppeteer pode projetar a voz para que pareça vir de outro lugar ou coisa, mesmo que pareça absurdo.</p>",

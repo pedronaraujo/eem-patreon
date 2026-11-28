@@ -2,7 +2,7 @@
  "_id": "gwoRs7PnoG0MkQFG",
  "name": "Ignorar",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/escudo.svg",
  "folder": "1TJ5tyNVkf7yDrS1",
  "system": {
   "description": "<p>Absorva os golpes e enfrente o medo de frente. Uma vez por sessão, Bloqueie [[/r 1d8]] de Pavor de qualquer fonte.</p>",

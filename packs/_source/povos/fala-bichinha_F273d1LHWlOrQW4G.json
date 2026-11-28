@@ -2,7 +2,7 @@
  "_id": "F273d1LHWlOrQW4G",
  "name": "Fala Bichinha",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/fala.svg",
  "folder": "pN5EPpvnUWnlYk3S",
  "system": {
   "description": "<p>Gnomos têm uma conexão mágica com a natureza. O PJ pode conversar e Negociar com bichos, animais e insetos.</p>",

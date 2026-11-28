@@ -2,7 +2,7 @@
  "_id": "JZeLaQdOVUF3Go4e",
  "name": "Well Connected",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/suborno.svg",
  "folder": "WJTgqMRPiHzl1QVG",
  "system": {
   "description": "<p>@SkillCheck[charm]{Teste de Charme}: Uma vez por sessão, crie um contato PNJ da alta sociedade para ajuda ou conselho.</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> O Baron é extremamente reservado. Ninguém sabe nem onde fica a propriedade dele, muito menos onde guarda sua coleção de relíquias.</p><p><strong>Solução do PJ.</strong> “Conheço uma River Baroness chamada Petunia Perimor. Ela convive com muitos figurões e pode saber mais sobre o Baron.”</p></blockquote>",

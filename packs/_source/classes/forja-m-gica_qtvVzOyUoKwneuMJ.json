@@ -2,7 +2,7 @@
  "_id": "qtvVzOyUoKwneuMJ",
  "name": "Forja Mágica",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/estrela_magica.svg",
  "folder": "moImMVw87m1wH0Os",
  "system": {
   "description": "<p>O Gnomo aprendeu a imbuir itens com magia. @SkillCheck[tinker]{Teste de Gambiarra}: Forje um item Mágico (pág. 100) e trabalhe com o Mestre para dar vida à ideia.</p>",

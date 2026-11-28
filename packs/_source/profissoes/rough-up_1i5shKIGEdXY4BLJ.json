@@ -2,7 +2,7 @@
  "_id": "1i5shKIGEdXY4BLJ",
  "name": "Rough Up",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/punho.svg",
  "folder": "cG3FhLaKeMOxKSFT",
  "system": {
   "description": "<p>@SkillCheck[intimidate]{Teste de Intimidação}: Uma vez por sessão, convença um Capanga ou Bruto a recuar mesmo que tenha Negociar 0. Num 5 ou menos, cause Pavor ao alvo.</p>",

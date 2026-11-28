@@ -2,7 +2,7 @@
  "_id": "M1cxffy83q6trd5e",
  "name": "Daring Maneuvers",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/tatica.svg",
  "folder": "mZ8LDgLdgrYPi0V9",
  "system": {
   "description": "<p>O Pilot ganha a Proficiência Pilotagem. @SkillCheck[nimbleness]{Teste de Agilidade}: Uma vez por Combate, num 9+, o Pilot pode evitar um Acerto contra si ou seu veículo.</p>",

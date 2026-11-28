@@ -2,7 +2,7 @@
  "_id": "6TtWZXljtorb0lEH",
  "name": "Loyal Subjects",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/coroa.svg",
  "folder": "JpsKqh4wK2evJUTb",
  "system": {
   "description": "<p>@SkillCheck[inspire]{Teste de Inspirar}: Uma vez por sessão, convoque uma colônia de insetos para ajudar a completar uma tarefa.</p>",

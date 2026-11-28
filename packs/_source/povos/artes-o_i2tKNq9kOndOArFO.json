@@ -2,7 +2,7 @@
  "_id": "i2tKNq9kOndOArFO",
  "name": "Artesão",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/martelo.svg",
  "folder": "Wz9UsHrH08B5hhw6",
  "system": {
   "description": "<p>Os pantaneiros têm uma longa tradição de artesanato e construção. Quando o PJ criar algo, reduza o custo de Materiais em 2.</p>",

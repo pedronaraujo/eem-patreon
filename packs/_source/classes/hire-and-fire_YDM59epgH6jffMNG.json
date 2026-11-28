@@ -2,7 +2,7 @@
  "_id": "YDM59epgH6jffMNG",
  "name": "Hire and Fire",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/contrato.svg",
  "folder": "WJTgqMRPiHzl1QVG",
  "system": {
   "description": "<p>Uma vez por sessão, contrate um PNJ para fazer um trabalho, mesmo quando ele normalmente não estaria inclinado a ajudar. O Tycoon não precisa pagar, mas adoçar o acordo ajuda. OU @SkillCheck[intimidate]{Teste de Intimidação} ou Trapaça: Uma vez por sessão, demita PNJ(s) de seu trabalho ou posto.</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> (Contratar) Explorando cavernas escuras, o Masmorreiro dá de cara com uma inkpot spider desconfiada espreitando nas sombras, faminta. (Demitir) Os PJs precisam passar pelo portão de uma torre, mas dois guardas bloqueiam o caminho.</p><p><strong>Solução do PJ.</strong> (Contratar) “Ei, que tal nos guiar por essas cavernas? Tudo que a gente encontrar é carne grátis pra você!” (Demitir) “Chega! Vocês dois estão demitidos. Cansei desses almoços longos! Me deem as lanças e podem ir andando. O pagamento vai pelo correio!”</p></blockquote>",

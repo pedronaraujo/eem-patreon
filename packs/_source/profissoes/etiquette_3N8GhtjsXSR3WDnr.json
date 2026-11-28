@@ -2,7 +2,7 @@
  "_id": "3N8GhtjsXSR3WDnr",
  "name": "Etiquette",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/cha.svg",
  "folder": "ijr6EzBlvbdH1dJ9",
  "system": {
   "description": "<p>@SkillCheck[realms]{Teste de Terras}: Uma vez por sessão, invente a etiqueta adequada ou o comportamento esperado numa situação social.</p>",

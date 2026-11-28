@@ -2,7 +2,7 @@
  "_id": "B7ycdzlplqAgjyLI",
  "name": "Boas-Novas",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/carta.svg",
  "folder": "6XkEx91gF3is2uMX",
  "system": {
   "description": "<p>O Bardo sempre sabe das últimas e melhores novidades de todas as terras. @SkillCheck[realms]{Teste de Terras}: Uma vez por sessão, crie um rumor ou notícia positiva sobre uma pessoa, lugar ou coisa. Ação Instantânea</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> Dizem ao Bardo para procurar o velho eremita rabugento do Penhasco do Troll, que ajudará na missão deles — se for persuadido.</p><p><strong>Solução do PJ.</strong> — Ouvi dizer que o eremita é louco por torta de amora!</p></blockquote>",

@@ -2,7 +2,7 @@
  "_id": "2HoPzOk5vewCL9X2",
  "name": "Chicote",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/chicote.svg",
  "folder": "0yxRtP7naZDELFu6",
  "system": {
   "description": "<p>O Masmorreiro maneja um chicote com grande entusiasmo e habilidade. @SkillCheck[nimbleness]{Teste de Agilidade}: Uma vez por sessão, use o chicote para fazer um feito extraordinário de enrolar, agarrar ou balançar. O chicote pode atingir um alvo em Média distância.</p>",

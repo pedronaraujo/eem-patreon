@@ -2,7 +2,7 @@
  "_id": "84YEz92oTxbe7hzm",
  "name": "Guards",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/distintivo.svg",
  "folder": "WJTgqMRPiHzl1QVG",
  "system": {
   "description": "<p>Uma dupla de guarda-costas pessoais que protege o Tycoon do perigo. A Defesa do Tycoon é substituída pela Defesa dos guardas (–1). Duas vezes por sessão, os guardas podem Bloquear [[/r 1d6]] de Pavor. Os guardas são Derrotados quando o Tycoon é Derrotado.</p>",

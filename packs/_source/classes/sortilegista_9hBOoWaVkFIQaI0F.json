@@ -2,7 +2,7 @@
  "_id": "9hBOoWaVkFIQaI0F",
  "name": "Sortilegista",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/estrela_magica.svg",
  "folder": "moImMVw87m1wH0Os",
  "system": {
   "description": "<p>Gnomos são seres naturalmente mágicos e podem lançar pequenos sortilégios (feitiços). @SkillCheck[mettle]{Teste de Brio}: Uma vez por sessão, lance um truque ou prestidigitação (por exemplo: levitar algo, apagar uma tocha ou desatar um nó).</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> Os PJs estão escondidos em uma caverna escura quando um guarda fazendo patrulha com uma tocha se aproxima de repente.</p><p><strong>Solução do PJ.</strong> O Gnomo estala os dedos prontamente para apagar a tocha do guarda, escurecendo a caverna o suficiente para os PJs fugirem sem serem notados.</p></blockquote>",

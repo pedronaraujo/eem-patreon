@@ -2,7 +2,7 @@
  "_id": "79ialUgPwJLwzgkq",
  "name": "Strong Roots",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/raiz.svg",
  "folder": "Hrq5isQHggmtfedv",
  "system": {
   "description": "<p>Após um Sono Longo, o PJ cura +[[/r 1d6]] de Coragem. O PJ não pode ser derrubado (Prostrado).</p>",

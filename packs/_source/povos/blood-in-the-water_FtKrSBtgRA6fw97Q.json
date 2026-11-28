@@ -2,7 +2,7 @@
  "_id": "FtKrSBtgRA6fw97Q",
  "name": "Blood in the Water",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/peixe.svg",
  "folder": "BlbDNIgAZPAY6JuL",
  "system": {
   "description": "<p>@SkillCheck[intimidate]{Teste de Intimidação}: A cada sessão, aponte uma fraqueza de um PNJ ou Capanga.</p>",

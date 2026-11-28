@@ -2,7 +2,7 @@
  "_id": "cCpEfV02x12WfmZD",
  "name": "Resident Animal",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/passaro.svg",
  "folder": "Hrq5isQHggmtfedv",
  "system": {
   "description": "<p>Um animal companheiro vive entre os galhos do beamkin e dá conselhos. Uma vez por sessão, rerrole um @SkillCheck[wilderness]{Teste de Sobrevivência} ou Percepção.</p>",

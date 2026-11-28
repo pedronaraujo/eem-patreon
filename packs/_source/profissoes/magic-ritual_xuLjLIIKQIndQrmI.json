@@ -2,7 +2,7 @@
  "_id": "xuLjLIIKQIndQrmI",
  "name": "Magic Ritual",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/cajado.svg",
  "folder": "PtOHmzOHmfgFiPrK",
  "system": {
   "description": "<p>No início de cada sessão, role 2 feitiços da tabela de Feitiços. Uma vez por sessão, o Mystic pode gastar uma hora para lançar um dos feitiços (depois de lançado, se esgota).</p>",

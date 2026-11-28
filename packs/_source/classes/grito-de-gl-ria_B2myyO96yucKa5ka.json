@@ -2,7 +2,7 @@
  "_id": "B2myyO96yucKa5ka",
  "name": "Grito De Glória",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/coracao_bravo.svg",
  "folder": "6XkEx91gF3is2uMX",
  "system": {
   "description": "<p>Cante a glória e o valor de um companheiro em batalha. Uma vez por Combate, escolha um aliado que causa o dobro de Pavor por 2 rodadas.</p>",

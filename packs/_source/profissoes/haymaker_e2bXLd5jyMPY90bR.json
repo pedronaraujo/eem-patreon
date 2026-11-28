@@ -2,7 +2,7 @@
  "_id": "e2bXLd5jyMPY90bR",
  "name": "Haymaker",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/punho.svg",
  "folder": "agqTkixz91ubDKrG",
  "system": {
   "description": "<p>Ataque: Uma vez por sessão, fora de Combate, solte um Haymaker. Em um 6+, um PNJ Capanga ou Bruto é nocauteado. Ataque: Uma vez por Combate, solte um Haymaker e use a tabela:</p>",

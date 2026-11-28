@@ -2,7 +2,7 @@
  "_id": "QRWPYXdVwNLJIMoH",
  "name": "Saqueador",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/mao_leve.svg",
  "folder": "0yxRtP7naZDELFu6",
  "system": {
   "description": "<p>O Masmorreiro sabe onde procurar tesouros. Ganhe +1 em Caça ao Tesouro. @SkillCheck[treasurehunting]{Teste de Caça ao Tesouro}: A cada sessão, após um Combate ou enquanto explora uma masmorra, o Masmorreiro pode procurar por espólios: 1–2 Encontre um Intruso Errante hostil! 3–5 Encontre um item Mundano. 6–8 Encontre dois itens Mundanos. 9–11 Encontre uma bolsa de Moedas de Prata. 12+ Encontre um item Magnífico.</p>",

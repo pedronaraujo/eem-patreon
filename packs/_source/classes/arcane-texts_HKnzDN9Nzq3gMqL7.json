@@ -2,7 +2,7 @@
  "_id": "HKnzDN9Nzq3gMqL7",
  "name": "Arcane Texts",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/cajado.svg",
  "folder": "ThPTuahMUQwRm3VR",
  "system": {
   "description": "<p>Wizards se debruçam sobre livros e pergaminhos antigos e reuniram um vasto conhecimento. @SkillCheck[lore]{Teste de Conhecimento}: Uma vez por sessão, invente um fato sobre história antiga, arcanos ou a natureza da magia. Ação Instantânea.</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> O grupo encontra o estranho obelisco em forma de serpente que procurava; deveria ser algum tipo de portal, mas não funciona.</p><p><strong>Solução do PJ.</strong> “Já li sobre isso na literatura arcana. Só precisamos queimar a escama de uma víbora e o portal vai se ativar!”</p></blockquote>",

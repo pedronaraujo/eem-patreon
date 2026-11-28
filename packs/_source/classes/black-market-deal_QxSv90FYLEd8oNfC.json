@@ -2,7 +2,7 @@
  "_id": "QxSv90FYLEd8oNfC",
  "name": "Black Market Deal",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/balanca.svg",
  "folder": "WJTgqMRPiHzl1QVG",
  "system": {
   "description": "<p>@SkillCheck[lore]{Teste de Conhecimento}: Uma vez por sessão, consiga algo raro ou um item personalizado de um vendedor. Pode ser Mágico, mas é um item de uso único.</p>",

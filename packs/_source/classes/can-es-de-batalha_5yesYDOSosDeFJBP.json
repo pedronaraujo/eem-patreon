@@ -2,7 +2,7 @@
  "_id": "5yesYDOSosDeFJBP",
  "name": "Canções de Batalha",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/nota_musical.svg",
  "folder": "6XkEx91gF3is2uMX",
  "system": {
   "description": "<p><em>A Música do Bardo</em></p><p>A música do Bardo também pode ser épica e emocionante, criando uma ótima trilha sonora para a luta. Durante Combate, o instrumento do Bardo conta como uma arma à distância e causa Pavor não letal que não pode ser Bloqueado por armadura.</p>",

@@ -2,7 +2,7 @@
  "_id": "qzh9SqKfKzQ1IgRI",
  "name": "Cuff 'Em",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/algemas.svg",
  "folder": "nfMqjfuDGPHmRh5I",
  "system": {
   "description": "<p>@SkillCheck[might]{Teste de Potência}: Uma vez por sessão, algeme e contenha um PNJ ou Capanga, OU deixe Enredado um Bruto ou Campeão que já sofreu Pavor. O Teste sofre Desvantagem contra qualquer um maior que tamanho de Povo e –3 contra alvos Enormes.</p>",

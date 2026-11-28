@@ -2,7 +2,7 @@
  "_id": "QD3yFJHfmoZXK1C8",
  "name": "Engambelar",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/disfarce.svg",
  "folder": "vanX67BxaHSzU3Sh",
  "system": {
   "description": "<p><em>Escolha um Corre</em></p><p>Uma vez por sessão, ganhe Vantagem em um @SkillCheck[trickery]{Teste de Trapaça}.</p>",

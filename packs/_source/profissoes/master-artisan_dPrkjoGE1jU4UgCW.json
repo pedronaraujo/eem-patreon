@@ -2,7 +2,7 @@
  "_id": "dPrkjoGE1jU4UgCW",
  "name": "Master Artisan",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/martelo.svg",
  "folder": "SrpmNNonKrG50Tdy",
  "system": {
   "description": "<p>Num Teste de Manufatura 12+ de uma ferramenta, bugiganga ou recipiente, o Artisan cria um item [artisan], que concede o benefício a seguir além de quaisquer outros Traços Magníficos: Ferramenta: adicione um Traço de Ferramenta à escolha. Bugiganga: adicione um Traço de Bugiganga à escolha. Recipiente: adicione +1 Espaço de Inventário.</p>",

@@ -2,7 +2,7 @@
  "_id": "krveJzmHBtD9Aox0",
  "name": "Well-Read",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/livro_aberto.svg",
  "folder": "S2uLOPoQboi2lI0Y",
  "system": {
   "description": "<p>No início de cada sessão, role um Livro aleatório (veja o Livro Básico); rerrole repetidos. Sempre que o Scholar precisar vasculhar material escrito em busca de respostas, faz isso de forma rápida e precisa.</p>",

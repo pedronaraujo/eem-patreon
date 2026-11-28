@@ -2,7 +2,7 @@
  "_id": "leGgNbQoTjdP4iok",
  "name": "Demolidor",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/bomba.svg",
  "folder": "0yxRtP7naZDELFu6",
  "system": {
   "description": "<p>Um pouco de explosivo pode resolver tudo. @SkillCheck[tinker]{Teste de Gambiarra}: Uma vez por sessão, monte explosivos para destruir ou danificar uma estrutura ou objeto (sem ter explosivos em mãos). O Mestre deve impor penalidades em alvos particularmente resistentes, e as consequências da ação variam bastante conforme o ambiente.</p>",

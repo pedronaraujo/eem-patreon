@@ -2,7 +2,7 @@
  "_id": "HGXC6WkmniUrEGUP",
  "name": "Tree Song",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/nota_musical.svg",
  "folder": "Hrq5isQHggmtfedv",
  "system": {
   "description": "<p>Brio: Uma vez por sessão, peça a ajuda de árvores ou outras plantas para auxiliar numa tarefa.</p>",

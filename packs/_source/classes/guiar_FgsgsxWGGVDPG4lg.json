@@ -2,7 +2,7 @@
  "_id": "FgsgsxWGGVDPG4lg",
  "name": "Guiar",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/mapa.svg",
  "folder": "0yxRtP7naZDELFu6",
  "system": {
   "description": "<p>Masmorreiros conhecem o melhor caminho. @SkillCheck[perception]{Teste de Percepção}: Uma vez por sessão, para contornar uma área ou local, invente uma rota alternativa com um obstáculo embutido.</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> Os PJs estão diante de uma porta trancada e a gazua do Malandro acabou de quebrar dentro da fechadura.</p><p><strong>Solução do PJ.</strong> — Dá para contornar essa porta trancada rastejando pelo covil da Aranha Tinteira ali!</p></blockquote>",

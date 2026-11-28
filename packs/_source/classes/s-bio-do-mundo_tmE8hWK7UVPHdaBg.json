@@ -2,7 +2,7 @@
  "_id": "tmE8hWK7UVPHdaBg",
  "name": "Sábio Do Mundo",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/livro.svg",
  "folder": "1TJ5tyNVkf7yDrS1",
  "system": {
   "description": "<p>O Cavaleiro Errante conhece os costumes de todos os tipos de povos. @SkillCheck[realms]{Teste de Terras}: Uma vez por sessão, invente um fato sobre uma cultura, facção ou grupo de pessoas. Ação Instantânea</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> Perseguindo um ladrão notório, o rastro esfria desde que entraram na região das Terras Fluviais.</p><p><strong>Solução do PJ.</strong> — A Patrulha Fluvial mantém registros impecáveis. Se o ladrão passou por um posto de controle, saberíamos quando e onde… desde que conseguíssemos esses registros.</p></blockquote>",

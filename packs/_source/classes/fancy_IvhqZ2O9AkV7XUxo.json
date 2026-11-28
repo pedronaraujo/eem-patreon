@@ -2,7 +2,7 @@
  "_id": "IvhqZ2O9AkV7XUxo",
  "name": "Fancy",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/pincel.svg",
  "folder": "WJTgqMRPiHzl1QVG",
  "system": {
   "description": "<p><em>Escolha um Guarda-roupa</em></p><p>Uma vez por sessão, rerrole um @SkillCheck[charm]{Teste de Charme} ou Inspirar.</p>",

@@ -2,7 +2,7 @@
  "_id": "KjeK3y8AWjYAv94X",
  "name": "Ferramentas de Exploração",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/mochila.svg",
  "folder": "0yxRtP7naZDELFu6",
  "system": {
   "description": "<p><em>Escolha um Equipamento</em></p><p>No início da sessão, o Masmorreiro sempre tem equipamento básico de exploração que não ocupa Espaços de Inventário: corda, tocha, vara de três metros, pá, picareta.</p>",

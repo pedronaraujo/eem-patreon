@@ -2,7 +2,7 @@
  "_id": "SQVGZi1SZAG94iqQ",
  "name": "Monstrous Familiar",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/gato.svg",
  "folder": "5D6XSIPSxLKX3NZ0",
  "system": {
   "description": "<p>Aumente o Pavor para [[/r 1d10]] e ganhe +2 de Coragem. Familiares monstruosos podem atacar no lugar da Witch. Eles compartilham a Coragem com a Witch e têm as mesmas Estatísticas e Perícias (exceto que têm +2 de Potência).</p><ul><li>Werewolf. Ataque: Duas vezes por Combate, o lobisomem pode atacar duas vezes em uma rodada.</li><li>Mindless Skeleton. Uma vez por sessão, bloqueie [[/r 1d4+1]] de Pavor contra a Witch, um familiar ou um aliado em Curta distância.</li><li>Aranha Tinteira. @SkillCheck[wilderness]{Teste de Sobrevivência}: Uma vez por sessão, deixe ENREDADO um alvo em Curta ou Média distância.</li></ul>",

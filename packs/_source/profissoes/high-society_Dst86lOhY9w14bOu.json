@@ -2,7 +2,7 @@
  "_id": "Dst86lOhY9w14bOu",
  "name": "High Society",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/cha.svg",
  "folder": "ijr6EzBlvbdH1dJ9",
  "system": {
   "description": "<p>O Noble se enturma naturalmente com nobres, a realeza e executivos. @SkillCheck[charm]{Teste de Charme}: Uma vez por sessão, peça um favor a alguém da alta sociedade.</p>",

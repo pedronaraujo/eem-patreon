@@ -2,7 +2,7 @@
  "_id": "3gt5xMIaV31v3Ef5",
  "name": "Unearthed Treasures",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/gema.svg",
  "folder": "P4HGtlGOVFkM4aXL",
  "system": {
   "description": "<p>Ganhe +1 em Caça ao Tesouro. Quando o grupo encontra um tesouro, o Archaeologist pode rolar um @SkillCheck[treasurehunting]{Teste de Caça ao Tesouro} adicional.</p>",

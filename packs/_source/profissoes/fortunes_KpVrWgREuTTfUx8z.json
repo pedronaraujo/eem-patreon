@@ -2,7 +2,7 @@
  "_id": "KpVrWgREuTTfUx8z",
  "name": "Fortunes",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/bola_cristal.svg",
  "folder": "5dDvQSaZU8z7dTcM",
  "system": {
   "description": "<p>@SkillCheck[perception]{Teste de Percepção}: Uma vez por sessão, na presença de um PNJ, invente um detalhe pessoal sobre ele, ou revele uma previsão sobre sua vida.</p>",

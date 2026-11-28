@@ -2,7 +2,7 @@
  "_id": "at1z1bQ5EqNtWE9c",
  "name": "Artista",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/pincel.svg",
  "folder": "6XkEx91gF3is2uMX",
  "system": {
   "description": "<p><em>Escolha um Talento</em></p><p>Escolha duas Proficiências entre Atuação, Imitação, Dança e Acrobacia.</p>",

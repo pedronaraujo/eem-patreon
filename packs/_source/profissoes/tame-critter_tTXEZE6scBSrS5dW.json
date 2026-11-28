@@ -2,7 +2,7 @@
  "_id": "tTXEZE6scBSrS5dW",
  "name": "Tame Critter",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/pata.svg",
  "folder": "mGlODm4okX6lWZg1",
  "system": {
   "description": "<p>@SkillCheck[wilderness]{Teste de Sobrevivência} (Desvantagem num Conflito): Uma vez por sessão, o Beastmaster pode domar um bicho que encontrar para acompanhá-lo pelo resto da sessão.</p>",

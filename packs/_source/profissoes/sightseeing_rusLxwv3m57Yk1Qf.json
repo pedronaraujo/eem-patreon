@@ -2,7 +2,7 @@
  "_id": "rusLxwv3m57Yk1Qf",
  "name": "Sightseeing",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/olho.svg",
  "folder": "y5p3wUtZzLPjIc09",
  "system": {
   "description": "<p>Teste de Viagem: Uma vez por sessão, além do resultado do Teste de Viagem, role também uma Descoberta.</p>",

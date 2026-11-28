@@ -2,7 +2,7 @@
  "_id": "EGHfW1jOQJr5SR9q",
  "name": "Instrumento de Percussão",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/tambor.svg",
  "folder": "6XkEx91gF3is2uMX",
  "system": {
   "description": "<p><em>Escolha um Instrumento</em></p><p>Garante +1 de Pavor.</p>",

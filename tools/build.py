@@ -12,6 +12,9 @@ import re
 import shutil
 
 import yaml
+import sys
+sys.path.insert(0, str(pathlib.Path(__file__).parent / 'icones'))
+from mapa import motivo as motivo_icone  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DADOS = ROOT / 'dados'
@@ -242,6 +245,9 @@ def make_item(pack, key, typ, name, desc, system, folder, flags, auto, img=None,
             effects.append(effect(iid, f'{name}: Deficiência', [
                 {'key': 'system.deficiencies', 'type': 'add', 'value': p} for p in defs], key='def'))
     fl = {MOD: {**flags, **({'auto': auto} if auto else {})}}
+    if not img:
+        m, _ = motivo_icone([name, flags.get('nome_en'), flags.get('nome_pt')], desc)
+        img = f'modules/{MOD}/assets/icones/{m}.svg' if m else None
     doc = {
         '_id': iid, 'name': name, 'type': typ, 'img': img or IMG[typ], 'folder': folder,
         'system': {'description': desc, 'collapsed': True, **system},

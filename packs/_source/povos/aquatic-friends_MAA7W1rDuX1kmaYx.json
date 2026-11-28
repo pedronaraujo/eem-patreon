@@ -2,7 +2,7 @@
  "_id": "MAA7W1rDuX1kmaYx",
  "name": "Aquatic Friends",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/aperto_mao.svg",
  "folder": "LIZMiAAXVwJixHeq",
  "system": {
   "description": "<p>@SkillCheck[wilderness]{Teste de Sobrevivência}: Uma vez por sessão, num oceano, rio ou lago, o PJ pode convocar a ajuda de peixinhos.</p>",

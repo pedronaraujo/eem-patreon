@@ -2,7 +2,7 @@
  "_id": "4aeYPfCHw4HtjdXg",
  "name": "Segunda Pele",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/metamorfose.svg",
  "folder": "1TJ5tyNVkf7yDrS1",
  "system": {
   "description": "<p>Usar armadura é praticamente como usar uma malha. Qualquer armadura que o Cavaleiro Errante vista concede –1 de Defesa adicional, +1 de Bloqueio e não impõe Desvantagem em Testes de Movimento.</p>",

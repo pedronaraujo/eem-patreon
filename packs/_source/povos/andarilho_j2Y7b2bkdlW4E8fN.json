@@ -2,7 +2,7 @@
  "_id": "j2Y7b2bkdlW4E8fN",
  "name": "Andarilho",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/mapa.svg",
  "folder": "oMW0qyEy7WqmFlPk",
  "system": {
   "description": "<p>Cidades são apertadas demais para muitos bogrílios. Uma vez por sessão, se o PJ rolar um Encontro Arriscado, ele pode rerrolar o Teste de Viagem.</p>",

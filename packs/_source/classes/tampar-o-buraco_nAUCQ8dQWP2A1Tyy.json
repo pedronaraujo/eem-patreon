@@ -2,7 +2,7 @@
  "_id": "nAUCQ8dQWP2A1Tyy",
  "name": "Tampar O Buraco",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/aperto_mao.svg",
  "folder": "4hxR48KFcJu0LIUA",
  "system": {
   "description": "<p>O Parça Leal mantém as coisas funcionando quando tudo dá errado. Uma vez por sessão, quando múltiplos aliados precisarem fazer o mesmo Teste de Perícia, faça um único Teste de Perícia para todos.</p>",

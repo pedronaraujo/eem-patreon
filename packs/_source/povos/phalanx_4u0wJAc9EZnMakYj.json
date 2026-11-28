@@ -2,7 +2,7 @@
  "_id": "4u0wJAc9EZnMakYj",
  "name": "Phalanx",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/escudo.svg",
  "folder": "P3FNg8LcFQ9XJQOo",
  "system": {
   "description": "<p>Uma vez por Combate, o PJ pode Bloquear [[/r 1d6]] de Pavor contra um aliado em Média distância.</p>",

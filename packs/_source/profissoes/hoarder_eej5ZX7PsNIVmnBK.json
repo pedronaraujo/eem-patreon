@@ -2,7 +2,7 @@
  "_id": "eej5ZX7PsNIVmnBK",
  "name": "Hoarder",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/bau.svg",
  "folder": "3hQmoR5pK6ZMVmLb",
  "system": {
   "description": "<p>Ganhe +10 de Inventário. Uma vez por sessão, o Junkmonger pode tirar um item Mundano aleatório do Inventário.</p>",

@@ -2,7 +2,7 @@
  "_id": "FZn1DJ2YShUoQplm",
  "name": "Mountains & Hills",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/montanha.svg",
  "folder": "chtIeKLAsfI5UOGu",
  "system": {
   "description": "<p><em>Escolha um Terreno Favorito</em></p><p>Ganhe +3 de Coragem Temporária em montanhas e colinas. O grupo do Unicorn viaja normalmente por montanhas.</p>",

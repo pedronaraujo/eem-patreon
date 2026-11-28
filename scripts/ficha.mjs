@@ -26,9 +26,19 @@ const DADOS = {
 const sinal = (v) => ((parseInt(v) || 0) >= 0 ? `+${parseInt(v) || 0}` : `${parseInt(v)}`)
 const norm = (s) => String(s ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().trim()
 
-/** Arte do livro para a carta: a do próprio item, senão a da classe ou do povo de origem. */
+const chaveIcone = (s) => String(s ?? '').normalize('NFD').replace(/[^\x00-\x7f]/g, '').toLowerCase().replaceAll('*', '').split(/\s+/).filter(Boolean).join(' ')
+
+/** Ícone desenhado para o item, pelo nome (vale também para itens do sistema). */
+export function iconeDoItem(item) {
+  const m = estado.api?.icones?.[chaveIcone(item?.name)]
+  return m ? `${estado.base}/assets/icones/${m}.svg` : null
+}
+
+/** Imagem da carta: a do próprio item, senão o ícone desenhado, senão a arte da classe ou do povo de origem. */
 function arteDaCarta(item, dados) {
   if (item.img && !GENERICA.test(item.img)) return item.img
+  const icone = iconeDoItem(item)
+  if (icone) return icone
   const f = item.flags?.[ID] ?? {}
   const classes = dados?.classes ?? []
   const povos = dados?.povos ?? []
@@ -172,6 +182,24 @@ function criarClasse(Base) {
       await super._onRender(context, options)
       this.element.dataset.theme = 'default'
       this.#aplicarFiltro()
+      this.#iconesInventario()
+    }
+
+    /** Ícones nos itens das abas que vêm do sistema (Inventário). */
+    #iconesInventario() {
+      this.element.querySelectorAll('.window-content > .tab .item[data-item-id]:not(.eem-carta-hab)').forEach((el) => {
+        const h4 = el.querySelector('h4')
+        if (!h4 || h4.querySelector('.eem-icone-item')) return
+        const item = this.document.items.get(el.dataset.itemId)
+        if (!item) return
+        const src = (item.img && !GENERICA.test(item.img)) ? item.img : iconeDoItem(item)
+        if (!src) return
+        const img = document.createElement('img')
+        img.className = 'eem-icone-item'
+        img.src = src
+        img.alt = ''
+        h4.prepend(img)
+      })
     }
 
     #aplicarFiltro() {

@@ -2,7 +2,7 @@
  "_id": "TfhpBOBaR6PM2B0h",
  "name": "Enchantments",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/espiral.svg",
  "folder": "5D6XSIPSxLKX3NZ0",
  "system": {
   "description": "<p><em>Escolha um Ofício</em></p><p>@SkillCheck[charm]{Teste de Charme}: Uma vez por sessão, enamore um PNJ por alguns minutos.</p>",

@@ -2,7 +2,7 @@
  "_id": "s83lq4bFq6ow6F43",
  "name": "Arapucas",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/armadilha.svg",
  "folder": "0yxRtP7naZDELFu6",
  "system": {
   "description": "<p>Para evitar armadilhas, um Masmorreiro precisa conhecê-las de cabeça. @SkillCheck[tinker]{Teste de Gambiarra}: Uma vez por sessão, monte um laço ou armadilha sem os materiais necessários. O Masmorreiro sofre apenas metade do Pavor causado por armadilhas.</p>",

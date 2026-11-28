@@ -2,7 +2,7 @@
  "_id": "XU7pikc6HzXGl5Sl",
  "name": "Ode",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/nota_musical.svg",
  "folder": "6XkEx91gF3is2uMX",
  "system": {
   "description": "<p>Cante os elogios de um aliado. @SkillCheck[inspire]{Teste de Inspirar}: Duas vezes por sessão, num 6+, escolha uma das seguintes opções para um aliado:  Rerrole uma rolagem.  Ganhe +1 de Ataque ou –2 de Defesa por uma rodada de Combate.  Vigore [[/r 1d6]] de Coragem.</p>",

@@ -2,7 +2,7 @@
  "_id": "XP5mVqZQ3pnRKnm9",
  "name": "Crystal Magic",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/cristal.svg",
  "folder": "xpVRB79YN6pXU7EM",
  "system": {
   "description": "<p>A cada sessão, o PJ pode curar [[/r 1d6]] de Coragem, fazer crescer um fragmento de chromadyte ou consertar um cristal.</p>",

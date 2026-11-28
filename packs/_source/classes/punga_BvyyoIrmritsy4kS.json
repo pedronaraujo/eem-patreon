@@ -2,7 +2,7 @@
  "_id": "BvyyoIrmritsy4kS",
  "name": "Punga",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/mao_leve.svg",
  "folder": "vanX67BxaHSzU3Sh",
  "system": {
   "description": "<p><em>Escolha um Corre</em></p><p>Uma vez por sessão, roube um item de um alvo desprevenido. Role na tabela de Itens Mundanos (pág. 88) e pegue o item mais próximo que ocupe (0) ou (1) Espaço de Item.</p>",

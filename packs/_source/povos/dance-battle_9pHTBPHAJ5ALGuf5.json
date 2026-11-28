@@ -2,7 +2,7 @@
  "_id": "9pHTBPHAJ5ALGuf5",
  "name": "Dance Battle",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/fogos.svg",
  "folder": "NwMHJpuxCKYas87C",
  "system": {
   "description": "<p>@SkillCheck[charm]{Teste de Charme}: A cada sessão, em um 9+, o PJ pode iniciar uma batalha de dança para resolver uma disputa não violenta em que esteja envolvido.</p>",

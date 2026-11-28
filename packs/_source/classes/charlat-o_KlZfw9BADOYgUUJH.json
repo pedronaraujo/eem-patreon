@@ -2,7 +2,7 @@
  "_id": "KlZfw9BADOYgUUJH",
  "name": "Charlatão",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/disfarce.svg",
  "folder": "vanX67BxaHSzU3Sh",
  "system": {
   "description": "<p><em>Escolha um Estilo</em></p><p>No início de uma sessão, o Malandro pode criar uma identidade falsa elaborada com um kit de disfarce que pode até fazê-lo parecer de outro Povo.</p>",

@@ -2,7 +2,7 @@
  "_id": "h5AC5Ym0UG93iwVk",
  "name": "O Conto Do Bardo",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/nota_musical.svg",
  "folder": "6XkEx91gF3is2uMX",
  "system": {
   "description": "<p>As histórias do Bardo amarram tudo de forma organizada e caprichada, fazendo parecer que os eventos foram fáceis. @SkillCheck[lore]{Teste de Conhecimento}: Uma vez por sessão, quando uma cena termina, transporte o grupo para a próxima cena contando uma breve história sobre como eles chegaram lá, começando com “E assim foi…”. Isso não pode ser usado para viajar para muito longe ou pular partes importantes do jogo, mas emoldura a próxima cena, simplificando detalhes e logística.</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> Os PJs descobrem que a princesa comparecerá ao baile de máscaras — a oportunidade perfeita para cair em suas graças.</p><p><strong>Solução do PJ.</strong> — E assim foi que nós nos infiltramos no baile com máscaras e fantasias, conversamos com nobres, até que me vi dançando com a própria princesa!</p></blockquote>",

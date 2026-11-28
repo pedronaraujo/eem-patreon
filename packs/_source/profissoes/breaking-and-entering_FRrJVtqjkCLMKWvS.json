@@ -2,7 +2,7 @@
  "_id": "FRrJVtqjkCLMKWvS",
  "name": "Breaking and Entering",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/gazua.svg",
  "folder": "Km3OW1oqHSLHIfvv",
  "system": {
   "description": "<p>Ganhe a Proficiência Arrombar Fechaduras. O grupo do Thief sempre começa com 1 Chave numa Masmorra Aleatória. @SkillCheck[search]{Teste de Busca}: Uma vez por sessão, crie uma entrada alternativa para um local.</p>",

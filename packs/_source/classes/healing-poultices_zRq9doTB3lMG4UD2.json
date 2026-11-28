@@ -2,7 +2,7 @@
  "_id": "zRq9doTB3lMG4UD2",
  "name": "Healing Poultices",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/bandagem.svg",
  "folder": "5D6XSIPSxLKX3NZ0",
  "system": {
   "description": "<p>Uma vez por sessão, cure um aliado em Curta distância em [[/r 1d4+1]] de Coragem. No Nível 3, também cura ATORDOADO; no Nível 5, também cura CEGO e SURDO; no Nível 7, também cura CANSADO. No Nível 9, também cura ENVENENADO.</p>",

@@ -2,7 +2,7 @@
  "_id": "54Dhusq0AyUWf3jg",
  "name": "Marked Target",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/alvo.svg",
  "folder": "nfMqjfuDGPHmRh5I",
  "system": {
   "description": "<p>Uma vez por Conflito, escolha um Adversário. Contra esse alvo, o Bounty Hunter ganha +1 de Bloqueio, causa +2 de Pavor e pode rerrolar um Ataque.</p>",

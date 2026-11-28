@@ -2,7 +2,7 @@
  "_id": "kF4uGxs5OkRBIVe6",
  "name": "Double or Nothing",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/dados.svg",
  "folder": "Z84uAWscCyBiSg84",
  "system": {
   "description": "<p>Uma vez por sessão, quando o Gambler tiver Desvantagem num Teste, declare Dobro ou Nada. Em 1–5, é uma Falha Total; em 6–12, é um Sucesso Total.</p>",

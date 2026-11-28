@@ -2,7 +2,7 @@
  "_id": "RTk7N9idvUf0XHdh",
  "name": "Blend In",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/capuz.svg",
  "folder": "iI3riii7GGxQqAMH",
  "system": {
   "description": "<p>Uma vez por sessão, o Spy pode passar automaticamente num @SkillCheck[sneak]{Teste de Furtividade} (exceto se exigido por uma Habilidade).</p>",

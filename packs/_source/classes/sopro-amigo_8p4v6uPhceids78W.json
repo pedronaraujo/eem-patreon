@@ -2,7 +2,7 @@
  "_id": "8p4v6uPhceids78W",
  "name": "Sopro Amigo",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/flauta.svg",
  "folder": "moImMVw87m1wH0Os",
  "system": {
   "description": "<p>O Gnomo conhece o costume gnômico infalível e antigo de fazer amigos: soprando um dente-de-leão no rosto de alguém. @SkillCheck[lore]{Teste de Conhecimento}: Uma vez por sessão, fora de Conflito, torne um PNJ amigável.</p>",

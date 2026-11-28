@@ -2,7 +2,7 @@
  "_id": "zju7hzvH5hyvAb4G",
  "name": "Lore Dump",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/livro.svg",
  "folder": "LLPg2sDWDfVU8giq",
  "system": {
   "description": "<p>@SkillCheck[lore]{Teste de Conhecimento}: Uma vez por sessão, aprenda com o Mestre ou invente um saber sobre a história de uma pessoa, coisa, lugar ou época.</p>",

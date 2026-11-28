@@ -2,7 +2,7 @@
  "_id": "X3FIUeiaClB0Ihcn",
  "name": "Fluxo De Caixa",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/bolsa_moedas.svg",
  "folder": "0yxRtP7naZDELFu6",
  "system": {
   "description": "<p>Deduções fiscais e caixinha. @SkillCheck[charm]{Teste de Charme}: Uma vez por sessão, pague por um item ou serviço sem realmente usar o dinheiro que tem em mãos: 1–5 Desculpa, só um monte de fiapos. 6–8 Pague por algo que custa Moedas de Cobre. 9–11 Pague por algo que custa Moedas de Prata. 12+ Pague por algo que custa Moedas de Ouro.</p>",

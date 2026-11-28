@@ -2,7 +2,7 @@
  "_id": "YocbNwJe7cPRlUyO",
  "name": "Alchemy",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/pocao.svg",
  "folder": "5D6XSIPSxLKX3NZ0",
  "system": {
   "description": "<p><em>Escolha um Ofício</em></p><p>No início da sessão, role um item de Alquimia aleatório. A Witch conhece todas as receitas de Bruxaria.</p>",

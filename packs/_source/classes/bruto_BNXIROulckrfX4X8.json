@@ -2,7 +2,7 @@
  "_id": "BNXIROulckrfX4X8",
  "name": "Bruto",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/punho.svg",
  "folder": "vanX67BxaHSzU3Sh",
  "system": {
   "description": "<p><em>Escolha um Estilo</em></p><p>@SkillCheck[might]{Teste de Potência}: Uma vez por sessão, deixe um Capanga ou Bruto desacordado se ele estiver desprevenido.</p>",

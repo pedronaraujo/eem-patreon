@@ -2,7 +2,7 @@
  "_id": "6ljdlbvvuGS0Afxa",
  "name": "Dark",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/olhos_escuro.svg",
  "folder": "chtIeKLAsfI5UOGu",
  "system": {
   "description": "<p><em>Escolha uma Cor de Crina</em></p><p>O Unicorn pode perder a quantidade desejada de Coragem para somar a mesma quantidade a uma rolagem de Pavor.</p>",

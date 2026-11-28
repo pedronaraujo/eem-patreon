@@ -2,7 +2,7 @@
  "_id": "bIRAQNZtfHOjktNJ",
  "name": "Tortoise Mount",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/tartaruga.svg",
  "folder": "HTNzZ7RFAZF8siAj",
  "system": {
   "description": "<p>Ganhe uma montaria Bogrillian Tortoise. Se o Bulwark for um Cavaleiro Errante, ganhe a Habilidade de Montaria de Nível 5.</p>",

@@ -2,7 +2,7 @@
  "_id": "FHnAJ5hioxPOuG91",
  "name": "Hiker",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/mapa.svg",
  "folder": "GEmrg75f6NLaBjkE",
  "system": {
   "description": "<p>O Mountaineer e seu grupo viajam normalmente por colinas, montanhas e florestas. Nesses terrenos, o Mountaineer ganha +1 em Testes de Viagem e encontra uma Descoberta num 11+.</p>",

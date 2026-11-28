@@ -2,7 +2,7 @@
  "_id": "5gZAte3APKFllGee",
  "name": "Master Herbs Picker",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/erva.svg",
  "folder": "jms7hBki7X01eP6H",
  "system": {
   "description": "<p>O Herbalist tem Perícia Superior ao Colher Ervas. No início da sessão, o jardim móvel do Herbalist produz um Componente de Erva aleatório. @SkillCheck[tinker]{Teste de Gambiarra}: Uma vez por sessão, tire do jardim um Componente de Erva escolhido.</p>",

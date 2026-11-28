@@ -2,7 +2,7 @@
  "_id": "HGlsho5IcRfvv08S",
  "name": "Rare Flora",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/flor.svg",
  "folder": "jms7hBki7X01eP6H",
  "system": {
   "description": "<p>@SkillCheck[wilderness]{Teste de Sobrevivência}: Uma vez por sessão, encontre uma planta necessária ou crie as propriedades especiais de uma planta encontrada nos ermos.</p>",

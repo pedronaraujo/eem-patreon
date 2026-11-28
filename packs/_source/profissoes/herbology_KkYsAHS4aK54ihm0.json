@@ -2,7 +2,7 @@
  "_id": "KkYsAHS4aK54ihm0",
  "name": "Herbology",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/folha.svg",
  "folder": "jms7hBki7X01eP6H",
  "system": {
   "description": "<p>Uma vez por sessão, o Herbalist pode curar a si mesmo ou a um aliado em [[/r 1d4]] de Coragem. Quando o Herbalist cura alguém, adicione +2 à rolagem de cura. Além disso, Componentes de Erva não são gastos nos Testes de Alquimia fracassados do Herbalist.</p>",

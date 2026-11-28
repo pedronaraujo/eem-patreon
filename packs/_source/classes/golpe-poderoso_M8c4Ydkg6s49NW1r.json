@@ -2,7 +2,7 @@
  "_id": "M8c4Ydkg6s49NW1r",
  "name": "Golpe Poderoso",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/punho.svg",
  "folder": "1TJ5tyNVkf7yDrS1",
  "system": {
   "description": "<p>Prepare e desfira um golpe devastador. Uma vez por Combate, declare um Golpe Poderoso antes de atacar: 1–2 Errou! 3–5 Acerto com um Contra-ataque! 6–8 Acerto e causa +[[/r 1d6]] de Pavor! 9–11 Acerto e causa +[[/r 2d6]] de Pavor! 12+ Acerto Crítico e causa +[[/r 3d6]] de Pavor!</p>",

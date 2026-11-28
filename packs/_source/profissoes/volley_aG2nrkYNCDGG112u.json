@@ -2,7 +2,7 @@
  "_id": "aG2nrkYNCDGG112u",
  "name": "Volley",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/alvo.svg",
  "folder": "1Qz3cFJmslmYqoDl",
  "system": {
   "description": "<p>Uma vez por Combate, faça um Ataque à distância contra um alvo e todos em Curta distância dele.</p>",

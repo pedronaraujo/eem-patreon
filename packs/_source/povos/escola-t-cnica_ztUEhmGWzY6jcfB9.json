@@ -2,7 +2,7 @@
  "_id": "ztUEhmGWzY6jcfB9",
  "name": "Escola Técnica",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/engrenagem.svg",
  "folder": "M0TFActNg2aIu7ze",
  "system": {
   "description": "<p>A maioria dos goblins se matricula numa escola técnica desde jovem. O PJ pode escolher 3 Proficiências de sua Terra Natal em vez de 2.</p>",

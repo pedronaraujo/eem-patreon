@@ -2,7 +2,7 @@
  "_id": "0YzLmdT1VPtcnT5p",
  "name": "Ato De Desaparecer",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/mascara.svg",
  "folder": "vanX67BxaHSzU3Sh",
  "system": {
   "description": "<p>O Malandro tem a habilidade estranha de sumir de vista. @SkillCheck[sneak]{Teste de Furtividade}: Uma vez por sessão, esconda-se em plena vista — mesmo em circunstâncias aparentemente impossíveis.</p>",

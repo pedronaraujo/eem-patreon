@@ -2,7 +2,7 @@
  "_id": "QoHJrgp23FNnkmnP",
  "name": "Alegrar o Clima",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/nuvem_tempo.svg",
  "folder": "4hxR48KFcJu0LIUA",
  "system": {
   "description": "<p><em>Escolha um Parça de Verdade</em></p><p>Diga algo engraçado ou gentil para curar o Parça de Verdade em [[/r 1d12]].</p>",

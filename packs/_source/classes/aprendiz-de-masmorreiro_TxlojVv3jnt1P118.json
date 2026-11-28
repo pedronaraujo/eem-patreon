@@ -2,7 +2,7 @@
  "_id": "TxlojVv3jnt1P118",
  "name": "Aprendiz De Masmorreiro",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/porta_masmorra.svg",
  "folder": "0yxRtP7naZDELFu6",
  "system": {
   "description": "<p>As façanhas do Masmorreiro atraíram um PNJ completo para se juntar à equipe. O aprendiz é um Masmorreiro de Nível 1 (sem um Subordinado). O Masmorreiro pode gastar seu próprio XP para aumentar o Nível e as Perícias do aprendiz.</p>",

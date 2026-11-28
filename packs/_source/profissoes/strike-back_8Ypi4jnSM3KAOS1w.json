@@ -2,7 +2,7 @@
  "_id": "8Ypi4jnSM3KAOS1w",
  "name": "Strike Back",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/espada.svg",
  "folder": "sinQsnBNH5YOepoZ",
  "system": {
   "description": "<p>Requer Protector. Duas vezes por Combate, quando o aliado protegido do Bodyguard for Acertado, Contra-ataque o atacante.</p>",

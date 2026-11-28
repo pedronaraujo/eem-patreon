@@ -2,7 +2,7 @@
  "_id": "0R44YyNmgy5SiX57",
  "name": "Jogo de Azar",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/dados.svg",
  "folder": "vanX67BxaHSzU3Sh",
  "system": {
   "description": "<p><em>Escolha um Corre</em></p><p>Uma vez por sessão, rerrole um Teste, mas se o resultado for igual ou menor, as consequências ruins são piores que o normal</p>",

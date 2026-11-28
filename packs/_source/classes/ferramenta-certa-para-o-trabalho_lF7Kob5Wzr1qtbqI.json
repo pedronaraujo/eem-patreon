@@ -2,7 +2,7 @@
  "_id": "lF7Kob5Wzr1qtbqI",
  "name": "Ferramenta Certa Para O Trabalho",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/chave_inglesa.svg",
  "folder": "0yxRtP7naZDELFu6",
  "system": {
   "description": "<p>Nunca saia de casa despreparado! @SkillCheck[tinker]{Teste de Gambiarra}: Uma vez por sessão, crie um item Mundano que foi, concebível e convenientemente, trazido junto. Este item pode ser usado pelo resto da sessão. Ação Instantânea 1–2 Perdeu! 3–5 Perdeu, mas tem outra coisa no lugar! 6–8 O item está à mão, mas é limitado ou defeituoso. 9–11 O item está à mão! 12+ O item está à mão e concede +1 em Testes relevantes!</p>",

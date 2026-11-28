@@ -2,7 +2,7 @@
  "_id": "l1mXxYAsbZ30u8hf",
  "name": "The Hunted",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/cartaz_procurado.svg",
  "folder": "5rWXwYKedb1UpuXb",
  "system": {
   "description": "<p>Uma vez por combate, escolha um Adversário. O Hunter causa Pavor com Vantagem contra esse alvo.</p>",

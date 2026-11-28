@@ -2,7 +2,7 @@
  "_id": "XVdv87wC0iW9jOb6",
  "name": "Hidden Pockets",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/mao_leve.svg",
  "folder": "76vwijGQjlfiAVtS",
  "system": {
   "description": "<p>Ganhe +6 de Inventário. Itens de 0 e 1 Espaço são indetectáveis no corpo do Smuggler.</p>",

@@ -2,7 +2,7 @@
  "_id": "dQkLJmnnK0VDm3sK",
  "name": "Subterras Knowledge",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/livro.svg",
  "folder": "8zLtrHvnkpa02hni",
  "system": {
   "description": "<p>@SkillCheck[realms]{Teste de Terras}: Uma vez por sessão, crie uma característica ou detalhe de um local subterrâneo ou de masmorra.</p>",

@@ -2,7 +2,7 @@
  "_id": "0sWOb4qsWoC8OUuV",
  "name": "Creature",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/pata.svg",
  "folder": "5D6XSIPSxLKX3NZ0",
  "system": {
   "description": "<p><em>Escolha um Familiar</em></p><p>(Pequeno/Povo — diabrete, kobold, homunculus etc.) Uma vez por sessão, rerrole um @SkillCheck[lore]{Teste de Conhecimento}, Busca ou Gambiarra.</p>",

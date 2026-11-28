@@ -2,7 +2,7 @@
  "_id": "owawu5KpACIhhLV2",
  "name": "Shapeshift",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/metamorfose.svg",
  "folder": "5D6XSIPSxLKX3NZ0",
  "system": {
   "description": "<p>Uma vez por sessão, a Witch pode se transformar em um Bicho ou Rastejante Minúsculo, Pequeno ou Médio por um encontro ou cena. A Witch possui as Habilidades do Bicho ou Rastejante (não o bloco de estatísticas) e pode falar, mas não pode usar nenhuma de suas outras Habilidades ou equipamentos enquanto transformada. Ação Instantânea.</p>",

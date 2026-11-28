@@ -2,7 +2,7 @@
  "_id": "befrONx9Nf5CWxw8",
  "name": "Deadly Aim",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/alvo.svg",
  "folder": "1Qz3cFJmslmYqoDl",
  "system": {
   "description": "<p>Num resultado de Ataque 6–8 (Tiro de Raspão), o Sharpshooter causa 2 de Pavor em vez de 1. Uma vez por sessão, ganhe +3 de bônus num Ataque à distância.</p>",

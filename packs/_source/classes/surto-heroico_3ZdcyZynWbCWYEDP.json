@@ -2,7 +2,7 @@
  "_id": "3ZdcyZynWbCWYEDP",
  "name": "Surto Heroico",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/coracao_bravo.svg",
  "folder": "4hxR48KFcJu0LIUA",
  "system": {
   "description": "<p>O Parça Leal procura dentro de si e encontra a força interior. A Cada Sessão, tenha um sucesso automático em qualquer Teste.</p>",

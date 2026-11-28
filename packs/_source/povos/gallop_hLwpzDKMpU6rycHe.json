@@ -2,7 +2,7 @@
  "_id": "hLwpzDKMpU6rycHe",
  "name": "Gallop",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/ferradura.svg",
  "folder": "NwMHJpuxCKYas87C",
  "system": {
   "description": "<p>O PJ tem Velocidade 2.</p>",

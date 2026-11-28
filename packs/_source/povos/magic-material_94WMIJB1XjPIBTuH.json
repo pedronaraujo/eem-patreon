@@ -2,7 +2,7 @@
  "_id": "94WMIJB1XjPIBTuH",
  "name": "Magic Material",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/estrela_magica.svg",
  "folder": "K9vW4U0Qnnbo2KlG",
  "system": {
   "description": "<p>Escolha uma das opções: Stone: ganhe +1 de Bloqueio. Bronze: uma vez por Conflito, ganhe uma Ação bônus. Obsidian: ganhe +1 de Pavor.</p><ul><li>Stone:</li><li>Bronze:</li><li>Obsidian:</li></ul>",

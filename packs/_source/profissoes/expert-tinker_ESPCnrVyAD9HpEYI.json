@@ -2,7 +2,7 @@
  "_id": "ESPCnrVyAD9HpEYI",
  "name": "Expert Tinker",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/engrenagem.svg",
  "folder": "3bdNQt0ExHRxqfG4",
  "system": {
   "description": "<p>Ganhe Vantagem ao Fabricar e Consertar Armas, Ferramentas e Armaduras.</p>",

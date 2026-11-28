@@ -2,7 +2,7 @@
  "_id": "0NqU5C61WldD1Mzv",
  "name": "Zap",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/raio.svg",
  "folder": "5D6XSIPSxLKX3NZ0",
  "system": {
   "description": "<p>Uma vez por Combate, a Witch pode fazer um ataque à distância contra um alvo.</p>",

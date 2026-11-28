@@ -2,7 +2,7 @@
  "_id": "ntaLyPD4Gzjqhx7t",
  "name": "Farming",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/trigo.svg",
  "folder": "uKoC0tOMmBGKPzSt",
  "system": {
   "description": "<p>Uma vez por sessão, ganhe Vantagem num Teste de Juntar Materiais ou Colher Ervas.</p>",

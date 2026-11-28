@@ -2,7 +2,7 @@
  "_id": "QFSqrNYius6TF7Xn",
  "name": "Intuição Gnômica",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/cogumelo.svg",
  "folder": "moImMVw87m1wH0Os",
  "system": {
   "description": "<p>Gnomos são muito perceptivos e muitas vezes sabem o que mexe com as pessoas. @SkillCheck[perception]{Teste de Percepção}: Uma vez por sessão, invente um motivo ou desejo dentro de um PNJ presente. Ação Instantânea</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> Um troll rabugento não deixa o grupo atravessar uma ponte.</p><p><strong>Solução do PJ.</strong> — Parece que o troll está rabugento porque ninguém nunca pergunta como ele está. Ele só quer ser realmente visto.</p></blockquote>",

@@ -2,7 +2,7 @@
  "_id": "mObaulsSmWCSz79F",
  "name": "Legal Verdict",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/martelo_juiz.svg",
  "folder": "kNwW04ClrUgXVXxv",
  "system": {
   "description": "<p>Ganhe a Proficiência Leis. @SkillCheck[lore]{Teste de Conhecimento}: Uma vez por sessão, resolva uma disputa apresentando provas para sustentar um argumento ou oferecendo dinheiro para fazer um problema sumir.</p>",

@@ -2,7 +2,7 @@
  "_id": "i9GLdvPcwKGKymrk",
  "name": "Heart",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/coracao.svg",
  "folder": "ThPTuahMUQwRm3VR",
  "system": {
   "description": "<p><em>Escolha uma Virtude</em></p><p>Ganhe +1 de Coragem. No Nível 5, ganhe de graça o Impulso de Estatística de +5 de Coragem.</p>",

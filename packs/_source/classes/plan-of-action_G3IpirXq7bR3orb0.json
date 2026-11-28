@@ -2,7 +2,7 @@
  "_id": "G3IpirXq7bR3orb0",
  "name": "Plan of Action",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/tatica.svg",
  "folder": "WJTgqMRPiHzl1QVG",
  "system": {
   "description": "<p>Tycoons têm visão e sabem executá-la. Uma vez por sessão, crie um plano de ação com várias etapas e a ajuda dos aliados. Ao executar esse plano, o Tycoon e cada aliado podem rerrolar um Teste.</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> O grupo precisa passar escondido pelos guardas, desativar o sistema de segurança, arrombar o cofre e fugir sem deixar rastro.</p><p><strong>Solução do PJ.</strong> “É simples! O Parça Leal distrai os guardas enquanto passamos, o Masmorreiro desativa as armadilhas, o Malandro abre as fechaduras e o Bardo nos leva para casa sãos e salvos!”</p></blockquote>",

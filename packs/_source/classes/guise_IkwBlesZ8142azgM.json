@@ -2,7 +2,7 @@
  "_id": "IkwBlesZ8142azgM",
  "name": "Guise",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/disfarce.svg",
  "folder": "5D6XSIPSxLKX3NZ0",
  "system": {
   "description": "<p>@SkillCheck[trickery]{Teste de Trapaça}: Uma vez por sessão, a Witch pode se disfarçar magicamente de outro Povo, fantasiado, por até uma hora (Desvantagem se for se parecer com um indivíduo específico).</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> Os PJs estão se infiltrando num covil com bandidos patrulhando cada esquina.</p><p><strong>Solução do PJ.</strong> “Vou me disfarçar de bandido humano usando armadura de pele e um elmo com chifres!”</p></blockquote>",

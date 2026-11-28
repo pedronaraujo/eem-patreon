@@ -2,7 +2,7 @@
  "_id": "ZLsezixtxPB17yNg",
  "name": "Debuffery",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/maldicao.svg",
  "folder": "5D6XSIPSxLKX3NZ0",
  "system": {
   "description": "<p>@SkillCheck[trickery]{Teste de Trapaça}: Uma vez por sessão, enfraqueça um PNJ ou Adversário alvo. Em um 6+, escolha uma das opções:</p><ul><li>A próxima ação dele sofre Desvantagem.</li><li>O alvo fica desajeitado; deixa algo cair, tropeça etc.</li><li>O alvo sofre +1 de Defesa, –1 de Ataque ou –2 de Pavor por uma rodada.</li></ul>",

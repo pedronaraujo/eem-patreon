@@ -2,7 +2,7 @@
  "_id": "02kCuW8jzymtvie2",
  "name": "Golpista",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/disfarce.svg",
  "folder": "vanX67BxaHSzU3Sh",
  "system": {
   "description": "<p>O jeito puxa-saco do Malandro engana os outros, fazendo com que baixem a guarda. @SkillCheck[trickery]{Teste de Trapaça}: Uma vez por sessão, leve um PNJ a revelar informações retidas ou secretas durante uma conversa.</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> Os PJs precisam desvendar um caso de assassinato, e o Malandro está puxando o saco do conselheiro de um diplomata (o principal suspeito).</p><p><strong>Solução do PJ.</strong> — Enquanto conversamos, pergunto sobre o que eles estavam fazendo na outra noite… na esperança de que o conselheiro se atrapalhe e desminta o álibi do diplomata.</p></blockquote>",

@@ -2,7 +2,7 @@
  "_id": "cs1sUjaPr9MW4y7Q",
  "name": "Visão Subterrânea",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/olho.svg",
  "folder": "M0TFActNg2aIu7ze",
  "system": {
   "description": "<p>Viver no subsolo por eras aprimorou a visão dos goblins. O PJ consegue ver claramente coisas no escuro em Curta e Média distância.</p>",

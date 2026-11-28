@@ -2,7 +2,7 @@
  "_id": "UDgofTFODsr6iv8p",
  "name": "Hospitality",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/coracao.svg",
  "folder": "uKoC0tOMmBGKPzSt",
  "system": {
   "description": "<p>Os aliados do PJ curam +1 de Coragem após comer e uma noite de descanso.</p>",

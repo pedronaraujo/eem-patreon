@@ -2,7 +2,7 @@
  "_id": "5OyRcBVOE4ihFKld",
  "name": "Prop Comedy",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/teatro.svg",
  "folder": "B8etKHTnkoBOMDtk",
  "system": {
   "description": "<p>@SkillCheck[charm]{Teste de Charme}: Uma vez por sessão, o Jester pode tirar do inventário um item personalizado e excêntrico para efeito cômico e/ou utilidade. Num 12+, primeiro tira dois itens Mundanos aleatórios.</p>",

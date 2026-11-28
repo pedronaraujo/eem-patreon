@@ -2,7 +2,7 @@
  "_id": "KQWvFfRcDDJlMHDn",
  "name": "Pray to the Gods",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/oracao.svg",
  "folder": "cYZGXj88QMpEUTac",
  "system": {
   "description": "<p>Uma vez por sessão, ganhe um Ponto de Missão, que também pode ser dado a um aliado.</p>",

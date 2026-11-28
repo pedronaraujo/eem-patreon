@@ -2,7 +2,7 @@
  "_id": "4EaM2XjZZSlgk4mH",
  "name": "Faro Para Pistas",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/lupa.svg",
  "folder": "4hxR48KFcJu0LIUA",
  "system": {
   "description": "<p>Às vezes as respostas estão bem debaixo do nariz do Parça Leal. @SkillCheck[search]{Teste de Busca}: Uma vez por sessão, crie uma pista encontrada para ajudar a resolver um problema ou descobrir algo. Ação Instantânea</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> Os PJs exploram uma mina desmoronada em busca de um mineiro perdido.</p><p><strong>Solução do PJ.</strong> — Olha, este é o capacete do mineiro. Ele deve ter ido por aqui!</p></blockquote>",

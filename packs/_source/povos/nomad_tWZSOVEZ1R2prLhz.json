@@ -2,7 +2,7 @@
  "_id": "tWZSOVEZ1R2prLhz",
  "name": "Nomad",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/mapa.svg",
  "folder": "csRhr8bC4GZclmt9",
  "system": {
   "description": "<p>Uma vez por sessão</p>",

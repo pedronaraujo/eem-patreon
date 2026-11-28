@@ -2,7 +2,7 @@
  "_id": "3PSMycXVKA9wb47l",
  "name": "Truques de Diabrete",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/asa_morcego.svg",
  "folder": "fETUusWhUZhMA3Sf",
  "system": {
   "description": "<p>Diabretes têm truques mágicos. @SkillCheck[trickery]{Teste de Trapaça}: Uma vez por sessão, o PJ pode criar um disfarce para si ou para um aliado. Embora o disfarce seja mágico, ele é completamente tangível e sua credibilidade varia conforme o resultado do Teste. Curiosamente, se o PJ espirrar, o disfarce se desfaz.</p>",

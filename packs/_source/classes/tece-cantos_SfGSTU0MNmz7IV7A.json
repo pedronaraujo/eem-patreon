@@ -2,7 +2,7 @@
  "_id": "SfGSTU0MNmz7IV7A",
  "name": "Tece-Cantos",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/nota_musical.svg",
  "folder": "6XkEx91gF3is2uMX",
  "system": {
   "description": "<p>Quem ouve as canções do Bardo as sente profundamente. @SkillCheck[inspire]{Teste de Inspirar}: Uma vez por sessão, faça um PNJ, criatura ou multidão sentir profundamente uma emoção à sua escolha. Isso pode pacificar hordas enfurecidas, incitar um motim ou fazer um algoz sentir remorso.</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> Um dragão descontente se recusa a sair de sua caverna e ajudar a espantar a ameaça dos serpentios. O mundo está condenado de qualquer jeito, diz ele.</p><p><strong>Solução do PJ.</strong> — Vou tocar uma canção que fala de tempos passados e esperança perdida. Quero que o dragão sinta culpa.</p></blockquote>",

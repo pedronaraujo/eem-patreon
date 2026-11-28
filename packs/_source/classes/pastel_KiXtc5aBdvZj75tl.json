@@ -2,7 +2,7 @@
  "_id": "KiXtc5aBdvZj75tl",
  "name": "Pastel",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/pincel.svg",
  "folder": "chtIeKLAsfI5UOGu",
  "system": {
   "description": "<p><em>Escolha uma Cor de Crina</em></p><p>O Unicorn pode perder a quantidade desejada de Coragem para curar um aliado em Curta distância na mesma quantidade (uma vez por aliado a cada sessão).</p>",

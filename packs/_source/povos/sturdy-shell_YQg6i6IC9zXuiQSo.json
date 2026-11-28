@@ -2,7 +2,7 @@
  "_id": "YQg6i6IC9zXuiQSo",
  "name": "Sturdy Shell",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/carapaca.svg",
  "folder": "99Is2mVTU1yVeCPm",
  "system": {
   "description": "<p>Ganhe +2 de Bloqueio contra armas cortantes e bichos.</p>",

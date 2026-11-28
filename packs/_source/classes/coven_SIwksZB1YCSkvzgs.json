@@ -2,7 +2,7 @@
  "_id": "SIwksZB1YCSkvzgs",
  "name": "Coven",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/chapeu_bruxa.svg",
  "folder": "5D6XSIPSxLKX3NZ0",
  "system": {
   "description": "<p>@SkillCheck[realms]{Teste de Terras}: Uma vez por sessão, a Witch pode pedir ajuda à sua comunidade de bruxas. Em 6–11, escolha 1 opção; em 12+, escolha 2:</p><ul><li>Receba ajuda em uma tarefa geral.</li><li>Contate uma entidade do mundo espiritual.</li><li>Pesquise ou invente um conhecimento oculto.</li><li>Alimente todos no acampamento e cure [[/r 2d6]] após uma noite de descanso.</li></ul>",

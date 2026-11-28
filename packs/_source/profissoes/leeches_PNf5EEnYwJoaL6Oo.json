@@ -2,7 +2,7 @@
  "_id": "PNf5EEnYwJoaL6Oo",
  "name": "Leeches",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/sanguessuga.svg",
  "folder": "m7zL23Pgzc6eyFQX",
  "system": {
   "description": "<p>@SkillCheck[tinker]{Teste de Gambiarra}: Uma vez por sessão, fora de Conflito, cure [[/r 1d4]] de Coragem de um aliado ou do próprio Barber. Num 9+, também cure Envenenado.</p>",

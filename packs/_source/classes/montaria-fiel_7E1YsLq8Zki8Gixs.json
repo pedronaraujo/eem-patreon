@@ -2,7 +2,7 @@
  "_id": "7E1YsLq8Zki8Gixs",
  "name": "Montaria Fiel",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/cavalo.svg",
  "folder": "1TJ5tyNVkf7yDrS1",
  "system": {
   "description": "<p>O vínculo entre um Cavaleiro Errante e sua montaria é profundo. @SkillCheck[wilderness]{Teste de Sobrevivência}: A montaria pode seguir ordens complexas. O Cavaleiro Errante ganha Vantagem ao realizar manobras ou acrobacias complicadas. Ganhe o seguinte benefício específico da montaria:  Pônei das Terras Cacas: Uma vez por Combate, o Cavaleiro Errante pode investir e atacar um alvo em Longa ou Remota distância causando +1 de Pavor por Nível.  Tartaruga Bogrília: Uma vez por sessão, a tartaruga pode colidir com uma estrutura, derrubar uma porta ou causar [[/r 1d10]] de Pavor (como um Ataque) a um Adversário, derrubando-o Prostrado.  Pássaro Zozo: O pássaro zozo entra confortavelmente em masmorras e outros locais apertados.</p>",

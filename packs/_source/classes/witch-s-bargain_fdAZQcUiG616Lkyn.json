@@ -2,7 +2,7 @@
  "_id": "fdAZQcUiG616Lkyn",
  "name": "Witch's Bargain",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/chapeu_bruxa.svg",
  "folder": "5D6XSIPSxLKX3NZ0",
  "system": {
   "description": "<p>@SkillCheck[lore]{Teste de Conhecimento}: Uma vez por sessão, consiga algo de um PNJ em troca da expertise da Witch. Proponha o que a Witch oferece (o que leva tempo, mas pode acontecer “fora de cena”) e o que deseja do PNJ. OU, em um 6+, role um PNJ aleatório que busca a ajuda da Witch. O PNJ seguirá as ordens da Witch pelo resto da sessão (Teste de Moral com –2 para exigências absurdas).</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> Os PJs investigam uma carga desaparecida, mas um gângster suspeito esconde informações.</p><p><strong>Solução do PJ.</strong> “Em troca do que você sabe sobre a carga, eu te ajudo com a sua vida amorosa. Não deve ser fácil manter uma namorada sendo um gângster suspeito.”</p></blockquote>",

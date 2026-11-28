@@ -2,7 +2,7 @@
  "_id": "H7F0D4AXOGcUd9cO",
  "name": "Ossos Frágeis",
  "type": "quirk",
- "img": "systems/land-of-eem-rpg/assets/tokens/quirk.webp",
+ "img": "modules/eem-patreon/assets/icones/osso.svg",
  "folder": "F00mPsyghcV1gVxQ",
  "system": {
   "description": "<p>Ser feito de ossos tem suas desvantagens. O PJ tem –1 de Coragem e sofre –1 para Resistir a Ferimentos.</p>",

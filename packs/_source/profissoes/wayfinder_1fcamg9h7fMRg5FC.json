@@ -2,7 +2,7 @@
  "_id": "1fcamg9h7fMRg5FC",
  "name": "Wayfinder",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/portal.svg",
  "folder": "NmnGH6WYTq1xaoQF",
  "system": {
   "description": "<p>O Pilgrim encontra uma Descoberta num Teste de Viagem 11+. Uma vez por sessão, rerrole um Teste de Viagem, ou deixe um aliado rerrolar o dele.</p>",

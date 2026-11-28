@@ -2,7 +2,7 @@
  "_id": "d3rc1xlORPfVquL4",
  "name": "Visão Subterrânea",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/olho.svg",
  "folder": "it9mtS4ZHdb0eJVv",
  "system": {
   "description": "<p>Os olhos dos gogomelos são adaptados ao escuro. O PJ consegue ver claramente coisas no escuro em Curta e Média distância.</p>",

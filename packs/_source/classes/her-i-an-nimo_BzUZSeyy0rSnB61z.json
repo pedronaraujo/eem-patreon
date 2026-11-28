@@ -2,7 +2,7 @@
  "_id": "BzUZSeyy0rSnB61z",
  "name": "Herói Anônimo",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/coracao_bravo.svg",
  "folder": "4hxR48KFcJu0LIUA",
  "system": {
   "description": "<p>As contribuições do Parça Leal muitas vezes passam despercebidas — mas fazem a diferença. A cada sessão, durante um encontro, todos os resultados de 5 nos Testes dos aliados contam como 6.</p>",

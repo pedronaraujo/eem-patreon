@@ -2,7 +2,7 @@
  "_id": "Xc27hd0GZJtJx4nc",
  "name": "Amigos Da Floresta",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/pinheiros.svg",
  "folder": "moImMVw87m1wH0Os",
  "system": {
   "description": "<p>Gnomos podem falar com todos os animais, considerando-os entre seus amigos mais próximos. @SkillCheck[wilderness]{Teste de Sobrevivência}: Uma vez por sessão, peça ajuda a animais selvagens.</p>",

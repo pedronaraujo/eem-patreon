@@ -2,7 +2,7 @@
  "_id": "1nQrQ8Zj6EM9AmZI",
  "name": "Lightning Bolts",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/raio.svg",
  "folder": "ThPTuahMUQwRm3VR",
  "system": {
   "description": "<p>Raios trovejam do alto para golpear um alvo, crepitando a partir do ponto de impacto numa teia de eletricidade. Uma vez por Combate, cause [[/r 1d8]] de Pavor a um alvo. Adversários em Curta distância do alvo sofrem [[/r 1d6]] de Pavor; Adversários em Média e Longa distância do alvo sofrem [[/r 1d4]] de Pavor.</p>",

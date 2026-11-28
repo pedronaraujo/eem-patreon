@@ -2,7 +2,7 @@
  "_id": "tybtEnycO2O4GhFw",
  "name": "Stinger",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/ferrao.svg",
  "folder": "zCJUDtD7khVm1SFt",
  "system": {
   "description": "<p>Uma vez por Combate, num Acerto Crítico, Envenene um alvo.</p>",

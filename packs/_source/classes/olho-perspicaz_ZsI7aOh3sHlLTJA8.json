@@ -2,7 +2,7 @@
  "_id": "ZsI7aOh3sHlLTJA8",
  "name": "Olho Perspicaz",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/olho.svg",
  "folder": "1TJ5tyNVkf7yDrS1",
  "system": {
   "description": "<p>Força bruta nem sempre encontra as rachaduras na armadura, mas um olhar perspicaz sim. @SkillCheck[perception]{Teste de Percepção}: Uma vez por sessão, crie uma fraqueza ou vulnerabilidade narrativa em alguém ou algo dentro da distância visual. Ação Instantânea</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> Xagra, a Senhora dos Bandidos da Gangue do Fosso, diz que nunca ouviu falar do pantaneiro que estão procurando.</p><p><strong>Solução do PJ.</strong> — Xagra pode ser uma guerreira poderosa, mas dá para saber quando ela mente: o olho dela treme!</p></blockquote>",

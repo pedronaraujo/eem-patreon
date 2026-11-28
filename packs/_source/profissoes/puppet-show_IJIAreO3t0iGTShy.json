@@ -2,7 +2,7 @@
  "_id": "IJIAreO3t0iGTShy",
  "name": "Puppet Show",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/fantoche.svg",
  "folder": "4uN6Ipa41IznWWpQ",
  "system": {
   "description": "<p>Ganhe a Proficiência Marionetes. O Puppeteer tem os materiais para fazer marionetes elaboradas. @SkillCheck[charm]{Teste de Charme}: Uma vez por sessão, apresente um teatro de marionetes. Pode ser para entreter uma plateia, mas também para ilustrar um argumento e convencer um PNJ.</p>",

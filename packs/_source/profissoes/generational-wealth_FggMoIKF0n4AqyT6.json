@@ -2,7 +2,7 @@
  "_id": "FggMoIKF0n4AqyT6",
  "name": "Generational Wealth",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/cartola.svg",
  "folder": "ijr6EzBlvbdH1dJ9",
  "system": {
   "description": "<p>@SkillCheck[treasurehunting]{Teste de Caça ao Tesouro}: A cada sessão, o Noble ganha uma bolsa de Moedas: 1–5 Moedas de Cobre; 6–11 Moedas de Prata; 12+ Moedas de Ouro.</p>",

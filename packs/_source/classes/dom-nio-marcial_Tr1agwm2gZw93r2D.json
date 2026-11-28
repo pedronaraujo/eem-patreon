@@ -2,7 +2,7 @@
  "_id": "Tr1agwm2gZw93r2D",
  "name": "Domínio Marcial",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/escudo_espada.svg",
  "folder": "1TJ5tyNVkf7yDrS1",
  "system": {
   "description": "<p>O Cavaleiro Errante é um adversário formidável. Aumente o Pavor para [[/r 1d12]]. Se Aprimorar esta habilidade, ganhe +[[/r 1d6]] de Coragem.</p>",

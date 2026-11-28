@@ -2,7 +2,7 @@
  "_id": "N5B5LUPjodjtrmkL",
  "name": "Loyal Pony",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/ponei.svg",
  "folder": "lRD6fdDvmoo7Gi30",
  "system": {
   "description": "<p>Ganhe uma montaria Terras Cacas Pony idêntica ao Benefício do Cavaleiro Errante. Se o Cavalier também for um Cavaleiro Errante, a montaria ganha +6 de Inventário adicional, e as Habilidades de montaria passam a ser duas vezes por sessão.</p>",

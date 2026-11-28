@@ -2,7 +2,7 @@
  "_id": "wmZSVsArev5NXM2y",
  "name": "Mistressa Não",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/grito.svg",
  "folder": "vanX67BxaHSzU3Sh",
  "system": {
   "description": "<p>O Malandro sabe como irritar profundamente as pessoas. @SkillCheck[intimidate]{Teste de Intimidação}: Uma vez por sessão, fora de Conflito, faça uma careta feia ou algo nojento para espantar ou irritar múltiplos Capangas, um Bruto ou um Campeão.</p>",

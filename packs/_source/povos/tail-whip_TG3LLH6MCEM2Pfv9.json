@@ -2,7 +2,7 @@
  "_id": "TG3LLH6MCEM2Pfv9",
  "name": "Tail Whip",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/cauda.svg",
  "folder": "3IohtmXQl70KwkT7",
  "system": {
   "description": "<p>Uma vez por Combate, faça um alvo Grande ou menor cair Prostrado.</p>",

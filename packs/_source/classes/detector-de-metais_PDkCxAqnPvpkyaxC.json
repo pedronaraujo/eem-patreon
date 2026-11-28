@@ -2,7 +2,7 @@
  "_id": "PDkCxAqnPvpkyaxC",
  "name": "Detector de Metais",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/lupa.svg",
  "folder": "0yxRtP7naZDELFu6",
  "system": {
   "description": "<p><em>Escolha um Equipamento</em></p><p>Garante +1 em Caça ao Tesouro.</p>",

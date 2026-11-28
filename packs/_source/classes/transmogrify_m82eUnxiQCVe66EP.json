@@ -2,7 +2,7 @@
  "_id": "m82eUnxiQCVe66EP",
  "name": "Transmogrify",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/metamorfose.svg",
  "folder": "5D6XSIPSxLKX3NZ0",
  "system": {
   "description": "<p>@SkillCheck[tinker]{Teste de Gambiarra}: Uma vez por sessão, amaldiçoe um item ou PNJ alvo para que se transforme em outra coisa (–1 contra Brutos e –3 contra Campeões). Em um 6+, role [[/r 1d4]] para determinar a transmogrificação. Em 6–8, dura [[/r 1d4]] rodadas; em 9–11, dura [[/r 1d4]] horas; em 12+, dura um dia. Itens e bichos que se tornam seres sencientes costumam ter personalidades erráticas.</p><ul><li>1: Role um item Mundano aleatório</li><li>2: Role um Povo aleatório</li><li>3: Role um bicho aleatório</li><li>4: Role uma criatura aleatória</li></ul>",

@@ -2,7 +2,7 @@
  "_id": "U6kPVnz2u9DF4ESm",
  "name": "Freguês De Bar",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/caneca.svg",
  "folder": "vanX67BxaHSzU3Sh",
  "system": {
   "description": "<p>Tavernas por todo canto são como segundas casas para o Malandro. @SkillCheck[realms]{Teste de Terras}: Uma vez por sessão, invente uma taverna para visitar nas Terras de Eem, mesmo no meio do nada. O taverneiro responderá a uma pergunta qualquer, e pelo menos um PNJ aleatório estará presente.</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> Nos pântanos remotos do Lamaçal, os PJs se perdem enquanto procuram uma bruxa local.</p><p><strong>Solução do PJ.</strong> — Acho que o Barril Flutuante é por aqui! Talvez o taverneiro saiba algo sobre a bruxa?</p></blockquote>",

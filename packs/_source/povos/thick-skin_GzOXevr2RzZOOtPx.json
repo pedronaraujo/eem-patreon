@@ -2,7 +2,7 @@
  "_id": "GzOXevr2RzZOOtPx",
  "name": "Thick Skin",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/armadura.svg",
  "folder": "3IohtmXQl70KwkT7",
  "system": {
   "description": "<p>O PJ tem +1 de Bloqueio.</p>",

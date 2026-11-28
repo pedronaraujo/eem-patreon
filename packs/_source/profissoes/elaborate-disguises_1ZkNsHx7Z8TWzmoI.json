@@ -2,7 +2,7 @@
  "_id": "1ZkNsHx7Z8TWzmoI",
  "name": "Elaborate Disguises",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/disfarce.svg",
  "folder": "iI3riii7GGxQqAMH",
  "system": {
   "description": "<p>Uma vez por sessão, o Spy pode mudar a aparência usando maquiagem elaborada, próteses e figurino. Um @SkillCheck[trickery]{Teste de Trapaça} é necessário para se parecer com alguém específico e pode ser preciso para enganar pessoas numa conversa.</p>",

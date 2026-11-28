@@ -2,7 +2,7 @@
  "_id": "A8IeOSTaVMSiFAxl",
  "name": "Culinária",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/panela.svg",
  "folder": "4hxR48KFcJu0LIUA",
  "system": {
   "description": "<p><em>Escolha um Ofício</em></p><p>Quando o Parça Leal cozinha uma refeição, todos que comerem recuperam [[/r 1d10]] em vez de [[/r 1d6]] após uma noite de descanso.</p>",

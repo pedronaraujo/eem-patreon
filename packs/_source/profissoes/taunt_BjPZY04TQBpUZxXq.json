@@ -2,7 +2,7 @@
  "_id": "BjPZY04TQBpUZxXq",
  "name": "Taunt",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/fala.svg",
  "folder": "Bft3lLtSPyA30ZTO",
  "system": {
   "description": "<p>@SkillCheck[trickery]{Teste de Trapaça}: Provoque um PNJ ou Adversário a fazer algo pouco vantajoso ou tolo.</p>",

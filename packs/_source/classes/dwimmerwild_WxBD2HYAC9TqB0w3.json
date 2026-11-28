@@ -2,7 +2,7 @@
  "_id": "WxBD2HYAC9TqB0w3",
  "name": "Dwimmerwild",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/portal.svg",
  "folder": "ThPTuahMUQwRm3VR",
  "system": {
   "description": "<p>Uma vez por sessão, lance um feitiço aleatório da tabela de Feitiços do Livro Básico. O alvo é escolhido depois de rolar o feitiço, e um @SkillCheck[mettle]{Teste de Brio} pode ser necessário a critério do Mestre, conforme as regras da tabela de Feitiços.</p>",

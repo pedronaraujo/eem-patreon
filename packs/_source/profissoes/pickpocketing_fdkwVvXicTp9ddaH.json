@@ -2,7 +2,7 @@
  "_id": "fdkwVvXicTp9ddaH",
  "name": "Pickpocketing",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/mao_leve.svg",
  "folder": "Km3OW1oqHSLHIfvv",
  "system": {
   "description": "<p>Uma vez por sessão, bata a carteira de um Adversário ou de um PNJ desavisado. O Thief pode roubar um item conhecido que o alvo carrega, ou rolar um item Mundano aleatório.</p>",

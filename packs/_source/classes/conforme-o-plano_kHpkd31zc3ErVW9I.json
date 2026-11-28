@@ -2,7 +2,7 @@
  "_id": "kHpkd31zc3ErVW9I",
  "name": "Conforme O Plano",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/tatica.svg",
  "folder": "4hxR48KFcJu0LIUA",
  "system": {
   "description": "<p>Parças Leais preparam o terreno para planos com bastante antecedência. @SkillCheck[tinker]{Teste de Gambiarra}: Uma vez por sessão, faça a recapitulação de uma ação passada que o Parça Leal realizou recentemente “fora das câmeras” para ajudar na situação atual. A recapitulação só pode acontecer se o Parça Leal pudesse ter estado recentemente presente no local da ação passada.</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> Os PJs precisam se infiltrar no museu da cidade e roubar de volta uma relíquia dos barbatanos, mas o prédio está lotado de guardas.</p><p><strong>Solução do PJ.</strong> — Eu visitei o museu mais cedo hoje e destranquei a janela por dentro. É só esperar os guardas passarem e pular para dentro.</p></blockquote>",
