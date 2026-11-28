@@ -1,0 +1,209 @@
+{
+ "_id": "RZHa8Ldayg30M6C8",
+ "name": "Tabela de Ossos",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "6hyRjPgPjYMmia57",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Raro: Gargantua",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!RZHa8Ldayg30M6C8.6hyRjPgPjYMmia57"
+  },
+  {
+   "_id": "VQDmQXQanRycWoo8",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Raro: Cragnark",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!RZHa8Ldayg30M6C8.VQDmQXQanRycWoo8"
+  },
+  {
+   "_id": "7n99huqR8IFxw0Qi",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Raro: Leviakanth",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!RZHa8Ldayg30M6C8.7n99huqR8IFxw0Qi"
+  },
+  {
+   "_id": "zVbqTWHgfpSzlc90",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Pale folk",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!RZHa8Ldayg30M6C8.zVbqTWHgfpSzlc90"
+  },
+  {
+   "_id": "NAiUzZEBQTzNN076",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Leadralpher",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!RZHa8Ldayg30M6C8.NAiUzZEBQTzNN076"
+  },
+  {
+   "_id": "6NcS8X0IUwa5n84v",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Catacobra",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!RZHa8Ldayg30M6C8.6NcS8X0IUwa5n84v"
+  },
+  {
+   "_id": "P9K3t5YXuAUigQvJ",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Reegaldeek",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!RZHa8Ldayg30M6C8.P9K3t5YXuAUigQvJ"
+  },
+  {
+   "_id": "9jKV8e3eTjLK5JXZ",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Brine bat",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!RZHa8Ldayg30M6C8.9jKV8e3eTjLK5JXZ"
+  },
+  {
+   "_id": "zNlSFimQApOmv08z",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Pitwhistler",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!RZHa8Ldayg30M6C8.zNlSFimQApOmv08z"
+  },
+  {
+   "_id": "lBoeRqWvM6Bm0tUi",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Raro: King delver",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!RZHa8Ldayg30M6C8.lBoeRqWvM6Bm0tUi"
+  },
+  {
+   "_id": "816JKQpdKIgw3HNX",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Raro: Lorgad",
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!RZHa8Ldayg30M6C8.816JKQpdKIgw3HNX"
+  },
+  {
+   "_id": "WBERJZVmLKxRzbwE",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Raro: Sharwale",
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!RZHa8Ldayg30M6C8.WBERJZVmLKxRzbwE"
+  }
+ ],
+ "formula": "2d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "3UuOGZtn64z27cPP",
+ "sort": 14,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!RZHa8Ldayg30M6C8"
+}

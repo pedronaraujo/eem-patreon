@@ -1,0 +1,104 @@
+{
+ "_id": "AWidAqdhKatO78JU",
+ "name": "Runas dos Runed Pillars",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "ZGK5Kp11rqiqcuCo",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "+5 de Coragem Temporária.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!AWidAqdhKatO78JU.ZGK5Kp11rqiqcuCo"
+  },
+  {
+   "_id": "1gHTuvRHJ1xNbKL4",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "+1 em Tino.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!AWidAqdhKatO78JU.1gHTuvRHJ1xNbKL4"
+  },
+  {
+   "_id": "YFqi4J5jzskZiHiB",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "+1 em Vigor.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!AWidAqdhKatO78JU.YFqi4J5jzskZiHiB"
+  },
+  {
+   "_id": "t86RPVzQsL9LZL38",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "+1 em Jeito.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!AWidAqdhKatO78JU.t86RPVzQsL9LZL38"
+  },
+  {
+   "_id": "t6t9gsv0VD03S9yG",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "+1 em Saber.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!AWidAqdhKatO78JU.t6t9gsv0VD03S9yG"
+  }
+ ],
+ "formula": "1d5",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "3UuOGZtn64z27cPP",
+ "sort": 20,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!AWidAqdhKatO78JU"
+}

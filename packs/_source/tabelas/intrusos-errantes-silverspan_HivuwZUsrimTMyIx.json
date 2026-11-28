@@ -1,0 +1,119 @@
+{
+ "_id": "HivuwZUsrimTMyIx",
+ "name": "Intrusos Errantes: Silverspan",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "Z8RkfqWsDlJflLQZ",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Guardas",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!HivuwZUsrimTMyIx.Z8RkfqWsDlJflLQZ"
+  },
+  {
+   "_id": "LJ6cHg9kmqmS3KJL",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Mercenários",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!HivuwZUsrimTMyIx.LJ6cHg9kmqmS3KJL"
+  },
+  {
+   "_id": "ii7M2uO0T1cOpRFZ",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Caçadores de recompensa",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!HivuwZUsrimTMyIx.ii7M2uO0T1cOpRFZ"
+  },
+  {
+   "_id": "EMxyledd4BeK3wf5",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Dungeoneers rivais</strong>",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!HivuwZUsrimTMyIx.EMxyledd4BeK3wf5"
+  },
+  {
+   "_id": "WE8dJgYHGpUpqRrO",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Gângsteres",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!HivuwZUsrimTMyIx.WE8dJgYHGpUpqRrO"
+  },
+  {
+   "_id": "0GAZt1djaDgrpTug",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Cavaleiros felmog",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!HivuwZUsrimTMyIx.0GAZt1djaDgrpTug"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "3UuOGZtn64z27cPP",
+ "sort": 21,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!HivuwZUsrimTMyIx"
+}

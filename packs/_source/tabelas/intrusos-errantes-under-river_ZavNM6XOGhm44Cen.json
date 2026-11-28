@@ -1,0 +1,119 @@
+{
+ "_id": "ZavNM6XOGhm44Cen",
+ "name": "Intrusos Errantes: Under River",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "eZkPGbFN6vepw9hy",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Piratas",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ZavNM6XOGhm44Cen.eZkPGbFN6vepw9hy"
+  },
+  {
+   "_id": "BhhXlB4sg9WJLEoB",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "@UUID[Compendium.eem-patreon.adversarios.Actor.xSf9Z8f34jvCbr6v]{Brine Bats}",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ZavNM6XOGhm44Cen.BhhXlB4sg9WJLEoB"
+  },
+  {
+   "_id": "hcRYxMXn8HrIGAKP",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "@UUID[Compendium.eem-patreon.adversarios.Actor.xtWgYpgcRPMvVcJy]{Cavemaw}",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ZavNM6XOGhm44Cen.hcRYxMXn8HrIGAKP"
+  },
+  {
+   "_id": "xMQ39p3WdJmsuuXJ",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Rhyzophant</strong>",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ZavNM6XOGhm44Cen.xMQ39p3WdJmsuuXJ"
+  },
+  {
+   "_id": "d17WF5xH2jBt07LZ",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "@UUID[Compendium.eem-patreon.adversarios.Actor.hwt4R3VBaEXwItiA]{Crag Oyster}",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ZavNM6XOGhm44Cen.d17WF5xH2jBt07LZ"
+  },
+  {
+   "_id": "pp9ZM3wLd6Mkci6a",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Dungeoneers rivais</strong>",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ZavNM6XOGhm44Cen.pp9ZM3wLd6Mkci6a"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "3UuOGZtn64z27cPP",
+ "sort": 23,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!ZavNM6XOGhm44Cen"
+}

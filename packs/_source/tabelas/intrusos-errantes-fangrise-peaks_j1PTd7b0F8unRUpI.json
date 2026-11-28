@@ -1,0 +1,119 @@
+{
+ "_id": "j1PTd7b0F8unRUpI",
+ "name": "Intrusos Errantes: Fangrise Peaks",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "6KdGlZ07MNPWQaam",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Sarpathi Reavers",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!j1PTd7b0F8unRUpI.6KdGlZ07MNPWQaam"
+  },
+  {
+   "_id": "3dt2axI0w2GgXlNe",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Sarvangs",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!j1PTd7b0F8unRUpI.3dt2axI0w2GgXlNe"
+  },
+  {
+   "_id": "BMNMgXxBmrdXgLcO",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Singe Vipers",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!j1PTd7b0F8unRUpI.BMNMgXxBmrdXgLcO"
+  },
+  {
+   "_id": "4yzoGN2KHyqKlrPh",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "@UUID[Compendium.eem-patreon.adversarios.Actor.PqTgZr79dWNpgtRv]{Catacobras}",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!j1PTd7b0F8unRUpI.4yzoGN2KHyqKlrPh"
+  },
+  {
+   "_id": "N6DSvnIBTK7Y1OQi",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Spore cobras",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!j1PTd7b0F8unRUpI.N6DSvnIBTK7Y1OQi"
+  },
+  {
+   "_id": "zWdkR5souwJFz58B",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Sargog",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!j1PTd7b0F8unRUpI.zWdkR5souwJFz58B"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "3UuOGZtn64z27cPP",
+ "sort": 16,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!j1PTd7b0F8unRUpI"
+}

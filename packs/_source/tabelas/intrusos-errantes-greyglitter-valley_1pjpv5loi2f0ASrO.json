@@ -1,0 +1,119 @@
+{
+ "_id": "1pjpv5loi2f0ASrO",
+ "name": "Intrusos Errantes: Greyglitter Valley",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "g1NteYtfxbRLuDwx",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Gwarglebeast",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!1pjpv5loi2f0ASrO.g1NteYtfxbRLuDwx"
+  },
+  {
+   "_id": "V8MjIqH1i18MRRLm",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Tommyknacker",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!1pjpv5loi2f0ASrO.V8MjIqH1i18MRRLm"
+  },
+  {
+   "_id": "Z2lADrcXQsgF5J4K",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "@UUID[Compendium.eem-patreon.adversarios.Actor.8mlMpjfrAlxDcU4l]{Wailing Woes}",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!1pjpv5loi2f0ASrO.Z2lADrcXQsgF5J4K"
+  },
+  {
+   "_id": "EClKeDnr2wxQxnTO",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Dweorgs",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!1pjpv5loi2f0ASrO.EClKeDnr2wxQxnTO"
+  },
+  {
+   "_id": "dvin3BuOgpVm40vd",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Dungeoneers rivais</strong>",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!1pjpv5loi2f0ASrO.dvin3BuOgpVm40vd"
+  },
+  {
+   "_id": "Bmedvhhp8p91Ec5s",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "@UUID[Compendium.eem-patreon.adversarios.Actor.AimwSj47bzKWy6fq]{Winky spoilers}",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!1pjpv5loi2f0ASrO.Bmedvhhp8p91Ec5s"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "3UuOGZtn64z27cPP",
+ "sort": 18,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!1pjpv5loi2f0ASrO"
+}

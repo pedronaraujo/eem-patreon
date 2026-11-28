@@ -1,0 +1,119 @@
+{
+ "_id": "0oBVitVc2g5EdV1T",
+ "name": "Intrusos Errantes: Hollow Mountain",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "3Nlr9ba50CZFCPfJ",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Slagmunchers</strong>",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!0oBVitVc2g5EdV1T.3Nlr9ba50CZFCPfJ"
+  },
+  {
+   "_id": "O1nZARe57UK0wQnq",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "@UUID[Compendium.eem-patreon.adversarios.Actor.PqTgZr79dWNpgtRv]{Catacobras}",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!0oBVitVc2g5EdV1T.O1nZARe57UK0wQnq"
+  },
+  {
+   "_id": "pLKDjVuAkNMnbC4x",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Leadralpher</strong>",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!0oBVitVc2g5EdV1T.pLKDjVuAkNMnbC4x"
+  },
+  {
+   "_id": "8B1eZv1qHZIlpfGU",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Living Lantern</strong>",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!0oBVitVc2g5EdV1T.8B1eZv1qHZIlpfGU"
+  },
+  {
+   "_id": "TsVllOwVLI2lEs0K",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "<strong>Dungeoneers rivais</strong>",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!0oBVitVc2g5EdV1T.TsVllOwVLI2lEs0K"
+  },
+  {
+   "_id": "c55C5kCTXeQpuby2",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Estalagmites",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!0oBVitVc2g5EdV1T.c55C5kCTXeQpuby2"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "3UuOGZtn64z27cPP",
+ "sort": 19,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!0oBVitVc2g5EdV1T"
+}
