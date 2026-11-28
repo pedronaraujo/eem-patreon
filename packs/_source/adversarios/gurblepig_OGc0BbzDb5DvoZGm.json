@@ -1,0 +1,89 @@
+{
+ "_id": "OGc0BbzDb5DvoZGm",
+ "name": "Gurblepig",
+ "type": "adversary",
+ "img": "systems/land-of-eem-rpg/assets/tokens/adversary.webp",
+ "folder": "JY7t69dAkVhMb2qf",
+ "system": {
+  "actions": 1,
+  "attack": 0,
+  "block": 2,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": 1,
+  "description": "<p class=\"eem-fonte\"><em>Under Mucklands Adversaries</em> · Bicho · <strong>Nível</strong> 1–5 · <strong>Classes</strong> B</p><p>Esses porcos fúngicos vêm da Fungal Jungle, fuçando e farejando o chão atrás de cogumelos deliciosos. Muita gente valoriza o faro apurado do gurblepig para caçar fungos raros e saborosos, mas eles também são ótimos substitutos para cães farejadores. Dizem que o nariz de um gurblepig é tão bom que rivaliza com as lendas de dorgons e dragões.</p><p><strong>Nomes:</strong> Pigwig, Hogwell, Snufflebug, Snorgletop</p><h3>Habilidades</h3><p><strong class=\"ability\">Squealing Charge</strong> Pode investir e atacar um alvo em Média ou Longa distância com Vantagem. Num Acerto Crítico, o alvo fica <a class=\"eem-cond\" data-eem-condicao=\"prone\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> PROSTRADO</a>.</p><p><strong class=\"ability\">Spore Plume</strong> Quando é Acertado, uma nuvem de esporos alergênicos sai do corpo do gurblepig e causa Pavor ao atacante.</p><h3>Vulnerabilidades</h3><p>Como o nariz do gurblepig é muito sensível, seus sentidos podem ficar sobrecarregados. Cheiros horríveis confundem suas faculdades e o fazem girar em círculos erráticos.</p><h3>Combate</h3><p>Gurblepigs investem contra quem invade seu território ou faz barulho alto e espalhafatoso. Pisoteiam inimigos derrubados e perseguem sem descanso até que os intrusos saiam do território.</p><h3>Domesticar</h3><p>Gurblepigs podem ser domesticados como bichos de estimação com o esforço certo. Um @SkillCheck[wilderness]{Teste de Sobrevivência} bem-sucedido por 3 dias seguidos conquista o coração da criatura. Um gurblepig concede +1 para Colher Ervas.</p>",
+  "dread": "1d4",
+  "dreadDie": "d4",
+  "dreadMod": 0,
+  "keywords": [
+   "Pequeno/Médio",
+   "Solo/Grupo"
+  ],
+  "level": 1,
+  "parley": "2",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Gurblepig",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/land-of-eem-rpg/assets/tokens/adversary.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 10,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-patreon": {
+   "fonte": "Under Mucklands Adversaries",
+   "nivel": "1–5",
+   "classes": [
+    "B"
+   ],
+   "auto": [
+    {
+     "nome": "Squealing Charge",
+     "condicoes": [
+      "prone"
+     ]
+    }
+   ]
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!OGc0BbzDb5DvoZGm"
+}

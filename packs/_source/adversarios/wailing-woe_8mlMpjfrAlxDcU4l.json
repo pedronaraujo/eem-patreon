@@ -1,0 +1,98 @@
+{
+ "_id": "8mlMpjfrAlxDcU4l",
+ "name": "Wailing Woe",
+ "type": "adversary",
+ "img": "systems/land-of-eem-rpg/assets/tokens/adversary.webp",
+ "folder": "JY7t69dAkVhMb2qf",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -2,
+  "description": "<p class=\"eem-fonte\"><em>Under Mucklands Adversaries</em> · Criatura · <strong>Nível</strong> 1–5 · <strong>Classes</strong> Cp, B</p><p>Os espíritos de mineiros e exploradores perdidos que não estão mortos, mas se tornaram incorpóreos por causa de um gás roxo raro chamado Woe-Shadow. O woe-shadow é na verdade Gloom amaldiçoado, transformado por um feiticeiro que queria controlar mentes. Uma enorme faixa de Gloom nas Underlands foi alterada, mas o plano do feiticeiro saiu pela culatra e ele mesmo virou um wailing woe.</p><p><strong>Nomes:</strong> Purple Man, Gas Groaner, Deathrattler, Wailing Moe</p><h3>Habilidades</h3><p><strong class=\"ability\">Woe-Shadow</strong> Personagens que andam no meio de wailing woes ficam sujeitos ao gás roxo chamado woe-shadow e fazem um @SkillCheck[vitality]{Teste de Vitalidade}. Com 2 ou menos, são afligidos pela Maldição e se tornam um wailing woe em 3 dias.</p><p><strong class=\"ability\">Wail of Woe</strong> Uma vez a cada 2 rodadas, todos em Longa distância fazem um @SkillCheck[mettle]{Teste de Brio}.</p><ul><li>1–2: o alvo fica <a class=\"eem-cond\" data-eem-condicao=\"paralyzed\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> PARALISADO</a> e sofre Pavor.</li><li>3–5: o alvo sofre Pavor e tem –1 em todas as ações contra os wailing woes.</li><li>6–8: o alvo fica <a class=\"eem-cond\" data-eem-condicao=\"stunned\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> ATORDOADO</a>.</li><li>9–11: sem efeito.</li><li>12+: o alvo fica imune ao Wail of Woe durante o encontro.</li></ul><h3>Social</h3><p>Os wailing woes costumam ser confundidos com fantasmas violeta, mas são vítimas profundamente frustradas de uma maldição que perderam qualquer traço de humanidade. São vingativos, raivosos e difíceis de convencer. Mas seu eu perdido pode ser alcançado se forem confrontados com informações muito pessoais.</p><h3>Combate</h3><p>O lamento de um wailing woe é um grito agudo, ensurdecedor e assombroso, de raiva e angústia, que deixa os oponentes tontos ou até paralisados. Os wailing woes cercam os oponentes e tentam impedir que fujam. Quando não estão lamentando, atacam com energia mágica.</p><h3>Derrota</h3><p>Ao ser derrotado, o wailing woe volta a ser uma pessoa viva por um breve momento. Sua mente se acalma e ele agradece ao agressor por libertá-lo da maldição.</p><h3>Vitória</h3><p>Os wailing woes capturam os inimigos derrotados e os arrastam, às vezes por quilômetros, até trechos de woe-shadow. Se isso acontecer, o PJ tem Desvantagem no Teste para resistir à Maldição. Os sábios acreditam que isso é uma espécie de programação mágica que ainda resta da tentativa malfadada do feiticeiro de dominar o poder do Gloom.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Povo",
+   "Solo/Grupo",
+   "Voador",
+   "Sortilegista"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Wailing Woe",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/land-of-eem-rpg/assets/tokens/adversary.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 25,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-patreon": {
+   "fonte": "Under Mucklands Adversaries",
+   "nivel": "1–5",
+   "classes": [
+    "G",
+    "B"
+   ],
+   "auto": [
+    {
+     "nome": "Woe-Shadow",
+     "teste": "vitality"
+    },
+    {
+     "nome": "Wail of Woe",
+     "teste": "mettle",
+     "condicoes": [
+      "paralyzed",
+      "stunned"
+     ]
+    }
+   ]
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!8mlMpjfrAlxDcU4l"
+}

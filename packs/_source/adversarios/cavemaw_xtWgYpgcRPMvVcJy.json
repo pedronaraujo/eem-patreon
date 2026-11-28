@@ -1,0 +1,84 @@
+{
+ "_id": "xtWgYpgcRPMvVcJy",
+ "name": "Cavemaw",
+ "type": "adversary",
+ "img": "systems/land-of-eem-rpg/assets/tokens/adversary.webp",
+ "folder": "JY7t69dAkVhMb2qf",
+ "system": {
+  "actions": 1,
+  "attack": 2,
+  "block": 0,
+  "class": "",
+  "courage": {
+   "max": 0,
+   "value": 0
+  },
+  "defense": 0,
+  "description": "<p class=\"eem-fonte\"><em>Under Mucklands Adversaries</em> · Rastejante</p><p>Bocas enormes escancaradas, escondidas nas sombras das cavernas. Esses rastejantes monstruosos ocupam cavernas inteiras com seu corpo cinzento e borrachudo e esperam que a presa entre, sem querer, direto na boca. Como caranguejos-ermitões gigantes, os cavemaws procuram cavernas para proteger o corpo delicado. Mas, diferente dos ermitões, um cavemaw lembra mais um molusco gigante do que um crustáceo. O que os torna especialmente traiçoeiros são os dentes que parecem rochas e as úvulas bioluminescentes que parecem a luz no fim do túnel.</p><h3>Habilidades</h3><p><strong class=\"ability\">Lockjaw</strong> Os dentes externos do cavemaw se fecham como uma grade levadiça e bloqueiam a saída (@SkillCheck[might]{Teste de Potência} com Desvantagem para abrir). Dentes grandes e retráteis, como lanças, saltam para fora quando a presa está presa dentro do corpo do cavemaw.</p><p><strong class=\"ability\">Dissolving Bile</strong> Em um Acerto 9+, um item Mundano do alvo é destruído.</p><h3>Vulnerabilidades</h3><p>Cavemaws têm a barriga vulnerável. Se ela de algum jeito ficar exposta, o cavemaw foge, se contorcendo para fora da caverna com grande estardalhaço. Além disso, cavemaws já foram vistos engasgando com presas que machucam suas úvulas.</p>",
+  "dread": "1d10",
+  "dreadDie": "d10",
+  "dreadMod": 0,
+  "keywords": [
+   "Enorme"
+  ],
+  "level": 1,
+  "parley": "",
+  "type": "creeper",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Cavemaw",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 3,
+  "height": 3,
+  "texture": {
+   "src": "systems/land-of-eem-rpg/assets/tokens/adversary.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 3,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-patreon": {
+   "fonte": "Under Mucklands Adversaries",
+   "nivel": "",
+   "classes": [],
+   "auto": [
+    {
+     "nome": "Lockjaw",
+     "teste": "might"
+    }
+   ]
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!xtWgYpgcRPMvVcJy"
+}

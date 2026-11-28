@@ -1,5 +1,5 @@
 // Land of Eem — Conteúdo do Patreon (PT-BR): ponto de entrada.
-import { ID, registrarSocket, limparEfeitos, CONDICOES, estado, tpl, TEMPLATES } from './util.mjs'
+import { ID, registrarSocket, limparEfeitos, CONDICOES, estado, tpl, TEMPLATES, aplicarComoGM } from './util.mjs'
 import { usarItem, aoClicarBotao, autoDe, usosRestantes, LIMITE, ROTULO_USO, zerarUsos, rolarTabela } from './automacao.mjs'
 import { CriacaoPersonagem } from './criacao.mjs'
 import { SubirNivel } from './nivel.mjs'
@@ -78,7 +78,25 @@ function patchAtor() {
   }
 }
 
+/** Condições em MAIÚSCULAS nos textos (fichas de adversário, diários, chat): clique aplica nos alvos, Shift+clique remove. */
+function cliqueCondicao(ev) {
+  const a = ev.target.closest?.('a.eem-cond[data-eem-condicao]')
+  if (!a) return
+  ev.preventDefault()
+  ev.stopPropagation()
+  const status = a.dataset.eemCondicao
+  let atores = [...game.user.targets].map((t) => t.actor).filter(Boolean)
+  if (!atores.length) atores = canvas.tokens?.controlled.map((t) => t.actor).filter(Boolean) ?? []
+  if (!atores.length) return ui.notifications.warn('Marque um alvo (ou selecione um token) para aplicar a condição.')
+  const ativo = !ev.shiftKey
+  for (const actor of atores) aplicarComoGM(actor, 'status', { status, ativo })
+  ui.notifications.info(`${CONDICOES[status] ?? status} ${ativo ? 'aplicado em' : 'removido de'} ${atores.map((x) => x.name).join(', ')}.`)
+}
+
 function registrarHooks() {
+  if (globalThis._eemCondClick) document.removeEventListener('click', globalThis._eemCondClick, true)
+  globalThis._eemCondClick = cliqueCondicao
+  document.addEventListener('click', cliqueCondicao, true)
   // Botões na ficha do personagem
   on('renderLandOfEemPlayerSheetV2', (app, element) => decorarFicha(app, element))
   // Botões nos cartões de chat

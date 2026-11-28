@@ -1,0 +1,87 @@
+{
+ "_id": "GrigoaHgaNqCDmfE",
+ "name": "Gobblestones",
+ "type": "adversary",
+ "img": "systems/land-of-eem-rpg/assets/tokens/adversary.webp",
+ "folder": "JY7t69dAkVhMb2qf",
+ "system": {
+  "actions": 1,
+  "attack": 2,
+  "block": 0,
+  "class": "",
+  "courage": {
+   "max": 0,
+   "value": 0
+  },
+  "defense": 0,
+  "description": "<p class=\"eem-fonte\"><em>Under Mucklands Adversaries</em> · Rastejante</p><p>Cuidado onde pisa! O que parece um caminho comum de pedras pode ser um trecho resmungão de gobblestones famintas. Sempre atrás de um pé para mordiscar, esses rastejantes pedregosos parecem rochas, a não ser por um indício de olhos e uma boca carrancuda. Embora fiquem paradas quase sempre, já foram vistas migrando durante terremotos. Dizem até que algumas gobblestones falam, soltando provocações e insultos.</p><h3>Habilidades</h3><p><strong class=\"ability\">Pit Mouth</strong> Em um Acerto 9–11, o alvo fica <a class=\"eem-cond\" data-eem-condicao=\"entangled\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> ENREDADO</a>, e num Acerto Crítico fica <a class=\"eem-cond\" data-eem-condicao=\"engulfed\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> ENGOLFADO</a>.</p><h3>Vulnerabilidades</h3><p>Gobblestones são bem porosas: líquidos grudentos ou viscosos derramados na boca e nos olhos tendem a confundir seus sentidos, deixando-as confusas ou completamente inertes.</p>",
+  "dread": "1d10",
+  "dreadDie": "d10",
+  "dreadMod": 0,
+  "keywords": [
+   "Médio/Grande"
+  ],
+  "level": 1,
+  "parley": "",
+  "type": "creeper",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Gobblestones",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/land-of-eem-rpg/assets/tokens/adversary.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 9,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-patreon": {
+   "fonte": "Under Mucklands Adversaries",
+   "nivel": "",
+   "classes": [],
+   "auto": [
+    {
+     "nome": "Pit Mouth",
+     "condicoes": [
+      "entangled",
+      "engulfed"
+     ]
+    }
+   ]
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!GrigoaHgaNqCDmfE"
+}

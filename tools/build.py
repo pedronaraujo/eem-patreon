@@ -575,6 +575,124 @@ def build_tabelas(P_tab, criacao):
         criacao['tabelas'][t['id']] = uuid('tabelas', 'RollTable', tb['_id'])
 
 
+# ----------------------------------------------------------- texto com listas
+COND_CAPS = {k.upper(): v for k, v in CONDICOES.items()}
+COND_CAPS['PAVOR CONTÍNUO'] = 'ongoingDread'
+COND_RE = re.compile(r'(?<![\wÀ-ÿ])(' + '|'.join(sorted(map(re.escape, COND_CAPS), key=len, reverse=True)) + r')(?![\wÀ-ÿ])')
+
+
+def cond_links(h):
+    return COND_RE.sub(lambda m: f'<a class="eem-cond" data-eem-condicao="{COND_CAPS[m.group(1)]}" '
+                       f'data-tooltip="Aplicar nos alvos (Shift: remover)"><i class="fas fa-bolt"></i> {m.group(1)}</a>', h)
+
+
+def md(txt):
+    """Parágrafos, listas com '- ', **negrito** e *itálico*, com testes e rolagens clicáveis."""
+    if not txt:
+        return ''
+    out = []
+    for bloco in str(txt).strip().split('\n\n'):
+        linhas = [l for l in bloco.split('\n') if l.strip()]
+        if not linhas:
+            continue
+        itens, texto = [], []
+        for l in linhas:
+            if l.lstrip().startswith('- '):
+                itens.append(l.lstrip()[2:])
+            elif itens and l.startswith('  '):
+                itens[-1] += ' ' + l.strip()
+            else:
+                texto.append(l)
+        fmt = lambda x: cond_links(re.sub(r'\*([^*]+)\*', r'<em>\1</em>', re.sub(r'\*\*([^*]+)\*\*', r'<strong>\1</strong>', enrich(x))))
+        if texto:
+            out.append(f'<p>{fmt(" ".join(texto))}</p>')
+        if itens:
+            out.append('<ul>' + ''.join(f'<li>{fmt(i)}</li>' for i in itens) + '</ul>')
+    return ''.join(out)
+
+
+# ---------------------------------------------------------------- adversários
+CLASSE_ADV = {'G': ('goon', 'Cp'), 'B': ('bruiser', 'B'), 'C': ('champion', 'Cm')}
+CORAGEM_ADV = {'goon': [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 'bruiser': [0, 4, 7, 11, 14, 18, 21, 26, 28, 32, 35],
+               'champion': [0, 7, 13, 20, 26, 33, 39, 46, 52, 59, 65]}
+BRIO_ADV = {'goon': -2, 'bruiser': 0, 'champion': 2}
+TIPO_ADV = {'creature': 'Criatura', 'critter': 'Bicho', 'creeper': 'Rastejante'}
+TAM_TOKEN = [('Enorme', 3), ('Grande', 2), ('Minúsculo', 0.5), ('Pequeno', 1), ('Médio', 1)]
+
+
+def build_adversarios(P_adv, criacao):
+    criacao['adversarios'] = []
+    for n, f in enumerate(sorted(glob.glob(str(DADOS / 'adversarios' / '*.yaml')))):
+        dados = load(f)
+        fold = P_adv.add(folder('adversarios', dados['pasta'], dados['pasta'], 'Actor', sort=n))
+        for i, a in enumerate(dados['adversarios']):
+            aid = gid('adversarios', a['nome'])
+            cls_src = a.get('classes') or []
+            cls = ''
+            if cls_src:
+                cls = 'bruiser' if 'B' in cls_src else CLASSE_ADV[cls_src[0]][0]
+            nivel = str(a.get('nivel', ''))
+            lvmin = int(re.match(r'\d+', nivel).group()) if re.match(r'\d+', nivel) else 1
+            coragem = a.get('coragem') or (CORAGEM_ADV[cls][lvmin] if cls else 0)
+            dm = re.match(r'\s*\d*d(\d+)\s*([+-]\s*\d+)?', a.get('pavor', ''))
+            pal = a.get('palavras') or []
+            tam = 1
+            primeiro = re.split(r'[/,]', pal[0])[0] if pal else ''
+            for k, v in TAM_TOKEN:
+                if k in primeiro:
+                    tam = v
+                    break
+            siglas = ', '.join(CLASSE_ADV[c][1] for c in cls_src)
+            h = [f'<p class="eem-fonte"><em>{html.escape(dados["fonte"])}</em> · {TIPO_ADV[a["tipo"]]}'
+                 + (f' · <strong>Nível</strong> {html.escape(nivel)}' if nivel else '')
+                 + (f' · <strong>Classes</strong> {siglas}' if siglas else '') + '</p>']
+            if a.get('subtitulo'):
+                h.append(f'<p><strong>{html.escape(a["subtitulo"])}</strong></p>')
+            h.append(md(a.get('descricao')))
+            if a.get('nomes'):
+                h.append(f'<p><strong>Nomes:</strong> {html.escape(a["nomes"])}</p>')
+            if a.get('habilidades'):
+                h.append('<h3>Habilidades</h3>')
+                for hab in a['habilidades']:
+                    txt = md(hab['texto'])
+                    txt = txt.replace('<p>', f'<p><strong class="ability">{html.escape(hab["nome"])}</strong> ', 1) if txt.startswith('<p>') else f'<p><strong class="ability">{html.escape(hab["nome"])}</strong></p>' + txt
+                    h.append(txt)
+            for chave, titulo in (('vulnerabilidades', 'Vulnerabilidades'), ('social', 'Social'), ('combate', 'Combate'),
+                                  ('derrota', 'Derrota'), ('vitoria', 'Vitória'), ('criacao', 'Criação'),
+                                  ('domesticar', 'Domesticar')):
+                if a.get(chave):
+                    h.append(f'<h3>{titulo}</h3>' + md(a[chave]))
+            for sec in a.get('secoes') or []:
+                h.append(f'<h3>{html.escape(sec["titulo"])}</h3>' + md(sec['texto']))
+            parley = a.get('negociar') or a.get('domar') or ''
+            actor = {
+                '_id': aid, 'name': a['nome'], 'type': 'adversary',
+                'img': f'systems/{SYS}/assets/tokens/adversary.webp', 'folder': fold['_id'],
+                'system': {
+                    'actions': a.get('acoes', 1), 'attack': max(0, a.get('ataque', 0)), 'block': a.get('bloqueio', 0),
+                    'class': cls, 'courage': {'max': coragem, 'value': coragem},
+                    'defense': max(-3, a.get('defesa', 0)), 'description': ''.join(h),
+                    'dread': a.get('pavor', ''), 'dreadDie': f'd{dm.group(1)}' if dm else 'd4',
+                    'dreadMod': int(dm.group(2).replace(' ', '')) if dm and dm.group(2) else 0,
+                    'keywords': pal, 'level': lvmin, 'parley': parley if a['tipo'] != 'creeper' else '',
+                    'type': a['tipo'], 'skills': {'mettle': a.get('brio', BRIO_ADV.get(cls, 0))},
+                },
+                'prototypeToken': {
+                    'name': a['nome'], 'displayName': 20, 'actorLink': False,
+                    'disposition': a.get('disposicao', -1), 'width': tam, 'height': tam,
+                    'texture': {'src': f'systems/{SYS}/assets/tokens/adversary.webp', 'scaleX': 1, 'scaleY': 1, 'fit': 'contain'},
+                    'ring': {'enabled': False}, 'bar1': {'attribute': 'courage'}, 'displayBars': 20, 'lockRotation': True,
+                },
+                'items': [], 'effects': [], 'sort': i, 'ownership': {'default': 0},
+                'flags': {MOD: {'fonte': dados['fonte'], 'nivel': nivel, 'classes': cls_src,
+                                'auto': [{k: v for k, v in hab.items() if k in ('nome', 'teste', 'condicoes', 'rolagem')}
+                                         for hab in a.get('habilidades') or [] if any(k in hab for k in ('teste', 'condicoes', 'rolagem'))]}},
+                '_stats': STATS, '_key': f'!actors!{aid}',
+            }
+            P_adv.add(actor)
+            criacao['adversarios'].append({'nome': a['nome'], 'uuid': uuid('adversarios', 'Actor', aid), 'fonte': dados['fonte']})
+
+
 MACROS = [
     ('painel', 'Ferramentas do Mestre (Eem)', 'icons/sundries/books/book-red-exclamation.webp', 'EemPatreon.abrirPainelMestre()'),
     ('sessao', 'Iniciar nova sessão', 'icons/magic/time/clock-stopwatch-white-blue.webp', 'EemPatreon.novaSessao()'),
@@ -606,13 +724,14 @@ def dev_bundle(packs):
 
 def main():
     criacao = {'classes': [], 'povos': [], 'terras': [], 'profissoes': [], 'tabelas': {}}
-    P = {n: Pack(n) for n in ('classes', 'povos', 'profissoes', 'tabelas', 'diarios', 'macros')}
+    P = {n: Pack(n) for n in ('classes', 'povos', 'profissoes', 'tabelas', 'diarios', 'macros', 'adversarios')}
     build_macros(P['macros'])
     build_tabelas(P['tabelas'], criacao)
     build_classes(P['classes'], P['tabelas'], P['diarios'], criacao)
     build_povos(P['povos'], P['diarios'], criacao)
     P['diarios'].add(build_terras(P['diarios'], criacao))
     build_profissoes(P['profissoes'], P['diarios'], criacao)
+    build_adversarios(P['adversarios'], criacao)
     for p in P.values():
         p.write()
         print(p.name, len(p.docs))

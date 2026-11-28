@@ -1,0 +1,82 @@
+{
+ "_id": "HQPFFBS7maMJD44M",
+ "name": "Catterwompus",
+ "type": "adversary",
+ "img": "systems/land-of-eem-rpg/assets/tokens/adversary.webp",
+ "folder": "JY7t69dAkVhMb2qf",
+ "system": {
+  "actions": 1,
+  "attack": 0,
+  "block": 5,
+  "class": "bruiser",
+  "courage": {
+   "max": 18,
+   "value": 18
+  },
+  "defense": 2,
+  "description": "<p class=\"eem-fonte\"><em>Under Mucklands Adversaries</em> · Bicho · <strong>Nível</strong> 5–10 · <strong>Classes</strong> B</p><p>Também conhecido como wompwalker, o catterwompus é um tardígrado gigante capaz de sobreviver e prosperar em qualquer temperatura ou ambiente do mundo. Eles se reúnem em manadas tanto em climas gelados quanto escaldantes, até na lava e no Underdeep, comendo musgos e presas minúsculas. Comem a qualquer hora do dia para manter o tamanhão bamboleante, mas têm enorme resistência. Por isso os dweorgs usam catterwompuses como bestas de carga há eras, e cada vez mais habitantes das Underlands seguem o exemplo. O único problema é que esses bichos são bem raros e ariscos, e não se reproduzem bem em cativeiro.</p><p><strong>Nomes:</strong> Waddles, Rollo, Big Budda, Weird Womp</p><h3>Habilidades</h3><p><strong class=\"ability\">Hardiest of Hardy</strong> Imune a fogo, calor, frio, magia, Veneno e doença.</p><p><strong class=\"ability\">Waddling Stampede</strong> Um Grupo ou Horda de catterwompuses pode Atacar todos os alvos em Curta, Média e Longa distância.</p><h3>Combate</h3><p>Catterwompuses são muito dóceis, a não ser que alguém chegue perto. Se sentirem que os filhotes estão ameaçados, todos disparam em debandada sem pensar duas vezes. Fora isso, são lutadores desajeitados que dependem só do próprio volume.</p>",
+  "dread": "1d10",
+  "dreadDie": "d10",
+  "dreadMod": 0,
+  "keywords": [
+   "Enorme",
+   "Grupo/Horda"
+  ],
+  "level": 5,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Catterwompus",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 3,
+  "height": 3,
+  "texture": {
+   "src": "systems/land-of-eem-rpg/assets/tokens/adversary.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-patreon": {
+   "fonte": "Under Mucklands Adversaries",
+   "nivel": "5–10",
+   "classes": [
+    "B"
+   ],
+   "auto": []
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!HQPFFBS7maMJD44M"
+}

@@ -1,0 +1,83 @@
+{
+ "_id": "copZ66fqZPVtvnRW",
+ "name": "Tunnel Cat",
+ "type": "adversary",
+ "img": "systems/land-of-eem-rpg/assets/tokens/adversary.webp",
+ "folder": "JY7t69dAkVhMb2qf",
+ "system": {
+  "actions": 2,
+  "attack": 2,
+  "block": 2,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -2,
+  "description": "<p class=\"eem-fonte\"><em>Under Mucklands Adversaries</em> · Bicho · <strong>Nível</strong> 1–10 · <strong>Classes</strong> B</p><p>Felinos escavadores mortais que rondam o mundo subterrâneo. Os tunnel cats não têm nenhum pelo e têm garras afiadas como as de toupeira. Há quem diga que são mais toupeira do que gato, mas uma coisa é certa: são escavadores incrivelmente eficientes, que usam túneis escondidos para emboscar presas. Curiosamente, esses gatos rosados e enrugados regulam a temperatura do corpo independentemente do ambiente, não podem ser envenenados e têm uma tolerância à dor altíssima.</p><p><strong>Nomes:</strong> Clawdigger, Beady Eye Joe, Snaker, Dirt Ghost</p><h3>Habilidades</h3><p><strong class=\"ability\">Strange Physiology</strong> Imune a Veneno. Efeitos de fogo e frio causam metade do Pavor.</p><p><strong class=\"ability\">Quick Claw</strong> A primeira fase de um Conflito com um tunnel cat é Combate, seguido de Domar, Improvisar e Fugir. O tunnel cat ataca primeiro na primeira rodada.</p><p><strong class=\"ability\">Scratch and Burrow</strong> Uma vez a cada 2 rodadas, quando o tunnel cat é Acertado, pode fazer um Contra-ataque. Depois, pode se enterrar no chão para evitar todos os ataques até a rodada seguinte.</p><h3>Vulnerabilidades</h3><p>Stalagmoss é como erva-de-gato para os tunnel cats: eles ficam completamente distraídos, desde que não estejam numa situação de vida ou morte.</p><h3>Combate</h3><p>Tunnel cats são predadores de emboscada que espreitam a presa dos túneis escondidos. Em geral se concentram em um alvo para dominar e arrastar para as tocas.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Médio",
+   "Solo",
+   "Rápido"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Tunnel Cat",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/land-of-eem-rpg/assets/tokens/adversary.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 24,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-patreon": {
+   "fonte": "Under Mucklands Adversaries",
+   "nivel": "1–10",
+   "classes": [
+    "B"
+   ],
+   "auto": []
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!copZ66fqZPVtvnRW"
+}

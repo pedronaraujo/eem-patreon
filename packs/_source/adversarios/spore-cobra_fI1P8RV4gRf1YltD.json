@@ -1,0 +1,87 @@
+{
+ "_id": "fI1P8RV4gRf1YltD",
+ "name": "Spore Cobra",
+ "type": "adversary",
+ "img": "systems/land-of-eem-rpg/assets/tokens/adversary.webp",
+ "folder": "JY7t69dAkVhMb2qf",
+ "system": {
+  "actions": 1,
+  "attack": 2,
+  "block": 0,
+  "class": "",
+  "courage": {
+   "max": 0,
+   "value": 0
+  },
+  "defense": 0,
+  "description": "<p class=\"eem-fonte\"><em>Under Mucklands Adversaries</em> · Rastejante</p><p>Um rastejante cruel da Fungal Jungle e de qualquer lugar onde cogumelos prosperem. A cabeça da spore cobra parece mesmo um cogumelo. As cobras não são peçonhentas, mas cospem um jato de esporos verdes fluorescentes bem venenosos, especialmente para mushrums e outras criaturas fúngicas.</p><h3>Habilidades</h3><p><strong class=\"ability\">Spore Spray</strong> Pode atacar todos os alvos em Curta ou Média distância. Em um Acerto 9+, role [[/r 1d4]]:</p><ul><li>1: o alvo fica <a class=\"eem-cond\" data-eem-condicao=\"poisoned\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> ENVENENADO</a>. Mushrums também precisam Desafiar a Morte.</li><li>2: o alvo fica <a class=\"eem-cond\" data-eem-condicao=\"weakened\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> ENFRAQUECIDO</a>.</li><li>3: o alvo fica <a class=\"eem-cond\" data-eem-condicao=\"blinded\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> CEGO</a>.</li><li>4: o alvo sofre +3 de Pavor.</li></ul><h3>Vulnerabilidades</h3><p>Spore cobras, como os funghouls, detestam vinagre e fogem tossindo com o cheiro.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [],
+  "level": 1,
+  "parley": "",
+  "type": "creeper",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Spore Cobra",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/land-of-eem-rpg/assets/tokens/adversary.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 19,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-patreon": {
+   "fonte": "Under Mucklands Adversaries",
+   "nivel": "",
+   "classes": [],
+   "auto": [
+    {
+     "nome": "Spore Spray",
+     "rolagem": "1d4",
+     "condicoes": [
+      "poisoned",
+      "weakened",
+      "blinded"
+     ]
+    }
+   ]
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!fI1P8RV4gRf1YltD"
+}

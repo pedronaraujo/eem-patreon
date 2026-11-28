@@ -3,31 +3,130 @@
   "title": "Land of Eem — Conteúdo do Patreon (PT-BR)",
   "description": "Uso privado da mesa. Classes Witch, Wizard, Unicorn e Tycoon, 30 povos novos, 56 Profissões, menu de criação de personagem e de subida de nível, automação das habilidades e ferramentas do Mestre para Land of Eem. Requer o sistema Land of Eem (Unofficial).",
   "version": "0.1.0",
-  "authors": [{ "name": "Kachium" }],
-  "compatibility": { "minimum": "14", "verified": "14" },
+  "authors": [
+    {
+      "name": "Kachium"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
   "relationships": {
     "systems": [
-      { "id": "land-of-eem-rpg", "type": "system", "compatibility": { "minimum": "2.2.0" } }
+      {
+        "id": "land-of-eem-rpg",
+        "type": "system",
+        "compatibility": {
+          "minimum": "2.2.0"
+        }
+      }
     ]
   },
-  "esmodules": ["scripts/main.mjs"],
-  "styles": ["styles/eem-patreon.css"],
-  "languages": [{ "lang": "pt-BR", "name": "Português (Brasil)", "path": "lang/pt-BR.json" }],
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "styles": [
+    "styles/eem-patreon.css"
+  ],
+  "languages": [
+    {
+      "lang": "pt-BR",
+      "name": "Português (Brasil)",
+      "path": "lang/pt-BR.json"
+    }
+  ],
   "socket": true,
   "packFolders": [
     {
       "name": "Land of Eem — Patreon (PT-BR)",
       "sorting": "m",
-      "packs": ["classes", "povos", "profissoes", "tabelas", "diarios", "macros"]
+      "packs": [
+        "classes",
+        "povos",
+        "profissoes",
+        "tabelas",
+        "diarios",
+        "macros",
+        "adversarios"
+      ]
     }
   ],
   "packs": [
-    { "name": "classes", "label": "Patreon: Classes", "path": "packs/classes", "type": "Item", "system": "land-of-eem-rpg", "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" } },
-    { "name": "povos", "label": "Patreon: Povos", "path": "packs/povos", "type": "Item", "system": "land-of-eem-rpg", "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" } },
-    { "name": "profissoes", "label": "Patreon: Profissões", "path": "packs/profissoes", "type": "Item", "system": "land-of-eem-rpg", "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" } },
-    { "name": "tabelas", "label": "Patreon: Tabelas", "path": "packs/tabelas", "type": "RollTable", "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" } },
-    { "name": "diarios", "label": "Patreon: Diários", "path": "packs/diarios", "type": "JournalEntry", "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" } },
-    { "name": "macros", "label": "Patreon: Ferramentas do Mestre", "path": "packs/macros", "type": "Macro", "ownership": { "PLAYER": "NONE", "ASSISTANT": "OWNER" } }
+    {
+      "name": "classes",
+      "label": "Patreon: Classes",
+      "path": "packs/classes",
+      "type": "Item",
+      "system": "land-of-eem-rpg",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "povos",
+      "label": "Patreon: Povos",
+      "path": "packs/povos",
+      "type": "Item",
+      "system": "land-of-eem-rpg",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "profissoes",
+      "label": "Patreon: Profissões",
+      "path": "packs/profissoes",
+      "type": "Item",
+      "system": "land-of-eem-rpg",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "tabelas",
+      "label": "Patreon: Tabelas",
+      "path": "packs/tabelas",
+      "type": "RollTable",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "diarios",
+      "label": "Patreon: Diários",
+      "path": "packs/diarios",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "macros",
+      "label": "Patreon: Ferramentas do Mestre",
+      "path": "packs/macros",
+      "type": "Macro",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "adversarios",
+      "label": "Patreon: Adversários e PNJs",
+      "path": "packs/adversarios",
+      "type": "Actor",
+      "system": "land-of-eem-rpg",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    }
   ],
   "url": "https://github.com/pedronaraujo/eem-patreon",
   "manifest": "https://raw.githubusercontent.com/pedronaraujo/eem-patreon/main/module.json",

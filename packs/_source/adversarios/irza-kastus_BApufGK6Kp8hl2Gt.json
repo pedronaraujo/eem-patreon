@@ -1,0 +1,82 @@
+{
+ "_id": "BApufGK6Kp8hl2Gt",
+ "name": "Irza Kastus",
+ "type": "adversary",
+ "img": "systems/land-of-eem-rpg/assets/tokens/adversary.webp",
+ "folder": "z9EOfBXtkYlk9UnY",
+ "system": {
+  "actions": 1,
+  "attack": 2,
+  "block": 2,
+  "class": "bruiser",
+  "courage": {
+   "max": 21,
+   "value": 21
+  },
+  "defense": -1,
+  "description": "<p class=\"eem-fonte\"><em>Heroes and Fiends</em> · Criatura · <strong>Classes</strong> B</p><p><strong>Iron Sun Felmog Knight (Heroína)</strong></p><p>Nascida na nobre House Kastus, na cidade felmog de Maax, e membro oficial da Order of the Iron Sun, Irza é a última de sua linhagem. Depois da morte trágica do pai, no que foi considerado um acidente de caça, Irza agora é a Senhora da House Kastus. Mesmo sem conseguir provar, Irza acredita que o pai foi assassinado por agentes da Black Candle, uma das principais rivais da Iron Sun pelo controle feudal de Felmog. Na busca por uma pista do assassino, ela contratou uma adivinha brakhorn, que revelou que não só a vida do pai foi tirada, mas também a alma. Em algum lugar ao sul, disse a adivinha, numa floresta que já foi, vive um ser perverso que tem um objeto amaldiçoado onde a alma do falecido Senhor da House Kastus continua aprisionada, sem descanso e ansiando por justiça. Então Irza cavalgou para o sul com seu fiel corcel, Parallax, e vingança no coração.</p><h3>Traços</h3><p>Orgulhosa, olhar de soslaio, ama cavalos, duelista habilidosa, cautelosa perto de outros cavaleiros felmog, sopra mechas de cabelo dos olhos.</p><h3>Motivação</h3><ul><li>Levar o assassino do pai à justiça e destruir o objeto amaldiçoado que aprisiona a alma dele.</li><li>Fazer a Black Candle pagar pela traição e acabar com seu domínio sobre Felmog.</li></ul><h3>Interações com os PJs</h3><ul><li>Irza se junta aos PJs se os objetivos deles combinarem com as motivações dela e eles se mostrarem francos e confiáveis.</li><li>Irza respeita aliados que têm orgulho de si: que refinam as habilidades de combate, mantêm a aparência limpa e arrumada e, em geral, agem com respeito.</li><li>Embora não seja careta, ela se leva bem a sério e é difícil arrancar uma risada dela.</li><li>Irza tem um fraco por animais e cria laços fácil com Knight-Errants ou qualquer um que tenha um corcel ou bicho de estimação.</li><li>Irza tem uma paixão secreta por poesia e se interessa pelas palavras floreadas de um Bard, apesar do bom senso.</li></ul><h3>Habilidades de Aliada</h3><p>Se for aliada dos PJs, eles podem usar:</p><p><strong>Duelist.</strong> Uma vez por Combate, inicia um duelo com um Adversário. Por [[/r 1d4]] rodadas, Irza Kastus e o Adversário só podem usar Ações para atacar um ao outro. Todos os resultados de Ataque de 3–8 contam como Acerto com Contra-ataque para os dois combatentes.</p><p><strong>Mounted Rescue.</strong> A cada sessão, Irza pode chegar a cavalo e erguer um PJ para a garupa, tirando-o do perigo: um ataque, um perigo do ambiente ou uma cena de perseguição.</p><h3>Ganchos</h3><p>Use um destes ganchos para apresentar Irza e suas missões aos PJs.</p><ul><li>Viajando pelas Mucklands, um imponente cavaleiro felmog a cavalo, de armadura dourada e preta, se aproxima dos PJs na estrada. O cavaleiro tira o elmo de máscara carrancuda e revela uma mulher de olhar determinado e desesperado. Ela viu a habilidade dos PJs e precisa de seus serviços.</li><li>Em The Stone, na Used T'be Forest, Irza Kastus se aproxima dos PJs em segredo. Ela explica que não tem nenhum apreço pela Black Candle, que trabalha abertamente com forças malignas, e percebe que o sentimento é mútuo.</li></ul><h3>Missão: The Black Lance</h3><p>O nobre pai de Irza, Lord Orzan Kastus da Iron Sun, foi assassinado na distante Felmog. A busca pelo assassino, e pelo objeto amaldiçoado que aprisiona a alma do pai, a trouxe às Mucklands. Ela tem motivos para acreditar que o culpado pode estar em The Stone, um importante castelo avançado dos Felmog Outriders. Irza quer justiça e destruir o objeto amaldiçoado, mas precisa da ajuda dos PJs para colher informações em The Stone. Teme chamar atenção demais, e seria loucura ir sozinha.</p><ul><li>Há muitos boatos sobre a \"queda\" da House Kastus. Mas, considerando os envolvidos, no começo ninguém admite saber nada. Os PJs precisam de um jeito criativo de fazer os Felmog Outriders falarem: suborno, coação, desafio etc.</li><li>Os cavaleiros contam, aos sussurros, histórias de fantasma sobre um lich e o \"tolo Verro\": um tenente da Black Candle chamado Verro matou Lord Orzan Kastus para impressionar o Count Khasadar; Verro tinha uma lança que dava calafrios; Verro vivia olhando por cima do ombro antes de morrer; Verro ouvia vozes nas sombras… claramente havia feitiçaria; Zhal'dir com certeza sabe mais que todo mundo.</li><li>A verdade completa é que Orzan Kastus foi assassinado por Verro, que esperava cair nas graças do líder da ordem, Count Khasadar. A jogada poderia ter dado certo, até Khasadar descobrir que a arma de Verro, The Black Lance, tinha sido roubada dos cofres de um lich. Como aliado do Gloom King e seus agentes, Khasadar ordenou a execução de Verro por um ato tão descarado. Então Verro fugiu para as Mucklands.</li><li>Exatamente 99 dias depois da morte de Orzan, o lich desprezado se materializou no quarto de Verro em The Stone e o levou num vórtice de escuridão, para nunca mais ser visto. The Black Lance, porém, ficou com Zhal'dir the Sorcerer, que vive em The Stone.</li><li>Irza fica desanimada ao saber que não pode se vingar de Verro, mas está determinada a falar com Zhal'dir the Sorcerer (é verdade que ele sabe de tudo).</li><li>Zhal'dir não entrega The Black Lance fácil. Ele a considera um bem precioso e ameaça capturar as almas de Irza e dos PJs se o ameaçarem.</li><li><strong>The Black Lance.</strong> Quem a empunha sofre –1 de Tino. Quando um Acerto 9+ derrota um Povo, sua alma fica presa. Cada alma presa concede +1 de Pavor (atualmente +10 de Pavor). Destruir a lança liberta as almas e concede a quem a destruir +[[/r 1d6]] de Coragem permanente.</li></ul><h3>Missão: A More Honorable Heritage</h3><p>Lady Irza espalha a verdade sobre a traição da Black Candle e sua aliança maligna com o Gloom King pelos quatro cantos das Mucklands. Esse discurso irrita a liderança de The Stone, que não tem interesse em cutucar o vespeiro dos cavaleiros rivais da região. Irza não liga: jurou arriscar a vida e a herança honrada para derrotar todos que se aliem ao Gloom King. Ela busca ajuda para tirar a Countess Feoria do poder nas Mucklands e colocar no lugar uma líder felmog mais honrada e justa.</p><ul><li>Ao espalhar que a Black Candle são demônios que lambem as botas de liches, Irza colocou um alvo nas próprias costas.</li><li>A Countess Feoria envia FELMOG KNIGHTS (N6-B) para atacar e silenciar Irza e os PJs. No começo de cada sessão, um FELMOG KNIGHT está sempre 1 Hexágono atrás do grupo.</li><li>Cavaleiros felmog sem ligação com a Black Candle ficam perturbados com as acusações de Irza; muitos fora de The Stone não conhecem a política da Black Candle, Zhal'dir the Sorcerer ou as alianças duvidosas da Condessa e de seus aliados mais próximos.</li><li>A Baroness Khedra Khasadar, em The Vault em Bogtown, uma das filhas do próprio Count Khasadar, seria uma aliada improvável da causa de Irza. Ela saiu de Felmog jovem e fica chocada com qualquer prova concreta de uma aliança entre a Black Candle e o Gloom King. Já ouviu os boatos, mas achou que fosse só política e pose. Se for convencida, Khedra envia um batalhão de Felmog Outriders para ajudar a tirar a Countess Feoria (use as regras de Combate em Massa).</li><li>Se a Countess Feoria for deposta, ela foge para Felmog. Zhal'dir the Sorcerer fica, trancado em sua torre para praticar sua magia perversa.</li><li>A própria Irza é candidata a liderar os Felmog Outriders, embora nunca tenha pensado nisso, e precisa ser convencida a assumir o manto.</li><li><strong>CONQUISTA DE TÍTULO HEROICO:</strong> substituir a Countess Feoria.</li><li><strong>The Outrider.</strong> Ganhe +1 em Caça ao Tesouro. Os Felmog Outriders tratam o PJ com respeito mesmo quando se enfrentam em Combate.</li></ul>",
+  "dread": "1d10",
+  "dreadDie": "d10",
+  "dreadMod": 0,
+  "keywords": [
+   "Povo",
+   "Solo"
+  ],
+  "level": 1,
+  "parley": "—",
+  "type": "creature",
+  "skills": {
+   "mettle": 2
+  }
+ },
+ "prototypeToken": {
+  "name": "Irza Kastus",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": 1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/land-of-eem-rpg/assets/tokens/adversary.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-patreon": {
+   "fonte": "Heroes and Fiends",
+   "nivel": "",
+   "classes": [
+    "B"
+   ],
+   "auto": []
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!BApufGK6Kp8hl2Gt"
+}

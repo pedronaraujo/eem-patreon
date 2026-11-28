@@ -1,0 +1,82 @@
+{
+ "_id": "AimwSj47bzKWy6fq",
+ "name": "Winky Spoiler",
+ "type": "adversary",
+ "img": "systems/land-of-eem-rpg/assets/tokens/adversary.webp",
+ "folder": "JY7t69dAkVhMb2qf",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 0,
+  "class": "goon",
+  "courage": {
+   "max": 1,
+   "value": 1
+  },
+  "defense": -1,
+  "description": "<p class=\"eem-fonte\"><em>Under Mucklands Adversaries</em> · Bicho · <strong>Nível</strong> 1–5 · <strong>Classes</strong> Cp</p><p>Escondidos em cantos sombrios e lambendo veios de minério, esses lagartos de seis patas e quatro olhos são o terror de mineiros e aventureiros por toda parte. Não só comem os filões de metal precioso nas rochas, quebrando-os com a saliva destrutiva, como também comem qualquer item de metal que consigam alcançar com a língua comprida. Há muito tempo foram apelidados de winky spoilers pelos goblins, por causa das piscadas desencontradas e da mania de devorar equipamento de mineração de metal. Por causa das escamas escuras e da capacidade de escalar qualquer superfície, são difíceis de ver e muitas vezes aparecem do nada.</p><h3>Habilidades</h3><p><strong class=\"ability\">Corrosive Slurp</strong> Em um Acerto 9+, o winky spoiler come um item de metal Mundano ou Magnífico do alvo (arma, armadura ou outro item do Inventário).</p><h3>Vulnerabilidades</h3><p>Armas mágicas causam o dobro de Pavor aos winky spoilers, que acham o gosto de magia repugnante.</p><h3>Combate</h3><p>Winky spoilers rondam no escuro mastigando veios de minério, mas se arriscam a atacar pessoas por causa do saboroso equipamento de metal. Só pensam em comer metal e não têm interesse em carne, mas a língua corrosiva machuca. Deixado à vontade, um grupo de winky spoilers devora um arsenal inteiro numa só noite de comilança.</p>",
+  "dread": "1d4",
+  "dreadDie": "d4",
+  "dreadMod": 0,
+  "keywords": [
+   "Médio",
+   "Solo/Grupo"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": -2
+  }
+ },
+ "prototypeToken": {
+  "name": "Winky Spoiler",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/land-of-eem-rpg/assets/tokens/adversary.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 26,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-patreon": {
+   "fonte": "Under Mucklands Adversaries",
+   "nivel": "1–5",
+   "classes": [
+    "G"
+   ],
+   "auto": []
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!AimwSj47bzKWy6fq"
+}
