@@ -1,5 +1,5 @@
 // Land of Eem — Conteúdo do Patreon (PT-BR): ponto de entrada.
-import { ID, registrarSocket, limparEfeitos, CONDICOES, estado } from './util.mjs'
+import { ID, registrarSocket, limparEfeitos, CONDICOES, estado, tpl, TEMPLATES } from './util.mjs'
 import { usarItem, aoClicarBotao, autoDe, usosRestantes, LIMITE, ROTULO_USO, zerarUsos, rolarTabela } from './automacao.mjs'
 import { CriacaoPersonagem } from './criacao.mjs'
 import { SubirNivel } from './nivel.mjs'
@@ -181,6 +181,14 @@ export async function devBoot(base) {
   estado.dev = true
   if (game.modules.get(ID)) game.modules.get(ID).api = api
   patchAtor()
+  for (const n of TEMPLATES) {
+    const txt = await (await fetch(`${base}/templates/${n}`)).text()
+    Handlebars.registerPartial(tpl(n), Handlebars.compile(txt))
+  }
+  if (!document.querySelector('#eem-patreon-css')) {
+    const l = document.createElement('link'); l.id = 'eem-patreon-css'; l.rel = 'stylesheet'; l.href = `${base}/styles/eem-patreon.css`
+    document.head.append(l)
+  }
   await carregarDados()
   registrarSocket()
   registrarHooks()
