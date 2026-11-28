@@ -263,3 +263,37 @@
 .eem-adversario .eem-carta-adv .eem-carta-txt { max-height: 8.4em; }
 .eem-adversario .eem-carta-adv .eem-carta-txt ol, .eem-adversario .eem-carta-adv .eem-carta-txt ul { margin: .2em 0 .4em; padding-left: 1.3em; }
 .land-of-eem.sheet.eem-adversario .eem-coragem input.eem-num.pequeno { width: 2.6em; }
+
+/* ---------------------------------------------------------------- Paletas de adversário por categoria (diferente do pergaminho dourado dos personagens) */
+.land-of-eem.sheet.eem-adversario { --ei-fundo: #FEF1D7; --ei-anel: #F8ECD0; --ei-anel2: #D9B66A; --ei-aba: #A97A2A; --ei-aba-ativa: var(--ei-amarelo); }
+.land-of-eem.sheet.eem-adversario[data-eem-tipo="creature"] {
+  --ei-fundo: #E6EEDB; --ei-carta: #F6FAEF; --ei-carta2: #EDF4E2; --ei-bege: #D7E5C3; --ei-ouro: #557D4C; --ei-ouro-claro: #A8C597; --ei-ouro-escuro: #2F5233;
+  --ei-anel: #EEF5E5; --ei-anel2: #8FB27F; --ei-aba: #3F6A3E; --ei-aba-ativa: #B9DA8F; --ei-amarelo: #C9E39A; --ei-tipo: #2F5D3A;
+}
+.land-of-eem.sheet.eem-adversario[data-eem-tipo="critter"] {
+  --ei-fundo: #F6DFCB; --ei-carta: #FFF4EA; --ei-carta2: #FBEADB; --ei-bege: #F0D0B4; --ei-ouro: #B0612C; --ei-ouro-claro: #E2AE86; --ei-ouro-escuro: #73391A;
+  --ei-anel: #FCEBDD; --ei-anel2: #D28E5E; --ei-aba: #96501F; --ei-aba-ativa: #F3B27A; --ei-amarelo: #F5BE88; --ei-tipo: #9A4A1C;
+}
+.land-of-eem.sheet.eem-adversario[data-eem-tipo="creeper"] {
+  --ei-fundo: #E9E0F1; --ei-carta: #FAF6FD; --ei-carta2: #F1EAF8; --ei-bege: #DDD0EA; --ei-ouro: #76569A; --ei-ouro-claro: #C2ACD8; --ei-ouro-escuro: #45286A;
+  --ei-anel: #F3EDF9; --ei-anel2: #A98BC7; --ei-aba: #5E3F84; --ei-aba-ativa: #CDB3EA; --ei-amarelo: #D6C0EE; --ei-tipo: #5B3F7A;
+}
+.land-of-eem.sheet.eem-adversario[data-eem-tipo="hero"] {
+  --ei-fundo: #E0E9F2; --ei-carta: #F5F9FD; --ei-carta2: #EAF1F8; --ei-bege: #D0DEEC; --ei-ouro: #4A6F98; --ei-ouro-claro: #A5BDD8; --ei-ouro-escuro: #2A4566;
+  --ei-anel: #EEF3F9; --ei-anel2: #8AA6C6; --ei-aba: #3C5D84; --ei-aba-ativa: #B5CDEA; --ei-amarelo: #C1D6EE; --ei-tipo: #2E5A8A;
+}
+.land-of-eem.sheet.eem-adversario[data-eem-tipo="fiend"] {
+  --ei-fundo: #F3DCD8; --ei-carta: #FDF3F1; --ei-carta2: #F8E6E2; --ei-bege: #EDCBC4; --ei-ouro: #9A3A2C; --ei-ouro-claro: #DB9C90; --ei-ouro-escuro: #5E1A0E;
+  --ei-anel: #FAEBE8; --ei-anel2: #C47668; --ei-aba: #7E2A1E; --ei-aba-ativa: #EFA394; --ei-amarelo: #F2B3A6; --ei-tipo: #8E2A1E;
+}
+.land-of-eem.sheet.eem-adversario .window-content { background: var(--ei-fundo) !important; }
+.land-of-eem.sheet.eem-adversario .window-content::before,
+.land-of-eem.sheet.eem-adversario .eem-lateral { box-shadow: inset 0 0 0 4px var(--ei-anel), inset 0 0 0 5px var(--ei-anel2); }
+.land-of-eem.sheet.eem-adversario .eem-abas .eem-aba, .land-of-eem.sheet.eem-adversario .eem-abas .eem-aba.active { background: var(--ei-aba); }
+.land-of-eem.sheet.eem-adversario .eem-aba.active span { background: var(--ei-aba-ativa); }
+.land-of-eem.sheet.eem-adversario .eem-aba:hover span { background: var(--ei-ouro-claro); }
+.land-of-eem.sheet.eem-adversario .eem-barra { background: #6E7B72; }
+.land-of-eem.sheet.eem-adversario .eem-barra > div { background: #F2C14E; }
+.land-of-eem.sheet.eem-adversario .eem-cond { background: color-mix(in srgb, var(--ei-ouro) 55%, #fff); border-color: var(--ei-ouro-escuro); }
+.land-of-eem.sheet.eem-adversario .eem-cond.ativa { background: #B3452C; border-color: #5E1A0E; }
+.land-of-eem.sheet.eem-adversario .eem-tag.verde { background: var(--ei-bege); color: var(--ei-ouro-escuro); }

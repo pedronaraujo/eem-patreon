@@ -234,7 +234,7 @@ function criarClasse(Base) {
     async _onRender(context, options) {
       await super._onRender(context, options)
       this.element.dataset.theme = 'default'
-      this.element.style.setProperty('--ei-tipo', context.eem.tipo.cor)
+      this.element.dataset.eemTipo = context.eem.tipo.id
     }
 
     static async #coragem(event, target) {
