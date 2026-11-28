@@ -1,0 +1,900 @@
+- id: welkins
+  nome: Welkins
+  nome_pt: Alígeros
+  fonte: Livro Básico
+  descricao: Os Alígeros são um povo pássaro cujas penas possuem inúmeras cores e padrões. Famosos por construir a remota e palaciana cidade de
+    Chapéu do Céu ao norte das Terras Cacas, tendem a ser bem viajados e apreciam atividades nas ciências e nas artes. Todos os alígeros podem
+    voar, mas não enquanto seguram qualquer coisa, pois seus braços e mãos são literalmente suas asas. E, como seria de se esperar, voar para
+    os alígeros é como correr para humanos, então eles se cansam relativamente rápido.
+  nomes: Korbinn, Tyra, Jae, Robinn, Peren, Egra, Melody, Hoona
+  tamanho:
+  - small
+  - medium
+  pericias:
+    bonus:
+    - realms
+    - inspire
+    - perception
+    penalidade:
+    - might
+    - athletics
+    - vitality
+  terras_natais:
+  - River Country
+  - Fleabag County
+  - Scalawag Strand
+  beneficios:
+  - id: bird-whistle-welkins
+    nome: Bird Whistle
+    nome_pt: Assobio de Pássaro
+    tipo: Cultural
+    texto: Alígeros ainda mantêm suas capacidades de canto de pássaros. O PJ pode se comunicar com outros alígeros e pássaros por meio de assobios.
+  - id: pelikin-welkins
+    nome: Pelikin
+    nome_pt: Pelígero
+    tipo: Ancestral
+    texto: Mais comuns em regiões costeiras, os pelígeros possuem um bico de pelicano. O PJ é um pelígero e tem Proficiência em Nadar. Pode esconder
+      até três itens de 0 Espaço em seu bico.
+  - id: prehensile-feet-welkins
+    nome: Prehensile Feet
+    nome_pt: Pés Preênseis
+    tipo: Ancestral
+    texto: Alguns alígeros conseguem fazer múltiplas tarefas no ar melhor que outros. O PJ pode manipular itens (e até atacar) com seus pés enquanto
+      voa.
+  peculiaridades:
+  - id: bird-bones-welkins
+    nome: Bird Bones
+    nome_pt: Ossos de Pássaro
+    tipo: Ancestral
+    texto: Devido a seus ossos ocos, os alígeros não podem se sobrecarregar. O PJ tem –5 Espaços de Inventário.
+  - id: featherweight-welkins
+    nome: Featherweight
+    nome_pt: Peso Pena
+    tipo: Ancestral
+    texto: A leveza dos alígeros nem sempre é vantajosa numa luta. O PJ tem –2 de Coragem.
+- id: whalens
+  nome: Whalens
+  nome_pt: Balenos
+  fonte: Livro Básico
+  descricao: Os Balenos são um povo que navega pelos oceanos e traça sua linhagem até o perdido e antigo reino de Waylore. Suas estruturas robustas
+    e pele grossa e gordurosa os tornam aventureiros resistentes, e eles frequentemente trabalham como marinheiros e exploradores a bordo de navios.
+    Embora poucos se afastem para regiões distantes da água, muitos povos conhecem seu belo e melancólico canto. Na verdade, famílias de balenos
+    são conhecidas por cantar juntas todas as noites antes de dormir.
+  nomes: Werf, Boona, Bayleen, Oomarine, Finlore, Runk, Tarwal, Ebbra
+  tamanho:
+  - small
+  - medium
+  - big
+  pericias:
+    bonus:
+    - mettle
+    - search
+    - vitality
+    penalidade:
+    - sneak
+    - nimbleness
+    - realms
+  terras_natais:
+  - Scalawag Strand
+  - The Quagmash
+  beneficios:
+  - id: deep-breath-whalens
+    nome: Deep Breath
+    nome_pt: Fôlego Profundo
+    tipo: Ancestral
+    texto: Balenos são mergulhadores naturais. O PJ pode prender a respiração por uma hora.
+  - id: thick-skin-whalens
+    nome: Thick Skin
+    nome_pt: Pele Grossa
+    tipo: Ancestral
+    texto: O oceano é um lugar difícil. O PJ ganha +1 em Bloqueio.
+  - id: whale-song-whalens
+    nome: Whale Song
+    nome_pt: Canto de Baleia
+    tipo: Cultural
+    texto: As canções dos balenos são belas e calmantes. Uma vez por sessão, enquanto acampa à noite, o PJ pode cantar uma canção de baleia para
+      curar 1d4 de Coragem em todos os aliados.
+  peculiaridades:
+  - id: blowhard-whalens
+    nome: Blowhard
+    nome_pt: Espirrador
+    tipo: Ancestral
+    texto: Espiráculos funcionam melhor na água. O PJ tem Deficiência em Correr.
+  - id: stay-hydrated-whalens
+    nome: Stay Hydrated
+    nome_pt: Manter-se Hidratado
+    tipo: Ancestral
+    texto: Viver acima da água o tempo todo é um trabalho que dá sede. O PJ deve molhar a pele na água todos os dias (pode usar uma Ração para
+      isso). Se não o fizer, fica Cansado até conseguir.
+- id: boggles
+  nome: Boggles
+  nome_pt: Boblins
+  fonte: Livro Básico
+  descricao: Os boblins são os primos diminutos dos goblins, compartilhando características como narizes e orelhas pontudas. Boblins tendem a
+    ser amantes da diversão, despreocupados e extrovertidos, que se deliciam com a malandragem; algo que atribuem ao fato de terem vivido perto
+    de fadas quando habitavam as florestas antigas de Eem. Hoje, muitos boblins vivem nas grandes cidades, com famílias numerosas espremidas em
+    apartamentos minúsculos. Devido à sua baixa estatura, são frequentemente empregados como trabalhadores em masmorras e minas, fazendo os serviços
+    menos glamourosos disponíveis, como se espremer em frestas apertadas e passar furtivamente por bestas perigosas.
+  nomes: Hooch, Fidget, Runner, Bip, Bop, Malk, Ewika, Zooty
+  tamanho:
+  - small
+  pericias:
+    bonus:
+    - charm
+    - nimbleness
+    - sneak
+    penalidade:
+    - might
+    - intimidate
+    - mettle
+  terras_natais:
+  - The Used T'Be Forest
+  - The Drippy Downs
+  - The Quagmash
+  - River Country
+  - Fleabag County
+  - The Underlands
+  - Scalawag Strand
+  beneficios:
+  - id: boggle-solidarity-boggles
+    nome: Boggle Solidarity
+    nome_pt: Solidariedade Boblin
+    tipo: Cultural
+    texto: Como os “pequeninos” do mundo goblin, os boblins compartilham um vínculo especial e tendem a andar juntos. Ao Negociar com um boblin,
+      o PJ ganha Vantagem.
+  - id: escape-artist-boggles
+    nome: Escape Artist
+    nome_pt: Artista da Fuga
+    tipo: Ancestral
+    texto: Boblins costumam ser rápidos e escorregadios. O PJ tem Proficiência em Fugir e Escapar de Amarras.
+  - id: tiny-boggles
+    nome: Tiny
+    nome_pt: Minúsculo
+    tipo: Ancestral
+    texto: Boblins conseguem se espremer em espaços incrivelmente pequenos. O PJ tem Proficiência em Esconder.
+  peculiaridades:
+  - id: pipsqueak-boggles
+    nome: Pipsqueak
+    nome_pt: Frouxo
+    tipo: Cultural
+    texto: Alguns boblins preferem evitar confronto físico. O PJ tem –2 de Coragem.
+  - id: small-boned-boggles
+    nome: Small-boned
+    nome_pt: Ossos Pequenos
+    tipo: Ancestral
+    texto: Corpos pequenos carregam menos coisas. O PJ tem –5 Espaços de Inventário.
+- id: bogrils
+  nome: Bogrils
+  nome_pt: Bogrílios
+  fonte: Livro Básico
+  descricao: Os bogrílios são um povo rechonchudo similar a sapos, de pernas finas, tão confortáveis em rios quanto em terra firme. Há muito tempo,
+    os bogrílios eram conhecidos por sua associação com os famosos Baluartes, uma facção de protetores que mantinham a lei e a ordem nas Terras
+    Cacas, mas cujos números diminuíram. Hoje em dia, muitos bogrílios são andarilhos que preferem a estrada aberta à vida apertada das cidades
+    e à correria da moderna Era das Masmorras.
+  nomes: Dook, Mildy, Gordimus, Tad, Lila, Bolin, Gogamee, Yorpa
+  tamanho:
+  - medium
+  - big
+  pericias:
+    bonus:
+    - realms
+    - athletics
+    - vitality
+    penalidade:
+    - sneak
+    - nimbleness
+    - tinker
+  terras_natais:
+  - The Used T'Be Forest
+  - The Drippy Downs
+  - The Quagmash
+  - River Country
+  - Fleabag County
+  - The Underlands
+  - Scalawag Strand
+  beneficios:
+  - id: wanderer-bogrils
+    nome: Wanderer
+    nome_pt: Andarilho
+    tipo: Cultural
+    texto: Cidades são apertadas demais para muitos bogrílios. Uma vez por sessão, se o PJ rolar um Encontro Arriscado, ele pode rerrolar o Teste
+      de Viagem.
+  - id: deep-breath-bogrils
+    nome: Deep Breath
+    nome_pt: Fôlego Profundo
+    tipo: Ancestral
+    texto: Bogrílios são historicamente um povo de pântanos e rios. O PJ pode prender a respiração por 30 minutos.
+  - id: long-leaper-bogrils
+    nome: Long Leaper
+    nome_pt: Saltador
+    tipo: Ancestral
+    texto: Capaz de saltar como um sapo. O PJ tem Proficiência em Saltar Abismos.
+  peculiaridades:
+  - id: clammy-handshake-bogrils
+    nome: Clammy Handshake
+    nome_pt: Aperto Pegajoso
+    tipo: Ancestral
+    texto: Desagradável para povos menos anfíbios. O PJ sofre –1 de Charme ao conhecer alguém novo.
+  - id: involuntary-ribbit-bogrils
+    nome: Involuntary Ribbit
+    nome_pt: Coaxar Involuntário
+    tipo: Ancestral
+    texto: Jeito infalível de quebrar um silêncio. Solte um coaxado alto num momento inoportuno e silencioso.
+- id: bugbears
+  nome: Bugbears
+  nome_pt: Bugbears
+  fonte: Livro Básico
+  descricao: Os Bugbears são um povo ursino robusto e peludo, oriundo das colinas e montanhas. Geralmente conhecidos por serem fortes de corpo
+    e vontade, frequentemente buscam aventuras para se testar. Culturalmente, os bugbears tendem a ser pessoas pé no chão que trabalham com a
+    terra como fazendeiros e caçadores e não curtem nada mais do que uma boa luta corporal e um belo copo alto de sidra. Só não fique no lado
+    oposto ao deles — o temperamento dos bugbears é lendário.
+  nomes: Sorn, Barquin, Deldrum, Henna, Oggram, Virna, Mags, Hinch
+  tamanho:
+  - big
+  pericias:
+    bonus:
+    - might
+    - wilderness
+    - intimidate
+    penalidade:
+    - sneak
+    - perception
+    - inspire
+  terras_natais:
+  - The Used T'Be Forest
+  - The Drippy Downs
+  - The Quagmash
+  - River Country
+  - Fleabag County
+  beneficios:
+  - id: no-hesitation-bugbears
+    nome: No Hesitation
+    nome_pt: Sem Hesitação
+    tipo: Cultural
+    texto: Muitos bugbears consideram pensar demais uma falta de sabedoria. Uma vez por Combate, ataque primeiro na rodada.
+  - id: rassling-bugbears
+    nome: Rassling
+    nome_pt: Luta Corporal
+    tipo: Cultural
+    texto: Esporte favorito entre os bugbears. O PJ tem Proficiência em todas as formas de Luta Corporal.
+  - id: tanky-bugbears
+    nome: Tanky
+    nome_pt: Parrudo
+    tipo: Ancestral
+    texto: Poucos povos são tão resistentes quanto os bugbears. O PJ ganha +1 de Coragem.
+  peculiaridades:
+  - id: big-temper-bugbears
+    nome: Big Temper
+    nome_pt: Pavio Curto
+    tipo: Cultural
+    texto: Bugbears têm reputação de terem pavio curto. Quando insultado, humilhado ou ameaçado, faça um Teste de Brio ou comece uma briga.
+  - id: big-eater-bugbears
+    nome: Big Eater
+    nome_pt: Comilão
+    tipo: Ancestral
+    texto: Bugbears têm um apetite insaciável. O PJ gasta uma Ração inteira numa rolagem de Dado de Uso de 1 a 4, em vez de 1 a 2.
+- id: imps
+  nome: Imps
+  nome_pt: Diabretes
+  fonte: Livro Básico
+  descricao: Diabretes são pequenas criaturas aladas que foram invocadas e criadas por magia. Hoje em dia, a maioria dos indivíduos que usam magia
+    poderosa são feiticeiros nefastos e bruxas, e os diabretes frequentemente se veem escapando das garras de tais algozes. Os diabretes variam
+    muito em disposição, mas muitos são espertos, senão malandros, que valorizam a liberdade e o entusiasmo. Compartilham sorrisos largos característicos
+    com muitos dentes, pele brilhante e coriácea, asinhas de morcego e pés balançantes de lagarto. Todos os diabretes conseguem pairar com suas
+    asas, mas voar é difícil e cansativo, e não conseguem carregar seu inventário enquanto voam.
+  nomes: Zigglidorglmorkin (ou Ziggy), Mindisnarglfarfen (ou Mindy), Jibblfragldak (ou Jibb), Wendimablcrabbi (ou Wendy), Tigglimurflbeefer (ou
+    Tigg), Bellawistlwisker (ou Bella), Toddermuhjamblewip (ou Todd), Pendltoonhamperwish (ou Penny)
+  tamanho:
+  - small
+  pericias:
+    bonus:
+    - trickery
+    - nimbleness
+    - sneak
+    penalidade:
+    - charm
+    - might
+    - athletics
+  terras_natais:
+  - The Used T'Be Forest
+  - The Drippy Downs
+  - The Quagmash
+  - The Underlands
+  beneficios:
+  - id: imp-speed-imps
+    nome: Imp Speed
+    nome_pt: Velocidade de Diabrete
+    tipo: Ancestral
+    texto: Diabretes podem ser rápidos. Uma vez por Conflito, o PJ pode se Mover com 2 de Velocidade.
+  - id: imp-tricks-imps
+    nome: Imp Tricks
+    nome_pt: Truques de Diabrete
+    tipo: Ancestral
+    texto: 'Diabretes têm truques mágicos. Teste de Trapaça: Uma vez por sessão, o PJ pode criar um disfarce para si ou para um aliado. Embora
+      o disfarce seja mágico, ele é completamente tangível e sua credibilidade varia conforme o resultado do Teste. Curiosamente, se o PJ espirrar,
+      o disfarce se desfaz.'
+  - id: imp-wings-imps
+    nome: Imp Wings
+    nome_pt: Asas de Diabrete
+    tipo: Ancestral
+    texto: Alguns diabretes são voadores mais fortes que outros. O PJ pode carregar metade do seu Inventário máximo enquanto voa.
+  peculiaridades:
+  - id: bad-reputation-imps
+    nome: Bad Reputation
+    nome_pt: Má Reputação
+    tipo: Cultural
+    texto: Por ser frequentemente um familiar de bruxas e algozes, um diabrete às vezes é visto com desconfiança pelo povo simples e tem Deficiência
+      para Parecer Confiável.
+  - id: obsequious-imps
+    nome: Obsequious
+    nome_pt: Obsequioso
+    tipo: Cultural
+    texto: Diabretes às vezes perdem a coragem à sombra de algozes. Testes de Brio sofrem Desvantagem contra Campeões e Adversários Enormes.
+- id: skeletons
+  nome: Skeletons
+  nome_pt: Esqueletos
+  fonte: Livro Básico
+  descricao: Esqueletos sencientes e falantes são extremamente raros. Nas raras ocasiões em que alguém encontra um esqueleto, quase sempre se
+    trata de um lacaio do mal, sem mente e incansável. No entanto, esqueletos que ainda retêm sua alma são como qualquer outro povo (exceto pela
+    camada de pele e o novelo de tripas). Podem não se lembrar de sua vida anterior, mas perseguem desejos e sonhos com fervor. Infelizmente,
+    camponeses e afins tendem a achar qualquer tipo de esqueleto assustador.
+  nomes: 'Esqueletos raramente lembram seus verdadeiros nomes e frequentemente usam apelidos: Rangeira, Esticado, Magrelo, Pelancudo, Graveto,
+    Comprido, Ossos, Molho'
+  tamanho:
+  - small
+  - medium
+  - big
+  pericias:
+    bonus:
+    - lore
+    - intimidate
+    - trickery
+    penalidade:
+    - vitality
+    - inspire
+    - charm
+  terras_natais:
+  - The Underlands
+  beneficios:
+  - id: unfinished-business-skeletons
+    nome: Unfinished Business
+    nome_pt: Assuntos Inacabados
+    tipo: Ancestral
+    texto: Esqueletos frequentemente anseiam por amarrar as pontas soltas de seu passado. O PJ tem uma Missão Pessoal adicional relacionada ao
+      seu passado misterioso.
+  - id: never-hungry-skeletons
+    nome: Never Hungry
+    nome_pt: Nunca com Fome
+    tipo: Ancestral
+    texto: Sem tripas, sem necessidade biológica de comer (embora alguns esqueletos sejam conhecidos por apreciar e insistir no ritual). O PJ
+      não sofre efeitos negativos por não comer.
+  - id: bag-of-bones-skeletons
+    nome: Bag of Bones
+    nome_pt: Saco de Ossos
+    tipo: Ancestral
+    texto: Ser feito de ossos tem suas vantagens. O PJ não pode ser Envenenado e tem +1 de Bloqueio contra Lâminas.
+  peculiaridades:
+  - id: feared-skeletons
+    nome: Feared
+    nome_pt: Temido
+    tipo: Ancestral
+    texto: O povo simples frequentemente teme e não gosta de esqueletos. Esqueletos têm Deficiência em Causar Boas Impressões.
+  - id: brittle-bones-skeletons
+    nome: Brittle Bones
+    nome_pt: Ossos Frágeis
+    tipo: Ancestral
+    texto: Ser feito de ossos tem suas desvantagens. O PJ tem –1 de Coragem e sofre –1 para Resistir a Ferimentos.
+- id: gnomes
+  nome: Gnomes
+  nome_pt: Gnomos
+  fonte: Livro Básico
+  descricao: Gnomos são pequenos seres mágicos que protegem a natureza de perigos, frequentemente habitando árvores e cogumelos gigantes. A maioria
+    dos gnomos vem de Tilin-Vale, a floresta exuberante ao sul do Bosque Denso, mas muitos se aventuram pelo mundo e dedicam suas longas vidas
+    a vigiar a terra. Tendem a ter bom coração e um profundo apreço pela natureza, pelas pessoas e pelos confortos do lar. É raro encontrar um
+    gnomo amargurado que despreza um mundo imperfeito. Gnomos só podem ser da Classe Gnomo.
+  nomes: Linus, Leopold, Nerman, Gandy, Whillamina, Dorotheen, Inga, Charlotte
+  tamanho:
+  - small
+  pericias:
+    bonus:
+    - lore
+    - wilderness
+    - inspire
+    penalidade:
+    - might
+    - intimidate
+    - trickery
+  terras_natais:
+  - The Drippy Downs
+  - The Quagmash
+  - River Country
+  - Fleabag County
+  - The Dingledell
+  beneficios:
+  - id: animal-companion-gnomes
+    nome: Animal Companion
+    nome_pt: Companheiro Animal
+    tipo: Cultural
+    texto: Gnomos mantêm muitos companheiros animais ao longo de suas vidas. O PJ tem um amigo animal minúsculo, como um pássaro canoro, esquilo
+      ou coelho. O animal é comum, mas pode seguir comandos simples.
+  - id: critterspeak-gnomes
+    nome: Critterspeak
+    nome_pt: Fala Bichinha
+    tipo: Ancestral
+    texto: Gnomos têm uma conexão mágica com a natureza. O PJ pode conversar e Negociar com bichos, animais e insetos.
+  - id: great-resolve-gnomes
+    nome: Great Resolve
+    nome_pt: Grande Determinação
+    tipo: Ancestral
+    texto: A vontade de um gnomo é poderosa. Uma vez por sessão, gaste um Ponto de Missão para ganhar Vantagem.
+  peculiaridades:
+  - id: brave-to-a-fault-gnomes
+    nome: Brave to a Fault
+    nome_pt: Corajoso até Demais
+    tipo: Cultural
+    texto: A coragem de um gnomo às vezes pode ser sua perdição. O PJ nunca fugirá de um Conflito antes dos outros.
+  - id: painfully-honest-gnomes
+    nome: Painfully Honest
+    nome_pt: Sincericídio
+    tipo: Cultural
+    texto: Muitos gnomos sentem mal-estar físico quando contam uma mentirinha. O PJ sofre 1d4 de Pavor quando mente.
+- id: goblins
+  nome: Goblins
+  nome_pt: Goblins
+  fonte: Livro Básico
+  descricao: Goblins são um povo de pele em tons de verde, nariz pontudo e dentes afiados, que há muito tempo se pareciam com os pantaneiros antes
+    de se mudarem para o subterrâneo. Os goblins são creditados como os principais arquitetos da Era das Masmorras, que moldou o mundo moderno,
+    para o bem ou para o mal. Muitos tendem a ser diligentes e empreendedores, vendo oportunidades de aventura em cada esquina. Frequentemente
+    valorizam a educação e o aprendizado, conseguir um bom emprego e gastar seu dinheiro suado nas coisas boas da vida (como roupas finas, comida
+    gourmet e espetáculos de comédia pastelão).
+  nomes: Rog, Keef, Frowna, Marj, Skampy, Lloyd, Broomhilda, Blanch
+  tamanho:
+  - small
+  - medium
+  - big
+  pericias:
+    bonus:
+    - perception
+    - tinker
+    - trickery
+    penalidade:
+    - lore
+    - wilderness
+    - inspire
+  terras_natais:
+  - The Used T'Be Forest
+  - The Drippy Downs
+  - The Quagmash
+  - River Country
+  - Fleabag County
+  - The Underlands
+  - Scalawag Strand
+  beneficios:
+  - id: industrious-goblins
+    nome: Industrious
+    nome_pt: Diligente
+    tipo: Cultural
+    texto: Goblins frequentemente estudam arquitetura e construção. O PJ tem Proficiência em Construção e Reparar Estruturas.
+  - id: trade-school-goblins
+    nome: Trade School
+    nome_pt: Escola Técnica
+    tipo: Cultural
+    texto: A maioria dos goblins se matricula numa escola técnica desde jovem. O PJ pode escolher 3 Proficiências de sua Terra Natal em vez de
+      2.
+  - id: undersight-goblins
+    nome: Undersight
+    nome_pt: Visão Subterrânea
+    tipo: Ancestral
+    texto: Viver no subsolo por eras aprimorou a visão dos goblins. O PJ consegue ver claramente coisas no escuro em Curta e Média distância.
+  peculiaridades:
+  - id: fancy-goblins
+    nome: Fancy
+    nome_pt: Esnobe
+    tipo: Cultural
+    texto: Goblins gostam de ostentar seu sucesso. O PJ sempre quer as melhores roupas e a melhor comida. Quando se trata de itens, o PJ frequentemente
+      escolhe estilo em vez de substância.
+  - id: old-grudges-goblins
+    nome: Old Grudges
+    nome_pt: Velhas Rixas
+    tipo: Cultural
+    texto: O caminho para uma boa escola e um bom trabalho é implacável na Era das Masmorras. O PJ tem dois Rivais em sua Biografia e nenhum Aliado.
+- id: mushrums
+  nome: Mushrums
+  nome_pt: Gogomelos
+  fonte: Livro Básico
+  descricao: Os Gogomelos são um povo fungoide com cabeças em forma de cogumelo que variam em tamanho, forma e cor, mas geralmente são mais baixos
+    que humanos. Originários de colônias muito unidas onde os indivíduos podem compartilhar pensamentos telepaticamente entre si, frequentemente
+    falam num tom monótono, agudo e cantado. Como raramente são integrados à sociedade em geral, alguns gogomelos têm dificuldade em interpretar
+    os sinais sociais e entender o humor de outros povos, tendendo a levar as coisas muito ao pé da letra.
+  nomes: Tymbo’zama’gowadax (ou Tymbo), Zona’imbok (ou Zona), Ooda’wunga (ou Ooda), Leeloo’weebaway (ou Leeloo), Myko’morga’megolomungus (ou Myko),
+    Jera’moona (ou Jera), Babo’jeejo (ou Babo), Gabba’zorn (ou Gabba)
+  tamanho:
+  - small
+  - medium
+  pericias:
+    bonus:
+    - wilderness
+    - vitality
+    - sneak
+    penalidade:
+    - realms
+    - charm
+    - trickery
+  terras_natais:
+  - The Underlands
+  - The Quagmash
+  beneficios:
+  - id: multiply-mushrums
+    nome: Multiply
+    nome_pt: Multiplicar
+    tipo: Ancestral
+    texto: 'Cogumelos não perecem por meios normais. Quando o PJ morrer pela primeira vez, ele continua vivo, dividindo-se em dois gogomelos que
+      compartilham a mesma personalidade, pensamentos e motivações. Mecanicamente, o PJ funciona como antes: eles compartilham a Coragem e uma
+      Ação em um Conflito.'
+  - id: telepathy-mushrums
+    nome: Telepathy
+    nome_pt: Telepatia
+    tipo: Ancestral
+    texto: Gogomelos compartilham uma conexão com fungos. O PJ pode se comunicar telepaticamente com todos os fungos e seres fungoides.
+  - id: undersight-mushrums
+    nome: Undersight
+    nome_pt: Visão Subterrânea
+    tipo: Ancestral
+    texto: Os olhos dos gogomelos são adaptados ao escuro. O PJ consegue ver claramente coisas no escuro em Curta e Média distância.
+  peculiaridades:
+  - id: bad-with-money-mushrums
+    nome: Bad With Money
+    nome_pt: Péssimo com Dinheiro
+    tipo: Cultural
+    texto: Colônias de gogomelos não usam dinheiro e não estão acostumadas à frugalidade. Num resultado de Dado de Uso de 1 a 4 (em vez de 1 a
+      2), o PJ gasta a bolsa inteira de Moedas.
+  - id: literal-mind-mushrums
+    nome: Literal Mind
+    nome_pt: Mente Literal
+    tipo: Cultural
+    texto: Gogomelos frequentemente interpretam o significado dos outros povos exatamente pelas palavras que foram usadas. Entenda algo literalmente
+      num momento inoportuno.
+- id: gelatinous-goos
+  nome: Gelatinous Goos
+  nome_pt: Gosmas Gelatinosas
+  fonte: Livro Básico
+  descricao: As Gosmas Gelatinosas são criaturas geleia nativas do núcleo de Eem e são de muitos tamanhos e cores — embora o azul seja o mais
+    comum. São muito maleáveis, capazes de se achatar e se espremer por frestas e suportam temperaturas extremas. Não têm olhos nem boca, mas
+    podem perceber e se expressar mesmo assim, e se alimentam absorvendo comida dentro de seus corpos translúcidos de geleia, decompondo matéria
+    orgânica macia. As gosmas falam sua própria língua única — o Gosmonês — e conseguem entender a Língua do Povo, mas não conseguem falá-la.
+    Como são raras e isoladas, não existe uma cultura forte de gosmas gelatinosas nas Terras Cacas.
+  nomes: Gooey, Squish, Squoop, Florp, Bloog, Gummy, Spunky, Wriggle
+  tamanho:
+  - small
+  - medium
+  pericias:
+    bonus:
+    - search
+    - perception
+    - nimbleness
+    penalidade:
+    - tinker
+    - inspire
+    - mettle
+  terras_natais:
+  - The Underlands
+  beneficios:
+  - id: gem-sniffing-gelatinous-goos
+    nome: Gem Sniffing
+    nome_pt: Faro para Gemas
+    tipo: Ancestral
+    texto: Na natureza, as gosmas gelatinosas procuram gemas e minérios para comer, então são excelentes caçadoras de tesouros. O PJ ganha +1
+      em Caça ao Tesouro.
+  - id: heat-resistant-gelatinous-goos
+    nome: Heat Resistant
+    nome_pt: Resistente ao Calor
+    tipo: Ancestral
+    texto: 'Gosmas não se abalam com o calor do magma derretido. Teste de Vitalidade: Uma vez por sessão, Bloqueie essa quantidade de Pavor de
+      fogo ou calor.'
+  - id: jelly-body-gelatinous-goos
+    nome: Jelly Body
+    nome_pt: Corpo de Geleia
+    tipo: Ancestral
+    texto: 'Os corpos das gosmas gelatinosas são altamente maleáveis e escorregadios. Teste de Vitalidade: Achate-se e esprema-se por frestas
+      e aberturas apertadas. Gosmas gelatinosas também podem secretar uma gosma escorregadia que dura por vários minutos.'
+  peculiaridades:
+  - id: language-barrier-gelatinous-goos
+    nome: Language Barrier
+    nome_pt: Barreira do Idioma
+    tipo: Ancestral
+    texto: Algumas gosmas gelatinosas acham especialmente difícil se virar sem amigos. Quando o PJ está sozinho, sofre Desvantagem ao se comunicar
+      com PNJs.
+  - id: legless-gelatinous-goos
+    nome: Legless
+    nome_pt: Sem Pernas
+    tipo: Ancestral
+    texto: Embora a parte de baixo de uma gosma seja chamada de “pé”, elas não têm pernas. O PJ não ganha nenhum benefício de calçados ou vestimentas
+      para as pernas.
+- id: humans
+  nome: Humans
+  nome_pt: Humanos
+  fonte: Livro Básico
+  descricao: Num mundo de pantaneiros, boblins, goblins e pantalões, um humano às vezes parece um peixe fora d'água. É que não existem muitos
+    deles nas Terras Cacas. Tirando os Batedores Felmog, que são originalmente do extremo norte, a maioria vive em comunidades remotas e leva
+    uma vida modesta como fazendeiros e caçadores. Embora muitos povos em Eem considerem os humanos pouco notáveis, as lendas contam uma história
+    diferente — uma história de reinos dourados, heróis galantes e uma era perdida de maravilhas e conquistas. Mas até a maioria dos humanos já
+    esqueceu essa história antiga.
+  nomes: Coop, Shuke, Percival, Knol, Canta, Gwendolyn, Lyra, Lionen
+  tamanho:
+  - small
+  - medium
+  - big
+  pericias:
+    bonus:
+    - wilderness
+    - vitality
+    - sneak
+    penalidade:
+    - sneak
+    - mettle
+    - realms
+  terras_natais:
+  - The Used T'Be Forest
+  - The Drippy Downs
+  - The Quagmash
+  - River Country
+  - Fleabag County
+  - The Underlands
+  - Scalawag Strand
+  beneficios:
+  - id: self-taught-humans
+    nome: Self-Taught
+    nome_pt: Autodidata
+    tipo: Cultural
+    texto: Vindo frequentemente de lugares remotos, humanos precisam ser versáteis para sobreviver. Transforme duas Perícias com –1 em +0.
+  - id: stories-of-old-humans
+    nome: Stories of Old
+    nome_pt: Histórias Antigas
+    tipo: Cultural
+    texto: Alguns humanos valorizam as velhas histórias de heróis e buscam inspiração nelas em momentos desesperadores. Uma vez por sessão, quando
+      o PJ sofrer Desvantagem num Teste de Perícia, ganhe +1.
+  - id: true-grit-humans
+    nome: True Grit
+    nome_pt: Bravura Indômita
+    tipo: Cultural
+    texto: Humanos suportaram muitas dificuldades desde os dias gloriosos de outrora. O PJ reduz o Pavor em 1 vindo de medo, dano mental e exaustão.
+  peculiaridades:
+  - id: conspicuous-humans
+    nome: Conspicuous
+    nome_pt: Chamativo
+    tipo: Ancestral
+    texto: Humanos são uma visão relativamente rara hoje em dia. O PJ tem Deficiência em Furtividade quando está em Povoados.
+  - id: lost-history-humans
+    nome: Lost History
+    nome_pt: História Perdida
+    tipo: Ancestral
+    texto: A história humana está perdida no tempo e envolta em lendas. O PJ tem –1 em Conhecimento.
+- id: shryms
+  nome: Shryms
+  nome_pt: Muçaros
+  fonte: Livro Básico
+  descricao: Os muçaros são humanoides baixos e peludos que se parecem com musaranhos. Originalmente vindos do reino oriental de Muçara, uma região
+    desértica e inóspita, muitos muçaros migraram para o oeste, para as Terras Cacas, trazendo consigo uma onda de novas e incríveis tecnologias.
+    Na verdade, os muçaros são responsáveis pela invenção da crepitatecnia e da faiscotecnia, e sua cultura frequentemente produz engenheiros
+    e maquinistas habilidosos.
+  nomes: Theodare, Quembly, Shona, Kit, Ferdie, Rooger, Velma, Danathan
+  tamanho:
+  - small
+  - medium
+  pericias:
+    bonus:
+    - realms
+    - tinker
+    - lore
+    penalidade:
+    - perception
+    - search
+    - intimidate
+  terras_natais:
+  - The Used T'Be Forest
+  - The Drippy Downs
+  - The Quagmash
+  - River Country
+  - Fleabag County
+  - The Underlands
+  - Scalawag Strand
+  beneficios:
+  - id: engineer-shryms
+    nome: Engineer
+    nome_pt: Engenheiro
+    tipo: Cultural
+    texto: Muçaros aprendem mecânica e engenharia desde jovens. O PJ tem Proficiência em Mecânica.
+  - id: gadgeteer-shryms
+    nome: Gadgeteer
+    nome_pt: Bugigangueiro
+    tipo: Cultural
+    texto: É comum que muçaros tenham um certo equipamento muito querido. O PJ possui um item ferramenta de 0 a 3 Espaços à sua escolha com um
+      traço Magnífico aleatório.
+  - id: antidotal-blood-shryms
+    nome: Antidotal Blood
+    nome_pt: Sangue Antídoto
+    tipo: Ancestral
+    texto: Após eras em conflito com serpentes do deserto, os muçaros desenvolveram resistência a alguns venenos. O PJ tem Proficiência em Resistir
+      a Veneno.
+  peculiaridades:
+  - id: age-old-fear-shryms
+    nome: Age Old Fear
+    nome_pt: Medo Ancestral
+    tipo: Cultural
+    texto: Muçaros têm uma fobia de cobras que remonta a milhares de anos. O PJ sofre Desvantagem em Testes de Brio contra cobras e Adversários
+      similares a cobras.
+  - id: nearsighted-shryms
+    nome: Nearsighted
+    nome_pt: Míope
+    tipo: Ancestral
+    texto: Muçaros vêm de uma terra empoeirada e de baixa visibilidade. O PJ tem Deficiência em Ver Objetos Distantes.
+- id: wugs
+  nome: Wugs
+  nome_pt: Pantalões
+  fonte: Livro Básico
+  descricao: Os pantalões são os primos grandes e fortes dos pantaneiros, com braços longos e musculosos e pés grandes e chatos. Como carregadores
+    e construtores trabalhadores, os pantalões se tornaram a espinha dorsal da Era das Masmorras. Historicamente, os pantalões deixam suas casas
+    ainda jovens e se estabelecem tarde na vida, escolhendo viver de forma bastante independente. Tendem a ser amigos leais e teimosos e possuem
+    um humor bobo que às vezes é confundido com simplicidade. Na verdade, os pantalões são frequentemente muito intuitivos e difíceis de enganar.
+  nomes: Zug, Moosh, Crag, Teeg, Gora, Mundy, Joody, Pam
+  tamanho:
+  - big
+  pericias:
+    bonus:
+    - might
+    - mettle
+    - athletics
+    penalidade:
+    - search
+    - lore
+    - nimbleness
+  terras_natais:
+  - The Used T'Be Forest
+  - The Drippy Downs
+  - The Quagmash
+  - River Country
+  - Fleabag County
+  - The Underlands
+  - Scalawag Strand
+  beneficios:
+  - id: stubborn-mind-wugs
+    nome: Stubborn Mind
+    nome_pt: Mente Teimosa
+    tipo: Cultural
+    texto: Muitos pantalões enxergam através de palavras bonitas e são difíceis de enganar. O PJ tem Proficiência em Resistir a Charme e Trapaça.
+  - id: buff-wugs
+    nome: Buff
+    nome_pt: Maromba
+    tipo: Ancestral
+    texto: Pantalões são incrivelmente fortes. O PJ tem Proficiência em Levantar Coisas.
+  - id: wide-frame-wugs
+    nome: Wide Frame
+    nome_pt: Estrutura Larga
+    tipo: Ancestral
+    texto: Mais um item ou dois não é problema para um pantalão carregar. O PJ ganha +5 Espaços de Inventário.
+  peculiaridades:
+  - id: strange-sense-of-humor-wugs
+    nome: Strange Sense of Humor
+    nome_pt: Senso de Humor Esquisito
+    tipo: Cultural
+    texto: Pantalões acham graça das coisas mais estranhas. Num momento inoportuno, ria de alguém que não está tentando ser engraçado.
+  - id: big-eater-wugs
+    nome: Big Eater
+    nome_pt: Comilão
+    tipo: Ancestral
+    texto: É preciso muita comida para alimentar um pantalão. O PJ gasta uma Ração inteira numa rolagem de Dado de Uso de 1 a 4, em vez de 1 a
+      2.
+- id: boggarts
+  nome: Boggarts
+  nome_pt: Pantaneiros
+  fonte: Livro Básico
+  descricao: Os pantaneiros são o povo mais espalhado por todas as Terras de Eem e os habitantes originais das Terras Cacas. Eles existem de formas
+    muito diversas, com diferentes tamanhos e cores. Embora tecnicamente da mesma espécie que os goblins, não possuem os característicos dentes
+    afiados e narizes pontudos. Os pantaneiros têm uma história lendária nas Terras Cacas, famosos por seu artesanato em madeira e pedra. A região
+    é rica em costumes, tradições e festividades pantaneiras que são celebradas por muitos outros povos.
+  nomes: Peachie, Danno, Skobert, Wiler, Busky, Gilda, Maud, Dazmina
+  tamanho:
+  - small
+  - medium
+  - big
+  pericias:
+    bonus:
+    - realms
+    - tinker
+    - charm
+    penalidade:
+    - lore
+    - wilderness
+    - trickery
+  terras_natais:
+  - The Used T'Be Forest
+  - The Drippy Downs
+  - The Quagmash
+  - River Country
+  - Fleabag County
+  - The Underlands
+  - Scalawag Strand
+  beneficios:
+  - id: crafty-boggarts
+    nome: Crafty
+    nome_pt: Artesão
+    tipo: Cultural
+    texto: Os pantaneiros têm uma longa tradição de artesanato e construção. Quando o PJ criar algo, reduza o custo de Materiais em 2.
+  - id: haggler-boggarts
+    nome: Haggler
+    nome_pt: Regateador
+    tipo: Cultural
+    texto: É fácil ser enganado nas ruas da cidade, a menos que você saiba pechinchar. Uma vez por sessão, numa rolagem de Dado de Uso de 1 ou
+      2, o PJ não gasta uma bolsa inteira de Moedas.
+  - id: ubiquitous-boggarts
+    nome: Ubiquitous
+    nome_pt: Ubíquo
+    tipo: Ancestral
+    texto: Pantaneiros estão em toda parte e se misturam com muitos Povos, adotando seus costumes. Você pode escolher misturar os Modificadores
+      de Perícia, bem como Benefícios e Peculiaridades Culturais de dois outros Povos em vez de apenas um. Ubíquo não conta para o limite máximo
+      de dois Benefícios.
+  peculiaridades:
+  - id: commoner-boggarts
+    nome: Commoner
+    nome_pt: Povão
+    tipo: Cultural
+    texto: A maioria das pessoas comuns vê nobres e magnatas de alta classe como enfadonhos e desconectados da realidade. O PJ sofre –1 ao Negociar
+      com nobres e PNJs de alta classe.
+  - id: bog-folk-boggarts
+    nome: Bog Folk
+    nome_pt: Povo do Brejo
+    tipo: Cultural
+    texto: Ao contrário dos goblins, os pantaneiros nunca deixaram o brejo para ir às Subterras. O PJ sofre –1 em Testes de Viagem e Exploração
+      em lugares subterrâneos.
+- id: quortles
+  nome: Quortles
+  nome_pt: Torugas
+  fonte: Livro Básico
+  descricao: Os torugas são um pequeno povo tartaruga nativo de rios e áreas alagadiças. Conhecidos por suas carapaças duras e afinidade com alquimia
+    e herbalismo, raramente habitam lugares sem vegetação abundante. Infelizmente, têm uma longa história de guerra com orques, que atacam torugas
+    pacíficos. Mas a maioria dos torugas tende a evitar conflitos e discórdia, valorizando em vez disso a polidez e a hospitalidade — traços que
+    muitos consideram raros na Era das Masmorras.
+  nomes: Sproot, Quoff, Doople, Sheldon, Winkle, Pipli, Spinny, Rondel
+  tamanho:
+  - small
+  pericias:
+    bonus:
+    - charm
+    - search
+    - wilderness
+    penalidade:
+    - athletics
+    - nimbleness
+    - mettle
+  terras_natais:
+  - The Drippy Downs
+  - The Quagmash
+  - River Country
+  - Scalawag Strand
+  beneficios:
+  - id: alchemist-quortles
+    nome: Alchemist
+    nome_pt: Alquimista
+    tipo: Cultural
+    texto: Torugas frequentemente aprendem alquimia desde jovens. O PJ tem Proficiência em Alquimia.
+  - id: deep-breath-quortles
+    nome: Deep Breath
+    nome_pt: Fôlego Profundo
+    tipo: Ancestral
+    texto: Torugas são muito confortáveis na água. O PJ pode prender a respiração por 30 minutos.
+  - id: hard-shell-quortles
+    nome: Hard Shell
+    nome_pt: Carapaça Dura
+    tipo: Ancestral
+    texto: A carapaça do toruga é mais resistente do que parece. O PJ ganha +1 em Bloqueio.
+  peculiaridades:
+  - id: skittish-quortles
+    nome: Skittish
+    nome_pt: Assustadiço
+    tipo: Cultural
+    texto: Entre os torugas, confronto físico é malvisto. O PJ tem –2 de Coragem.
+  - id: slow-footed-quortles
+    nome: Slow-Footed
+    nome_pt: Passo Lento
+    tipo: Ancestral
+    texto: Torugas não são geralmente os melhores corredores. O PJ tem Deficiência em Fugir.

@@ -1,0 +1,215 @@
+id: gnome
+nome: Gnome
+nome_pt: Gnomo
+fonte: Livro Básico
+descricao: Nas Terras de Eem, Gnomos podem parecer fofos e inofensivos, mas são, na verdade, alguns dos seres mais poderosos que existem. Protetores
+  da natureza e cronistas dos costumes antigos, Gnomos são a única Classe que também é o Povo do personagem.
+jogue: Jogue como um Gnomo se você quer usar magia, saber sobre o mundo e sintonizar-se com a natureza.
+coragem:
+  base: 14
+  atributo: vim
+pavor: d8
+beneficios:
+- grupo: Choose a Hat
+  escolha: 1
+  intro: O chapéu de um Gnomo é um dos identificadores mais importantes na sociedade gnômica. A cor do chapéu está intimamente ligada à forma
+    como os Gnomos se veem.
+  itens:
+  - id: spring-hat-green-yellow-pink-or-light-blue
+    nome: Spring Hat (Green, Yellow, Pink, or Light Blue)
+    texto: Uma vez por sessão, conserte um item Mundano.
+  - id: autumn-hat-brown-gold-orange-or-red
+    nome: Autumn Hat (Brown, Gold, Orange, or Red)
+    texto: Uma vez por sessão, mude a cor de algo.
+  - id: winter-hat-dark-blue-purple-grey-or-white
+    nome: Winter Hat (Dark Blue, Purple, Grey, or White)
+    texto: Uma vez por sessão, aqueça algo com seu toque.
+- grupo: Choose a Bane
+  escolha: 1
+  intro: Todo Gnomo aventureiro ganhou um título especial que faz referência à sua maior vitória contra um Adversário específico. No entanto,
+    o título é exibido apenas como uma letra maiúscula. Por exemplo, L. Nerman Fuddle significa Lichmórlia Nerman Fuddle. Os títulos são uma medalha
+    de honra e, como os Gnomos são muito modestos, raramente são compartilhados com outros. Gnomos causam 1d12 de Pavor contra sua Praga e começam
+    com um Rival de Praga adicional de sua Biografia (pág. 74). Escolha uma criatura ou bicho entre os Adversários (pág. 144) ou do Bestiário
+    Vol. 1 para ser a Praga do Gnomo.
+  itens: []
+habilidades:
+  1:
+  - id: chronicler
+    nome: Chronicler
+    nome_pt: Cronista
+    texto: 'Gnomos vivem muito tempo e assumem para si a tarefa de registrar o mundo ao redor. Teste de Conhecimento: Uma vez por sessão, crie
+      um fato histórico, um conhecimento antigo ou uma curiosidade. Ação Instantânea'
+    exemplo:
+      cenario: O Gnomo se vê aprisionado em ruínas antigas por um ettin — que quer comê-lo no almoço!
+      solucao: — Estas ruínas antigas são da nação esquecida de Zym, famosa por suas receitas vegetarianas. O senhor já experimentou alguma, Sr.
+        Ettin?
+  - id: magic-feet
+    nome: Magic Feet
+    nome_pt: Pés Mágicos
+    texto: 'Gnomos são ágeis, sempre um passo à frente de seus inimigos. Teste de Agilidade: Uma vez por sessão, execute um feito acrobático espetacular
+      além das capacidades de uma criatura normal. Ou, uma vez por sessão, rerrole um Teste de Agilidade.'
+  2:
+  - id: forest-friends
+    nome: Forest Friends
+    nome_pt: Amigos Da Floresta
+    texto: 'Gnomos podem falar com todos os animais, considerando-os entre seus amigos mais próximos. Teste de Sobrevivência: Uma vez por sessão,
+      peça ajuda a animais selvagens.'
+  - id: ranger
+    nome: Ranger
+    nome_pt: Patrulheiro
+    texto: 'Gnomos conhecem os ermos de Eem como a palma de seus chapéus. Teste de Sobrevivência: Uma vez por sessão, invente uma propriedade
+      especial de uma planta, criatura, bicho ou rastejante em Eem. Ação Instantânea'
+    exemplo:
+      cenario: Um Parça Leal foi mordido por uma víbora chamuscante.
+      solucao: — Esta raiz-tremedora é um ótimo antídoto para o veneno de víbora chamuscante!
+  3:
+  - id: stoutheart
+    nome: Stoutheart
+    nome_pt: Coração Valente
+    texto: 'Os corações mais valentes mantêm-se firmes diante do perigo. Teste de Brio: Uma vez por Combate, em um 6+, sofra metade do Pavor de
+      um ataque ou Habilidade.'
+  - id: gnomish-fable
+    nome: Gnomish Fable
+    nome_pt: Fábula Gnômica
+    texto: 'Há um velho ditado gnômico: — A fábula revela a falha. Teste de Conhecimento: Uma vez por sessão, crie uma fábula moral ou história
+      para convencer alguém.'
+    exemplo:
+      cenario: Um prefeito pantaneiro teimoso se recusa a ajudar a cidade vizinha após um ataque de bandidos.
+      solucao: — Vou contar ao prefeito uma velha fábula gnômica sobre o pato que não ajudou a minhoca. A moral da história é que o pato acaba
+        virando comida de minhoca no final.
+  4:
+  - id: friendship-puff
+    nome: Friendship Puff
+    nome_pt: Sopro Amigo
+    texto: 'O Gnomo conhece o costume gnômico infalível e antigo de fazer amigos: soprando um dente-de-leão no rosto de alguém. Teste de Conhecimento:
+      Uma vez por sessão, fora de Conflito, torne um PNJ amigável.'
+  - id: log-trick
+    nome: Log Trick
+    nome_pt: Truque Da Tora
+    texto: 'Torne-se um com as árvores. Teste de Trapaça: Uma vez por sessão, transforme um alvo numa pequena tora de madeira por 5 minutos por
+      Nível. O alvo pode ver e ouvir, mas não pode falar. Em Combate, isso dura 1d4 rodadas e o alvo afetado não pode atacar nem ser atacado.'
+  5:
+  - id: dwimmercrafty
+    nome: Dwimmercrafty
+    nome_pt: Sortilegista
+    texto: 'Gnomos são seres naturalmente mágicos e podem lançar pequenos sortilégios (feitiços). Teste de Brio: Uma vez por sessão, lance um
+      truque ou prestidigitação (por exemplo: levitar algo, apagar uma tocha ou desatar um nó).'
+    exemplo:
+      cenario: Os PJs estão escondidos em uma caverna escura quando um guarda fazendo patrulha com uma tocha se aproxima de repente.
+      solucao: O Gnomo estala os dedos prontamente para apagar a tocha do guarda, escurecendo a caverna o suficiente para os PJs fugirem sem serem
+        notados.
+  - id: fie
+    nome: Fie!
+    nome_pt: Fora!
+    texto: 'Exclame o poder da magia e repila as forças do mal! Ataque: Uma vez por Combate, cause 3d6 de Pavor a um Adversário. Com 13+ de Pavor,
+      o Adversário sofre –1 em Ataque e Pavor pelo resto do Combate.'
+  6:
+  - id: illusion
+    nome: Illusion
+    nome_pt: Ilusão
+    texto: 'Uma ilusão enganosa pode ser mais poderosa que uma espada afiada. Teste de Trapaça: Uma vez por sessão, crie uma ilusão simples, auditiva
+      e visual, que dura 1 minuto por Nível. Sendo incorpórea, a ilusão só pode causar Pavor não letal e desaparece após sofrer um Acerto.'
+    exemplo:
+      cenario: Os PJs se escondem atrás de uma árvore, mas é só questão de tempo até o bando de saqueadores orques encontrá-los.
+      solucao: O gnomo cria a ilusão de um troll estrondoso avançando pela floresta na esperança de assustar os orques que se aproximam.
+  - id: arch-rivals
+    nome: Arch Rivals
+    nome_pt: Arquirrivais
+    texto: "Com o tempo, a rivalidade aumenta. Escolha dois benefícios adicionais para a Praga do Gnomo. \x8F Teste de Intimidação: Em um 9+,\
+      \ quaisquer lacaios da Praga fogem ao ver o Gnomo. \x8F Um aliado à escolha também causa 1d12 de Pavor à Praga. \x8F O Gnomo e seus aliados\
+      \ ganham –1 de Defesa contra a Praga."
+  7:
+  - id: friend-whistle
+    nome: Friend Whistle
+    nome_pt: Assovio Amigo
+    texto: 'Poderosos amigos da floresta atendem ao assovio do Gnomo. Teste de Sobrevivência: Uma vez por sessão, invoque o amigo mágico mais
+      próximo para ajudar: 1–2 Um Intruso Errante hostil! 3–5 Ninguém responde. 6–8 Um Unicórnio angustiado, que só ajuda após o Gnomo completar
+      uma tarefa ou Encontro Aleatório. 9–11 Um pardal-sprite que oferece ajuda ou conselho. 12+ Um poderoso Unicórnio, que ajuda o Gnomo em qualquer
+      tarefa ou o carrega para qualquer local na mesma região.'
+  - id: gnomish-intuition
+    nome: Gnomish Intuition
+    nome_pt: Intuição Gnômica
+    texto: 'Gnomos são muito perceptivos e muitas vezes sabem o que mexe com as pessoas. Teste de Percepção: Uma vez por sessão, invente um motivo
+      ou desejo dentro de um PNJ presente. Ação Instantânea'
+    exemplo:
+      cenario: Um troll rabugento não deixa o grupo atravessar uma ponte.
+      solucao: — Parece que o troll está rabugento porque ninguém nunca pergunta como ele está. Ele só quer ser realmente visto.
+  8:
+  - id: animate
+    nome: Animate
+    nome_pt: Animar
+    texto: 'Com uma pitada de magia, o Gnomo pode fazer objetos ganharem vida. Teste de Brio: Uma vez por sessão, anime um objeto inanimado, que
+      ganha membros cartunescos para se locomover e segurar coisas. Ele não pode falar nem lutar em Combate, mas segue os comandos do Gnomo pelo
+      resto da sessão.'
+  - id: rejuvenate
+    nome: Rejuvenate
+    nome_pt: Rejuvenescer
+    texto: O toque do Gnomo é restaurador. Uma vez por sessão, fora de Conflito, toque alguém para curar 1d12 + Nível de Coragem.
+  9:
+  - id: tame-critter
+    nome: Tame Critter
+    nome_pt: Domar Bichinho
+    texto: 'Até os bichos mais rabugentos podem simpatizar com um Gnomo. Teste de Sobrevivência (Desvantagem em Conflito): Uma vez por sessão,
+      o Gnomo pode domar um bicho que encontrar para acompanhá-lo pelo resto da sessão: 1–2 O bicho ataca! 3–5 O bicho fica arisco e defensivo.
+      6–8 Dome um Capanga. 9–11 Dome um Bruto ou Capanga. 12+ Dome um Campeão, Bruto ou Capanga.'
+  - id: magician
+    nome: Magician
+    nome_pt: Mago
+    texto: 'O Gnomo pode invocar poderosos sortilégios como os magos de antigamente. Teste de Brio: Uma vez por sessão, lance um feitiço para
+      fazer coisas como evocar um raio, ficar invisível, voar e outros efeitos igualmente potentes. Feitiços são limitados apenas pela imaginação,
+      mas a intenção do feitiço deve ser claramente declarada. Os feitiços nunca causam Pavor a Adversários, mas podem causar dano narrativamente.'
+  10:
+  - id: rainbow-brigade
+    nome: Rainbow Brigade
+    nome_pt: Brigada Arco-Íris
+    texto: "O Gnomo se torna um membro da Brigada Arco-Íris, a famosa força de defesa gnômica, e empunha um escudo Mágico. Uma vez por sessão,\
+      \ escolha uma das seguintes opções: \x8F Um cervo mágico emerge do escudo. Pode carregar até cinco PJs. Uma vez por Combate, pode pisotear\
+      \ inimigos, causando 1d10 de Pavor a 1d6 Adversários. \x8F Uma poderosa explosão de energia arco-íris pacifica todas as criaturas e bichos\
+      \ hostis em Média distância (exceto mortos-vivos) por 10 minutos. \x8F Quando sofrer um Acerto, não sofra Pavor, e o escudo reflete o Pavor\
+      \ de volta ao atacante."
+  - id: magic-forge
+    nome: Magic Forge
+    nome_pt: Forja Mágica
+    texto: 'O Gnomo aprendeu a imbuir itens com magia. Teste de Gambiarra: Forje um item Mágico (pág. 100) e trabalhe com o Mestre para dar vida
+      à ideia.'
+historia:
+  biografia_pergunta: O que você estava fazendo nos últimos cem anos?
+  biografia:
+  - Terminando um manuscrito de vários volumes sobre um assunto esotérico.
+  - Replantando árvores na Já Foiresta antes que a tarefa se tornasse impossível.
+  - Procurando um relicário de tesouros perdidos, mas a pista esfriou.
+  - Treinando para servir na Brigada Arco-Íris gnômica, mas encontrei outra vocação.
+  - Vivendo pacificamente em Tilin-Vale quando recebi notícias de tempos conturbados pela frente.
+  - Vigiando um pequeno pedaço de terra, cuidando das plantas e animais.
+  aliado: Talvez um erudito estudioso, uma criatura da floresta ou um sábio xamã.
+  rival: Talvez uma bruxa, um trapaceiro kobold ou um feiticeiro Felmog.
+  ideais:
+  - Trazer à tona o que há de bom em alguém.
+  - Ajudar alguém perdido ou ferido.
+  - Derrotar um Adversário maligno ou ínfero.
+  - Aprender algo sobre uma sabedoria antiga.
+  - Inspirar alguém a mudar de vida e abandonar maus hábitos.
+  - Arriscar a vida para salvar um animal ou preservar a natureza.
+  defeitos:
+  - Dizer a verdade quando é muito inconveniente.
+  - Confiar em alguém duvidoso.
+  - Dar mais do que posso me permitir, em meu próprio prejuízo.
+  - Buscar conhecimento a qualquer custo.
+  - Meter o nariz onde não é chamado.
+  - Agir como se fosse superior a alguém.
+  missoes:
+  - Defender ________ da destruição certa pelas mãos de ________.
+  - Aprender o conhecimento esquecido de ________ e compartilhá-lo com o mundo.
+  - Banir ________ e seu mal das Terras de Eem.
+  - Construir um novo ________ para o povo que não tem um.
+  - Ajudar os ________ a superar seu enorme desafio.
+  - Restaurar ________ a um estado de paz e prosperidade.
+  relacionamentos:
+  - ________ e eu estamos ligados por um Sopro Amigo, o que significa que somos amigos para a vida toda, não importa o que aconteça.
+  - ________ sempre conta comigo para tirá-lo das enrascadas, mas ele precisa ser mais cauteloso.
+  - Observei ________ crescer de longe, e agora é minha hora de orientá-lo.
+  - Depois que tentaram me roubar, convidei ________ para uma refeição quente e um lugar para descansar.
+  - Há uma sombra pairando sobre ________ e pretendo iluminar seu caminho.
+  - ________ e eu passamos horas discutindo sobre literatura, chá e narcisos.
+  - ________ é um malandro, mas até agora conquistou minha confiança.
+  - ________ acredita que não há mais bem no mundo, mas vou provar que está errado.

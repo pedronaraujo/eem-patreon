@@ -1,0 +1,251 @@
+id: bard
+nome: Bard
+nome_pt: Bardo
+fonte: Livro Básico
+descricao: Músicos de voz doce, contadores de histórias eloquentes e curandeiros de corações, Bardos sentem-se mais em casa conversando, enganando
+  e inspirando do que trocando aço com Adversários.
+jogue: Jogue com um Bardo se você quer ser carismático, criativo e o curandeiro do grupo.
+coragem:
+  base: 12
+  atributo: vim
+pavor: d4
+beneficios:
+- grupo: The Bard's Music
+  escolha: todos
+  intro: 'Todo Bardo compartilha os dois Benefícios a seguir:'
+  itens:
+  - id: invigorate
+    nome: Invigorate
+    texto: Vigorar é o termo que o Bardo usa para curar Coragem com sua música. Duas vezes por sessão, quando fora de Conflito, o Bardo pode Vigorar
+      um alvo, recuperando 1d6 de Coragem.
+  - id: battle-songs
+    nome: Battle Songs
+    texto: A música do Bardo também pode ser épica e emocionante, criando uma ótima trilha sonora para a luta. Durante Combate, o instrumento
+      do Bardo conta como uma arma à distância e causa Pavor não letal que não pode ser Bloqueado por armadura.
+- grupo: Choose an Instrument
+  escolha: 1
+  intro: Bardos podem usar qualquer instrumento, mas começam o jogo sendo excepcionais com um tipo específico.
+  itens:
+  - id: string-instrument
+    nome: String Instrument
+    texto: Vigorar cura +1 de Coragem.
+  - id: percussion-instrument
+    nome: Percussion Instrument
+    texto: Garante +1 de Pavor.
+  - id: brass-woodwind-instrument
+    nome: Brass/Woodwind Instrument
+    texto: Uma vez por sessão, ganha Vantagem em um Teste para Inspirar.
+- grupo: Choose a Talent
+  escolha: 1
+  intro: Todo Bardo é excepcional em uma faceta das artes performáticas.
+  itens:
+  - id: musician
+    nome: Musician
+    texto: Ganha Vantagem em rolagens de Vigorar.
+  - id: storyteller
+    nome: Storyteller
+    texto: Uma vez por sessão, após o Bardo contar uma história, todos os aliados que ouvirem recuperam um Ponto de Missão.
+  - id: performer
+    nome: Performer
+    texto: Escolha duas Proficiências entre Atuação, Imitação, Dança e Acrobacia.
+habilidades:
+  1:
+  - id: narrator
+    nome: Narrator
+    nome_pt: Narrador
+    texto: 'Os Bardos tendem a cantar sobre a ação ao seu redor. Teste de Inspirar: Uma vez por sessão, narre um desfecho desejado para uma única
+      ação ou situação, começando com a frase “E então…” (com um bônus de +1 se rimar), para fazê-lo acontecer. Esta Habilidade não pode afetar
+      Combate ou resolver instantaneamente algo muito complicado; o Mestre deve aplicar a regra de Resultado Limitado se for usada de forma muito
+      ampla.'
+    exemplo:
+      cenario: Um companheiro está preso do outro lado de um abismo profundo.
+      solucao: — E então… Zé deu um salto como um veado. Num instante ele estava lá, e agora está aqui do meu lado!
+  - id: little-ditty
+    nome: Little Ditty
+    nome_pt: Cantiga
+    texto: 'Cante uma cançãozinha para levantar o ânimo de todos. Teste de Inspirar: Uma vez por sessão, fora de Conflito, Vigore todos os aliados
+      em uma quantidade de Coragem igual ao Teste de Inspirar.'
+    exemplo:
+      cenario: Kiri rola um 7 no dado e soma +1 de Inspirar, obtendo 8 no Teste. O instrumento de cordas aumenta a cura em +1, então seus amigos
+        recuperam 9 de Coragem.
+      solucao: ''
+  2:
+  - id: good-news
+    nome: Good News
+    nome_pt: Boas-Novas
+    texto: 'O Bardo sempre sabe das últimas e melhores novidades de todas as terras. Teste de Terras: Uma vez por sessão, crie um rumor ou notícia
+      positiva sobre uma pessoa, lugar ou coisa. Ação Instantânea'
+    exemplo:
+      cenario: Dizem ao Bardo para procurar o velho eremita rabugento do Penhasco do Troll, que ajudará na missão deles — se for persuadido.
+      solucao: — Ouvi dizer que o eremita é louco por torta de amora!
+  - id: gossip
+    nome: Gossip
+    nome_pt: Fofoca
+    texto: 'Os Bardos sabem das fofocas mais indiscretas e dos rumores mais quentes. Teste de Terras: Uma vez por sessão, crie um rumor ou notícia
+      negativa sobre uma pessoa, lugar ou coisa. Ação Instantânea'
+    exemplo:
+      cenario: O prefeito de Malandrópolis voltou atrás no pagamento acordado ao grupo.
+      solucao: — Sabe, ouvi dizer que o prefeito de Malandrópolis fraudou a eleição! Seria uma pena se todo mundo descobrisse.
+  3:
+  - id: rally
+    nome: Rally
+    nome_pt: Reagrupar
+    texto: Cante uma canção de esperança e bravura, encorajando alguém em batalha. Uma vez por Combate, Vigore um alvo em 1d6 de Coragem. Pelas
+      2 rodadas seguintes, ele é Vigorado em mais 1d6 de Coragem. Além disso, sempre que o Bardo causar Pavor com seu instrumento, Vigore um aliado
+      em 1 de Coragem.
+  - id: swashbuckler
+    nome: Swashbuckler
+    nome_pt: Zaragateiro
+    texto: 'O Bardo tem faro para aventura. Teste de Percepção: Uma vez por sessão, invente uma característica ou objeto vantajoso dentro da distância
+      visual. Ação Instantânea'
+    exemplo:
+      cenario: O Bardo está encurralado por guardas do castelo em uma sacada alta.
+      solucao: 'Em vez de perguntar ao Mestre se “Tem um lustre em que eu possa me balançar?”, o jogador simplesmente diz: — Vou balançar naquele
+        lustre ali!'
+  4:
+  - id: ode
+    nome: Ode
+    nome_pt: Ode
+    texto: "Cante os elogios de um aliado. Teste de Inspirar: Duas vezes por sessão, num 6+, escolha uma das seguintes opções para um aliado:\
+      \ \x8F Rerrole uma rolagem. \x8F Ganhe +1 de Ataque ou –2 de Defesa por uma rodada de Combate. \x8F Vigore 1d6 de Coragem."
+  - id: fast-friends
+    nome: Fast Friends
+    nome_pt: Amizade Instantânea
+    texto: 'Os Bardos têm um jeito que faz os outros se aproximarem. Teste de Charme: Uma vez por sessão, instantaneamente fique amigo de um PNJ
+      fora de Conflito.'
+    exemplo:
+      cenario: Seria muito útil se o juiz mal-humorado ficasse do lado dos PJs.
+      solucao: — Olha só, mas que chapéu grande e lindo! Emoldura perfeitamente suas feições marcantes.
+  5:
+  - id: famous
+    nome: Famous
+    nome_pt: Famoso
+    texto: 'Os Bardos são conhecidos por toda parte nas terras. Teste de Charme: Uma vez por sessão, invente algo que um PNJ já ouviu falar sobre
+      o Bardo.'
+    exemplo:
+      cenario: O Mestre-de-Obras não está impressionado e se recusa a contratar o Bardo para uma missão.
+      solucao: — Ah, é? Pois saiba que eu ganhei o concurso anual de comer tortas do Condado Pulguento — duas vezes!
+  - id: troupe
+    nome: Troupe
+    nome_pt: Trupe
+    texto: 'O Bardo já se apresentou por todas as terras, estabelecendo uma rede de colegas artistas. Teste de Terras: Uma vez por sessão, recrute
+      a ajuda de um bardo PNJ, uma trupe de bardos ou qualquer pessoa ligada ao meio artístico.'
+  6:
+  - id: witty-repartee
+    nome: Witty Repartee
+    nome_pt: Na Ponta Da Língua
+    texto: 'O Bardo tem um jeito com as palavras que muitas vezes lhe dá segundas chances. Uma vez por sessão, se um Adversário tem Negociar 0,
+      tente Negociar com ele novamente (limite de uma vez por Adversário). Teste de Charme: Uma vez por Combate, solte uma piada para atrapalhar
+      um Adversário que esteja atacando até Longa distância. Em um 6+, o Ataque do Adversário sofre Desvantagem.'
+    exemplo:
+      cenario: O troll da ponte está suficientemente enfurecido e prestes a atacar!
+      solucao: — Desculpa interromper, mas essa gravata é simplesmente horrível…
+  - id: campfire-songs
+    nome: Campfire Songs
+    nome_pt: Canções De Acampamento
+    texto: "A música do Bardo anima qualquer acampamento, alegrando o humor de todos ao redor. Teste de Charme: Uma vez por sessão, em um 6 a\
+      \ 8, escolha 1 opção abaixo. Em um 9 a 11, escolha duas. Num 12+, receba todas as três: \x8F Um aliado pode remover uma Condição (exceto\
+      \ Envenenado ou Ferido) após se alimentar e descansar. \x8F Todos os aliados recuperam [Nível] de Coragem após se alimentar e descansar.\
+      \ \x8F Em vez de alguém perigoso, um Intruso Errante de disposição amigável visita o acampamento."
+  7:
+  - id: face-melt
+    nome: Face Melt
+    nome_pt: Pestana
+    texto: 'O poder de uma performance intensa e virtuosa não é algo com que se brinca. Teste de Intimidação: Uma vez por Combate, em um 6+, cause
+      4d4 de Pavor a um Adversário.'
+  - id: epic-solo
+    nome: Epic Solo
+    nome_pt: Solo Épico
+    texto: "O talento musical do Bardo atrai uma boa multidão. Uma vez por sessão, escolha uma das seguintes opções: \x8F Fora de Conflito, distraia\
+      \ automaticamente um PNJ ou um grupo de Capangas. \x8F Durante um Conflito, faça um Teste de Charme: • em um 6+, distraia 1d6 Capangas.\
+      \ • em um 9+, distraia um Bruto. A plateia permanece distraída pela performance magistral do Bardo desde que não seja perturbada, atacada\
+      \ ou sofra Pavor e o Bardo não seja interrompido. O Bardo deve gastar cada rodada continuando seu Solo Épico para que os efeitos persistam."
+  8:
+  - id: relic-of-old
+    nome: Relic of Old
+    nome_pt: Relíquia Das Antigas
+    texto: "O Bardo é um amante da história e de artefatos antigos. Ganhe +1 em Caça ao Tesouro. Teste de Conhecimento: Uma vez por sessão, em\
+      \ um 6+, escolha uma das seguintes melhorias de item ao identificar um item Mágico ou Relíquia: \x8F “Uma vez por sessão” se torna “duas\
+      \ vezes por sessão”. \x8F +10 Cargas \x8F +2 de Coragem \x8F +2 de Pavor a uma arma \x8F +1 de Ataque a uma arma \x8F –1 de Defesa a uma\
+      \ peça de armadura"
+  - id: glory-shout
+    nome: Glory Shout
+    nome_pt: Grito De Glória
+    texto: Cante a glória e o valor de um companheiro em batalha. Uma vez por Combate, escolha um aliado que causa o dobro de Pavor por 2 rodadas.
+  9:
+  - id: invigorating-presence
+    nome: Invigorating Presence
+    nome_pt: Presença Vigorante
+    texto: A mera presença do Bardo é inspiradora e reconfortante. Vigorar cura +1 de Coragem. Qualquer aliado que precise Desafiar a Morte na
+      presença do Bardo ganha +1 no Teste. A cada sessão, Vigore o grupo inteiro em 2d6 de Coragem.
+  - id: song-of-old
+    nome: Song of Old
+    nome_pt: Canção Das Antigas
+    texto: 'O cérebro do Bardo é um catálogo de velhas canções e baladas. Teste de Conhecimento: Invente uma canção antiga e seu assunto, então
+      relacione-a à situação atual para ajudar a resolver um problema ou convencer um PNJ.'
+    exemplo:
+      cenario: O Bardo encontra um labirinto sem saber para onde ir.
+      solucao: — Isso me lembra aquele velho sucesso, Randor e o Labirinto, no qual Dandor Randor navega por um labirinto impossível seguindo
+        os cogumelos!
+  10:
+  - id: songweaver
+    nome: Songweaver
+    nome_pt: Tece-Cantos
+    texto: 'Quem ouve as canções do Bardo as sente profundamente. Teste de Inspirar: Uma vez por sessão, faça um PNJ, criatura ou multidão sentir
+      profundamente uma emoção à sua escolha. Isso pode pacificar hordas enfurecidas, incitar um motim ou fazer um algoz sentir remorso.'
+    exemplo:
+      cenario: Um dragão descontente se recusa a sair de sua caverna e ajudar a espantar a ameaça dos serpentios. O mundo está condenado de qualquer
+        jeito, diz ele.
+      solucao: — Vou tocar uma canção que fala de tempos passados e esperança perdida. Quero que o dragão sinta culpa.
+  - id: bard-s-tale
+    nome: Bard's Tale
+    nome_pt: O Conto Do Bardo
+    texto: 'As histórias do Bardo amarram tudo de forma organizada e caprichada, fazendo parecer que os eventos foram fáceis. Teste de Conhecimento:
+      Uma vez por sessão, quando uma cena termina, transporte o grupo para a próxima cena contando uma breve história sobre como eles chegaram
+      lá, começando com “E assim foi…”. Isso não pode ser usado para viajar para muito longe ou pular partes importantes do jogo, mas emoldura
+      a próxima cena, simplificando detalhes e logística.'
+    exemplo:
+      cenario: Os PJs descobrem que a princesa comparecerá ao baile de máscaras — a oportunidade perfeita para cair em suas graças.
+      solucao: — E assim foi que nós nos infiltramos no baile com máscaras e fantasias, conversamos com nobres, até que me vi dançando com a própria
+        princesa!
+historia:
+  biografia_pergunta: Como você foi inspirado a se tornar um Bardo?
+  biografia:
+  - Uma trupe itinerante de bardos sempre visitava minha cidade natal.
+  - Encontrei um misterioso andarilho de voz melodiosa que me marcou profundamente.
+  - Encontrei um velho instrumento abandonado numa pilha de lixo.
+  - Meus pais músicos incutiram em mim o amor pela música e pela alegria desde pequeno.
+  - Quando criança, entrei escondido numa peça de teatro e sonhei em subir no palco um dia.
+  - Não foi fácil. A música era proibida, mas eu praticava secretamente toda noite.
+  aliado: Talvez um antigo membro da trupe, um charlatão amigável ou um velho amor.
+  rival: Talvez um artista rival, um amante rejeitado ou um nobre rancoroso.
+  ideais:
+  - Aprender ou contar uma história antiga.
+  - Dar esperança a alguém.
+  - Conquistar um novo fã.
+  - Executar um plano complicado.
+  - Aliviar uma situação tensa com humor.
+  - Incentivar a criatividade de alguém.
+  defeitos:
+  - Distrair-se num momento inoportuno.
+  - Deixar o ciúme me vencer.
+  - Apaixonar-se por um PNJ.
+  - Insultar um PNJ importante.
+  - Deixar escapar um segredo.
+  - Falar algo sem pensar.
+  missoes:
+  - Descobrir a verdade sobre ________ e compartilhála com o mundo.
+  - Inspirar o povo de ________ a lutar contra ________.
+  - Viajar para ________ e aprender seus contos esquecidos.
+  - Contar a história de ________ para o mundo todo ouvir.
+  - Encontrar ________, que se pensava perdido para sempre.
+  - Finalmente escapar da minha vida anterior de ________ e me tornar um herói.
+  relacionamentos:
+  - ________ é o único que realmente entende minha genialidade.
+  - ________ é ótimo na briga, mas precisa aprender a relaxar de vez em quando.
+  - ________ pode ser crítico e rude, mas sempre ouve em silêncio minhas histórias.
+  - ________ e eu temos muito em comum… nós dois gostamos de arrumar confusão!
+  - ________ não sabe cantar uma melodia nem para salvar a própria vida, mas salvou a minha quando importava.
+  - ________ está sempre ali para dar conselhos sábios, mas às vezes enche um pouco o saco.
+  - Percebo que ________ não gosta muito de mim, mas meu charme irresistível vai derrubar suas defesas!
+  - ________ e eu já fomos mais que amigos, mas juro que não gosto mais dele/dela assim.

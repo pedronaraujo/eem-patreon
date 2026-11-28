@@ -1,0 +1,301 @@
+terras_natais:
+- id: the-drippy-downs
+  nome: The Drippy Downs
+  nome_pt: As Colinas Pingantes
+  descricao: PJs daqui cresceram perto das colinas onduladas e nebulosas e das pradarias que fazem fronteira com o Bosque Denso. Provavelmente
+    amam a natureza e a liberdade de vagar pelos ermos onde o povo das fadas ainda habita.
+  proficiencias:
+  - Conhecimento de Fadas
+  - Caça
+  - Escalar
+  - Saltar
+  - Culinária
+  - Luta Corporal
+  espacos: 12
+  equipamento:
+  - nome: Armadilha de Urso
+    espacos: 2
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.5HO4W1T8MiVBIaqb
+  - nome: Saco de Dormir
+    espacos: 1
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.jbd5b6eODrJkTO73
+  - nome: Cantil
+    espacos: 1
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.7TO59SLlkrOP1bWW
+  - nome: Faca
+    espacos: 1
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.ObEClNO3nx8Sz1mM
+  - nome: Rações Normais
+    espacos: 1
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.s8OFbo4rydzfWwbF
+  - nome: Guarda-chuva
+    espacos: 2
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.gkVcp8HzdzoGDGlC
+  - nome: Bengala
+    espacos: 2
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.OmOZr1Q9Qh7zzicD
+  - nome: Utensílios de Cozinha
+    espacos: 2
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.Q00resp94JdTM1Am
+- id: fleabag-county
+  nome: Fleabag County
+  nome_pt: Condado Pulguento
+  descricao: PJs daqui são moradores de cidades ou vilas, vindos da região mais populosa das Terras Cacas. Estão acostumados a lidar com multidões,
+    chaminés enegrecidas e a vida urbana agitada.
+  proficiencias:
+  - Conhecimento de Cidade
+  - Misturar-se à Multidão
+  - Esportes
+  - Burocracia
+  - Equitação
+  - Escrita
+  espacos: 5
+  equipamento:
+  - nome: Revista em Quadrinhos [valiosa]
+    espacos: 0
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.B5w2Ubm0te3vfBf9
+  - nome: Papel e Caneta
+    espacos: 0
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.SdQ5bYaiAorkfleF
+  - nome: Bolsa de Moedas de Cobre
+    espacos: 0
+  - nome: Abridor de Latas
+    espacos: 1
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.ubojn2jAG9TFiooR
+  - nome: Cantil
+    espacos: 1
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.7TO59SLlkrOP1bWW
+  - nome: Muda de Roupas Finas
+    espacos: 1
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.ixnZK7Hn03ufIrhL
+  - nome: Espelho
+    espacos: 1
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.M0Aa8hm2xwaQ9b5h
+  - nome: Rações de Qualidade
+    espacos: 1
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.nlWL4wK3dfZFWGhY
+- id: the-quagmash
+  nome: The Quagmash
+  nome_pt: O Lamaçal
+  descricao: PJs daqui cresceram em algum lugar no vasto e selvagem pântano, repleto de todos os tipos de flora e fauna. Provavelmente foram criados
+    num pequeno povoado isolado, vivendo uma infância bastante solitária, longe de toda a agitação da vida na cidade ou na vila.
+  proficiencias:
+  - Conhecimento de Pântano
+  - Nadar
+  - Pescar
+  - Domar Jacaré
+  - Coletar Ervas
+  espacos: 11
+  equipamento:
+  - nome: Repelente de Insetos
+    espacos: 0
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.IpzFQFSJ6yenGL9e
+  - nome: Cantil
+    espacos: 1
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.7TO59SLlkrOP1bWW
+  - nome: Balde de Isca
+    espacos: 2
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.aFQN98G0sqLtAdyO
+  - nome: Rações Normais
+    espacos: 1
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.s8OFbo4rydzfWwbF
+  - nome: Tocha
+    espacos: 1
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.3qSzvsqF6EqkD7py
+  - nome: Vara de Pescar
+    espacos: 2
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.V0z2Fzd3nukdYmmO
+  - nome: Rede
+    espacos: 2
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.nEXt7ouShPAQoBze
+  - nome: Kit de Alquimia
+    espacos: 2
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.4Szwz9Rv1QNYFtp4
+- id: river-country
+  nome: River Country
+  nome_pt: Terras Fluviais
+  descricao: PJs daqui cresceram perto da água, em meio a uma imensa rede de rios, lagos, riachos e córregos. Se queriam visitar um amigo ou ir
+    ao mercado, pegavam um barco fluvial. Também tinham que lidar com a presença onipotente da Patrulha Fluvial, e provavelmente aprenderam a
+    escapar de sua vigília sempre atenta.
+  proficiencias:
+  - Conhecimento dos Rios
+  - Nadar
+  - Canoagem
+  - Jogo de Azar
+  - Contrabandear
+  - Pescar
+  espacos: 9
+  equipamento:
+  - nome: Baralho
+    espacos: 0
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.ME4MCr6hp0I9TJFP
+  - nome: Isca e Anzol
+    espacos: 1
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.Ik3jWyvftKQugfBz
+  - nome: Berrante
+    espacos: 1
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.Bl4bAIc6IwGdQIcA
+  - nome: Rações Normais
+    espacos: 1
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.s8OFbo4rydzfWwbF
+  - nome: Sobretudo com Bolsos Ocultos
+    espacos: 1
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.V98WGZUbEw0CBt1h
+  - nome: Odre d'Água
+    espacos: 1
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.SxPoIRdN08XFwT1q
+  - nome: Corda de 15 m
+    espacos: 2
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.uX2edB0ATc7PWEUq
+  - nome: Vara de Pescar
+    espacos: 2
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.V0z2Fzd3nukdYmmO
+- id: scalawag-strand
+  nome: Scalawag Strand
+  nome_pt: Costa Dos Velhacos
+  descricao: PJs daqui cresceram nas costas selvagens entre pescadores, marinheiros, piratas e todo tipo de povo do mar. Provavelmente se sentem
+    mais em casa na água do que na terra, preferindo o ar fresco e cortante e os céus abertos.
+  proficiencias:
+  - Conhecimento Oceânico
+  - Cantigas de Marinheiro
+  - Pescar
+  - Navegar
+  - Nadar
+  - Conhecimento de Tesouros
+  espacos: 8
+  equipamento:
+  - nome: Bússola
+    espacos: 0
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.rQPbv5q9MZNg2egp
+  - nome: Arpéu
+    espacos: 1
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.lcn2nVZNMnBvSlFN
+  - nome: Faca
+    espacos: 1
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.ObEClNO3nx8Sz1mM
+  - nome: Rações Normais
+    espacos: 1
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.s8OFbo4rydzfWwbF
+  - nome: Velho Mapa [valioso]
+    espacos: 0
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.w0DwYzZrfZFW6OZA
+  - nome: Odre d'Água
+    espacos: 1
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.SxPoIRdN08XFwT1q
+  - nome: Corda de 15 m
+    espacos: 2
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.uX2edB0ATc7PWEUq
+  - nome: Vara de Pescar
+    espacos: 2
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.V0z2Fzd3nukdYmmO
+- id: the-used-t-be-forest
+  nome: The Used T'Be Forest
+  nome_pt: Já Foiresta
+  descricao: PJs daqui cresceram num terreno baldio desolado de terra rachada e tocos de árvores. O som constante de perfuratrizes e serras elétricas
+    provavelmente os acordava cada manhã e os embalava cada noite. São de origem trabalhadora, gente que labuta em serrarias, pedreiras e minas.
+  proficiencias:
+  - Mineração
+  - Carpintaria
+  - Reparos
+  - Caça
+  - Burocracia
+  espacos: 8
+  equipamento:
+  - nome: Isqueiro
+    espacos: 0
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.zlvwL6uelic39VPi
+  - nome: Saco de Dormir
+    espacos: 1
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.jbd5b6eODrJkTO73
+  - nome: Cantil
+    espacos: 1
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.7TO59SLlkrOP1bWW
+  - nome: Lamparina
+    espacos: 1
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.CZY6n6CODAWhxCw2
+  - nome: Rações Normais
+    espacos: 1
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.s8OFbo4rydzfWwbF
+  - nome: Serra
+    espacos: 1
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.mQ00aWfrFjuzarqx
+  - nome: Cartucho de Dinamite
+    espacos: 1
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.A2uZUHDWafdnKw8k
+  - nome: Ferramentas de Manufatura
+    espacos: 2
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.b11na1rUiA3GOuyZ
+- id: the-dingledell
+  nome: The Dingledell
+  nome_pt: O Tilin-Vale
+  descricao: PJs daqui são moradores da floresta, dos bosques orvalhados, verdes e salpicados de luz de Tilin-Vale, localizados a oeste das Terras
+    Cacas. Estão acostumados ao suspiro silencioso das árvores ao vento e ao piar e chilrear dos animais.
+  proficiencias:
+  - História Antiga
+  - Coletar Ervas
+  - Trato com Animais
+  - Culinária
+  - Escrita
+  espacos: 9
+  equipamento:
+  - nome: Apito
+    espacos: 0
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.lAwU53zq7yLwfLw1
+  - nome: Ração Animal
+    espacos: 1
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.8CjiX26x7hwouoHi
+  - nome: Saco de Dormir
+    espacos: 1
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.jbd5b6eODrJkTO73
+  - nome: Rações Gourmet
+    espacos: 1
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.oCKsYizV5jFWsIJ7
+  - nome: Caneta e Diário
+    espacos: 1
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.qyCV2EkCIIlJjGd5
+  - nome: Odre d'Água
+    espacos: 1
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.SxPoIRdN08XFwT1q
+  - nome: Utensílios de Cozinha
+    espacos: 2
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.Q00resp94JdTM1Am
+  - nome: Bengala
+    espacos: 2
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.OmOZr1Q9Qh7zzicD
+- id: the-underlands
+  nome: The Underlands
+  nome_pt: As Subterras
+  descricao: PJs daqui são moradores subterrâneos, acostumados à pouca luz, cavernas ecoantes e o zumbido constante da indústria das masmorras.
+    Provavelmente viviam numa cidade goblin subterrânea ou em cavernas e grutas.
+  proficiencias:
+  - Conhecimento das Subterras
+  - Mineração
+  - Visão no Escuro
+  - Escutar
+  - Esconder
+  espacos: 11
+  equipamento:
+  - nome: Cantil
+    espacos: 1
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.7TO59SLlkrOP1bWW
+  - nome: Pé de Cabra
+    espacos: 1
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.iN0gm1JAU67C9c4l
+  - nome: Capacete
+    espacos: 1
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.kp9sW1X5dooACHyV
+  - nome: Lamparina
+    espacos: 1
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.CZY6n6CODAWhxCw2
+  - nome: Rações Normais
+    espacos: 1
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.s8OFbo4rydzfWwbF
+  - nome: Cadeirinha de Rapel
+    espacos: 2
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.z6BJpjiIR8C1KQic
+  - nome: Corda de 15 m
+    espacos: 2
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.uX2edB0ATc7PWEUq
+  - nome: Picareta
+    espacos: 2
+    uuid: Compendium.land-of-eem-rpg.mundane-items.Item.sod8BtzItWSAa6YV

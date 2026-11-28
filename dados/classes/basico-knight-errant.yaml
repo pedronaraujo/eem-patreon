@@ -1,0 +1,235 @@
+id: knight-errant
+nome: Knight-Errant
+nome_pt: Cavaleiro Errante
+fonte: Livro Básico
+descricao: Forte, rápido e corajoso, um Cavaleiro Errante é um guerreiro errante que empresta sua espada a uma causa. A cavalaria e o romantismo
+  podem ter murchado e morrido para a maioria nas Terras de Eem, mas não para esses cavaleiros heroicos cuja bravura inspira todos que encontram.
+jogue: Jogue como um Cavaleiro Errante se quiser ser um guerreiro habilidoso montado a cavalo que lidera o grupo.
+coragem:
+  base: 15
+  atributo: vim
+pavor: d10
+beneficios:
+- grupo: Choose Equipment
+  escolha: 1
+  intro: Cavaleiros Errantes começam o jogo com um item Magnífico (pág. 82).
+  itens:
+  - id: arma-magn-fica
+    nome: Arma Magnífica
+    texto: Escolha uma arma e role um Traço aleatório
+  - id: peitoral-magn-fico
+    nome: Peitoral Magnífico
+    texto: +1 de Bloqueio e [resistente].
+  - id: estandarte-magn-fico
+    nome: Estandarte Magnífico
+    texto: '[sortudo].'
+- grupo: Choose a Steed
+  escolha: 1
+  intro: Todo Cavaleiro Errante tem uma montaria para percorrer as estradas e carregá-lo para a batalha. Enquanto montado, um Cavaleiro Errante
+    não fica Cansado por viajar. Fora de Habilidades especiais, montarias não atacam em Combate e nada as fere, exceto em circunstâncias narrativas
+    extremas (a critério do Mestre). Devido à natureza apertada de masmorras e afins, montarias geralmente não entram e devem ser deixadas do
+    lado de fora.
+  itens:
+  - id: mucklands-pony
+    nome: Mucklands Pony
+    texto: Robusto e rápido, com crina desgrenhada e cascos largos. 2 de Velocidade e 6 Espaços de Inventário.
+  - id: bogrillian-tortoise
+    nome: Bogrillian Tortoise
+    texto: Besta lenta com pele grossa e casco resistente. Pode flutuar confortavelmente na água. Enquanto montado, o Cavaleiro Errante ganha
+      +1 de Bloqueio. 12 Espaços de Inventário
+  - id: zozo-bird
+    nome: Zozo Bird
+    texto: Ave ágil e esbelta com plumagem rosa ou branca. Incapaz de voar, mas pode saltar até 6 metros em qualquer direção com um cavaleiro
+      e planar com segurança de lugares altos. 4 Espaços de Inventário.
+habilidades:
+  1:
+  - id: wayfarer
+    nome: Wayfarer
+    nome_pt: Andante
+    texto: 'O Cavaleiro Errante já percorreu Eem de ponta a ponta. Teste de Terras: Uma vez por sessão, invente algo sobre um lugar, ponto de
+      referência ou ponto de interesse. Ação Instantânea'
+    exemplo:
+      cenario: Com a noite se aproximando, os PJs precisam acampar, mas perderam todos os suprimentos ao atravessar o pântano fétido.
+      solucao: — Os Baluartes bogrílios costumavam morar aqui e fazer vigia. Podemos encontrar alguns suprimentos velhos.
+  - id: inspiring-orders
+    nome: Inspiring Orders
+    nome_pt: Ordens Inspiradoras
+    texto: "Aliados olham para o Cavaleiro Errante em busca de orientação e liderança. Teste de Inspirar: Duas vezes por sessão, em um 6+, escolha\
+      \ uma das seguintes opções: \x8F Conceda +1 em todas as rolagens dos aliados durante uma fase de um Conflito. \x8F Conceda +2 a um Teste\
+      \ de um aliado antes de rolar. \x8F Cure um aliado em 1d6 de Coragem."
+  2:
+  - id: tactical-combat
+    nome: Tactical Combat
+    nome_pt: Combate Tático
+    texto: Boas táticas de batalha podem elevar um bando desorganizado a um esquadrão bem sincronizado. Uma vez por Combate, escolha um Adversário.
+      Se o Cavaleiro Errante e um aliado estiverem flanqueando aquele Adversário, ambos ganham +1 de Ataque e o alvo não pode Contra-atacar o
+      aliado.
+  - id: feat-of-strength
+    nome: Feat of Strength
+    nome_pt: Façanha De Força
+    texto: 'Às vezes a melhor solução é mais força. Teste de Potência: Uma vez por sessão, execute um ato de força heroica além das capacidades
+      de um aventureiro normal.'
+    exemplo:
+      cenario: Uma árvore velha caiu sobre a casa de uma fazendeira, prendendo o marido dela dentro.
+      solucao: — Para trás! — proclama o Cavaleiro Errante. — Vou levantar o tronco só o tempo suficiente para seu marido escapar!
+  3:
+  - id: discerning-eye
+    nome: Discerning Eye
+    nome_pt: Olho Perspicaz
+    texto: 'Força bruta nem sempre encontra as rachaduras na armadura, mas um olhar perspicaz sim. Teste de Percepção: Uma vez por sessão, crie
+      uma fraqueza ou vulnerabilidade narrativa em alguém ou algo dentro da distância visual. Ação Instantânea'
+    exemplo:
+      cenario: Xagra, a Senhora dos Bandidos da Gangue do Fosso, diz que nunca ouviu falar do pantaneiro que estão procurando.
+      solucao: '— Xagra pode ser uma guerreira poderosa, mas dá para saber quando ela mente: o olho dela treme!'
+  - id: sworn-protector
+    nome: Sworn Protector
+    nome_pt: Protetor Jurado
+    texto: 'O Cavaleiro Errante daria a vida por seus amigos. Teste de Intimidação: Uma vez por Combate, em um 6+, redirecione o ataque de um
+      Adversário em Curta ou Média distância contra um aliado para o Cavaleiro Errante.'
+  4:
+  - id: martial-prowess
+    nome: Martial Prowess
+    nome_pt: Domínio Marcial
+    texto: O Cavaleiro Errante é um adversário formidável. Aumente o Pavor para 1d12. Se Aprimorar esta habilidade, ganhe +1d6 de Coragem.
+  - id: faithful-steed
+    nome: Faithful Steed
+    nome_pt: Montaria Fiel
+    texto: "O vínculo entre um Cavaleiro Errante e sua montaria é profundo. Teste de Sobrevivência: A montaria pode seguir ordens complexas. O\
+      \ Cavaleiro Errante ganha Vantagem ao realizar manobras ou acrobacias complicadas. Ganhe o seguinte benefício específico da montaria: \x8F\
+      \ Pônei das Terras Cacas: Uma vez por Combate, o Cavaleiro Errante pode investir e atacar um alvo em Longa ou Remota distância causando\
+      \ +1 de Pavor por Nível. \x8F Tartaruga Bogrília: Uma vez por sessão, a tartaruga pode colidir com uma estrutura, derrubar uma porta ou\
+      \ causar 1d10 de Pavor (como um Ataque) a um Adversário, derrubando-o Prostrado. \x8F Pássaro Zozo: O pássaro zozo entra confortavelmente\
+      \ em masmorras e outros locais apertados."
+  5:
+  - id: worldwise
+    nome: Worldwise
+    nome_pt: Sábio Do Mundo
+    texto: 'O Cavaleiro Errante conhece os costumes de todos os tipos de povos. Teste de Terras: Uma vez por sessão, invente um fato sobre uma
+      cultura, facção ou grupo de pessoas. Ação Instantânea'
+    exemplo:
+      cenario: Perseguindo um ladrão notório, o rastro esfria desde que entraram na região das Terras Fluviais.
+      solucao: — A Patrulha Fluvial mantém registros impecáveis. Se o ladrão passou por um posto de controle, saberíamos quando e onde… desde
+        que conseguíssemos esses registros.
+  - id: sweeping-strikes
+    nome: Sweeping Strikes
+    nome_pt: Golpe Varredor
+    texto: Ataque com um redemoinho de golpes. Uma vez por Combate, ataque 1d4+1 alvos em Curta e Média distância (uma rolagem de Ataque contra
+      múltiplas Defesas). Em um 6 a 8, os alvos ainda podem Contra-atacar.
+  6:
+  - id: shrug-it-off
+    nome: Shrug it Off
+    nome_pt: Ignorar
+    texto: Absorva os golpes e enfrente o medo de frente. Uma vez por sessão, Bloqueie 1d8 de Pavor de qualquer fonte.
+  - id: war-stories
+    nome: War Stories
+    nome_pt: Histórias De Guerra
+    texto: 'A vida de aventureiro é dura, mas rende ótimas histórias. Teste de Conhecimento: Uma vez por sessão, conte uma história sobre uma
+      aventura passada ou guerra histórica para ajudar na situação ou convencer um PNJ.'
+    exemplo:
+      cenario: Viajando pelas montanhas, dois ettins sentem o cheiro dos PJs e começam a persegui-los.
+      solucao: — Vou tentar atraí-los para uma caverna. Há muito tempo, lutei contra um ettin em uma caverna antiga. Aprendi que eles podem ser
+        bem claustrofóbicos!
+  7:
+  - id: duel
+    nome: Duel
+    nome_pt: Duelo
+    texto: Enfrente um inimigo mano a mano. Uma vez por Combate, inicie um duelo com um Capanga ou Bruto; ou faça um Teste de Intimidação 6+ para
+      iniciar um duelo com um Campeão. Por 1d4 rodadas, o Cavaleiro Errante e o Adversário só podem usar Ações para atacar um ao outro. Todos
+      os resultados de Ataque de 3 a 8 contam como Acerto com um Contra-ataque para ambos os combatentes.
+  - id: oathbearer
+    nome: Oathbearer
+    nome_pt: Juramentado
+    texto: 'A palavra do Cavaleiro Errante é sua maior honra. Teste de Charme: Uma vez por sessão, faça uma promessa a um PNJ que, em circunstâncias
+      normais, ele não aceitaria (o Mestre não deve usar Resultados Limitados). Se o Cavaleiro Errante não cumprir sua parte no trato, o Mestre
+      deve impor consequências narrativas significativas.'
+    exemplo:
+      cenario: Um troll capturou a filha de um magnata rico e não a libertará até que os industriais deixem seu pântano.
+      solucao: — Liberte a garota, e eu lhe dou minha palavra de que o magnata deixará seu pântano.
+  8:
+  - id: mighty-blow
+    nome: Mighty Blow
+    nome_pt: Golpe Poderoso
+    texto: 'Prepare e desfira um golpe devastador. Uma vez por Combate, declare um Golpe Poderoso antes de atacar: 1–2 Errou! 3–5 Acerto com um
+      Contra-ataque! 6–8 Acerto e causa +1d6 de Pavor! 9–11 Acerto e causa +2d6 de Pavor! 12+ Acerto Crítico e causa +3d6 de Pavor!'
+  - id: commanding-presence
+    nome: Commanding Presence
+    nome_pt: Presença De Comando
+    texto: 'Basta um olhar do Cavaleiro Errante para deixar uma impressão. Teste de Intimidação: Uma vez por sessão, impressione ou amedronte
+      um PNJ (fora de Conflito) ou múltiplos Capangas (dentro ou fora de Conflito) sem dizer uma palavra. O sucesso geralmente significa que o
+      PNJ fica respeitoso e receptivo, talvez de má vontade. Capangas mantêm distância ou fogem do Combate.'
+    exemplo:
+      cenario: O conselheiro do magistrado ameaça chamar a segurança se os PJs não saírem do castelo imediatamente.
+      solucao: — Dou um olhar severo e me aproximo do conselheiro, como quem diz que isso é uma má ideia e que precisamos ver o magistrado agora.
+  9:
+  - id: second-skin
+    nome: Second Skin
+    nome_pt: Segunda Pele
+    texto: Usar armadura é praticamente como usar uma malha. Qualquer armadura que o Cavaleiro Errante vista concede –1 de Defesa adicional, +1
+      de Bloqueio e não impõe Desvantagem em Testes de Movimento.
+  - id: hero-of-the-people
+    nome: Hero of the People
+    nome_pt: Herói Do Povo
+    texto: 'O Cavaleiro Errante é renomado como herói entre o povo simples. Teste de Inspirar: Uma vez por sessão, mobilize e encoraje qualquer
+      número de pessoas simples para ajudar na causa do Cavaleiro Errante com o melhor de suas habilidades. Além disso, pessoas simples sempre
+      oferecem abrigo, comida e suprimentos básicos.'
+    exemplo:
+      cenario: Uma vila perto de um castelo ocupado por bandidos vive com medo há meses, e os PJs vieram para acabar com o tormento.
+      solucao: O Cavaleiro Errante oferece sua espada, inspirando os moradores da vila a se unirem para formar uma milícia e ajudar a expulsar
+        os bandidos.
+  10:
+  - id: legendary-item
+    nome: Legendary Item
+    nome_pt: Item Lendário
+    texto: Um item lendário dos ancestrais do Cavaleiro Errante chega às suas mãos. Role três vezes na tabela de Relíquias (pág. 225) e escolha
+      uma para ficar.
+  - id: called-shot
+    nome: Called Shot
+    nome_pt: Golpe Preciso
+    texto: 'Mire em um ponto fraco e faça um golpe preciso. Ataque: Uma vez por Combate, escolha um local específico em um Adversário, objeto
+      ou estrutura e descreva o efeito narrativo do Golpe Preciso. Isso não pode derrotar Adversários Campeões completamente, mas o Mestre descreve
+      como isso os enfraquece.'
+    exemplo:
+      cenario: Um crepitaguarda descontrolado está destruindo o laboratório de seu criador, quebrando tudo à vista com seis membros mecânicos.
+      solucao: O Cavaleiro Errante avança e ataca o crepitaguarda diretamente em sua caixa mecânica de controle, fazendo com que fique paralisado
+        no lugar onde está.
+historia:
+  biografia_pergunta: Como você se tornou um cavaleiro?
+  biografia:
+  - Minha casa jurou lealdade à ordem por gerações. Sou dedicado à honra.
+  - Defendi a cidade de bandidos e empunhei a espada para proteger outros.
+  - Encontrei um velho cavaleiro moribundo e fui inspirado a continuar sua missão.
+  - Sou um guerreiro forte e fui escolhido por minha vila para representá-la no grande conflito que se aproxima.
+  - Nunca quis ser cavaleiro, mas me vi amarrado a essa responsabilidade por causa de uma promessa.
+  - Quando criança, fui inspirado pelas histórias que meus pais contavam sobre cavaleiros honrados.
+  aliado: Talvez um velho amigo de guerra, um ferreiro habilidoso ou um guarda da cidade de confiança.
+  rival: Talvez um inimigo jurado, um cavaleiro invejoso ou um caçador de recompensas.
+  ideais:
+  - Resgatar alguém do perigo.
+  - Fazer uma promessa e honrar minha palavra.
+  - Inspirar alguém com feitos heroicos.
+  - Manter minha posição contra adversidades.
+  - Mediar a paz.
+  - Derrotar um Adversário maligno ou ínfero.
+  defeitos:
+  - Nunca recuar diante de um desafio.
+  - Forçar a barra numa situação delicada.
+  - Recorrer à violência antes do necessário.
+  - Destruir algo sem critério.
+  - Dizer verdades duras.
+  - Recusar-se a descansar mesmo quando seria prudente.
+  missoes:
+  - Encontrar a relíquia perdida de ________ e devolvê-la a ________.
+  - Derrotar o temido ________ de uma vez por todas.
+  - Resgatar ________ de perigo e incerteza.
+  - Vingar ________ e provar que seu sacrifício não foi em vão.
+  - Descobrir a verdade sobre ________ e compartilhála com o mundo.
+  - Restaurar ________ à sua glória anterior.
+  relacionamentos:
+  - Conheci ________ quando o salvei de uma matilha de weorgs famintos, e agora ele se sente em dívida.
+  - ________ quer ser meu escudeiro, mas não tenho tempo para cuidar de ninguém.
+  - Confio minha vida a ________, e não há nada que eu não faria por ele.
+  - Respeito ________, mas sempre batemos de frente por causa das menores coisas.
+  - Tenho a sensação de que ________ tem intenções escusas e não sei se devo confiar nele.
+  - ________ é um pouco sabichão, mas nunca me decepcionou.
+  - ________ e eu já fomos inimigos, mas agora viajamos como companheiros.
+  - Temo que ________ tenha se desviado do caminho correto, então farei o possível para mantê-lo na linha.

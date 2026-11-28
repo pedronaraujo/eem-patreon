@@ -1,0 +1,238 @@
+id: dungeoneer
+nome: Dungeoneer
+nome_pt: Masmorreiro
+fonte: Livro Básico
+descricao: Um aventureiro corajoso, que ousa se aventurar em velhas tumbas e ruínas abandonadas em busca de coisas perdidas. Armado com o saber
+  e o equipamento mais útil para ter sucesso nos ermos, Masmorreiros são espertos o bastante para perceber que Eem é perigosa, então é melhor
+  viajar em grupo. Masmorreiros são caçadores de tesouros ousados com toneladas de recursos e uma equipe de PNJs.
+jogue: ''
+coragem:
+  base: 13
+  atributo: vim
+pavor: d8
+beneficios:
+- grupo: Choose an Underling
+  escolha: 1
+  intro: Masmorreiros têm um subordinado PNJ com nome (também conhecido como estagiário ou novato). O subordinado segue o Masmorreiro por aí e
+    (talvez de má vontade) obedece ordens. Ele tem +1 em um Atributo e suas Perícias associadas, mas –3 em todo o resto. Tem 1 de Coragem e não
+    participa de Combate. Se um subordinado sofrer Pavor, ele “dá uma pausa” pelo resto da sessão.
+  itens:
+  - id: brawny
+    nome: Brawny
+    texto: +1 Vigor
+  - id: sneaky
+    nome: Sneaky
+    texto: +1 Pujança
+  - id: brainy
+    nome: Brainy
+    texto: +1 Saber
+- grupo: Choose Gear
+  escolha: 1
+  intro: Todo Masmorreiro leva o equipamento adequado para aventura e exploração.
+  itens:
+  - id: maps
+    nome: Maps
+    texto: Garante +1 em Testes de Viagem.
+  - id: metal-detector
+    nome: Metal Detector
+    texto: Garante +1 em Caça ao Tesouro.
+  - id: delving-tools
+    nome: Delving Tools
+    texto: 'No início da sessão, o Masmorreiro sempre tem equipamento básico de exploração que não ocupa Espaços de Inventário: corda, tocha,
+      vara de três metros, pá, picareta.'
+habilidades:
+  1:
+  - id: dungeon-crew
+    nome: Dungeon Crew
+    nome_pt: Equipe De Masmorra
+    texto: 'Uma equipe de boblins intrépidos (ou gosmas gelatinosas minúsculas ou gogomelos) acompanha o Masmorreiro em suas expedições. Mesmo
+      quando lançados ao perigo, eles nunca perecem — de forma cômica. Teste de Inspirar ou Intimidação: Uma vez por sessão, faça a equipe fazer
+      algo útil. Eles são especialmente bons para distrações, trabalho braçal e ativar armadilhas.'
+    exemplo:
+      cenario: O corredor à frente está claramente cheio de armadilhas, mas desarmá-las será perigoso.
+      solucao: — Ei, time! Hora de serem úteis. Corram por aquele corredor para mim, ok?
+  - id: reconnoiter
+    nome: Reconnoiter
+    nome_pt: Reconhecer
+    texto: 'O Masmorreiro é um explorador astuto e está sempre atualizado com as últimas informações. Teste de Terras: Uma vez por sessão, invente
+      um fato ou rumor sobre um lugar ou um grupo que está lá. Ação Instantânea'
+    exemplo:
+      cenario: Ao se aproximar do posto avançado, o Masmorreiro é parado por duas pessoas ameaçadoras em robes; claramente cultistas dos Olhos
+        de Ehk.
+      solucao: — Esses cultistas dos Olhos de Ehk têm um aperto de mão secreto, acredite se quiser. Assim ó!
+  2:
+  - id: bullwhip
+    nome: Bullwhip
+    nome_pt: Chicote
+    texto: 'O Masmorreiro maneja um chicote com grande entusiasmo e habilidade. Teste de Agilidade: Uma vez por sessão, use o chicote para fazer
+      um feito extraordinário de enrolar, agarrar ou balançar. O chicote pode atingir um alvo em Média distância.'
+  - id: hire
+    nome: Hire
+    nome_pt: Contratar
+    texto: 'O Masmorreiro entende o valor de uma boa ajuda. Teste de Charme: Uma vez por sessão, contrate um PNJ para fazer um trabalho, mesmo
+      quando o PNJ não estaria normalmente inclinado a ajudar. O Masmorreiro não precisa pagar dinheiro, mas ser generoso ajuda.'
+    exemplo:
+      cenario: Explorando cavernas escuras, o Masmorreiro encontra uma aranha tinteira arisca espreitando nas sombras, faminta por uma refeição.
+      solucao: — Olha, que tal nos guiar por essas cavernas? Qualquer coisa que encontrarmos é seu lanche grátis!
+  3:
+  - id: guide
+    nome: Guide
+    nome_pt: Guiar
+    texto: 'Masmorreiros conhecem o melhor caminho. Teste de Percepção: Uma vez por sessão, para contornar uma área ou local, invente uma rota
+      alternativa com um obstáculo embutido.'
+    exemplo:
+      cenario: Os PJs estão diante de uma porta trancada e a gazua do Malandro acabou de quebrar dentro da fechadura.
+      solucao: — Dá para contornar essa porta trancada rastejando pelo covil da Aranha Tinteira ali!
+  - id: right-tool-for-the-job
+    nome: Right Tool for the Job
+    nome_pt: Ferramenta Certa Para O Trabalho
+    texto: 'Nunca saia de casa despreparado! Teste de Gambiarra: Uma vez por sessão, crie um item Mundano que foi, concebível e convenientemente,
+      trazido junto. Este item pode ser usado pelo resto da sessão. Ação Instantânea 1–2 Perdeu! 3–5 Perdeu, mas tem outra coisa no lugar! 6–8
+      O item está à mão, mas é limitado ou defeituoso. 9–11 O item está à mão! 12+ O item está à mão e concede +1 em Testes relevantes!'
+  4:
+  - id: dungeoneer-magazine
+    nome: Dungeoneer Magazine
+    nome_pt: Revista Do Masmorreiro
+    texto: 'O Masmorreiro carrega um acervo de edições antigas da Revista do Masmorreiro, repletas de dicas e truques. Teste de Conhecimento:
+      Uma vez por sessão, invente um fato sobre masmorras ou as Subterras em geral: como funcionam, seus costumes e toda a burocracia sem sentido
+      associada.'
+    exemplo:
+      cenario: Os PJs acabaram de fugir da prisão e precisam de armas para ajudar na fuga.
+      solucao: — Toda masmorra tem uma sala de descanso com lanches, bebidas e um estoque de armas.
+  - id: looter
+    nome: Looter
+    nome_pt: Saqueador
+    texto: 'O Masmorreiro sabe onde procurar tesouros. Ganhe +1 em Caça ao Tesouro. Teste de Caça ao Tesouro: A cada sessão, após um Combate ou
+      enquanto explora uma masmorra, o Masmorreiro pode procurar por espólios: 1–2 Encontre um Intruso Errante hostil! 3–5 Encontre um item Mundano.
+      6–8 Encontre dois itens Mundanos. 9–11 Encontre uma bolsa de Moedas de Prata. 12+ Encontre um item Magnífico.'
+  5:
+  - id: company-coin
+    nome: Company Coin
+    nome_pt: Fluxo De Caixa
+    texto: 'Deduções fiscais e caixinha. Teste de Charme: Uma vez por sessão, pague por um item ou serviço sem realmente usar o dinheiro que tem
+      em mãos: 1–5 Desculpa, só um monte de fiapos. 6–8 Pague por algo que custa Moedas de Cobre. 9–11 Pague por algo que custa Moedas de Prata.
+      12+ Pague por algo que custa Moedas de Ouro.'
+  - id: lackey
+    nome: Lackey
+    nome_pt: Lacaio
+    texto: Um lacaio com nome (também conhecido como capanga ou mordomo) se junta à equipe do Masmorreiro. O lacaio tem +0 em todos os Atributos
+      e suas Perícias associadas. O lacaio participa em Combate, tem +0 de Ataque e Defesa, 10 de Coragem e causa 1d6 de Pavor. Quando o Masmorreiro
+      sofre um Acerto, o lacaio pode sofrer o Pavor se estiver em Média distância. Se for reduzido a 0 de Coragem, ele é substituído na próxima
+      sessão por um novo lacaio.
+  6:
+  - id: booby-traps
+    nome: Booby Traps
+    nome_pt: Arapucas
+    texto: 'Para evitar armadilhas, um Masmorreiro precisa conhecê-las de cabeça. Teste de Gambiarra: Uma vez por sessão, monte um laço ou armadilha
+      sem os materiais necessários. O Masmorreiro sofre apenas metade do Pavor causado por armadilhas.'
+  - id: fire
+    nome: Fire
+    nome_pt: Está Demitido
+    texto: 'O Masmorreiro é um chefe muito convincente. Teste de Intimidação ou Trapaça: Uma vez por sessão, dispense PNJ(s) de seu trabalho ou
+      posto. Em Combate, dispense um Capanga, que imediatamente sai de cena cabisbaixo. O Masmorreiro também pode despedir seu Subordinado (que
+      sai pelo resto da sessão) para recuperar 1d6 de Coragem.'
+    exemplo:
+      cenario: Os PJs precisam passar pelo portão principal de uma torre, mas dois guardas bloqueiam o caminho.
+      solucao: — Já chega! Estão despedidos, os dois. Tô farto desses intervalos de almoço longos! Agora me deem essas lanças e comecem a andar.
+        O pagamento tá no correio!
+  7:
+  - id: monster-buddy
+    nome: Monster Buddy
+    nome_pt: Amigo Monstro
+    texto: 'No ramo da masmorreagem, vale a pena ser amigo dos monstros. Teste de Terras: Uma vez por sessão, crie um contato criatura ou bichinho
+      que pode ser chamado para ajudar ou aconselhar.'
+    exemplo:
+      cenario: Os PJs descobriram que a caverna por onde vão se aventurar para encontrar o tesouro perdido está infestada de vívernas.
+      solucao: — Conheço uma mantícora chamada Edna que mora por aqui. Talvez ela possa dar umas dicas de como lidar com vívernas enxeridas.
+  - id: gearhead
+    nome: Gearhead
+    nome_pt: Fissurado Em Máquinas
+    texto: 'O Masmorreiro tem toda a tecnologia de ponta. Teste de Gambiarra: Uma vez por sessão, crie um item incrível da tecnologia Muçara (pense
+      em algo steampunk) que foi convenientemente trazido, utilizável pelo resto da sessão: 1–2 Perdeu! 3–5 Perdeu, mas tem outra coisa no lugar!
+      6–8 O item está à mão, mas é limitado ou defeituoso. 9–11 O item está à mão! 12+ O item está à mão e concede +1 em Testes relevantes!'
+  8:
+  - id: demolitionist
+    nome: Demolitionist
+    nome_pt: Demolidor
+    texto: 'Um pouco de explosivo pode resolver tudo. Teste de Gambiarra: Uma vez por sessão, monte explosivos para destruir ou danificar uma
+      estrutura ou objeto (sem ter explosivos em mãos). O Mestre deve impor penalidades em alvos particularmente resistentes, e as consequências
+      da ação variam bastante conforme o ambiente.'
+  - id: workforce
+    nome: Workforce
+    nome_pt: Mão De Obra
+    texto: 'Trabalhos grandes exigem músculo e experiência extras. Teste de Inspirar: Uma vez por sessão, convoque uma grande força de trabalho
+      para construir, cavar ou realizar alguma outra tarefa grande.'
+  9:
+  - id: magic-item
+    nome: Magic Item
+    nome_pt: Itens Mágicos
+    texto: O Masmorreiro costuma ficar ocupado entre aventuras adquirindo brinquedos novos. A cada sessão, role um item Mágico aleatório (pág.
+      210) utilizável apenas nesta sessão.
+  - id: health-insurance
+    nome: Health Insurance
+    nome_pt: Plano De Saúde
+    texto: 'Parabéns! O Masmorreiro agora pode pagar um plano de saúde! Teste de Vitalidade: A cada sessão, se o Masmorreiro for Derrotado: 1–2
+      Derrotado normalmente. 3–5 Derrotado, mas não Ferido. 6–8 Não é Derrotado e mantém 1 de Coragem. 9+ Não é Derrotado e recupera 1d12 + Nível
+      de Coragem.'
+  10:
+  - id: apprentice-dungeoneer
+    nome: Apprentice Dungeoneer
+    nome_pt: Aprendiz De Masmorreiro
+    texto: As façanhas do Masmorreiro atraíram um PNJ completo para se juntar à equipe. O aprendiz é um Masmorreiro de Nível 1 (sem um Subordinado).
+      O Masmorreiro pode gastar seu próprio XP para aumentar o Nível e as Perícias do aprendiz.
+  - id: dungeon
+    nome: Dungeon
+    nome_pt: Masmorra
+    texto: "O Masmorreiro é dono de uma pequena masmorra em algum lugar do mapa que serve como sua base regional de operações. A masmorra pode\
+      \ abrigar até 5 PNJs com quem o Masmorreiro fez amizade ao longo de sua carreira. O Masmorreiro também pode escolher um bichinho para morar\
+      \ lá. Escolha 3 cômodos da seguinte lista: \x8F Arsenal: Cavaleiros Errantes e Masmorreiros ganham uma Habilidade de Nível anterior. O Masmorreiro\
+      \ pode armar um pequeno exército, e qualquer pessoa pode se abastecer com armas e armaduras Mundanas (que custam Moedas de Cobre ou Prata)\
+      \ — que não podem ser vendidas. \x8F Biblioteca: Gnomos e Bardos ganham uma Habilidade de Nível anterior. Uma vez por sessão, role um livro\
+      \ aleatório aqui. Testes de Conhecimento para pesquisar qualquer coisa aqui ganham Vantagem. \x8F Taverna: Parças Leais e Malandros ganham\
+      \ uma Habilidade de Nível anterior. PJs podem reabastecer até 6 Rações Normais aqui de graça. \x8F Sala de Troféus: A cada sessão, o Masmorreiro\
+      \ pode fazer um Teste de Caça ao Tesouro aqui: 1–2 Nada. 3–5 Item Mundano à escolha. 6–8 Item Magnífico à escolha. 9+ Item Mágico aleatório.\
+      \ \x8F Apotecário: No início de uma sessão, role 3 Componentes de Erva aleatórios (pág. 114) estocados aqui. Os PJs têm acesso a todas as\
+      \ receitas de alquimia Raras aqui. \x8F Xilindró: O Masmorreiro pode prender com segurança um Adversário ou fornecer um esconderijo seguro\
+      \ quando necessário."
+historia:
+  biografia_pergunta: Por que você decidiu se tornar um Masmorreiro?
+  biografia:
+  - Quero ganhar renome como aventureiro, quem sabe até entrar no Hall da Fama da Revista do Masmorreiro um dia.
+  - Que jeito melhor de descobrir um tesouro perdido e ficar rico? Com certeza é melhor que ter um emprego de verdade!
+  - Trabalhei por um tempo na Fossos e Covis Subterrâneos Ltda., mas me cansei da competição acirrada e decidi seguir sozinho.
+  - Há muitas vistas incríveis para contemplar nas Terras de Eem, e quero vê-las em primeira mão.
+  - Há muito a ser aprendido com relíquias antigas, mais do que qualquer livro de história comum pode ensinar.
+  - Quando criança, me matriculei na Academia de Masmorreiros para aprender a ser um explorador e um dia transmitir meu conhecimento a uma nova
+    geração.
+  aliado: Talvez um aventureiro aposentado, um ex-subordinado ou um vendedor de quinquilharias.
+  rival: Talvez um masmorreiro rival, uma criatura feroz ou um magnata implacável.
+  ideais:
+  - Resolver um problema com engenhosidade.
+  - Explorar uma masmorra por completo.
+  - Expor-se ao perigo por um membro do grupo.
+  - Negociar um acordo.
+  - Encontrar um tesouro perdido.
+  - Interagir com uma criatura rara.
+  defeitos:
+  - Agir sem cautela nenhuma.
+  - Deixar a ganância me vencer.
+  - Seguir a curiosidade a qualquer custo.
+  - Arranjar um novo rival.
+  - Superestimar drasticamente minhas habilidades.
+  - Recusar-se a seguir ordens.
+  missoes:
+  - Viajar para ________ e fincar uma bandeira com meu nome.
+  - Aprender o conhecimento esquecido de ________.
+  - Encontrar o tesouro perdido de ________.
+  - Descobrir a cidade há muito perdida de ________.
+  - Fazer primeiro contato com ________, estabelecendo paz e comércio.
+  - Construir uma empresa de masmorreagem de sucesso do zero e chamá-la de ________.
+  relacionamentos:
+  - Mesmo que muitas vezes estejamos em desacordo, na verdade admiro _______.
+  - ________ é a alma mais corajosa que já conheci.
+  - ________ acha que é o líder do grupo — mas obviamente sou eu.
+  - ________ precisa ser mais atento ou vai acabar matando a gente!
+  - Eu arriscaria meu pescoço para salvar ________ de qualquer perigo.
+  - ________ me conhecia quando eu era um adolescente desajeitado na Academia de Masmorreiros e ainda me trata como criança.
+  - Considero ________ praticamente um dos meus subordinados.
+  - Contratei ________ para uma aventura perigosa há um tempo, e agora somos grandes amigos.

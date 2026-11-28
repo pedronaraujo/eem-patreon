@@ -220,7 +220,7 @@ habilidades:
         - "Scrying Chamber: Teste de Busca: Uma vez por sessão, descubra um rumor sobre uma pessoa ou lugar."
         - "Sparrow-Sprite Post: Teste de Terras: Uma vez por sessão, envie uma mensagem a um contato conhecido, mesmo entre regiões e reinos."
         - "Summoning Circle: A cada sessão, rerrole um resultado de entidade do Summoner. Três vezes por campanha, o Wizard pode se teletransportar, junto com aliados em Média distância, para a Wizard Tower."
-      auto: {rolar: [{rotulo: "Planetarium (2d12)", formula: 2d12, tipo: generico}], tabela: alquimia}
+      auto: {rolar: [{rotulo: "Planetarium (2d12)", formula: 2d12, tipo: generico}]}
 
 regras_extra: |
   <h2>Rune Words (palavras rúnicas)</h2>
