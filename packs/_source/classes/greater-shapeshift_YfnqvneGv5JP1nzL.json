@@ -1,0 +1,49 @@
+{
+ "_id": "YfnqvneGv5JP1nzL",
+ "name": "Greater Shapeshift",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "5D6XSIPSxLKX3NZ0",
+ "system": {
+  "description": "<p>Uma vez por sessão, a Witch pode se transformar em um Bicho ou Criatura Médio, Grande ou Enorme por até 10 minutos ou 3 rodadas de Combate. A Witch possui as Habilidades do Bicho ou Criatura (não o bloco de estatísticas) e pode falar, mas não pode usar nenhuma de suas outras Habilidades ou equipamentos enquanto transformada. Ao voltar ao normal depois de algo Enorme, a Witch sofre [[/r 1d6]] de Pavor.</p>",
+  "collapsed": true,
+  "level": 10,
+  "source": "Witch",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "witch",
+   "nivel": 10,
+   "nome_pt": null,
+   "auto": {
+    "uso": "sessao",
+    "rolar": [
+     {
+      "rotulo": "Pavor ao voltar de forma Enorme",
+      "formula": "1d6",
+      "tipo": "pavor_proprio"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 201,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!YfnqvneGv5JP1nzL"
+}

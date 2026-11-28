@@ -1,0 +1,48 @@
+{
+ "_id": "2GQeEiwS0oR8SRNu",
+ "name": "Healing Hands",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "8ussHLGMnw4lJvk6",
+ "system": {
+  "description": "<p>Duas vezes por sessão, cure [[/r 1d6]] de Coragem de um aliado em Curta distância.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Healer (Profissão 1)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "healer",
+   "grau": 1,
+   "auto": {
+    "uso": "sessao2",
+    "rolar": [
+     {
+      "rotulo": "Cura",
+      "formula": "1d6",
+      "tipo": "cura"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!2GQeEiwS0oR8SRNu"
+}

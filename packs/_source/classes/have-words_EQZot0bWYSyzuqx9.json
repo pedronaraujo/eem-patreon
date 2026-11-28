@@ -1,0 +1,51 @@
+{
+ "_id": "EQZot0bWYSyzuqx9",
+ "name": "Have Words!",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "WJTgqMRPiHzl1QVG",
+ "system": {
+  "description": "<p>O Tycoon sabe ser bem intimidador quando precisa. @SkillCheck[intimidate]{Teste de Intimidação}: Uma vez por sessão ou uma vez por Combate, tenha uma conversinha com PNJ(s) ou um Adversário:</p>",
+  "collapsed": true,
+  "level": 5,
+  "source": "Tycoon",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "tycoon",
+   "nivel": 5,
+   "nome_pt": null,
+   "auto": {
+    "uso": "sessao",
+    "uso_extra": "combate",
+    "teste": "intimidate",
+    "resultados": {
+     "1": "As palavras saem pela culatra e agora o alvo ataca o Tycoon.",
+     "3": "As palavras não funcionam e o alvo ri do Tycoon.",
+     "6": "Fora de Conflito, espante um grupo de Capangas. Em Combate, cause [[/r 1d12]] de Pavor a um Capanga ou Bruto.",
+     "9": "Fora de Conflito, espante um grupo de Capangas ou um Bruto. Em Combate, cause [[/r 1d12]] de Pavor a um Capanga, Bruto ou Campeão.",
+     "12": "Fora de Conflito, espante um grupo de Capangas ou um Bruto. Em Combate, cause [[/r 1d12]] de Pavor a um Capanga, Bruto ou Campeão."
+    }
+   }
+  }
+ },
+ "sort": 150,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!EQZot0bWYSyzuqx9"
+}

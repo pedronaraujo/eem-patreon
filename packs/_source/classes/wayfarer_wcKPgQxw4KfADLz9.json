@@ -1,0 +1,44 @@
+{
+ "_id": "wcKPgQxw4KfADLz9",
+ "name": "Wayfarer",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "1TJ5tyNVkf7yDrS1",
+ "system": {
+  "description": "<p>O Cavaleiro Errante já percorreu Eem de ponta a ponta. @SkillCheck[realms]{Teste de Terras}: Uma vez por sessão, invente algo sobre um lugar, ponto de referência ou ponto de interesse. Ação Instantânea</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> Com a noite se aproximando, os PJs precisam acampar, mas perderam todos os suprimentos ao atravessar o pântano fétido.</p><p><strong>Solução do PJ.</strong> — Os Baluartes bogrílios costumavam morar aqui e fazer vigia. Podemos encontrar alguns suprimentos velhos.</p></blockquote>",
+  "collapsed": true,
+  "level": 1,
+  "source": "Knight-Errant",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "knight-errant",
+   "nivel": 1,
+   "nome_pt": "Andante",
+   "auto": {
+    "uso": "sessao",
+    "teste": "realms",
+    "instantanea": true
+   }
+  }
+ },
+ "sort": 110,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!wcKPgQxw4KfADLz9"
+}

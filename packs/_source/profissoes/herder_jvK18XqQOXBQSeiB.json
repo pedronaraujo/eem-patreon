@@ -1,0 +1,95 @@
+{
+ "_id": "jvK18XqQOXBQSeiB",
+ "name": "Herder",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "XwzEztnXc8O8f9kX",
+ "system": {
+  "description": "<p>O Farmer tem galinhas, ovelhas, cabras, uma mula de carga (+10 de Inventário) e um doggart pastor. Nenhum pode entrar em construções ou masmorras, mas ficam seguros do lado de fora. Todos os animais do grupo são bem alimentados pelo Farmer. @SkillCheck[wilderness]{Teste de Sobrevivência}: Uma vez por sessão, solte o rebanho para causar caos numa área, até dentro de uma construção.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Farmer (Profissão 3)",
+  "class": ""
+ },
+ "effects": [
+  {
+   "_id": "pYDni2isXs3W4ZvO",
+   "name": "Herder",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.inventory.max",
+      "type": "add",
+      "value": "10",
+      "priority": null,
+      "phase": "initial"
+     }
+    ]
+   },
+   "disabled": false,
+   "start": null,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "transfer": true,
+   "statuses": [],
+   "showIcon": 1,
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!items.effects!jvK18XqQOXBQSeiB.pYDni2isXs3W4ZvO"
+  }
+ ],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "farmer",
+   "grau": 3,
+   "auto": {
+    "uso": "sessao",
+    "teste": "wilderness",
+    "efeitos": [
+     {
+      "key": "system.inventory.max",
+      "type": "add",
+      "value": 10
+     }
+    ]
+   }
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!jvK18XqQOXBQSeiB"
+}

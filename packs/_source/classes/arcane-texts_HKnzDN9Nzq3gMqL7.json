@@ -1,0 +1,44 @@
+{
+ "_id": "HKnzDN9Nzq3gMqL7",
+ "name": "Arcane Texts",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "ThPTuahMUQwRm3VR",
+ "system": {
+  "description": "<p>Wizards se debruçam sobre livros e pergaminhos antigos e reuniram um vasto conhecimento. @SkillCheck[lore]{Teste de Conhecimento}: Uma vez por sessão, invente um fato sobre história antiga, arcanos ou a natureza da magia. Ação Instantânea.</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> O grupo encontra o estranho obelisco em forma de serpente que procurava; deveria ser algum tipo de portal, mas não funciona.</p><p><strong>Solução do PJ.</strong> “Já li sobre isso na literatura arcana. Só precisamos queimar a escama de uma víbora e o portal vai se ativar!”</p></blockquote>",
+  "collapsed": true,
+  "level": 2,
+  "source": "Wizard",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "wizard",
+   "nivel": 2,
+   "nome_pt": null,
+   "auto": {
+    "uso": "sessao",
+    "teste": "lore",
+    "instantanea": true
+   }
+  }
+ },
+ "sort": 121,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!HKnzDN9Nzq3gMqL7"
+}

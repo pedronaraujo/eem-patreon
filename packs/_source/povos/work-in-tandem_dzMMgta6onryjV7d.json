@@ -1,0 +1,39 @@
+{
+ "_id": "dzMMgta6onryjV7d",
+ "name": "Work In Tandem",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "BJbit7oeg1xhksiQ",
+ "system": {
+  "description": "<p>Uma vez por sessão, tente uma ação que exija que os gremlins estejam em Média ou Longa distância um do outro.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "gremlin",
+   "nome_pt": null,
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!dzMMgta6onryjV7d"
+}

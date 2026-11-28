@@ -1,0 +1,53 @@
+{
+ "_id": "6WuwOTyEnmxqD0E6",
+ "name": "Dazzling Aura",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "chtIeKLAsfI5UOGu",
+ "system": {
+  "description": "<p>@SkillCheck[vitality]{Teste de Vitalidade}: Uma vez por sessão, fora de Conflito, deslumbre, distraia ou impressione um PNJ, ou espante um grupo de Capangas. Ataque: Uma vez por Combate, em um 6+, Atordoe um alvo.</p>",
+  "collapsed": true,
+  "level": 3,
+  "source": "Unicorn",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "unicorn",
+   "nivel": 3,
+   "nome_pt": null,
+   "auto": {
+    "uso": "sessao",
+    "teste": "vitality",
+    "extra": {
+     "uso": "combate",
+     "ataque": true,
+     "alvo_min": 6,
+     "condicao_alvo": {
+      "6": "stunned",
+      "9": "stunned",
+      "12": "stunned"
+     }
+    }
+   }
+  }
+ },
+ "sort": 130,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!6WuwOTyEnmxqD0E6"
+}

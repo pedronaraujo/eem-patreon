@@ -1,0 +1,41 @@
+{
+ "_id": "mqcOMVwgdKHLs1hf",
+ "name": "Dupe",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "Y33D32nSMq6cG0US",
+ "system": {
+  "description": "<p>Uma vez por sessão, quando o Charlatan engana um PNJ, esse PNJ passa a considerar o Charlatan um amigo de confiança.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Charlatan (Profissão 2)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "charlatan",
+   "grau": 2,
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!mqcOMVwgdKHLs1hf"
+}

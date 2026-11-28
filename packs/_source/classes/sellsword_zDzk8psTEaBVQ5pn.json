@@ -1,0 +1,118 @@
+{
+ "_id": "zDzk8psTEaBVQ5pn",
+ "name": "Sellsword",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "WJTgqMRPiHzl1QVG",
+ "system": {
+  "description": "<p>Um mercenário contratado que acompanha a comitiva do Tycoon. O Ataque e o Pavor do Tycoon são substituídos pelo Ataque (+1) e Pavor ([[/r 1d6]]) do mercenário. O mercenário é Derrotado quando o Tycoon é Derrotado.</p>",
+  "collapsed": true,
+  "level": 4,
+  "source": "Tycoon",
+  "class": ""
+ },
+ "effects": [
+  {
+   "_id": "cXfaHyITGKiUoetg",
+   "name": "Sellsword",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.attack",
+      "type": "override",
+      "value": "1",
+      "priority": null,
+      "phase": "initial"
+     },
+     {
+      "key": "system.dreadDie",
+      "type": "override",
+      "value": "d6",
+      "priority": null,
+      "phase": "initial"
+     },
+     {
+      "key": "system.dreadMod",
+      "type": "override",
+      "value": "0",
+      "priority": null,
+      "phase": "initial"
+     }
+    ]
+   },
+   "disabled": false,
+   "start": null,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "transfer": true,
+   "statuses": [],
+   "showIcon": 1,
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!items.effects!zDzk8psTEaBVQ5pn.cXfaHyITGKiUoetg"
+  }
+ ],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "tycoon",
+   "nivel": 4,
+   "nome_pt": null,
+   "auto": {
+    "efeitos": [
+     {
+      "key": "system.attack",
+      "type": "override",
+      "value": 1
+     },
+     {
+      "key": "system.dreadDie",
+      "type": "override",
+      "value": "d6"
+     },
+     {
+      "key": "system.dreadMod",
+      "type": "override",
+      "value": 0
+     }
+    ]
+   }
+  }
+ },
+ "sort": 141,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!zDzk8psTEaBVQ5pn"
+}

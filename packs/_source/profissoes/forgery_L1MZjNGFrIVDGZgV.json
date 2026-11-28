@@ -1,0 +1,42 @@
+{
+ "_id": "L1MZjNGFrIVDGZgV",
+ "name": "Forgery",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "Y33D32nSMq6cG0US",
+ "system": {
+  "description": "<p>@SkillCheck[trickery]{Teste de Trapaça}: Uma vez por sessão, crie uma cópia falsa de qualquer documento ou de um item de 0 Espaços, mesmo sem as ferramentas adequadas à mão.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Charlatan (Profissão 3)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "charlatan",
+   "grau": 3,
+   "auto": {
+    "uso": "sessao",
+    "teste": "trickery"
+   }
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!L1MZjNGFrIVDGZgV"
+}

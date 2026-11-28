@@ -1,0 +1,41 @@
+{
+ "_id": "9pHTBPHAJ5ALGuf5",
+ "name": "Dance Battle",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "NwMHJpuxCKYas87C",
+ "system": {
+  "description": "<p>@SkillCheck[charm]{Teste de Charme}: A cada sessão, em um 9+, o PJ pode iniciar uma batalha de dança para resolver uma disputa não violenta em que esteja envolvido.</p>",
+  "collapsed": true,
+  "source": "Cultural"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "centaur",
+   "nome_pt": null,
+   "auto": {
+    "uso": "cada_sessao",
+    "teste": "charm",
+    "alvo_min": 9
+   }
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!9pHTBPHAJ5ALGuf5"
+}

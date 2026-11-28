@@ -1,0 +1,36 @@
+{
+ "_id": "qklnYkfY75nWdLMu",
+ "name": "Aloof",
+ "type": "quirk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/quirk.webp",
+ "folder": "DcoSa30BMPCzB8L1",
+ "system": {
+  "description": "<p>O PJ sofre Desvantagem em Testes de Charme ao conhecer qualquer pessoa pela primeira vez.</p>",
+  "collapsed": true,
+  "source": "Cultural"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "peculiaridade",
+   "povo": "flinderkin",
+   "nome_pt": null
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!qklnYkfY75nWdLMu"
+}

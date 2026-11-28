@@ -1,0 +1,36 @@
+{
+ "_id": "0oJlHv8gVOlesiVv",
+ "name": "Sensitized",
+ "type": "quirk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/quirk.webp",
+ "folder": "CY7cADmXtsR1OxIP",
+ "system": {
+  "description": "<p>Flitterfolk não estão acostumados com poluição luminosa e sonora. O PJ sofre –1 em Percepção e Busca em Povoados grandes e à luz do dia.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "peculiaridade",
+   "povo": "flitterfolk",
+   "nome_pt": null
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!0oJlHv8gVOlesiVv"
+}

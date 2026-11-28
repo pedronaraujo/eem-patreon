@@ -1,0 +1,119 @@
+{
+ "_id": "mSnwkOdJt22Yh7sH",
+ "name": "Knight-Errant: Defeitos",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "rqFAP8FhaOCbSIiD",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Nunca recuar diante de um desafio.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!mSnwkOdJt22Yh7sH.rqFAP8FhaOCbSIiD"
+  },
+  {
+   "_id": "TgqVvXLR0XZg7k18",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Forçar a barra numa situação delicada.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!mSnwkOdJt22Yh7sH.TgqVvXLR0XZg7k18"
+  },
+  {
+   "_id": "YHDa8cIX2VK2yk9o",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Recorrer à violência antes do necessário.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!mSnwkOdJt22Yh7sH.YHDa8cIX2VK2yk9o"
+  },
+  {
+   "_id": "q8H1NnyeAsItPbWr",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Destruir algo sem critério.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!mSnwkOdJt22Yh7sH.q8H1NnyeAsItPbWr"
+  },
+  {
+   "_id": "RLNNhsPKX1UINiEl",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Dizer verdades duras.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!mSnwkOdJt22Yh7sH.RLNNhsPKX1UINiEl"
+  },
+  {
+   "_id": "oWyAYSbKR7its6ju",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Recusar-se a descansar mesmo quando seria prudente.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!mSnwkOdJt22Yh7sH.oWyAYSbKR7its6ju"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "Dqq2Y0ONrrlNcgrX",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!mSnwkOdJt22Yh7sH"
+}

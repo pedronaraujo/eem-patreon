@@ -1,0 +1,42 @@
+{
+ "_id": "tybtEnycO2O4GhFw",
+ "name": "Stinger",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "zCJUDtD7khVm1SFt",
+ "system": {
+  "description": "<p>Uma vez por Combate, num Acerto Crítico, Envenene um alvo.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "warsp",
+   "nome_pt": null,
+   "auto": {
+    "uso": "combate",
+    "condicao_alvo": {
+     "12": "poisoned"
+    }
+   }
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!tybtEnycO2O4GhFw"
+}

@@ -1,0 +1,37 @@
+<section class="eem-scroll eem-pad eem-nivel-corpo">
+{{#if semClasse}}
+  <p class="eem-aviso erro">Não encontrei a Classe "{{actor.system.class}}" nos dados do módulo. Use a Criação de Personagem primeiro ou escreva o nome da Classe na ficha.</p>
+{{else if max}}
+  <h2>{{actor.name}} está no Nível 10</h2>
+  <p>No Nível 10, gaste 40 XP para ganhar uma Habilidade adicional de um Nível anterior (ou de Profissão). XP atual: <b>{{xp}}</b>.</p>
+  <h3>Habilidade de Nível anterior</h3>
+  <select data-campo="extra10"><option value="">—</option>{{#each extra}}<option value="{{uuid}}" {{#if sel}}selected{{/if}}>Nível {{lv}}: {{nome}}</option>{{/each}}</select>
+  <h3>Ou uma Profissão</h3>
+  <select data-campo="profissao"><option value="">—</option>{{#each profs}}<option value="{{id}}" {{#if sel}}selected{{/if}}>{{nome}} (Grau {{grau}}: {{hab.nome}})</option>{{/each}}</select>
+  <footer class="eem-rodape"><span></span><button type="button" class="eem-primario" data-action="comprar10" {{#unless podePagar40}}disabled{{/unless}}><i class="fas fa-star"></i> Gastar 40 XP</button></footer>
+{{else}}
+  <h2>{{actor.name}}: Nível {{nivel}} → {{novo}}</h2>
+  <p>Custo: <b>{{custo}} XP</b>. XP atual: <b>{{xp}}</b>.
+    <label class="eem-inline"><input type="checkbox" data-campo="descontar" {{#if s.descontar}}checked{{/if}}> Descontar o XP</label></p>
+  {{#unless podePagar}}<p class="eem-aviso">XP insuficiente. Desmarque "Descontar o XP" se o Mestre liberou o Nível.</p>{{/unless}}
+
+  <h3>1. Novas Habilidades (Nível {{novo}})</h3>
+  {{#each novas}}<div class="eem-escolha {{#if troca}}troca{{/if}}"><span><strong>{{nome}}</strong>{{#if nome_pt}} <small>({{nome_pt}})</small>{{/if}}: {{texto}}</span></div>{{/each}}
+  <div class="eem-linha-form">
+    <label>Trocar uma por Profissão:</label>
+    <select data-campo="trocar"><option value="">Não trocar</option>{{#each novas}}<option value="{{id}}" {{#if troca}}selected{{/if}}>{{nome}}</option>{{/each}}</select>
+    {{#if s.trocar}}
+    <select data-campo="profissao"><option value="">Escolha</option>{{#each profs}}<option value="{{id}}" {{#if sel}}selected{{/if}}>{{nome}} (Grau {{grau}}: {{hab.nome}})</option>{{/each}}</select>
+    {{/if}}
+  </div>
+
+  <h3>2. Aprimorar uma Habilidade</h3>
+  <p class="hint">Escolha uma Habilidade de um Nível anterior para guardar para sempre. As Habilidades que não estão Aprimoradas saem da ficha ao subir de Nível.</p>
+  {{#each candidatos}}
+    <label class="eem-escolha {{#if sel}}sel{{/if}}"><input type="radio" name="aprimorar" data-campo="aprimorar" value="{{uuid}}" {{#if sel}}checked{{/if}}>
+      <span><strong>{{nome}}</strong> <small>(Nível {{lv}}{{#if naFicha}}, na ficha{{/if}})</small>{{#if texto}}<br>{{texto}}{{/if}}</span></label>
+  {{/each}}
+  {{#if nivel5}}<p class="eem-aviso">No Nível 5, o PJ ganha um Ideal e um Defeito adicionais.</p>{{/if}}
+  <footer class="eem-rodape"><span></span><button type="button" class="eem-primario" data-action="confirmar" {{#unless ok}}disabled{{/unless}}><i class="fas fa-arrow-up"></i> Subir para o Nível {{novo}}</button></footer>
+{{/if}}
+</section>

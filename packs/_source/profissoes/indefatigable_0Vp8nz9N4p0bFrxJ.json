@@ -1,0 +1,41 @@
+{
+ "_id": "0Vp8nz9N4p0bFrxJ",
+ "name": "Indefatigable",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "NmnGH6WYTq1xaoQF",
+ "system": {
+  "description": "<p>O Pilgrim pode viajar 3 Turnos de Viagem antes de precisar de um @SkillCheck[vitality]{Teste de Vitalidade}, e o sono normal cura a Condição Cansado para ele. Além disso, o Pilgrim e seu grupo atravessam pântanos e florestas normalmente.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Pilgrim (Profissão 2)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "pilgrim",
+   "grau": 2,
+   "auto": {
+    "teste": "vitality"
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!0Vp8nz9N4p0bFrxJ"
+}

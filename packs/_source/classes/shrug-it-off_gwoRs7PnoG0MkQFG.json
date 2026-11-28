@@ -1,0 +1,49 @@
+{
+ "_id": "gwoRs7PnoG0MkQFG",
+ "name": "Shrug it Off",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "1TJ5tyNVkf7yDrS1",
+ "system": {
+  "description": "<p>Absorva os golpes e enfrente o medo de frente. Uma vez por sessão, Bloqueie [[/r 1d8]] de Pavor de qualquer fonte.</p>",
+  "collapsed": true,
+  "level": 6,
+  "source": "Knight-Errant",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "knight-errant",
+   "nivel": 6,
+   "nome_pt": "Ignorar",
+   "auto": {
+    "uso": "sessao",
+    "rolar": [
+     {
+      "rotulo": "Pavor",
+      "formula": "1d8",
+      "tipo": "pavor"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 160,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!gwoRs7PnoG0MkQFG"
+}

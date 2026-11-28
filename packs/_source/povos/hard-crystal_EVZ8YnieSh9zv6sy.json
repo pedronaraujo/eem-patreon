@@ -1,0 +1,137 @@
+{
+ "_id": "EVZ8YnieSh9zv6sy",
+ "name": "Hard Crystal",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "xpVRB79YN6pXU7EM",
+ "system": {
+  "description": "<p>Ganhe +1 de Bloqueio. O PJ tem Proficiência em Esconder-se entre Cristais.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [
+  {
+   "_id": "bzLq97JsYS6yhW4P",
+   "name": "Hard Crystal",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.block",
+      "type": "add",
+      "value": "1",
+      "priority": null,
+      "phase": "initial"
+     }
+    ]
+   },
+   "disabled": false,
+   "start": null,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "transfer": true,
+   "statuses": [],
+   "showIcon": 1,
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!items.effects!EVZ8YnieSh9zv6sy.bzLq97JsYS6yhW4P"
+  },
+  {
+   "_id": "1gkGM1e87XwS4qSJ",
+   "name": "Hard Crystal: Proficiência",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.proficiencies",
+      "type": "add",
+      "value": "Esconder-se entre Cristais",
+      "priority": null,
+      "phase": "initial"
+     }
+    ]
+   },
+   "disabled": false,
+   "start": null,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "transfer": true,
+   "statuses": [],
+   "showIcon": 1,
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!items.effects!EVZ8YnieSh9zv6sy.1gkGM1e87XwS4qSJ"
+  }
+ ],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "chromadyte",
+   "nome_pt": null,
+   "auto": {
+    "efeitos": [
+     {
+      "key": "system.block",
+      "type": "add",
+      "value": 1
+     }
+    ],
+    "proficiencia": "Esconder-se entre Cristais"
+   }
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!EVZ8YnieSh9zv6sy"
+}

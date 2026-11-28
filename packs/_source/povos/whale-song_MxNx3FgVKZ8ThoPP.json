@@ -1,0 +1,46 @@
+{
+ "_id": "MxNx3FgVKZ8ThoPP",
+ "name": "Whale Song",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "D4sAZXbUZpk3U5xA",
+ "system": {
+  "description": "<p>As canções dos balenos são belas e calmantes. Uma vez por sessão, enquanto acampa à noite, o PJ pode cantar uma canção de baleia para curar [[/r 1d4]] de Coragem em todos os aliados.</p>",
+  "collapsed": true,
+  "source": "Cultural"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "whalens",
+   "nome_pt": "Canto de Baleia",
+   "auto": {
+    "uso": "sessao",
+    "rolar": [
+     {
+      "rotulo": "Cura",
+      "formula": "1d4",
+      "tipo": "cura"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!MxNx3FgVKZ8ThoPP"
+}

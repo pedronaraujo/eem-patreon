@@ -1,0 +1,43 @@
+{
+ "_id": "G3IpirXq7bR3orb0",
+ "name": "Plan of Action",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "WJTgqMRPiHzl1QVG",
+ "system": {
+  "description": "<p>Tycoons têm visão e sabem executá-la. Uma vez por sessão, crie um plano de ação com várias etapas e a ajuda dos aliados. Ao executar esse plano, o Tycoon e cada aliado podem rerrolar um Teste.</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> O grupo precisa passar escondido pelos guardas, desativar o sistema de segurança, arrombar o cofre e fugir sem deixar rastro.</p><p><strong>Solução do PJ.</strong> “É simples! O Loyal Chum distrai os guardas enquanto passamos, o Dungeoneer desativa as armadilhas, o Rascal abre as fechaduras e o Bard nos leva para casa sãos e salvos!”</p></blockquote>",
+  "collapsed": true,
+  "level": 7,
+  "source": "Tycoon",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "tycoon",
+   "nivel": 7,
+   "nome_pt": null,
+   "auto": {
+    "uso": "sessao",
+    "rerrolar": true
+   }
+  }
+ },
+ "sort": 171,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!G3IpirXq7bR3orb0"
+}

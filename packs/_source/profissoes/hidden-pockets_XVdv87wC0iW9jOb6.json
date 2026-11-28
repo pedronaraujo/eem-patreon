@@ -1,0 +1,93 @@
+{
+ "_id": "XVdv87wC0iW9jOb6",
+ "name": "Hidden Pockets",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "76vwijGQjlfiAVtS",
+ "system": {
+  "description": "<p>Ganhe +6 de Inventário. Itens de 0 e 1 Espaço são indetectáveis no corpo do Smuggler.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Smuggler (Profissão 2)",
+  "class": ""
+ },
+ "effects": [
+  {
+   "_id": "0q3ozBMkOKxqsfOp",
+   "name": "Hidden Pockets",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.inventory.max",
+      "type": "add",
+      "value": "6",
+      "priority": null,
+      "phase": "initial"
+     }
+    ]
+   },
+   "disabled": false,
+   "start": null,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "transfer": true,
+   "statuses": [],
+   "showIcon": 1,
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!items.effects!XVdv87wC0iW9jOb6.0q3ozBMkOKxqsfOp"
+  }
+ ],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "smuggler",
+   "grau": 2,
+   "auto": {
+    "efeitos": [
+     {
+      "key": "system.inventory.max",
+      "type": "add",
+      "value": 6
+     }
+    ]
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!XVdv87wC0iW9jOb6"
+}

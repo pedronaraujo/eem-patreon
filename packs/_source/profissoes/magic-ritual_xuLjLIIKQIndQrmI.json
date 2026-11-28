@@ -1,0 +1,44 @@
+{
+ "_id": "xuLjLIIKQIndQrmI",
+ "name": "Magic Ritual",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "PtOHmzOHmfgFiPrK",
+ "system": {
+  "description": "<p>No início de cada sessão, role 2 feitiços da tabela de Feitiços. Uma vez por sessão, o Mystic pode gastar uma hora para lançar um dos feitiços (depois de lançado, se esgota).</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Mystic (Profissão 2)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "mystic",
+   "grau": 2,
+   "auto": {
+    "uso": "sessao",
+    "inicio_sessao": true,
+    "tabela": "feiticos",
+    "tabela_qtd": 2
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!xuLjLIIKQIndQrmI"
+}

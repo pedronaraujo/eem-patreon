@@ -1,0 +1,59 @@
+{
+ "_id": "M8c4Ydkg6s49NW1r",
+ "name": "Mighty Blow",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "1TJ5tyNVkf7yDrS1",
+ "system": {
+  "description": "<p>Prepare e desfira um golpe devastador. Uma vez por Combate, declare um Golpe Poderoso antes de atacar: 1–2 Errou! 3–5 Acerto com um Contra-ataque! 6–8 Acerto e causa +[[/r 1d6]] de Pavor! 9–11 Acerto e causa +[[/r 2d6]] de Pavor! 12+ Acerto Crítico e causa +[[/r 3d6]] de Pavor!</p>",
+  "collapsed": true,
+  "level": 8,
+  "source": "Knight-Errant",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "knight-errant",
+   "nivel": 8,
+   "nome_pt": "Golpe Poderoso",
+   "auto": {
+    "uso": "combate",
+    "rolar": [
+     {
+      "rotulo": "Pavor",
+      "formula": "1d6",
+      "tipo": "pavor"
+     },
+     {
+      "rotulo": "Pavor",
+      "formula": "2d6",
+      "tipo": "pavor"
+     },
+     {
+      "rotulo": "Pavor",
+      "formula": "3d6",
+      "tipo": "pavor"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 180,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!M8c4Ydkg6s49NW1r"
+}

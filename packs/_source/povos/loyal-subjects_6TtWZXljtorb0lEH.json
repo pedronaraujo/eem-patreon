@@ -1,0 +1,40 @@
+{
+ "_id": "6TtWZXljtorb0lEH",
+ "name": "Loyal Subjects",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "JpsKqh4wK2evJUTb",
+ "system": {
+  "description": "<p>@SkillCheck[inspire]{Teste de Inspirar}: Uma vez por sessão, convoque uma colônia de insetos para ajudar a completar uma tarefa.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "beevil",
+   "nome_pt": null,
+   "auto": {
+    "uso": "sessao",
+    "teste": "inspire"
+   }
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!6TtWZXljtorb0lEH"
+}

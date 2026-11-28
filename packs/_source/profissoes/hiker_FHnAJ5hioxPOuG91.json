@@ -1,0 +1,38 @@
+{
+ "_id": "FHnAJ5hioxPOuG91",
+ "name": "Hiker",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "GEmrg75f6NLaBjkE",
+ "system": {
+  "description": "<p>O Mountaineer e seu grupo viajam normalmente por colinas, montanhas e florestas. Nesses terrenos, o Mountaineer ganha +1 em Testes de Viagem e encontra uma Descoberta num 11+.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Mountaineer (Profissão 2)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "mountaineer",
+   "grau": 2
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!FHnAJ5hioxPOuG91"
+}

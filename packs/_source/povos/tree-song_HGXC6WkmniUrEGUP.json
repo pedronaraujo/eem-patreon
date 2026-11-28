@@ -1,0 +1,40 @@
+{
+ "_id": "HGXC6WkmniUrEGUP",
+ "name": "Tree Song",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "Hrq5isQHggmtfedv",
+ "system": {
+  "description": "<p>Brio: Uma vez por sessão, peça a ajuda de árvores ou outras plantas para auxiliar numa tarefa.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "beamkin",
+   "nome_pt": null,
+   "auto": {
+    "uso": "sessao",
+    "teste": "mettle"
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!HGXC6WkmniUrEGUP"
+}

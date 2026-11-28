@@ -1,0 +1,36 @@
+{
+ "_id": "NhG9PCirYC2RiGHG",
+ "name": "Appetite",
+ "type": "quirk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/quirk.webp",
+ "folder": "qBckJwOylBPrOstQ",
+ "system": {
+  "description": "<p>O PJ precisa comer comida Caçada, ou não consegue curar após descansar.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "peculiaridade",
+   "povo": "spithra",
+   "nome_pt": null
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!NhG9PCirYC2RiGHG"
+}

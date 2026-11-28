@@ -1,0 +1,43 @@
+{
+ "_id": "4nGHfehJpS78EiKB",
+ "name": "Monster Buddy",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "0yxRtP7naZDELFu6",
+ "system": {
+  "description": "<p>No ramo da masmorreagem, vale a pena ser amigo dos monstros. @SkillCheck[realms]{Teste de Terras}: Uma vez por sessão, crie um contato criatura ou bichinho que pode ser chamado para ajudar ou aconselhar.</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> Os PJs descobriram que a caverna por onde vão se aventurar para encontrar o tesouro perdido está infestada de vívernas.</p><p><strong>Solução do PJ.</strong> — Conheço uma mantícora chamada Edna que mora por aqui. Talvez ela possa dar umas dicas de como lidar com vívernas enxeridas.</p></blockquote>",
+  "collapsed": true,
+  "level": 7,
+  "source": "Dungeoneer",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "dungeoneer",
+   "nivel": 7,
+   "nome_pt": "Amigo Monstro",
+   "auto": {
+    "uso": "sessao",
+    "teste": "realms"
+   }
+  }
+ },
+ "sort": 170,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!4nGHfehJpS78EiKB"
+}

@@ -1,0 +1,27 @@
+{
+ "_id": "cZe6xBIchdBW5W71",
+ "name": "Ferramentas do Mestre (Eem)",
+ "type": "script",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "command": "EemPatreon.abrirPainelMestre()",
+ "scope": "global",
+ "author": null,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!macros!cZe6xBIchdBW5W71"
+}

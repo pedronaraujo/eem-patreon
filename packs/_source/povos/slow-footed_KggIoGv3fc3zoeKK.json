@@ -1,0 +1,85 @@
+{
+ "_id": "KggIoGv3fc3zoeKK",
+ "name": "Slow-Footed",
+ "type": "quirk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/quirk.webp",
+ "folder": "Hrq5isQHggmtfedv",
+ "system": {
+  "description": "<p>Beamkin não são conhecidos por serem velocistas. O PJ tem Deficiência em Fugir.</p>",
+  "collapsed": true,
+  "source": "Cultural"
+ },
+ "effects": [
+  {
+   "_id": "tvixmb66Xt9GR2Jy",
+   "name": "Slow-Footed: Deficiência",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.deficiencies",
+      "type": "add",
+      "value": "Fugir",
+      "priority": null,
+      "phase": "initial"
+     }
+    ]
+   },
+   "disabled": false,
+   "start": null,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "transfer": true,
+   "statuses": [],
+   "showIcon": 1,
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!items.effects!KggIoGv3fc3zoeKK.tvixmb66Xt9GR2Jy"
+  }
+ ],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "peculiaridade",
+   "povo": "beamkin",
+   "nome_pt": null,
+   "auto": {
+    "deficiencia": "Fugir"
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!KggIoGv3fc3zoeKK"
+}

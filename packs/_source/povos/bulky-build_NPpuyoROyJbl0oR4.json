@@ -1,0 +1,36 @@
+{
+ "_id": "NPpuyoROyJbl0oR4",
+ "name": "Bulky Build",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "2EUxUgVeCTNO6WBi",
+ "system": {
+  "description": "<p>O PJ pode carregar confortavelmente +1 passageiro.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "unicorn",
+   "nome_pt": null
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!NPpuyoROyJbl0oR4"
+}

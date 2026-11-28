@@ -1,0 +1,36 @@
+{
+ "_id": "ReKs53Yi6RIYpGok",
+ "name": "Legless",
+ "type": "quirk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/quirk.webp",
+ "folder": "j6LjVawMTrHnrXgR",
+ "system": {
+  "description": "<p>Embora a parte de baixo de uma gosma seja chamada de “pé”, elas não têm pernas. O PJ não ganha nenhum benefício de calçados ou vestimentas para as pernas.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "peculiaridade",
+   "povo": "gelatinous-goos",
+   "nome_pt": "Sem Pernas"
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!ReKs53Yi6RIYpGok"
+}

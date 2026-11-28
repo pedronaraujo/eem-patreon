@@ -1,0 +1,36 @@
+{
+ "_id": "mb4crwK31Y4B1QH2",
+ "name": "Deep Breath",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "GWuEy7Te1f76A4aR",
+ "system": {
+  "description": "<p>Selkies são mergulhadores natos. O PJ pode prender a respiração por uma hora.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "selkie",
+   "nome_pt": null
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!mb4crwK31Y4B1QH2"
+}

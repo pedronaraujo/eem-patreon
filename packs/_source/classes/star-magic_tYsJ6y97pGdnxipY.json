@@ -1,0 +1,43 @@
+{
+ "_id": "tYsJ6y97pGdnxipY",
+ "name": "Star Magic",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "chtIeKLAsfI5UOGu",
+ "system": {
+  "description": "<p>@SkillCheck[mettle]{Teste de Brio}: Uma vez por sessão, o Unicorn pode realizar magia estelar — qualquer coisa ligada a luz e calor. O feitiço é aberto, mas deve se relacionar tematicamente com estrelas.</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> Uma parede de gelo bloqueia o caminho numa masmorra congelada.</p><p><strong>Solução do PJ.</strong> “Com uma explosão cintilante de luz escaldante, vou derreter a parede de gelo.”</p></blockquote>",
+  "collapsed": true,
+  "level": 7,
+  "source": "Unicorn",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "unicorn",
+   "nivel": 7,
+   "nome_pt": null,
+   "auto": {
+    "uso": "sessao",
+    "teste": "mettle"
+   }
+  }
+ },
+ "sort": 171,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!tYsJ6y97pGdnxipY"
+}

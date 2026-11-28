@@ -1,0 +1,45 @@
+{
+ "_id": "1ffGuJHjAOA2pk7O",
+ "name": "Royal Pain",
+ "type": "quirk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/quirk.webp",
+ "folder": "JpsKqh4wK2evJUTb",
+ "system": {
+  "description": "<p>O PJ sofre [[/r 1d4]] de Pavor quando um PNJ não atende às suas ordens.</p>",
+  "collapsed": true,
+  "source": "Cultural"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "peculiaridade",
+   "povo": "beevil",
+   "nome_pt": null,
+   "auto": {
+    "rolar": [
+     {
+      "rotulo": "Pavor",
+      "formula": "1d4",
+      "tipo": "pavor_proprio"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!1ffGuJHjAOA2pk7O"
+}

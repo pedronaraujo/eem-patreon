@@ -1,0 +1,209 @@
+{
+ "_id": "RR7rmj2sf0ERqq0W",
+ "name": "Wizard: Rune Words Level 8",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "waPbeoICy9zSeE3c",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Accelerate (Acelerar)",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!RR7rmj2sf0ERqq0W.waPbeoICy9zSeE3c"
+  },
+  {
+   "_id": "Dq9anyX4GjlHBnGV",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Blood (Sangue)",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!RR7rmj2sf0ERqq0W.Dq9anyX4GjlHBnGV"
+  },
+  {
+   "_id": "hEUadoq84RBIPJG0",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Burn (Queimar)",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!RR7rmj2sf0ERqq0W.hEUadoq84RBIPJG0"
+  },
+  {
+   "_id": "vXl1YNruwJkfIPif",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Echo (Eco)",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!RR7rmj2sf0ERqq0W.vXl1YNruwJkfIPif"
+  },
+  {
+   "_id": "qmJ1gX6UTpPNaie4",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Erode (Erodir)",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!RR7rmj2sf0ERqq0W.qmJ1gX6UTpPNaie4"
+  },
+  {
+   "_id": "9K3GBT047FOQpiqR",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Fade (Desvanecer)",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!RR7rmj2sf0ERqq0W.9K3GBT047FOQpiqR"
+  },
+  {
+   "_id": "PpNp7EDfufLM6TnD",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Float (Flutuar)",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!RR7rmj2sf0ERqq0W.PpNp7EDfufLM6TnD"
+  },
+  {
+   "_id": "Epr1M2bS3G6K0C8d",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Leech (Sugar)",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!RR7rmj2sf0ERqq0W.Epr1M2bS3G6K0C8d"
+  },
+  {
+   "_id": "4vjztZxPNVvfUgRR",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Lock (Trancar)",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!RR7rmj2sf0ERqq0W.4vjztZxPNVvfUgRR"
+  },
+  {
+   "_id": "I0wz1k2S1Hsmcnij",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Pass (Passar)",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!RR7rmj2sf0ERqq0W.I0wz1k2S1Hsmcnij"
+  },
+  {
+   "_id": "F3lxd6aZHs0UFrxH",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Song (Canção)",
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!RR7rmj2sf0ERqq0W.F3lxd6aZHs0UFrxH"
+  },
+  {
+   "_id": "kTiJpbeeTBVj3YT4",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Teeth (Dentes)",
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!RR7rmj2sf0ERqq0W.kTiJpbeeTBVj3YT4"
+  }
+ ],
+ "formula": "1d12",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "aZWW3TzrnSzoNu7E",
+ "sort": 7,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!RR7rmj2sf0ERqq0W"
+}

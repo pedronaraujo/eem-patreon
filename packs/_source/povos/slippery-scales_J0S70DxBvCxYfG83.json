@@ -1,0 +1,41 @@
+{
+ "_id": "J0S70DxBvCxYfG83",
+ "name": "Slippery Scales",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "AV0dunw4KHYk7OHA",
+ "system": {
+  "description": "<p>O PJ ganha Vantagem para escapar de amarras e de ficar Enredado.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "finfolk",
+   "nome_pt": null,
+   "auto": {
+    "condicao_alvo": {
+     "6": "entangled"
+    }
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!J0S70DxBvCxYfG83"
+}

@@ -1,0 +1,39 @@
+{
+ "_id": "aKU30X75RzHxj3Xk",
+ "name": "Multidextrous",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "qBckJwOylBPrOstQ",
+ "system": {
+  "description": "<p>Uma vez por Conflito, o PJ tem 2 Ações numa rodada.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "spithra",
+   "nome_pt": null,
+   "auto": {
+    "uso": "combate"
+   }
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!aKU30X75RzHxj3Xk"
+}

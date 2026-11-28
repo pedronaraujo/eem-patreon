@@ -1,0 +1,42 @@
+{
+ "_id": "Qx6x1lDpF6v61V66",
+ "name": "Fact Check",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "S2uLOPoQboi2lI0Y",
+ "system": {
+  "description": "<p>@SkillCheck[lore]{Teste de Conhecimento}: Uma vez por sessão, quando o Mestre ou um PNJ estiver descrevendo/explicando algo, invente um detalhe que ele deixou de mencionar.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Scholar (Profissão 2)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "scholar",
+   "grau": 2,
+   "auto": {
+    "uso": "sessao",
+    "teste": "lore"
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!Qx6x1lDpF6v61V66"
+}

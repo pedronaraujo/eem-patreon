@@ -1,0 +1,36 @@
+{
+ "_id": "GRvH8zxGmH7w8o7M",
+ "name": "Sneaky",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "0yxRtP7naZDELFu6",
+ "system": {
+  "description": "<p><em>Choose an Underling</em></p><p>+1 Pujança</p>",
+  "collapsed": true,
+  "source": "Dungeoneer"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio",
+   "classe": "dungeoneer",
+   "grupo": "Choose an Underling"
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!GRvH8zxGmH7w8o7M"
+}

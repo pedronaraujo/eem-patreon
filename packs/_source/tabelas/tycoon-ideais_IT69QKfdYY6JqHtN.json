@@ -1,0 +1,119 @@
+{
+ "_id": "IT69QKfdYY6JqHtN",
+ "name": "Tycoon: Ideais",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "XbZxEaqrVqvvZ40U",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Vender algo a um comprador relutante.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!IT69QKfdYY6JqHtN.XbZxEaqrVqvvZ40U"
+  },
+  {
+   "_id": "UyGLBU82WIaGqY6a",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Fazer as pazes entre dois lados.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!IT69QKfdYY6JqHtN.UyGLBU82WIaGqY6a"
+  },
+  {
+   "_id": "kMzKVF2Q7ulN0SgV",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Orquestrar um plano mirabolante.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!IT69QKfdYY6JqHtN.kMzKVF2Q7ulN0SgV"
+  },
+  {
+   "_id": "82EOpUfgnhxOEmru",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Mandar em alguém que está no poder.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!IT69QKfdYY6JqHtN.82EOpUfgnhxOEmru"
+  },
+  {
+   "_id": "sizMaA5vgFpLtgWO",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Comprar algo caro para outra pessoa.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!IT69QKfdYY6JqHtN.sizMaA5vgFpLtgWO"
+  },
+  {
+   "_id": "EOYFY7EUagbM5FIo",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Conquistar o respeito de alguém.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!IT69QKfdYY6JqHtN.EOYFY7EUagbM5FIo"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "YGKN8Jzzm4t7KSoO",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!IT69QKfdYY6JqHtN"
+}

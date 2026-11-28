@@ -1,0 +1,209 @@
+{
+ "_id": "zTliONCon0Tb45F3",
+ "name": "Wizard: Rune Words Level 7",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "QI17tPIRHQfHNipb",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Bend (Curvar)",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zTliONCon0Tb45F3.QI17tPIRHQfHNipb"
+  },
+  {
+   "_id": "fKUB1RW0WUeP1LaZ",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Bloom (Florescer)",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zTliONCon0Tb45F3.fKUB1RW0WUeP1LaZ"
+  },
+  {
+   "_id": "n0N6F4jWJngMI57f",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Bounce (Quicar)",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zTliONCon0Tb45F3.n0N6F4jWJngMI57f"
+  },
+  {
+   "_id": "TJ4RONbcxtvNuWRO",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Chase (Perseguir)",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zTliONCon0Tb45F3.TJ4RONbcxtvNuWRO"
+  },
+  {
+   "_id": "1weZWNvIooh8pLO3",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Circle (Círculo)",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zTliONCon0Tb45F3.1weZWNvIooh8pLO3"
+  },
+  {
+   "_id": "9cuDRpdsDKRrNB78",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Cloak (Manto)",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zTliONCon0Tb45F3.9cuDRpdsDKRrNB78"
+  },
+  {
+   "_id": "LV4fo8jKwZXzcRq7",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Follow (Seguir)",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zTliONCon0Tb45F3.LV4fo8jKwZXzcRq7"
+  },
+  {
+   "_id": "qVe8EUfdWXrNaGSi",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Steal (Roubar)",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zTliONCon0Tb45F3.qVe8EUfdWXrNaGSi"
+  },
+  {
+   "_id": "tQZPpWYAugMVUWuc",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Thorn (Espinho)",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zTliONCon0Tb45F3.tQZPpWYAugMVUWuc"
+  },
+  {
+   "_id": "ViokAZCtgQZ8T7ED",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Tinker (Engenhoca)",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zTliONCon0Tb45F3.ViokAZCtgQZ8T7ED"
+  },
+  {
+   "_id": "NCzgCz1egTy6XJu9",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Warp (Distorcer)",
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zTliONCon0Tb45F3.NCzgCz1egTy6XJu9"
+  },
+  {
+   "_id": "R7AYhR3ZFUZCBjMf",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Wither (Murchar)",
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zTliONCon0Tb45F3.R7AYhR3ZFUZCBjMf"
+  }
+ ],
+ "formula": "1d12",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "aZWW3TzrnSzoNu7E",
+ "sort": 6,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!zTliONCon0Tb45F3"
+}

@@ -106,7 +106,7 @@ habilidades:
       auto:
         uso: sessao
         rolar: [{rotulo: Cataplasma, formula: 1d4+1, tipo: cura}]
-        curar_condicoes: {3: [stunned], 5: [blinded, deafened], 7: [tired], 9: [poisoned]}
+        curar_condicoes_nivel: {3: [stunned], 5: [blinded, deafened], 7: [tired], 9: [poisoned]}
   3:
     - id: weird-components
       nome: Weird Components

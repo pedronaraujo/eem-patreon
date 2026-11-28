@@ -1,0 +1,36 @@
+{
+ "_id": "bXpzlMQ63kjBojqq",
+ "name": "Woodlander",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "1lrSPNUmrf3Kj7Dr",
+ "system": {
+  "description": "<p>Florestas contam como terreno normal para o PJ e seu grupo.</p>",
+  "collapsed": true,
+  "source": "Cultural"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "kobold",
+   "nome_pt": null
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!bXpzlMQ63kjBojqq"
+}

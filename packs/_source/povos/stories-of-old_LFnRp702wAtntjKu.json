@@ -1,0 +1,39 @@
+{
+ "_id": "LFnRp702wAtntjKu",
+ "name": "Stories of Old",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "RaLwhpRSutl1wV2T",
+ "system": {
+  "description": "<p>Alguns humanos valorizam as velhas histórias de heróis e buscam inspiração nelas em momentos desesperadores. Uma vez por sessão, quando o PJ sofrer Desvantagem num Teste de Perícia, ganhe +1.</p>",
+  "collapsed": true,
+  "source": "Cultural"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "humans",
+   "nome_pt": "Histórias Antigas",
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!LFnRp702wAtntjKu"
+}

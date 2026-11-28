@@ -1,0 +1,59 @@
+{
+ "_id": "1nQrQ8Zj6EM9AmZI",
+ "name": "Lightning Bolts",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "ThPTuahMUQwRm3VR",
+ "system": {
+  "description": "<p>Raios trovejam do alto para golpear um alvo, crepitando a partir do ponto de impacto numa teia de eletricidade. Uma vez por Combate, cause [[/r 1d8]] de Pavor a um alvo. Adversários em Curta distância do alvo sofrem [[/r 1d6]] de Pavor; Adversários em Média e Longa distância do alvo sofrem [[/r 1d4]] de Pavor.</p>",
+  "collapsed": true,
+  "level": 3,
+  "source": "Wizard",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "wizard",
+   "nivel": 3,
+   "nome_pt": null,
+   "auto": {
+    "uso": "combate",
+    "rolar": [
+     {
+      "rotulo": "Alvo",
+      "formula": "1d8",
+      "tipo": "pavor"
+     },
+     {
+      "rotulo": "Curta distância do alvo",
+      "formula": "1d6",
+      "tipo": "pavor"
+     },
+     {
+      "rotulo": "Média e Longa distância",
+      "formula": "1d4",
+      "tipo": "pavor"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 131,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!1nQrQ8Zj6EM9AmZI"
+}

@@ -1,0 +1,39 @@
+{
+ "_id": "WVMYyucyYu4VNHZG",
+ "name": "Short Tempered",
+ "type": "quirk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/quirk.webp",
+ "folder": "P3FNg8LcFQ9XJQOo",
+ "system": {
+  "description": "<p>O PJ precisa fazer um @SkillCheck[mettle]{Teste de Brio} para não perder as estribeiras sempre que for insultado.</p>",
+  "collapsed": true,
+  "source": "Cultural"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "peculiaridade",
+   "povo": "orch",
+   "nome_pt": null,
+   "auto": {
+    "teste": "mettle"
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!WVMYyucyYu4VNHZG"
+}

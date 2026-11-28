@@ -1,0 +1,42 @@
+{
+ "_id": "TzuFNsdj7hPr64YH",
+ "name": "Backstabber",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "vanX67BxaHSzU3Sh",
+ "system": {
+  "description": "<p>Nunca fique frente a frente com um inimigo! Ataque: Uma vez por Combate, apunhale um Adversário desprevenido pelas costas: 1–2 Errou! 3–5 Acertou! 6–8 Acertou com Pavor ×2! 9–11 Acertou com Pavor ×3! 12+ Acertou com Pavor ×3 com o resultado máximo!</p>",
+  "collapsed": true,
+  "level": 5,
+  "source": "Rascal",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "rascal",
+   "nivel": 5,
+   "nome_pt": "Punhalada Nas Costas",
+   "auto": {
+    "uso": "combate"
+   }
+  }
+ },
+ "sort": 151,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!TzuFNsdj7hPr64YH"
+}

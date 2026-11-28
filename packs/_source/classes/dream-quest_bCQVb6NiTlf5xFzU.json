@@ -1,0 +1,43 @@
+{
+ "_id": "bCQVb6NiTlf5xFzU",
+ "name": "Dream Quest",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "chtIeKLAsfI5UOGu",
+ "system": {
+  "description": "<p>@SkillCheck[realms]{Teste de Terras}: Uma vez por sessão, o Unicorn pode contatar uma pessoa específica (se ela estiver dormindo) ou visitar um local pelo reino dos sonhos. O ambiente onírico é nebuloso e imperfeito e dura apenas alguns minutos.</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> O grupo está numa missão para salvar sua amiga, uma knight-errant chamada Hada, das entranhas de uma masmorra de Felmog.</p><p><strong>Solução do PJ.</strong> “Vou tentar contatar Hada à noite. Quero perguntar se ela descobriu algo sobre os captores e também vou tentar reconhecer o lugar.”</p></blockquote>",
+  "collapsed": true,
+  "level": 8,
+  "source": "Unicorn",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "unicorn",
+   "nivel": 8,
+   "nome_pt": null,
+   "auto": {
+    "uso": "sessao",
+    "teste": "realms"
+   }
+  }
+ },
+ "sort": 180,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!bCQVb6NiTlf5xFzU"
+}

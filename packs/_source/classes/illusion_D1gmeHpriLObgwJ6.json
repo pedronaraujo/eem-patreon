@@ -1,0 +1,43 @@
+{
+ "_id": "D1gmeHpriLObgwJ6",
+ "name": "Illusion",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "moImMVw87m1wH0Os",
+ "system": {
+  "description": "<p>Uma ilusão enganosa pode ser mais poderosa que uma espada afiada. @SkillCheck[trickery]{Teste de Trapaça}: Uma vez por sessão, crie uma ilusão simples, auditiva e visual, que dura 1 minuto por Nível. Sendo incorpórea, a ilusão só pode causar Pavor não letal e desaparece após sofrer um Acerto.</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> Os PJs se escondem atrás de uma árvore, mas é só questão de tempo até o bando de saqueadores orques encontrá-los.</p><p><strong>Solução do PJ.</strong> O gnomo cria a ilusão de um troll estrondoso avançando pela floresta na esperança de assustar os orques que se aproximam.</p></blockquote>",
+  "collapsed": true,
+  "level": 6,
+  "source": "Gnome",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "gnome",
+   "nivel": 6,
+   "nome_pt": "Ilusão",
+   "auto": {
+    "uso": "sessao",
+    "teste": "trickery"
+   }
+  }
+ },
+ "sort": 160,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!D1gmeHpriLObgwJ6"
+}

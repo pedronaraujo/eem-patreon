@@ -1,0 +1,39 @@
+{
+ "_id": "OTUqDDPEYyAQlvYU",
+ "name": "Ooze Walk",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "WHGG1EsTuAqNDSRG",
+ "system": {
+  "description": "<p>Os corpos dos mung são muito maleáveis e grudentos. @SkillCheck[athletics]{Teste de Atletismo}: Espreme-se por frestas e aberturas apertadas, ou gruda em paredes ou tetos.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "mung",
+   "nome_pt": null,
+   "auto": {
+    "teste": "athletics"
+   }
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!OTUqDDPEYyAQlvYU"
+}

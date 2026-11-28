@@ -1,0 +1,39 @@
+{
+ "_id": "ZUmQpoTSEZY25JPk",
+ "name": "Hunted",
+ "type": "quirk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/quirk.webp",
+ "folder": "2EUxUgVeCTNO6WBi",
+ "system": {
+  "description": "<p>Personagens nefastos costumam caçar o PJ. A cada sessão, a critério do Mestre, um BOUNTY HUNTER ou algo do tipo pode aparecer para atacar o Unicorn.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "peculiaridade",
+   "povo": "unicorn",
+   "nome_pt": null,
+   "auto": {
+    "uso": "cada_sessao"
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!ZUmQpoTSEZY25JPk"
+}

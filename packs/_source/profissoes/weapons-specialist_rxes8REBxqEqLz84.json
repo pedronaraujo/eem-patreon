@@ -1,0 +1,41 @@
+{
+ "_id": "rxes8REBxqEqLz84",
+ "name": "Weapons Specialist",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "i55NazcXDeET9y3p",
+ "system": {
+  "description": "<p>Aumente o Pavor em um passo de dado. Se o Pavor do Soldier já era [[/r 1d12]], cause +2 de Pavor. Além disso, até 5 armas em posse do Soldier não contam no Inventário.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Soldier (Profissão 3)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "soldier",
+   "grau": 3,
+   "auto": {
+    "passo_pavor": 1
+   }
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!rxes8REBxqEqLz84"
+}

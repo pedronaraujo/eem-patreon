@@ -1,0 +1,45 @@
+{
+ "_id": "b1baZfX55w4VWCW1",
+ "name": "Easy Mark",
+ "type": "quirk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/quirk.webp",
+ "folder": "uKoC0tOMmBGKPzSt",
+ "system": {
+  "description": "<p>Toda vez que o PJ entra num novo povoado, há 2 em 6 de chance de batedores de carteira roubarem uma bolsa de Moedas de Cobre ou um item Mundano.</p>",
+  "collapsed": true,
+  "source": "Cultural"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "peculiaridade",
+   "povo": "moledwerp",
+   "nome_pt": null,
+   "auto": {
+    "rolar": [
+     {
+      "rotulo": "Batedores de carteira (1–2 = roubo)",
+      "formula": "1d6",
+      "tipo": "generico"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!b1baZfX55w4VWCW1"
+}

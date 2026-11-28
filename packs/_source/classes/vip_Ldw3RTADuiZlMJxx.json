@@ -1,0 +1,43 @@
+{
+ "_id": "Ldw3RTADuiZlMJxx",
+ "name": "VIP",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "WJTgqMRPiHzl1QVG",
+ "system": {
+  "description": "<p>@SkillCheck[charm]{Teste de Charme}: Uma vez por sessão, consiga uma audiência com alguém importante ou acesso a lugares fechados.</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> Ninguém pode ver a Countess, muito menos vagabundos quaisquer.</p><p><strong>Solução do PJ.</strong> “Deixa eu falar com os guardas. A Countess vai praticamente implorar para falar com a gente!”</p></blockquote>",
+  "collapsed": true,
+  "level": 6,
+  "source": "Tycoon",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "tycoon",
+   "nivel": 6,
+   "nome_pt": null,
+   "auto": {
+    "uso": "sessao",
+    "teste": "charm"
+   }
+  }
+ },
+ "sort": 161,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!Ldw3RTADuiZlMJxx"
+}

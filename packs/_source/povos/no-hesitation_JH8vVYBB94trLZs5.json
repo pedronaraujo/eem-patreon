@@ -1,0 +1,39 @@
+{
+ "_id": "JH8vVYBB94trLZs5",
+ "name": "No Hesitation",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "zlPBAg4Vz309nHdx",
+ "system": {
+  "description": "<p>Muitos bugbears consideram pensar demais uma falta de sabedoria. Uma vez por Combate, ataque primeiro na rodada.</p>",
+  "collapsed": true,
+  "source": "Cultural"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "bugbears",
+   "nome_pt": "Sem Hesitação",
+   "auto": {
+    "uso": "combate"
+   }
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!JH8vVYBB94trLZs5"
+}

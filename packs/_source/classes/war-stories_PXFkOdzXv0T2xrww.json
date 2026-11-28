@@ -1,0 +1,43 @@
+{
+ "_id": "PXFkOdzXv0T2xrww",
+ "name": "War Stories",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "1TJ5tyNVkf7yDrS1",
+ "system": {
+  "description": "<p>A vida de aventureiro é dura, mas rende ótimas histórias. @SkillCheck[lore]{Teste de Conhecimento}: Uma vez por sessão, conte uma história sobre uma aventura passada ou guerra histórica para ajudar na situação ou convencer um PNJ.</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> Viajando pelas montanhas, dois ettins sentem o cheiro dos PJs e começam a persegui-los.</p><p><strong>Solução do PJ.</strong> — Vou tentar atraí-los para uma caverna. Há muito tempo, lutei contra um ettin em uma caverna antiga. Aprendi que eles podem ser bem claustrofóbicos!</p></blockquote>",
+  "collapsed": true,
+  "level": 6,
+  "source": "Knight-Errant",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "knight-errant",
+   "nivel": 6,
+   "nome_pt": "Histórias De Guerra",
+   "auto": {
+    "uso": "sessao",
+    "teste": "lore"
+   }
+  }
+ },
+ "sort": 161,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!PXFkOdzXv0T2xrww"
+}

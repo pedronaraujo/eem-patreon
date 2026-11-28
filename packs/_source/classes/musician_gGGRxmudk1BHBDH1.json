@@ -1,0 +1,36 @@
+{
+ "_id": "gGGRxmudk1BHBDH1",
+ "name": "Musician",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "6XkEx91gF3is2uMX",
+ "system": {
+  "description": "<p><em>Choose a Talent</em></p><p>Ganha Vantagem em rolagens de Vigorar.</p>",
+  "collapsed": true,
+  "source": "Bard"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio",
+   "classe": "bard",
+   "grupo": "Choose a Talent"
+  }
+ },
+ "sort": 5,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!gGGRxmudk1BHBDH1"
+}

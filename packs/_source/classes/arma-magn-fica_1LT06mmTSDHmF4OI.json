@@ -1,0 +1,36 @@
+{
+ "_id": "1LT06mmTSDHmF4OI",
+ "name": "Arma Magnífica",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "1TJ5tyNVkf7yDrS1",
+ "system": {
+  "description": "<p><em>Choose Equipment</em></p><p>Escolha uma arma e role um Traço aleatório</p>",
+  "collapsed": true,
+  "source": "Knight-Errant"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio",
+   "classe": "knight-errant",
+   "grupo": "Choose Equipment"
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!1LT06mmTSDHmF4OI"
+}

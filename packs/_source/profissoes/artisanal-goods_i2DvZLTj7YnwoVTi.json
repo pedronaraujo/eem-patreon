@@ -1,0 +1,42 @@
+{
+ "_id": "i2DvZLTj7YnwoVTi",
+ "name": "Artisanal Goods",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "SrpmNNonKrG50Tdy",
+ "system": {
+  "description": "<p>O Artisan vende por fora produtos de pequena produção, um pouco caros, mas de qualidade, gerando uma boa renda. No início de cada sessão, ganhe uma bolsa de Moedas de Prata.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Artisan (Profissão 2)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "artisan",
+   "grau": 2,
+   "auto": {
+    "uso": "inicio_sessao",
+    "moedas": "silver"
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!i2DvZLTj7YnwoVTi"
+}

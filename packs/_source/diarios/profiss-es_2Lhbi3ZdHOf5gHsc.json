@@ -1,0 +1,2191 @@
+{
+ "_id": "2Lhbi3ZdHOf5gHsc",
+ "name": "Profissões",
+ "pages": [
+  {
+   "_id": "UJwXBTWw10P5ClgV",
+   "name": "Regras de Profissões",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>O sistema de Profissões é um conjunto de regras para expandir as opções de Classe. Com ele, o PJ pode se especializar ao pegar Habilidades de Profissão, que substituem uma das Habilidades de Classe do Nível atual do personagem. Há 56 Profissões (168 Habilidades). Este é um documento de playtest.</p>\n<h2>Regras de Profissão</h2>\n<ul>\n<li>Na criação do personagem, ou ao Subir de Nível, você pode trocar uma Habilidade de Classe do seu Nível atual por uma Habilidade de Profissão.</li>\n<li>Um PJ pode desbloquear até 3 Profissões diferentes ao longo da carreira de aventureiro. Se quiser, pode ter até 9 Habilidades de Profissão no total.</li>\n<li>Cada Profissão tem 3 graus, que precisam ser desbloqueados em ordem. Porém, as Habilidades não precisam ser mantidas (isto é, Aprimoradas) para avançar nos graus. Você pode pegar uma Habilidade de Grau 1, abandoná-la e ainda assim avançar para o Grau 2, e assim por diante.</li>\n<li>No Nível 10, você pode gastar 40 XP para ganhar uma Habilidade de Profissão.</li>\n</ul>\n<h2>Regra nova</h2>\n<p><strong>Perícia Superior (Expertise):</strong> role com Vantagem usando 3 dados e fique com o melhor resultado.</p>\n<p><em>No Foundry:</em> a Criação de Personagem e o Subir de Nível oferecem a troca por Profissão e controlam os graus. Ao usar uma Habilidade, o diálogo de rolagem tem a opção “Perícia Superior (3 dados)”.</p>\n"
+   },
+   "sort": 0,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.UJwXBTWw10P5ClgV",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "hugMF8wwCUSo5grq",
+   "name": "Actor",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.q4yERJffkFjz9RnX]{Impersonations}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.s28K2RY1sxj0o0GJ]{Captivate}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.JBHTPYxVFLJFi0Qd]{Playwright}</p>"
+   },
+   "sort": 100000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.hugMF8wwCUSo5grq",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "q1Sv8naVG6zlmhGh",
+   "name": "Alchemist",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.MgvR6CmY2StAe5RQ]{Efficient Mixture}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.gzDoTSMRwA2kQloY]{Herbs Collector}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.AoHw6QXyKMOLcAkf]{Experimental Formula}</p>"
+   },
+   "sort": 200000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.q1Sv8naVG6zlmhGh",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "xOtxMDkgLjQAl61N",
+   "name": "Archaeologist",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.zCqhmXd0L4I0Rpnl]{Item Lore}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.QYYvFeo4mH1kfIIe]{Significant Find}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.3gt5xMIaV31v3Ef5]{Unearthed Treasures}</p>"
+   },
+   "sort": 300000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.xOtxMDkgLjQAl61N",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "6rkeyNMVs2ZiYg6u",
+   "name": "Artisan",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.ZQ48ZvNzxGx1tt6s]{Fast Crafting}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.i2DvZLTj7YnwoVTi]{Artisanal Goods}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.dPrkjoGE1jU4UgCW]{Master Artisan}</p>"
+   },
+   "sort": 400000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.6rkeyNMVs2ZiYg6u",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "HQd0YvX9EHLFldf1",
+   "name": "Artist",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.3FyAGYQVH31utKjh]{Artistic Eye}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.9QUL8pIW6QC5S7hQ]{Font of Inspiration}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.tvXs5RbmEehjSmNl]{Muse}</p>"
+   },
+   "sort": 500000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.HQd0YvX9EHLFldf1",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "hIrXTBs15Nx3cqci",
+   "name": "Bandit",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.zIjBrRdGpJ3YvOr9]{Outlaw}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.eTh5s9ZYmDYB2Lyj]{Ambush}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.hWfNEeDhjsGLKr02]{Ransack}</p>"
+   },
+   "sort": 600000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.hIrXTBs15Nx3cqci",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "auqWdX0dzsIfYAQ6",
+   "name": "Barber Surgeon",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.PNf5EEnYwJoaL6Oo]{Leeches}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.nDoHZFFHEHA7vRSF]{Spruce Up}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.FxrK5SOv1gHyV8MI]{Field Medic}</p>"
+   },
+   "sort": 700000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.auqWdX0dzsIfYAQ6",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "6FQWVM9lX9JQCMQZ",
+   "name": "Barrister",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.mObaulsSmWCSz79F]{Legal Verdict}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.H63lOEKsvb2biyrJ]{Objection!}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.uSSzEnhxCq6evdDX]{Cease and Desist}</p>"
+   },
+   "sort": 800000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.6FQWVM9lX9JQCMQZ",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "2GeVFS5csnwVUofE",
+   "name": "Beastmaster",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.EzwIViafkzCmW2dK]{Loyal Beast}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.lUrm0F9Y1yAfEn0y]{Critter Tongue}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.tTXEZE6scBSrS5dW]{Tame Critter}</p>"
+   },
+   "sort": 900000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.2GeVFS5csnwVUofE",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "UteokVvGUFKTWMJz",
+   "name": "Blacksmith",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.ESPCnrVyAD9HpEYI]{Expert Tinker}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.Rv95aOjNTNoYK0cY]{Trusty Forge}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.xZXNnaoeyJz7ZnWC]{Master Smith}</p>"
+   },
+   "sort": 1000000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.UteokVvGUFKTWMJz",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "YX9QL9s1hp1u7wLi",
+   "name": "Bodyguard",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.2XEWRvBfDQ1e47t5]{Protector}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.lp36P4ppHvXDe97D]{Meat Shield}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.8Ypi4jnSM3KAOS1w]{Strike Back}</p>"
+   },
+   "sort": 1100000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.YX9QL9s1hp1u7wLi",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "XMNyth0WU7m8ywAb",
+   "name": "Bounty Hunter",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.b3Po3jekwUFPgMyl]{Spill the Beans}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.qzh9SqKfKzQ1IgRI]{Cuff 'Em}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.54Dhusq0AyUWf3jg]{Marked Target}</p>"
+   },
+   "sort": 1200000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.XMNyth0WU7m8ywAb",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "yNUp6HwMMzeE2qT9",
+   "name": "Brawler",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.e2bXLd5jyMPY90bR]{Haymaker}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.hijOUULKkq52OcYq]{Bar Fight!}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.byaaKZsKR5InIvWe]{Improvised Combat}</p>"
+   },
+   "sort": 1300000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.yNUp6HwMMzeE2qT9",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "PQGrsT1uAxmY6gwX",
+   "name": "Bulwark",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.9euOOR55PwzY5g9e]{Local Authority}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.bIRAQNZtfHOjktNJ]{Tortoise Mount}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.eSvxoXwoOoDgFB70]{Law Enforcer}</p>"
+   },
+   "sort": 1400000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.PQGrsT1uAxmY6gwX",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "SPPRIlnmAoIgBzOz",
+   "name": "Cavalier",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.Bnp68fWA45w3XbHf]{Flair For the Dramatic}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.N5B5LUPjodjtrmkL]{Loyal Pony}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.WeJ5pprVuD9X49IK]{Chivalrous}</p>"
+   },
+   "sort": 1500000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.SPPRIlnmAoIgBzOz",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "etGRU91abg3gbuu0",
+   "name": "Charlatan",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.7BzzKV6416p2e7qt]{Fake It Til You Make It}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.mqcOMVwgdKHLs1hf]{Dupe}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.L1MZjNGFrIVDGZgV]{Forgery}</p>"
+   },
+   "sort": 1600000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.etGRU91abg3gbuu0",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "3kZBOCqad1dVeGL7",
+   "name": "Chef",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.qEcLazlEasxx3XDs]{Comfort Food}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.aRqV6vDqYMHwnoK1]{Make Do}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.3b3L3IDzOgIjGOgI]{Rare Spices}</p>"
+   },
+   "sort": 1700000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.3kZBOCqad1dVeGL7",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "cKl0T931ZUs71usJ",
+   "name": "Comedian",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.BjPZY04TQBpUZxXq]{Taunt}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.K70KJMrAHd0BdHLT]{Punchline}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.mLvWI1qdF2jlnkAK]{One Liner}</p>"
+   },
+   "sort": 1800000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.cKl0T931ZUs71usJ",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "xE9i4mp2mQxR3Ez7",
+   "name": "Cryptozoologist",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.w7Rto2BWA2h4eXTH]{Dog-Eared Bestiary}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.HHqagcEOss2p1k52]{Rarely Seen In The Wild}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.oRsCpsE7y5Jh2zkv]{Unbelievable Discovery}</p>"
+   },
+   "sort": 1900000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.xE9i4mp2mQxR3Ez7",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "MwSH4lreu3QW6Tmy",
+   "name": "Exterminator",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.ypUnEOgfMNP5NAvB]{Various Sprays and Repellents}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.CwKgzppYVdQRruqL]{We're the Exterminators}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.LECHFzkduTaxBI9d]{Various Holy and Magic Implements}</p>"
+   },
+   "sort": 2000000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.MwSH4lreu3QW6Tmy",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "55kFssSfYLxjpkpz",
+   "name": "Farmer",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.ARhQktzBezE0E1V6]{Good Harvest}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.6VZxjBPyQ11kwfHP]{Wrangler}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.jvK18XqQOXBQSeiB]{Herder}</p>"
+   },
+   "sort": 2100000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.55kFssSfYLxjpkpz",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "ySU0seU4sfY3B8SN",
+   "name": "Fisher",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.WlqTVJNfRTApD7Rs]{Expert Angler}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.Hr0H5ZDzEyJYG146]{Hook, Line, And Sinker}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.2vTcefTLNvsMckjx]{Strange Find}</p>"
+   },
+   "sort": 2200000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.ySU0seU4sfY3B8SN",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "QHCfllydfxUKqRKe",
+   "name": "Fortune Teller",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.KpVrWgREuTTfUx8z]{Fortunes}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.nYysXvTEZ2fl9Eql]{Lucky Charms}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.6d3wm1oQwmgZFpf7]{Forecasts}</p>"
+   },
+   "sort": 2300000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.QHCfllydfxUKqRKe",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "S13CFwbEt2Rm9LP0",
+   "name": "Gambler",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.YgEruNwERjqTiTXW]{Stack the Deck}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.kF4uGxs5OkRBIVe6]{Double or Nothing}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.uoDuqJz5O1YQZLj3]{Lucky Number}</p>"
+   },
+   "sort": 2400000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.S13CFwbEt2Rm9LP0",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "wLoZoFfTRFW1C3cd",
+   "name": "Gangster",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.1i5shKIGEdXY4BLJ]{Rough Up}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.Z0DJbXlhY1QbA1be]{Streetwise}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.AK1qUIjIDebIgVDW]{Organized Crime}</p>"
+   },
+   "sort": 2500000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.wLoZoFfTRFW1C3cd",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "0quXtOjg449w7jDa",
+   "name": "Healer",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.2GQeEiwS0oR8SRNu]{Healing Hands}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.0jwIKZ0PrEc1JGQy]{Healing Salve}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.SlLTxF0lGpOcX303]{Revive}</p>"
+   },
+   "sort": 2600000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.0quXtOjg449w7jDa",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "FmMY8y5KqeDwqMcR",
+   "name": "Herbalist",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.5gZAte3APKFllGee]{Master Herbs Picker}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.KkYsAHS4aK54ihm0]{Herbology}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.HGlsho5IcRfvv08S]{Rare Flora}</p>"
+   },
+   "sort": 2700000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.FmMY8y5KqeDwqMcR",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "nXZgYyjFKN53l9QZ",
+   "name": "Historian",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.qOkftTaIvz3LJ4ir]{Breadth of History}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.zju7hzvH5hyvAb4G]{Lore Dump}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.iydzG6YpHtyYYFjm]{History Repeats Itself}</p>"
+   },
+   "sort": 2800000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.nXZgYyjFKN53l9QZ",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "42u6Y7z3LoRs5vyP",
+   "name": "Hunter",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.gpQGhylK0mSc5g1c]{Tracking}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.VFsnxEGSrceSFREb]{Beast Lore}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.l1mXxYAsbZ30u8hf]{The Hunted}</p>"
+   },
+   "sort": 2900000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.42u6Y7z3LoRs5vyP",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "oqOhnd85iNU8eC4n",
+   "name": "Jester",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.RvZgnjKMQFiqe9i2]{Play the Fool}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.r2trh0xGfSwKEdCu]{Pratfall}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.5OyRcBVOE4ihFKld]{Prop Comedy}</p>"
+   },
+   "sort": 3000000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.oqOhnd85iNU8eC4n",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "DeIS53AH5nmH0rLY",
+   "name": "Junkmonger",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.eej5ZX7PsNIVmnBK]{Hoarder}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.gXEXutrz0IWFlYnu]{Uncanny Heap}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.YZ5JtgiiMfhieyam]{One Man's Trash Is A Junkmonger's Treasure}</p>"
+   },
+   "sort": 3100000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.DeIS53AH5nmH0rLY",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "NAERA3SoEnu5Pltr",
+   "name": "Magician",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.qwBFKjGfexnNkR3o]{Prestidigitation}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.mMW9kFbAMlTkGwrp]{Trick Item}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.2dpnZkzwPfs9d4FD]{Scroll Collection}</p>"
+   },
+   "sort": 3200000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.NAERA3SoEnu5Pltr",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "TQ1l1qiubNpQLmZG",
+   "name": "Mathemagician",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.U4AdbIL1giUMAcjl]{Probability Control}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.X4Ei9fjndE8t4qLP]{Carry the One}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.LRxyQoqhXvE1XHI3]{Crunch the Numbers}</p>"
+   },
+   "sort": 3300000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.TQ1l1qiubNpQLmZG",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "MHTY1a326lYeJ5Vm",
+   "name": "Mechanic",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.t6FWgh8qI0KmSm4d]{Jury-Rig}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.567H2sLcK6hxEEab]{Sputter-Drone}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.ayEVJfacrtw0K95A]{Sputter and Spark}</p>"
+   },
+   "sort": 3400000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.MHTY1a326lYeJ5Vm",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "WAEHBLwIcfYY5wbI",
+   "name": "Merchant",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.h49wEvIId0NQmvMU]{Cargo Chest}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.PSWuydWU0mtrW3eQ]{Wholesale}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.MksAOpnxoAHqAQfr]{Barter}</p>"
+   },
+   "sort": 3500000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.WAEHBLwIcfYY5wbI",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "IU6z15EBMczjdBtI",
+   "name": "Miner",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.I8VlCgk2AYVCxWB3]{Major Miner}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.JPeNLgloHI0KbSTq]{Tunneler}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.dQkLJmnnK0VDm3sK]{Underlands Knowledge}</p>"
+   },
+   "sort": 3600000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.IU6z15EBMczjdBtI",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "d1GiLwdAl7U99zFU",
+   "name": "Monk",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.KQWvFfRcDDJlMHDn]{Pray to the Gods}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.uNYEEZkd7wOeiNmY]{Peaceful Mind}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.A2JgdjHj3dy42F4L]{Great Focus}</p>"
+   },
+   "sort": 3700000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.d1GiLwdAl7U99zFU",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "CPaeU8H9zGDJCztW",
+   "name": "Mountaineer",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.xwRQvQDxlCtzov4V]{Climber}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.FHnAJ5hioxPOuG91]{Hiker}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.wXnyj03HkwnlLtCr]{High Ground}</p>"
+   },
+   "sort": 3800000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.CPaeU8H9zGDJCztW",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "lLWgO0WVbfdme7by",
+   "name": "Musician",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.aetFDJ2TN7OuEc3I]{Busking}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.vQSLy5GZDxe26B1R]{Serenade}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.xQNhLziwRiJKS9lZ]{The Band}</p>"
+   },
+   "sort": 3900000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.lLWgO0WVbfdme7by",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "Dmjf66Jh8kskpkVH",
+   "name": "Mystic",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>O Mystic é uma Profissão rara, e quem se mete com essas coisas costuma ser vigiado ou evitado.</p><h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.q3KRsFYDBbpnaz3D]{Mind Magic}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.xuLjLIIKQIndQrmI]{Magic Ritual}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.VoYmQQJm3pw8JS0X]{Premonition}</p>"
+   },
+   "sort": 4000000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.Dmjf66Jh8kskpkVH",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "HZRK4651zmPLmHkh",
+   "name": "Noble",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.3N8GhtjsXSR3WDnr]{Etiquette}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.Dst86lOhY9w14bOu]{High Society}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.FggMoIKF0n4AqyT6]{Generational Wealth}</p>"
+   },
+   "sort": 4100000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.HZRK4651zmPLmHkh",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "Kw75t1wXbOaSlBks",
+   "name": "Occultist",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.T8NxXfJsNMq0nktB]{Weird Lore}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.cbL9O2FqkxYio8yV]{Gloom Tongue}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.wOcsubb2bw2N5Wn4]{Ghost Stories}</p>"
+   },
+   "sort": 4200000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.Kw75t1wXbOaSlBks",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "clgg77DH00yCNCNV",
+   "name": "Pilgrim",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.1fcamg9h7fMRg5FC]{Wayfinder}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.0Vp8nz9N4p0bFrxJ]{Indefatigable}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.S1ww0rxmU5vxEMkw]{Friends In Every Corner}</p>"
+   },
+   "sort": 4300000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.clgg77DH00yCNCNV",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "iGXBEdehj1Oihx5A",
+   "name": "Pilot",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.M1cxffy83q6trd5e]{Daring Maneuvers}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.NE3wFrTi2rwU7oks]{Hot Shot Ace}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.qIIhJgH2gFbZL2YG]{Special Modifications}</p>"
+   },
+   "sort": 4400000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.iGXBEdehj1Oihx5A",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "WBwdTwK5Ttni6cFL",
+   "name": "Pirate",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.eu5sYDc1tksiN3eD]{Buckle Some Swash}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.FOSM0hSDETHmpoKp]{Plunder}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.6Dd7BMTV9r9gVnfT]{Blunderbuss}</p>"
+   },
+   "sort": 4500000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.WBwdTwK5Ttni6cFL",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "cOaqAH848JIt3SYP",
+   "name": "Puppeteer",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.IJIAreO3t0iGTShy]{Puppet Show}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.g9FVLPEfGMY3wsXh]{Ventriloquism}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.o6pIwiHG1N6lE2Ha]{Shadow Puppets}</p>"
+   },
+   "sort": 4600000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.cOaqAH848JIt3SYP",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "bD8n2G8rJeOoVf98",
+   "name": "Scholar",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.krveJzmHBtD9Aox0]{Well-Read}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.Qx6x1lDpF6v61V66]{Fact Check}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.bYYg1xgFLhEYjeaf]{The Classics}</p>"
+   },
+   "sort": 4700000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.bD8n2G8rJeOoVf98",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "4Pydas3Iv35Fzd9y",
+   "name": "Sharpshooter",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.befrONx9Nf5CWxw8]{Deadly Aim}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.AZCZ5YXGWAbPVTZ5]{Cover Fire}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.aG2nrkYNCDGG112u]{Volley}</p>"
+   },
+   "sort": 4800000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.4Pydas3Iv35Fzd9y",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "eeDWQrB0h48ebYmD",
+   "name": "Smuggler",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.IVML5LR7mCHXm2j4]{Hide It in Plain Sight}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.XVdv87wC0iW9jOb6]{Hidden Pockets}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.WqO5BZmzQtVXz2we]{Illicit Goods}</p>"
+   },
+   "sort": 4900000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.eeDWQrB0h48ebYmD",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "bBKIPqr367eZDIAc",
+   "name": "Spy",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.upHydGC2C12dJWoy]{Eavesdrop}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.1ZkNsHx7Z8TWzmoI]{Elaborate Disguises}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.RTk7N9idvUf0XHdh]{Blend In}</p>"
+   },
+   "sort": 5000000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.bBKIPqr367eZDIAc",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "3W942dWrpKQlMF9P",
+   "name": "Squire",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.KMS4p1yI2DqWAAfD]{Equipment Buff}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.zQ9UtqOkhfc2dqhg]{Shield Bearer}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.ABMiFUo7y6fiYRhb]{Flag Bearer}</p>"
+   },
+   "sort": 5100000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.3W942dWrpKQlMF9P",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "jOn9HlOWFVQv0ulr",
+   "name": "Soldier",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.QfhxiW2GaMgIBY9i]{Battle Tactics}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.9yxdQpTdhHfJLpPK]{War Buddy}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.rxes8REBxqEqLz84]{Weapons Specialist}</p>"
+   },
+   "sort": 5200000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.jOn9HlOWFVQv0ulr",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "NdvoZn3KQhRuM3YA",
+   "name": "Tailor",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.YQ0k2harm4Z5UwWr]{Size Them Up}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.E8sHKJyNaYNXJh4s]{Dress Them Up and Dress Them Down}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.11K7sLH3fQf71kSX]{Master Tailor}</p>"
+   },
+   "sort": 5300000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.NdvoZn3KQhRuM3YA",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "LnSvjZhHQ5UOzemQ",
+   "name": "Thief",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.fdkwVvXicTp9ddaH]{Pickpocketing}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.FRrJVtqjkCLMKWvS]{Breaking and Entering}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.HKNnhvl7vG4BnGs1]{Thieves Guild}</p>"
+   },
+   "sort": 5400000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.LnSvjZhHQ5UOzemQ",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "YADp42ljofcDIJXV",
+   "name": "Tourist",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.rusLxwv3m57Yk1Qf]{Sightseeing}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.7HRZAjasb34P1wPk]{Souvenirs}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.B9KNvJ2XV3TE8E13]{Brochures and Gazetteers}</p>"
+   },
+   "sort": 5500000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.YADp42ljofcDIJXV",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "wVKuDkqw35uxr8kW",
+   "name": "Wrestler",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.F56CUjC8P7ozjOCD]{Grapple}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.Q8q9YkH0y0ywHOGw]{Submission}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.NbJXMsPwcQUEnKok]{Finishing Move}</p>"
+   },
+   "sort": 5600000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!2Lhbi3ZdHOf5gHsc.wVKuDkqw35uxr8kW",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  }
+ ],
+ "folder": "H2ByY0k3WKsQJKep",
+ "sort": 50,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!journal!2Lhbi3ZdHOf5gHsc",
+ "categories": []
+}

@@ -1,0 +1,39 @@
+{
+ "_id": "20tLZaSMrlm3Z9Oy",
+ "name": "Formal",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "WJTgqMRPiHzl1QVG",
+ "system": {
+  "description": "<p><em>Choose a Wardrobe</em></p><p>Capangas atacam outros PJs antes do Tycoon, se possível.</p>",
+  "collapsed": true,
+  "source": "Tycoon"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio",
+   "classe": "tycoon",
+   "grupo": "Choose a Wardrobe",
+   "auto": {
+    "passivo": true
+   }
+  }
+ },
+ "sort": 5,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!20tLZaSMrlm3Z9Oy"
+}

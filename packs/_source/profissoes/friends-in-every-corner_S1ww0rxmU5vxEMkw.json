@@ -1,0 +1,42 @@
+{
+ "_id": "S1ww0rxmU5vxEMkw",
+ "name": "Friends In Every Corner",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "NmnGH6WYTq1xaoQF",
+ "system": {
+  "description": "<p>@SkillCheck[realms]{Teste de Terras}: Uma vez por sessão, ao viajar (não num povoado, masmorra etc.), crie um amigo que o Pilgrim encontra por acaso.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Pilgrim (Profissão 3)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "pilgrim",
+   "grau": 3,
+   "auto": {
+    "uso": "sessao",
+    "teste": "realms"
+   }
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!S1ww0rxmU5vxEMkw"
+}

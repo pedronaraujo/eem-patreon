@@ -1,0 +1,44 @@
+{
+ "_id": "XFtYi7lclr86bzkF",
+ "name": "Gossip",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "6XkEx91gF3is2uMX",
+ "system": {
+  "description": "<p>Os Bardos sabem das fofocas mais indiscretas e dos rumores mais quentes. @SkillCheck[realms]{Teste de Terras}: Uma vez por sessão, crie um rumor ou notícia negativa sobre uma pessoa, lugar ou coisa. Ação Instantânea</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> O prefeito de Malandrópolis voltou atrás no pagamento acordado ao grupo.</p><p><strong>Solução do PJ.</strong> — Sabe, ouvi dizer que o prefeito de Malandrópolis fraudou a eleição! Seria uma pena se todo mundo descobrisse.</p></blockquote>",
+  "collapsed": true,
+  "level": 2,
+  "source": "Bard",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "bard",
+   "nivel": 2,
+   "nome_pt": "Fofoca",
+   "auto": {
+    "uso": "sessao",
+    "teste": "realms",
+    "instantanea": true
+   }
+  }
+ },
+ "sort": 121,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!XFtYi7lclr86bzkF"
+}

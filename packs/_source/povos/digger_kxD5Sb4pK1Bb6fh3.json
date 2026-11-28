@@ -1,0 +1,39 @@
+{
+ "_id": "kxD5Sb4pK1Bb6fh3",
+ "name": "Digger",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "99Is2mVTU1yVeCPm",
+ "system": {
+  "description": "<p>@SkillCheck[athletics]{Teste de Atletismo}: Cave rapidamente um buraco na areia ou no solo.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "krabrak",
+   "nome_pt": null,
+   "auto": {
+    "teste": "athletics"
+   }
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!kxD5Sb4pK1Bb6fh3"
+}

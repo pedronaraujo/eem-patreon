@@ -1,0 +1,51 @@
+{
+ "_id": "WqGp3a9piwieX2Su",
+ "name": "Inspiring Orders",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "1TJ5tyNVkf7yDrS1",
+ "system": {
+  "description": "<p>Aliados olham para o Cavaleiro Errante em busca de orientação e liderança. @SkillCheck[inspire]{Teste de Inspirar}: Duas vezes por sessão, em um 6+, escolha uma das seguintes opções:  Conceda +1 em todas as rolagens dos aliados durante uma fase de um Conflito.  Conceda +2 a um Teste de um aliado antes de rolar.  Cure um aliado em [[/r 1d6]] de Coragem.</p>",
+  "collapsed": true,
+  "level": 1,
+  "source": "Knight-Errant",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "knight-errant",
+   "nivel": 1,
+   "nome_pt": "Ordens Inspiradoras",
+   "auto": {
+    "uso": "sessao2",
+    "teste": "inspire",
+    "alvo_min": 6,
+    "rolar": [
+     {
+      "rotulo": "Cura",
+      "formula": "1d6",
+      "tipo": "cura"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 111,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!WqGp3a9piwieX2Su"
+}

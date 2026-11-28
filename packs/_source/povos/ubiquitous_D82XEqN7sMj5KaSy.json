@@ -1,0 +1,36 @@
+{
+ "_id": "D82XEqN7sMj5KaSy",
+ "name": "Ubiquitous",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "Wz9UsHrH08B5hhw6",
+ "system": {
+  "description": "<p>Pantaneiros estão em toda parte e se misturam com muitos Povos, adotando seus costumes. Você pode escolher misturar os Modificadores de Perícia, bem como Benefícios e Peculiaridades Culturais de dois outros Povos em vez de apenas um. Ubíquo não conta para o limite máximo de dois Benefícios.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "boggarts",
+   "nome_pt": "Ubíquo"
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!D82XEqN7sMj5KaSy"
+}

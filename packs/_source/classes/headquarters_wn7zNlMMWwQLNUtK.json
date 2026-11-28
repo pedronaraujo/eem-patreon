@@ -1,0 +1,48 @@
+{
+ "_id": "wn7zNlMMWwQLNUtK",
+ "name": "Headquarters",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "WJTgqMRPiHzl1QVG",
+ "system": {
+  "description": "<p>O Tycoon possui uma instalação em algum lugar do mapa que serve como sua sede regional. A sede pode empregar 5 PNJs que o Tycoon fez amizade ao longo da carreira. Escolha 3 benefícios da lista:</p><ul><li>Accounting Department: Ganhe uma bolsa de Moedas de Prata a cada sessão.</li><li>Business Forecasting Department: Role [[/r 2d12]] e anote os dois resultados. Antes de um Teste ou Ataque ser rolado pelo Tycoon ou pelo Mestre, use um dos resultados da Previsão no lugar.</li><li>Corporate Retreats: A cada sessão, o grupo pode fazer um Recesso enquanto viaja (mas não numa masmorra ou lugar do tipo).</li><li>Factory: Produza em massa um item Mundano de 0 ou 1 Espaço, mas não para ganho financeiro.</li><li>Research and Development: Os membros do grupo ganham +1 XP a cada sessão.</li><li>Shipping and Receiving: Uma vez por sessão, o Tycoon pode receber um item Mundano entregue em sua localização, ou enviar algo em segurança para a sede.</li></ul>",
+  "collapsed": true,
+  "level": 10,
+  "source": "Tycoon",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "tycoon",
+   "nivel": 10,
+   "nome_pt": null,
+   "auto": {
+    "rolar": [
+     {
+      "rotulo": "Business Forecasting (2d12)",
+      "formula": "2d12",
+      "tipo": "generico"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 201,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!wn7zNlMMWwQLNUtK"
+}

@@ -1,0 +1,39 @@
+{
+ "_id": "E0j6WSvZkCzM1Bif",
+ "name": "Pesky Bug",
+ "type": "quirk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/quirk.webp",
+ "folder": "KKgQIbk4mrVMjRyV",
+ "system": {
+  "description": "<p>Outros povos às vezes acham as faeries um incômodo. A cada sessão, a critério do Mestre, um PNJ pode confundir o PJ com um inseto que precisa ser esmagado.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "peculiaridade",
+   "povo": "faerie",
+   "nome_pt": null,
+   "auto": {
+    "uso": "cada_sessao"
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!E0j6WSvZkCzM1Bif"
+}

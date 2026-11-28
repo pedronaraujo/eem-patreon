@@ -1,0 +1,43 @@
+{
+ "_id": "YtVpneKwjRJVYgaB",
+ "name": "Little Ditty",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "6XkEx91gF3is2uMX",
+ "system": {
+  "description": "<p>Cante uma cançãozinha para levantar o ânimo de todos. @SkillCheck[inspire]{Teste de Inspirar}: Uma vez por sessão, fora de Conflito, Vigore todos os aliados em uma quantidade de Coragem igual ao @SkillCheck[inspire]{Teste de Inspirar}.</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo.</strong> Kiri rola um 7 no dado e soma +1 de Inspirar, obtendo 8 no Teste. O instrumento de cordas aumenta a cura em +1, então seus amigos recuperam 9 de Coragem.</p></blockquote>",
+  "collapsed": true,
+  "level": 1,
+  "source": "Bard",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "bard",
+   "nivel": 1,
+   "nome_pt": "Cantiga",
+   "auto": {
+    "uso": "sessao",
+    "teste": "inspire"
+   }
+  }
+ },
+ "sort": 111,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!YtVpneKwjRJVYgaB"
+}

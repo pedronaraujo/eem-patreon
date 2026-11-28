@@ -1,0 +1,59 @@
+{
+ "_id": "m82eUnxiQCVe66EP",
+ "name": "Transmogrify",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "5D6XSIPSxLKX3NZ0",
+ "system": {
+  "description": "<p>@SkillCheck[tinker]{Teste de Gambiarra}: Uma vez por sessão, amaldiçoe um item ou PNJ alvo para que se transforme em outra coisa (–1 contra Brutos e –3 contra Campeões). Em um 6+, role [[/r 1d4]] para determinar a transmogrificação. Em 6–8, dura [[/r 1d4]] rodadas; em 9–11, dura [[/r 1d4]] horas; em 12+, dura um dia. Itens e bichos que se tornam seres sencientes costumam ter personalidades erráticas.</p><ul><li>1: Role um item Mundano aleatório</li><li>2: Role um Povo aleatório</li><li>3: Role um bicho aleatório</li><li>4: Role uma criatura aleatória</li></ul>",
+  "collapsed": true,
+  "level": 6,
+  "source": "Witch",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "witch",
+   "nivel": 6,
+   "nome_pt": null,
+   "auto": {
+    "uso": "sessao",
+    "teste": "tinker",
+    "alvo_min": 6,
+    "modificadores": [
+     {
+      "rotulo": "Contra Bruto (–1)",
+      "valor": -1
+     },
+     {
+      "rotulo": "Contra Campeão (–3)",
+      "valor": -3
+     }
+    ],
+    "resultados": {
+     "6": "Transmogrifica por [[/r 1d4]] rodadas. Forma: [[/r 1d4]] (1 Mundano, 2 Povo, 3 bicho, 4 criatura).",
+     "9": "Transmogrifica por [[/r 1d4]] horas. Forma: [[/r 1d4]] (1 Mundano, 2 Povo, 3 bicho, 4 criatura).",
+     "12": "Transmogrifica por um dia. Forma: [[/r 1d4]] (1 Mundano, 2 Povo, 3 bicho, 4 criatura)."
+    }
+   }
+  }
+ },
+ "sort": 160,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!m82eUnxiQCVe66EP"
+}

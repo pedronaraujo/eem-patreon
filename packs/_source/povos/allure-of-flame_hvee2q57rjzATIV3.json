@@ -1,0 +1,39 @@
+{
+ "_id": "hvee2q57rjzATIV3",
+ "name": "Allure of Flame",
+ "type": "quirk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/quirk.webp",
+ "folder": "DcoSa30BMPCzB8L1",
+ "system": {
+  "description": "<p>Sempre que o PJ encontra fogo inesperado, precisa fazer um @SkillCheck[mettle]{Teste de Brio} para resistir a ficar Paralisado.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "peculiaridade",
+   "povo": "flinderkin",
+   "nome_pt": null,
+   "auto": {
+    "teste": "mettle"
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!hvee2q57rjzATIV3"
+}

@@ -1,0 +1,329 @@
+{
+ "_id": "9qPtNdF8Qk0d1FwC",
+ "name": "Wizard: Rune Words Level 2",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "Gf0TPOqdxgb9yi4Q",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Beast (Fera)",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!9qPtNdF8Qk0d1FwC.Gf0TPOqdxgb9yi4Q"
+  },
+  {
+   "_id": "CZZiD4h31u2hUjnI",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Bolster (Fortalecer)",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!9qPtNdF8Qk0d1FwC.CZZiD4h31u2hUjnI"
+  },
+  {
+   "_id": "EKPfGIkVRFZ1dVMl",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Connect (Conectar)",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!9qPtNdF8Qk0d1FwC.EKPfGIkVRFZ1dVMl"
+  },
+  {
+   "_id": "OB7rCMKpDkLFsA6W",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Contain (Conter)",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!9qPtNdF8Qk0d1FwC.OB7rCMKpDkLFsA6W"
+  },
+  {
+   "_id": "v43KLWgosJ0bxxKb",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Dream (Sonho)",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!9qPtNdF8Qk0d1FwC.v43KLWgosJ0bxxKb"
+  },
+  {
+   "_id": "T6EAj8bLrWIL9rvO",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Flame (Chama)",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!9qPtNdF8Qk0d1FwC.T6EAj8bLrWIL9rvO"
+  },
+  {
+   "_id": "DOpL4FEdxYkrFCl5",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Gate (Portal)",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!9qPtNdF8Qk0d1FwC.DOpL4FEdxYkrFCl5"
+  },
+  {
+   "_id": "CzhcBpPRlJfl67Pd",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Growth (Crescimento)",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!9qPtNdF8Qk0d1FwC.CzhcBpPRlJfl67Pd"
+  },
+  {
+   "_id": "OzxkHFzkUfVnA65O",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Ice (Gelo)",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!9qPtNdF8Qk0d1FwC.OzxkHFzkUfVnA65O"
+  },
+  {
+   "_id": "Bq9IpCEIxcnxatC4",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Love (Amor)",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!9qPtNdF8Qk0d1FwC.Bq9IpCEIxcnxatC4"
+  },
+  {
+   "_id": "wzao35gFoShKLVf4",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Meld (Fundir)",
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!9qPtNdF8Qk0d1FwC.wzao35gFoShKLVf4"
+  },
+  {
+   "_id": "wKiw63ZYx0TWT4vO",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Metal (Metal)",
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!9qPtNdF8Qk0d1FwC.wKiw63ZYx0TWT4vO"
+  },
+  {
+   "_id": "xhK1gNAklvnRMmhk",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Protect (Proteger)",
+   "weight": 1,
+   "range": [
+    13,
+    13
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!9qPtNdF8Qk0d1FwC.xhK1gNAklvnRMmhk"
+  },
+  {
+   "_id": "JRhjiCwTtqONXZ0k",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Shadow (Sombra)",
+   "weight": 1,
+   "range": [
+    14,
+    14
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!9qPtNdF8Qk0d1FwC.JRhjiCwTtqONXZ0k"
+  },
+  {
+   "_id": "GFU1fK0O2g6BvftE",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Star (Estrela)",
+   "weight": 1,
+   "range": [
+    15,
+    15
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!9qPtNdF8Qk0d1FwC.GFU1fK0O2g6BvftE"
+  },
+  {
+   "_id": "Tg4h4dsT9AknQgXO",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Stone (Pedra)",
+   "weight": 1,
+   "range": [
+    16,
+    16
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!9qPtNdF8Qk0d1FwC.Tg4h4dsT9AknQgXO"
+  },
+  {
+   "_id": "8vAFqdV0VdcsRnDH",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Thunder (Trovão)",
+   "weight": 1,
+   "range": [
+    17,
+    17
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!9qPtNdF8Qk0d1FwC.8vAFqdV0VdcsRnDH"
+  },
+  {
+   "_id": "cVLBUc0JN23mIiEE",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Water (Água)",
+   "weight": 1,
+   "range": [
+    18,
+    18
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!9qPtNdF8Qk0d1FwC.cVLBUc0JN23mIiEE"
+  },
+  {
+   "_id": "mQ9ky36Khb0JkVva",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Wind (Vento)",
+   "weight": 1,
+   "range": [
+    19,
+    19
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!9qPtNdF8Qk0d1FwC.mQ9ky36Khb0JkVva"
+  },
+  {
+   "_id": "VbqwO2hFF96TIHcD",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Wood (Madeira)",
+   "weight": 1,
+   "range": [
+    20,
+    20
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!9qPtNdF8Qk0d1FwC.VbqwO2hFF96TIHcD"
+  }
+ ],
+ "formula": "1d20",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "aZWW3TzrnSzoNu7E",
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!9qPtNdF8Qk0d1FwC"
+}

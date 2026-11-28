@@ -1,0 +1,39 @@
+{
+ "_id": "TxlojVv3jnt1P118",
+ "name": "Apprentice Dungeoneer",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "0yxRtP7naZDELFu6",
+ "system": {
+  "description": "<p>As façanhas do Masmorreiro atraíram um PNJ completo para se juntar à equipe. O aprendiz é um Masmorreiro de Nível 1 (sem um Subordinado). O Masmorreiro pode gastar seu próprio XP para aumentar o Nível e as Perícias do aprendiz.</p>",
+  "collapsed": true,
+  "level": 10,
+  "source": "Dungeoneer",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "dungeoneer",
+   "nivel": 10,
+   "nome_pt": "Aprendiz De Masmorreiro"
+  }
+ },
+ "sort": 200,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!TxlojVv3jnt1P118"
+}

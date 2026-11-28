@@ -1,0 +1,119 @@
+{
+ "_id": "F9C56UZN4Wln6vUl",
+ "name": "Unicorn: Biografia",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>O que levou você a se tornar um herói errante de Eem? Crie, role ou escolha uma resposta.</p>",
+ "results": [
+  {
+   "_id": "bu1AEpXopkPkr7it",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Desde jovem treinei corpo, mente e espírito, levando-me ao limite — pois sempre soube que era meu destino atravessar os Gates of Thalatos para proteger a Land of Eem.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!F9C56UZN4Wln6vUl.bu1AEpXopkPkr7it"
+  },
+  {
+   "_id": "UAPzDSpUd2atl9ry",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Fui expulso da Isle of Therafin por ser impetuoso, e agora sou um pária — mas vou provar meu valor.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!F9C56UZN4Wln6vUl.UAPzDSpUd2atl9ry"
+  },
+  {
+   "_id": "9AG1mF2HGyqoO8S7",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Passei cem anos protegendo meu pedaço de terra, mas um grande mal cresce além dele, e alguém precisa enfrentá-lo de frente.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!F9C56UZN4Wln6vUl.9AG1mF2HGyqoO8S7"
+  },
+  {
+   "_id": "ESYKiBXrBh7fzWFB",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Falhei em proteger meu território das forças da escuridão e da corrupção, mas um dia voltarei e endireitarei as coisas.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!F9C56UZN4Wln6vUl.ESYKiBXrBh7fzWFB"
+  },
+  {
+   "_id": "eG2xo08SMXsqvlaP",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Fiz um voto sagrado de desafiar a maldade e derrubar os tiranos que oprimem a Land of Eem.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!F9C56UZN4Wln6vUl.eG2xo08SMXsqvlaP"
+  },
+  {
+   "_id": "lIM7JSRUGe1WUYcI",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Nunca pretendi sair da Isle of Therafin e estava contente em ficar entre suas belas fronteiras, mas acabei sentindo um forte chamado e a responsabilidade de ajudar o mundo lá fora.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!F9C56UZN4Wln6vUl.lIM7JSRUGe1WUYcI"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "1mqGfo4oo0CpPzFa",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!F9C56UZN4Wln6vUl"
+}

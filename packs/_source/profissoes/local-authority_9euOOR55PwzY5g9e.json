@@ -1,0 +1,45 @@
+{
+ "_id": "9euOOR55PwzY5g9e",
+ "name": "Local Authority",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "HTNzZ7RFAZF8siAj",
+ "system": {
+  "description": "<p>O povo comum e os criminosos reconhecem a autoridade do Bulwark, para o bem ou para o mal. @SkillCheck[inspire]{Teste de Inspirar} ou Intimidação: Uma vez por sessão, o Bulwark pode usar sua autoridade para dar ordens às pessoas (Desvantagem contra Campeões).</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Bulwark (Profissão 1)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "bulwark",
+   "grau": 1,
+   "auto": {
+    "uso": "sessao",
+    "teste": [
+     "inspire",
+     "intimidate"
+    ]
+   }
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!9euOOR55PwzY5g9e"
+}

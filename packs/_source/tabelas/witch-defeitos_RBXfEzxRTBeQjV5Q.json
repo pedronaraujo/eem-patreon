@@ -1,0 +1,119 @@
+{
+ "_id": "RBXfEzxRTBeQjV5Q",
+ "name": "Witch: Defeitos",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "4bkZO9ZRlRBCGkdP",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Trair alguém.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!RBXfEzxRTBeQjV5Q.4bkZO9ZRlRBCGkdP"
+  },
+  {
+   "_id": "XfuhnU1rV3tSVvqQ",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Enganar alguém que não merece.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!RBXfEzxRTBeQjV5Q.XfuhnU1rV3tSVvqQ"
+  },
+  {
+   "_id": "ZkHWyNwZ7zDbW5QS",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Ser condescendente com alguém poderoso.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!RBXfEzxRTBeQjV5Q.ZkHWyNwZ7zDbW5QS"
+  },
+  {
+   "_id": "jf4mQxOuhdgZXuxR",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Correr um risco desnecessário com magia.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!RBXfEzxRTBeQjV5Q.jf4mQxOuhdgZXuxR"
+  },
+  {
+   "_id": "jrDr8PyaqVv699lr",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Deixar meu ego levar a melhor.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!RBXfEzxRTBeQjV5Q.jrDr8PyaqVv699lr"
+  },
+  {
+   "_id": "GmnsADlLXOryGNK8",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Desafiar alguém para um duelo de inteligência ou de magia.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!RBXfEzxRTBeQjV5Q.GmnsADlLXOryGNK8"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "wSXF8ipUwqj2ZbUc",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!RBXfEzxRTBeQjV5Q"
+}

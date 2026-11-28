@@ -1,0 +1,46 @@
+{
+ "_id": "6VZxjBPyQ11kwfHP",
+ "name": "Wrangler",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "XwzEztnXc8O8f9kX",
+ "system": {
+  "description": "<p>O Farmer pode tentar Amansar um bicho com Amansar 0. Uma vez por sessão, ganhe Vantagem para Amansar um bicho, OU tente laçar um alvo e deixá-lo Enredado.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Farmer (Profissão 2)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "farmer",
+   "grau": 2,
+   "auto": {
+    "uso": "sessao",
+    "condicao_alvo": {
+     "6": "entangled",
+     "9": "entangled",
+     "12": "entangled"
+    }
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!6VZxjBPyQ11kwfHP"
+}

@@ -1,0 +1,89 @@
+{
+ "_id": "T8NxXfJsNMq0nktB",
+ "name": "Weird Lore",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "kfHM7uPdeqXce10q",
+ "system": {
+  "description": "<p>Ganhe a Proficiência Ocultismo. @SkillCheck[lore]{Teste de Conhecimento}: Uma vez por sessão, invente uma Vulnerabilidade de uma criatura.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Occultist (Profissão 1)",
+  "class": ""
+ },
+ "effects": [
+  {
+   "_id": "njR7wr5Mt9OtMhR2",
+   "name": "Weird Lore: Proficiência",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.proficiencies",
+      "type": "add",
+      "value": "Ocultismo",
+      "priority": null,
+      "phase": "initial"
+     }
+    ]
+   },
+   "disabled": false,
+   "start": null,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "transfer": true,
+   "statuses": [],
+   "showIcon": 1,
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!items.effects!T8NxXfJsNMq0nktB.njR7wr5Mt9OtMhR2"
+  }
+ ],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "occultist",
+   "grau": 1,
+   "auto": {
+    "uso": "sessao",
+    "teste": "lore",
+    "proficiencia": "Ocultismo"
+   }
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!T8NxXfJsNMq0nktB"
+}

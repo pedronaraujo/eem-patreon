@@ -1,0 +1,38 @@
+{
+ "_id": "I8VlCgk2AYVCxWB3",
+ "name": "Major Miner",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "8zLtrHvnkpa02hni",
+ "system": {
+  "description": "<p>Ganhe Perícia Superior ao Juntar Materiais. Num 12+, também encontre uma gema que vale uma bolsa de Moedas de Cobre.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Miner (Profissão 1)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "miner",
+   "grau": 1
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!I8VlCgk2AYVCxWB3"
+}

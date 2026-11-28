@@ -1,0 +1,46 @@
+{
+ "_id": "4u0wJAc9EZnMakYj",
+ "name": "Phalanx",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "P3FNg8LcFQ9XJQOo",
+ "system": {
+  "description": "<p>Uma vez por Combate, o PJ pode Bloquear [[/r 1d6]] de Pavor contra um aliado em Média distância.</p>",
+  "collapsed": true,
+  "source": "Cultural"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "orch",
+   "nome_pt": null,
+   "auto": {
+    "uso": "combate",
+    "rolar": [
+     {
+      "rotulo": "Bloqueio",
+      "formula": "1d6",
+      "tipo": "bloqueio"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!4u0wJAc9EZnMakYj"
+}

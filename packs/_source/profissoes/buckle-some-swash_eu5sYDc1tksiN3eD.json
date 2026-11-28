@@ -1,0 +1,56 @@
+{
+ "_id": "eu5sYDc1tksiN3eD",
+ "name": "Buckle Some Swash",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "BQkUpVd6Zg0RwAa9",
+ "system": {
+  "description": "<p>@SkillCheck[athletics]{Teste de Atletismo}: Uma vez por sessão, faça uma acrobacia atlética, como se balançar numa corda convenientemente posicionada ou saltar de um ponto alto etc. Isso dá ao Pirate Velocidade 2, liberta-o de estar Enredado ou Engolfado e concede Vantagem numa ação ou Ataque seguinte.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Pirate (Profissão 1)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "pirate",
+   "grau": 1,
+   "auto": {
+    "uso": "sessao",
+    "teste": "athletics",
+    "curar_condicoes": {
+     "6": [
+      "entangled",
+      "engulfed"
+     ],
+     "9": [
+      "entangled",
+      "engulfed"
+     ],
+     "12": [
+      "entangled",
+      "engulfed"
+     ]
+    }
+   }
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!eu5sYDc1tksiN3eD"
+}

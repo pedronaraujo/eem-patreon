@@ -1,0 +1,45 @@
+{
+ "_id": "GRZmyrrGJHDNqSOi",
+ "name": "Pure Heart",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "chtIeKLAsfI5UOGu",
+ "system": {
+  "description": "<p><em>Equine Body</em></p><p>Unicorns ganham +1 de Coragem por Nível.</p>",
+  "collapsed": true,
+  "source": "Unicorn"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio",
+   "classe": "unicorn",
+   "grupo": "Equine Body",
+   "auto": {
+    "efeitos": [
+     {
+      "key": "system.courage.max",
+      "type": "add",
+      "value": "@level"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!GRZmyrrGJHDNqSOi"
+}

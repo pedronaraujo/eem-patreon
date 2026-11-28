@@ -1,0 +1,42 @@
+{
+ "_id": "6d3wm1oQwmgZFpf7",
+ "name": "Forecasts",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "5dDvQSaZU8z7dTcM",
+ "system": {
+  "description": "<p>@SkillCheck[lore]{Teste de Conhecimento}: Uma vez por sessão, preveja o resultado de uma ação ou evento futuro. O resultado não dita exatamente o desfecho do evento, mas deve influenciá-lo de alguma forma (a critério do Mestre).</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Fortune Teller (Profissão 3)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "fortune-teller",
+   "grau": 3,
+   "auto": {
+    "uso": "sessao",
+    "teste": "lore"
+   }
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!6d3wm1oQwmgZFpf7"
+}

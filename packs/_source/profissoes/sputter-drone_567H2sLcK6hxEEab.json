@@ -1,0 +1,41 @@
+{
+ "_id": "567H2sLcK6hxEEab",
+ "name": "Sputter-Drone",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "Ga7gQwAbVXbwwfv7",
+ "system": {
+  "description": "<p>O Mechanic tem um assistente sputter-drone, um robô de um olho só, cabeça em forma de cúpula e membros mecânicos; não tem personalidade de verdade, mas é obediente e capaz. O sputter-drone faz tarefas simples, ergue cargas pesadas e fabrica itens Mundanos se tiver ferramentas e tempo. Uma vez por sessão, concede Vantagem num @SkillCheck[tinker]{Teste de Gambiarra} ou Potência.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Mechanic (Profissão 2)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "mechanic",
+   "grau": 2,
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!567H2sLcK6hxEEab"
+}

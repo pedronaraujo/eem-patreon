@@ -1,0 +1,149 @@
+{
+ "_id": "wWb44WcrHuHXvZVx",
+ "name": "Witch: Relacionamentos",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "akmyeDdD5EC9SYDu",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "O povo costuma ter medo de mim, mas ___ sempre foi gentil e acolhedor comigo.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!wWb44WcrHuHXvZVx.akmyeDdD5EC9SYDu"
+  },
+  {
+   "_id": "uwpKSvr9DAeNgmZR",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "___ me defendeu de uma multidão furiosa com forcados que quase acabou comigo, e viajamos juntos desde então.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!wWb44WcrHuHXvZVx.uwpKSvr9DAeNgmZR"
+  },
+  {
+   "_id": "ZruXCuqhDNv3G6Cd",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Se dependesse de mim, eu transformaria ___ num nabo, para ver se finalmente para de tagarelar.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!wWb44WcrHuHXvZVx.ZruXCuqhDNv3G6Cd"
+  },
+  {
+   "_id": "UMw6LE1rn5JpOPmU",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "___ desconfia da minha bruxaria, mas vou mostrar que ela é muito mais do que feitiços e maldições.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!wWb44WcrHuHXvZVx.UMw6LE1rn5JpOPmU"
+  },
+  {
+   "_id": "Tx5YgHC7Lkpm9Hcl",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Mesmo brigando, ___ e eu somos farinha do mesmo saco.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!wWb44WcrHuHXvZVx.Tx5YgHC7Lkpm9Hcl"
+  },
+  {
+   "_id": "1PGN04SYV4Gm2HQY",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Curei ___ de uma maldição boba usando uns truques antigos, mas ainda assim não me dá valor.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!wWb44WcrHuHXvZVx.1PGN04SYV4Gm2HQY"
+  },
+  {
+   "_id": "PnVJ5TtEWlArzl0V",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Talvez eu tenha uma queda por ___, mas obviamente ___ nunca olharia para mim.",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!wWb44WcrHuHXvZVx.PnVJ5TtEWlArzl0V"
+  },
+  {
+   "_id": "8JAqoRNfZykrvnVr",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "___ anda atrás de mim como se fosse um dos meus familiares.",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!wWb44WcrHuHXvZVx.8JAqoRNfZykrvnVr"
+  }
+ ],
+ "formula": "1d8",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "wSXF8ipUwqj2ZbUc",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!wWb44WcrHuHXvZVx"
+}

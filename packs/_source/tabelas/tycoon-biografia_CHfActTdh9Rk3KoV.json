@@ -1,0 +1,119 @@
+{
+ "_id": "CHfActTdh9Rk3KoV",
+ "name": "Tycoon: Biografia",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>O que despertou sua ambição de se tornar um aventureiro? Crie, role ou escolha uma resposta.</p>",
+ "results": [
+  {
+   "_id": "lMPftf1cBkwz6dLM",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Troquei um fiapo de bolso com um sucateiro e, no ano seguinte, já tinha negociado meu caminho até minha primeira fortuna.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!CHfActTdh9Rk3KoV.lMPftf1cBkwz6dLM"
+  },
+  {
+   "_id": "IoQMMJPQPiAXKDF3",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Venho de uma casa nobre rica, mas saí da sombra dos meus pais dominadores para seguir meu próprio caminho.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!CHfActTdh9Rk3KoV.IoQMMJPQPiAXKDF3"
+  },
+  {
+   "_id": "idDlaGdJMvVhRpr0",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Aprendi a negociar nas ruas duras da cidade grande. Eu venderia um copo d'água para uma nyad se afogando!",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!CHfActTdh9Rk3KoV.idDlaGdJMvVhRpr0"
+  },
+  {
+   "_id": "wdGtKqm3U8s1jrk4",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Venho de uma família trabalhadora, mas labutar sob as ordens de outro tycoon está fora de cogitação. Vou subir na vida por esforço próprio e construir meu próprio negócio.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!CHfActTdh9Rk3KoV.wdGtKqm3U8s1jrk4"
+  },
+  {
+   "_id": "HFQnjkknZZCr9hkP",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Sou um ex-canalha com ficha suja, mas agora vou andar na linha para finalmente ser alguém.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!CHfActTdh9Rk3KoV.HFQnjkknZZCr9hkP"
+  },
+  {
+   "_id": "g427OCZb7rIT3gNu",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Fui injustamente culpado por uma catástrofe pelo meu antigo chefe, um tycoon figurão, mas agora estou numa missão de vingança empresarial!",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!CHfActTdh9Rk3KoV.g427OCZb7rIT3gNu"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "YGKN8Jzzm4t7KSoO",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!CHfActTdh9Rk3KoV"
+}

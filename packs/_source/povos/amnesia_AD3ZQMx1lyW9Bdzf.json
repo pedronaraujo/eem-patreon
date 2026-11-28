@@ -1,0 +1,36 @@
+{
+ "_id": "AD3ZQMx1lyW9Bdzf",
+ "name": "Amnesia",
+ "type": "quirk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/quirk.webp",
+ "folder": "K9vW4U0Qnnbo2KlG",
+ "system": {
+  "description": "<p>O PJ não se lembra do passado com clareza e tem –1 em todos os Testes de Conhecimento e Terras.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "peculiaridade",
+   "povo": "golem",
+   "nome_pt": null
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!AD3ZQMx1lyW9Bdzf"
+}

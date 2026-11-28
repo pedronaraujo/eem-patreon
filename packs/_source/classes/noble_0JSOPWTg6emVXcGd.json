@@ -1,0 +1,40 @@
+{
+ "_id": "0JSOPWTg6emVXcGd",
+ "name": "Noble",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "WJTgqMRPiHzl1QVG",
+ "system": {
+  "description": "<p><em>Choose a Career Path</em></p><p>@SkillCheck[charm]{Teste de Charme}: Uma vez por sessão, invente algo impressionante que um PNJ ouviu falar sobre o Tycoon.</p>",
+  "collapsed": true,
+  "source": "Tycoon"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio",
+   "classe": "tycoon",
+   "grupo": "Choose a Career Path",
+   "auto": {
+    "uso": "sessao",
+    "teste": "charm"
+   }
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!0JSOPWTg6emVXcGd"
+}

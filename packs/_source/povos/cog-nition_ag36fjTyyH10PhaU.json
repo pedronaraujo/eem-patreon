@@ -1,0 +1,40 @@
+{
+ "_id": "ag36fjTyyH10PhaU",
+ "name": "Cog-nition",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "BJbit7oeg1xhksiQ",
+ "system": {
+  "description": "<p>@SkillCheck[search]{Teste de Busca}: Uma vez por sessão, fareje uma peça ou dispositivo mecânico — uma armadilha, fechadura ou qualquer pequena engenhoca.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "gremlin",
+   "nome_pt": null,
+   "auto": {
+    "uso": "sessao",
+    "teste": "search"
+   }
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!ag36fjTyyH10PhaU"
+}

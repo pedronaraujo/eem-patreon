@@ -1,0 +1,14 @@
+<div class="eem-dialogo">
+  <div class="form-group">
+    <label>Método</label>
+    <select name="metodo">
+      <option value="rolar4">Rolar 4 palavras</option>
+      <option value="escolher2">Escolher 2 palavras</option>
+      <option value="escolher1">Escolher 1 e rolar 2</option>
+    </select>
+  </div>
+  <p class="hint">Para escolher, marque as palavras abaixo.</p>
+  <div class="eem-grade-runas">
+    {{#each palavras}}<label><input type="checkbox" name="p{{@index}}"> {{this}}</label>{{/each}}
+  </div>
+</div>

@@ -1,0 +1,209 @@
+{
+ "_id": "yizXwIzbJpdX5HIV",
+ "name": "Wizard: Rune Words Level 4",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "bHEJ23WiJ73wlYSV",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Body (Corpo)",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!yizXwIzbJpdX5HIV.bHEJ23WiJ73wlYSV"
+  },
+  {
+   "_id": "y7TKXGm4OnITVxy4",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Break (Quebrar)",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!yizXwIzbJpdX5HIV.y7TKXGm4OnITVxy4"
+  },
+  {
+   "_id": "dXo6eDw1X6ciBWF2",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Enhance (Aprimorar)",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!yizXwIzbJpdX5HIV.dXo6eDw1X6ciBWF2"
+  },
+  {
+   "_id": "UpbmuCI8ZBMjZH5V",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Hand (Mão)",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!yizXwIzbJpdX5HIV.UpbmuCI8ZBMjZH5V"
+  },
+  {
+   "_id": "Uiyhl4mBpJ0p9k26",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Heart (Coração)",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!yizXwIzbJpdX5HIV.Uiyhl4mBpJ0p9k26"
+  },
+  {
+   "_id": "VTICdsT6nYzQLKPl",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Luck (Sorte)",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!yizXwIzbJpdX5HIV.VTICdsT6nYzQLKPl"
+  },
+  {
+   "_id": "nDdhWIaTe3WmoO4I",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Number (Número)",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!yizXwIzbJpdX5HIV.nDdhWIaTe3WmoO4I"
+  },
+  {
+   "_id": "weR8F00wfn6qIuKF",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Propel (Impelir)",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!yizXwIzbJpdX5HIV.weR8F00wfn6qIuKF"
+  },
+  {
+   "_id": "KAolaCiwCnJMcz5U",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Seek (Buscar)",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!yizXwIzbJpdX5HIV.KAolaCiwCnJMcz5U"
+  },
+  {
+   "_id": "S2ZYCehcykP1igMC",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Shape (Forma)",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!yizXwIzbJpdX5HIV.S2ZYCehcykP1igMC"
+  },
+  {
+   "_id": "mGakglauQpbmDlAZ",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Thought (Pensamento)",
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!yizXwIzbJpdX5HIV.mGakglauQpbmDlAZ"
+  },
+  {
+   "_id": "cxs2De0asstNCCSw",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Voice (Voz)",
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!yizXwIzbJpdX5HIV.cxs2De0asstNCCSw"
+  }
+ ],
+ "formula": "1d12",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "aZWW3TzrnSzoNu7E",
+ "sort": 3,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!yizXwIzbJpdX5HIV"
+}

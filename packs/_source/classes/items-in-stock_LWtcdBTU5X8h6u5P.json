@@ -1,0 +1,46 @@
+{
+ "_id": "LWtcdBTU5X8h6u5P",
+ "name": "Items in Stock",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "WJTgqMRPiHzl1QVG",
+ "system": {
+  "description": "<p>No início da sessão, role dois Itens Mundanos. @SkillCheck[tinker]{Teste de Gambiarra}: Uma vez por sessão, o Tycoon pode verificar se um item Mundano desejado está “em estoque” e tirá-lo do inventário.</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> O caminho adiante está bloqueado por um túnel desmoronado. Levaria horas e horas para limpá-lo.</p><p><strong>Solução do PJ.</strong> “Vamos ver se tenho um pouco de pó explosivo em estoque!”</p></blockquote>",
+  "collapsed": true,
+  "level": 1,
+  "source": "Tycoon",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "tycoon",
+   "nivel": 1,
+   "nome_pt": null,
+   "auto": {
+    "uso": "sessao",
+    "teste": "tinker",
+    "inicio_sessao": true,
+    "tabela": "mundano",
+    "tabela_qtd": 2
+   }
+  }
+ },
+ "sort": 111,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!LWtcdBTU5X8h6u5P"
+}

@@ -1,0 +1,61 @@
+{
+ "_id": "nYysXvTEZ2fl9Eql",
+ "name": "Lucky Charms",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "5dDvQSaZU8z7dTcM",
+ "system": {
+  "description": "<p>Duas vezes por sessão, o Fortune Teller pode dar a um aliado um amuleto da sorte (item de uso único que dura a sessão). O Fortune Teller só tem um de cada em estoque por sessão.</p><ul><li>Shedu Figurine: Concede +5 de Coragem Temporária.</li><li>Bag of Pixie Dust: Ganhe um Ponto de Missão.</li><li>Jackalrabbit's Foot: Ganhe uma explosão de velocidade (Velocidade 2 num Conflito).</li><li>Troggle Paw: Ganhe +1 de Ataque e de Pavor por uma rodada.</li><li>Vial of Gloom: Ganhe Vantagem num @SkillCheck[sneak]{Teste de Furtividade}.</li></ul>",
+  "collapsed": true,
+  "level": null,
+  "source": "Fortune Teller (Profissão 2)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "fortune-teller",
+   "grau": 2,
+   "auto": {
+    "uso": "sessao2",
+    "efeitos_alvo": [
+     {
+      "rotulo": "Troggle Paw (+1 Ataque e Pavor, 1 rodada)",
+      "changes": [
+       {
+        "key": "system.attack",
+        "type": "add",
+        "value": 1
+       },
+       {
+        "key": "system.dreadMod",
+        "type": "add",
+        "value": 1
+       }
+      ],
+      "duracao": {
+       "rounds": 1
+      }
+     }
+    ]
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!nYysXvTEZ2fl9Eql"
+}

@@ -1,0 +1,39 @@
+{
+ "_id": "S9i6u5sTsAFLz6D3",
+ "name": "Mutation",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "3vGEet0JAe5EH1Q6",
+ "system": {
+  "description": "<p>Escolha duas das palavras-chave a seguir que descrevem a mutação do PJ: Strong, Quick, Ferocious, Flying, Resilient, Scary, Weird, Silent, Entangling. Duas vezes por sessão, o PJ ganha Vantagem num Teste que se enquadre nas palavras-chave.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "mutant",
+   "nome_pt": null,
+   "auto": {
+    "uso": "sessao2"
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!S9i6u5sTsAFLz6D3"
+}

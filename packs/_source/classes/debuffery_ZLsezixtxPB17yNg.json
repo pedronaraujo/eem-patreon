@@ -1,0 +1,85 @@
+{
+ "_id": "ZLsezixtxPB17yNg",
+ "name": "Debuffery",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "5D6XSIPSxLKX3NZ0",
+ "system": {
+  "description": "<p>@SkillCheck[trickery]{Teste de Trapaça}: Uma vez por sessão, enfraqueça um PNJ ou Adversário alvo. Em um 6+, escolha uma das opções:</p><ul><li>A próxima ação dele sofre Desvantagem.</li><li>O alvo fica desajeitado; deixa algo cair, tropeça etc.</li><li>O alvo sofre +1 de Defesa, –1 de Ataque ou –2 de Pavor por uma rodada.</li></ul>",
+  "collapsed": true,
+  "level": 2,
+  "source": "Witch",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "witch",
+   "nivel": 2,
+   "nome_pt": null,
+   "auto": {
+    "uso": "sessao",
+    "teste": "trickery",
+    "alvo_min": 6,
+    "efeitos_alvo": [
+     {
+      "rotulo": "+1 Defesa (1 rodada)",
+      "changes": [
+       {
+        "key": "system.defense",
+        "type": "add",
+        "value": 1
+       }
+      ],
+      "duracao": {
+       "rounds": 1
+      }
+     },
+     {
+      "rotulo": "–1 Ataque (1 rodada)",
+      "changes": [
+       {
+        "key": "system.attack",
+        "type": "add",
+        "value": -1
+       }
+      ],
+      "duracao": {
+       "rounds": 1
+      }
+     },
+     {
+      "rotulo": "–2 Pavor (1 rodada)",
+      "changes": [
+       {
+        "key": "system.dreadMod",
+        "type": "add",
+        "value": -2
+       }
+      ],
+      "duracao": {
+       "rounds": 1
+      }
+     }
+    ]
+   }
+  }
+ },
+ "sort": 120,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!ZLsezixtxPB17yNg"
+}

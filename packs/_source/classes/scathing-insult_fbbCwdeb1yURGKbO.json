@@ -1,0 +1,50 @@
+{
+ "_id": "fbbCwdeb1yURGKbO",
+ "name": "Scathing Insult",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "vanX67BxaHSzU3Sh",
+ "system": {
+  "description": "<p>O Malandro tem talento para detonar os outros. @SkillCheck[intimidate]{Teste de Intimidação}: Uma vez por Combate, escolha um Adversário e mostre para ele com quantos paus se faz uma canoa: 1–2 O insulto sai pela culatra e agora o Adversário foca no Malandro. 3–5 O insulto não cola e o Adversário ri do Malandro. 6–8 Reduza um Capanga a 0 de Coragem ou reduza à metade a Coragem de um Bruto. 9+ Reduza um Capanga a 0 de Coragem, reduza à metade a Coragem de um Bruto ou cause [[/r 1d12]] de Pavor a um Campeão.</p>",
+  "collapsed": true,
+  "level": 8,
+  "source": "Rascal",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "rascal",
+   "nivel": 8,
+   "nome_pt": "Insulto Contundente",
+   "auto": {
+    "uso": "combate",
+    "teste": "intimidate",
+    "rolar": [
+     {
+      "rotulo": "Pavor",
+      "formula": "1d12",
+      "tipo": "pavor"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 180,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!fbbCwdeb1yURGKbO"
+}

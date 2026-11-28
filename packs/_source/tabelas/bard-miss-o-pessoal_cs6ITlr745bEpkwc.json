@@ -1,0 +1,119 @@
+{
+ "_id": "cs6ITlr745bEpkwc",
+ "name": "Bard: Missão Pessoal",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "PDDePqVBXzN70v3U",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Descobrir a verdade sobre ________ e compartilhála com o mundo.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!cs6ITlr745bEpkwc.PDDePqVBXzN70v3U"
+  },
+  {
+   "_id": "oiCxvxpjwg5ScTFm",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Inspirar o povo de ________ a lutar contra ________.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!cs6ITlr745bEpkwc.oiCxvxpjwg5ScTFm"
+  },
+  {
+   "_id": "87BR4WSp0Di2sX7e",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Viajar para ________ e aprender seus contos esquecidos.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!cs6ITlr745bEpkwc.87BR4WSp0Di2sX7e"
+  },
+  {
+   "_id": "CBUZZuAGQn6WQNyg",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Contar a história de ________ para o mundo todo ouvir.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!cs6ITlr745bEpkwc.CBUZZuAGQn6WQNyg"
+  },
+  {
+   "_id": "kXcw9K37WiKkvdgI",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Encontrar ________, que se pensava perdido para sempre.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!cs6ITlr745bEpkwc.kXcw9K37WiKkvdgI"
+  },
+  {
+   "_id": "LKXcHBA2NAgyYfyp",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Finalmente escapar da minha vida anterior de ________ e me tornar um herói.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!cs6ITlr745bEpkwc.LKXcHBA2NAgyYfyp"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "eGHPV8Jlv7kNYfR6",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!cs6ITlr745bEpkwc"
+}

@@ -1,0 +1,40 @@
+{
+ "_id": "MAA7W1rDuX1kmaYx",
+ "name": "Aquatic Friends",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "LIZMiAAXVwJixHeq",
+ "system": {
+  "description": "<p>@SkillCheck[wilderness]{Teste de Sobrevivência}: Uma vez por sessão, num oceano, rio ou lago, o PJ pode convocar a ajuda de peixinhos.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "nyad",
+   "nome_pt": null,
+   "auto": {
+    "uso": "sessao",
+    "teste": "wilderness"
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!MAA7W1rDuX1kmaYx"
+}

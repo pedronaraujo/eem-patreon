@@ -1,0 +1,43 @@
+{
+ "_id": "VFsnxEGSrceSFREb",
+ "name": "Beast Lore",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "5rWXwYKedb1UpuXb",
+ "system": {
+  "description": "<p>Ganhe Perícia Superior ao Caçar. @SkillCheck[wilderness]{Teste de Sobrevivência}: Uma vez por sessão, em um 6+, descubra as Vulnerabilidades de um bicho ou rastejante.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Hunter (Profissão 2)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "hunter",
+   "grau": 2,
+   "auto": {
+    "uso": "sessao",
+    "teste": "wilderness",
+    "alvo_min": 6
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!VFsnxEGSrceSFREb"
+}

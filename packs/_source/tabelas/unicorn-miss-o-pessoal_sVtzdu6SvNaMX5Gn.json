@@ -1,0 +1,119 @@
+{
+ "_id": "sVtzdu6SvNaMX5Gn",
+ "name": "Unicorn: Missão Pessoal",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "m2Y1CZph8QLNy6kC",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Derrubar o tirano ___, que ameaça o próprio equilíbrio do nosso mundo natural.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!sVtzdu6SvNaMX5Gn.m2Y1CZph8QLNy6kC"
+  },
+  {
+   "_id": "yKl1WwJHHDZ2lkyY",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Impedir que ___ seja corrompido(a) por ___.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!sVtzdu6SvNaMX5Gn.yKl1WwJHHDZ2lkyY"
+  },
+  {
+   "_id": "fCZx4bjwAq7D579Q",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Seguir ___ rumo ao perigo e assumir sua Missão Pessoal.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!sVtzdu6SvNaMX5Gn.fCZx4bjwAq7D579Q"
+  },
+  {
+   "_id": "eQuguHtXNCJo0HjC",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Recuperar ___ das garras de ___.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!sVtzdu6SvNaMX5Gn.eQuguHtXNCJo0HjC"
+  },
+  {
+   "_id": "ytGYz799fqnMN4Wt",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Encontrar ___ e recuperar seus segredos perdidos.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!sVtzdu6SvNaMX5Gn.ytGYz799fqnMN4Wt"
+  },
+  {
+   "_id": "Z4vdHoS0iMuQn0Pf",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Forjar uma aliança com ___ para proteger a Land of Eem de ___.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!sVtzdu6SvNaMX5Gn.Z4vdHoS0iMuQn0Pf"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "1mqGfo4oo0CpPzFa",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!sVtzdu6SvNaMX5Gn"
+}

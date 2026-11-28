@@ -1,0 +1,149 @@
+{
+ "_id": "k7NCio20ocVNZfUU",
+ "name": "Gnome: Relacionamentos",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "eqMsH73JuDScSREj",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "________ e eu estamos ligados por um Sopro Amigo, o que significa que somos amigos para a vida toda, não importa o que aconteça.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!k7NCio20ocVNZfUU.eqMsH73JuDScSREj"
+  },
+  {
+   "_id": "gCPTxNjTozi8y5Xp",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "________ sempre conta comigo para tirá-lo das enrascadas, mas ele precisa ser mais cauteloso.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!k7NCio20ocVNZfUU.gCPTxNjTozi8y5Xp"
+  },
+  {
+   "_id": "99krUTuCDM2GUxVS",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Observei ________ crescer de longe, e agora é minha hora de orientá-lo.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!k7NCio20ocVNZfUU.99krUTuCDM2GUxVS"
+  },
+  {
+   "_id": "uZnRhStTlNJre8DR",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Depois que tentaram me roubar, convidei ________ para uma refeição quente e um lugar para descansar.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!k7NCio20ocVNZfUU.uZnRhStTlNJre8DR"
+  },
+  {
+   "_id": "FVUBk10qCMHlTOlH",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Há uma sombra pairando sobre ________ e pretendo iluminar seu caminho.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!k7NCio20ocVNZfUU.FVUBk10qCMHlTOlH"
+  },
+  {
+   "_id": "XdM7LlGSP1NCqMZB",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "________ e eu passamos horas discutindo sobre literatura, chá e narcisos.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!k7NCio20ocVNZfUU.XdM7LlGSP1NCqMZB"
+  },
+  {
+   "_id": "agDwW4TBTx7fwn2N",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "________ é um malandro, mas até agora conquistou minha confiança.",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!k7NCio20ocVNZfUU.agDwW4TBTx7fwn2N"
+  },
+  {
+   "_id": "wXMPUDlpU6WK3ANV",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "________ acredita que não há mais bem no mundo, mas vou provar que está errado.",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!k7NCio20ocVNZfUU.wXMPUDlpU6WK3ANV"
+  }
+ ],
+ "formula": "1d8",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "8ZzYImsKUP9ySu6j",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!k7NCio20ocVNZfUU"
+}

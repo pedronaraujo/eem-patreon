@@ -1,0 +1,36 @@
+{
+ "_id": "D5bI5ja5ixwirMg7",
+ "name": "Disconcerting Laugh",
+ "type": "quirk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/quirk.webp",
+ "folder": "R8DyKcOyV8oWZH8f",
+ "system": {
+  "description": "<p>Yowljacks têm uma gargalhada aguda que poucos aguentam. O PJ sofre –1 em Testes Sociais na presença de nobres e do povo comum.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "peculiaridade",
+   "povo": "yowljack",
+   "nome_pt": null
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!D5bI5ja5ixwirMg7"
+}

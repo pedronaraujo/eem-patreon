@@ -1,0 +1,42 @@
+{
+ "_id": "U4AdbIL1giUMAcjl",
+ "name": "Probability Control",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "3xAKWKf9Zc5UXrl6",
+ "system": {
+  "description": "<p>O Mathemagician rola [[/r 2d6]] em vez de [[/r 1d12]] em qualquer Perícia com modificador +0 ou pior. Uma vez por sessão, um aliado pode rolar [[/r 2d6]] em qualquer Perícia com modificador +0 ou pior.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Mathemagician (Profissão 1)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "mathemagician",
+   "grau": 1,
+   "auto": {
+    "uso": "sessao",
+    "dado_2d6": true
+   }
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!U4AdbIL1giUMAcjl"
+}

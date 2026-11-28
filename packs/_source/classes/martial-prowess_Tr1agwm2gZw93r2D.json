@@ -1,0 +1,48 @@
+{
+ "_id": "Tr1agwm2gZw93r2D",
+ "name": "Martial Prowess",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "1TJ5tyNVkf7yDrS1",
+ "system": {
+  "description": "<p>O Cavaleiro Errante é um adversário formidável. Aumente o Pavor para [[/r 1d12]]. Se Aprimorar esta habilidade, ganhe +[[/r 1d6]] de Coragem.</p>",
+  "collapsed": true,
+  "level": 4,
+  "source": "Knight-Errant",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "knight-errant",
+   "nivel": 4,
+   "nome_pt": "Domínio Marcial",
+   "auto": {
+    "rolar": [
+     {
+      "rotulo": "Cura",
+      "formula": "1d6",
+      "tipo": "cura"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 140,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!Tr1agwm2gZw93r2D"
+}

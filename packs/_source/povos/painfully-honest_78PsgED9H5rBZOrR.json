@@ -1,0 +1,45 @@
+{
+ "_id": "78PsgED9H5rBZOrR",
+ "name": "Painfully Honest",
+ "type": "quirk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/quirk.webp",
+ "folder": "pN5EPpvnUWnlYk3S",
+ "system": {
+  "description": "<p>Muitos gnomos sentem mal-estar físico quando contam uma mentirinha. O PJ sofre [[/r 1d4]] de Pavor quando mente.</p>",
+  "collapsed": true,
+  "source": "Cultural"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "peculiaridade",
+   "povo": "gnomes",
+   "nome_pt": "Sincericídio",
+   "auto": {
+    "rolar": [
+     {
+      "rotulo": "Pavor",
+      "formula": "1d4",
+      "tipo": "pavor"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!78PsgED9H5rBZOrR"
+}

@@ -1,0 +1,149 @@
+{
+ "_id": "gcjiI97muUwKOtSQ",
+ "name": "Loyal Chum: Relacionamentos",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "gtW02IL5sJDMlZkP",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "________ e eu nos conhecemos desde a infância e nada ficaria entre nós.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!gcjiI97muUwKOtSQ.gtW02IL5sJDMlZkP"
+  },
+  {
+   "_id": "wCNSdZUYVQk8Ozo0",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "________ quase certamente está me roubando, mas sempre divide a comida.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!gcjiI97muUwKOtSQ.wCNSdZUYVQk8Ozo0"
+  },
+  {
+   "_id": "DuD7xKcbZNxv4sHK",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "________ é um grande rabugento, mas vou fazer de tudo para ser amigo dele.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!gcjiI97muUwKOtSQ.DuD7xKcbZNxv4sHK"
+  },
+  {
+   "_id": "zFGkQ2jeWNodzNCK",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Na noite em que nos conhecemos, _______ e eu conversamos por horas e acabamos dormindo no ombro um do outro.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!gcjiI97muUwKOtSQ.zFGkQ2jeWNodzNCK"
+  },
+  {
+   "_id": "8DWzW4LWJhrVAG56",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "________ não é a pessoa que eu esperava, mas salvou minha vida.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!gcjiI97muUwKOtSQ.8DWzW4LWJhrVAG56"
+  },
+  {
+   "_id": "IgXO1V5Pkwqc17CW",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Devo muito a ________, mesmo ele dizendo que estamos quites.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!gcjiI97muUwKOtSQ.IgXO1V5Pkwqc17CW"
+  },
+  {
+   "_id": "kNOjRIuUPSoemZiM",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Quando estamos sozinhos, ______ parece gostar de mim, mas faz piada de mim na frente dos outros.",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!gcjiI97muUwKOtSQ.kNOjRIuUPSoemZiM"
+  },
+  {
+   "_id": "6XQ3DmIagEq9bYCS",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "________ tem orgulho demais para pedir ajuda, então vou ajudá-lo mesmo sem receber agradecimentos.",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!gcjiI97muUwKOtSQ.6XQ3DmIagEq9bYCS"
+  }
+ ],
+ "formula": "1d8",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "1Tf5tEE5YJfQpWJb",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!gcjiI97muUwKOtSQ"
+}

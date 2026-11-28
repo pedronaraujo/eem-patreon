@@ -1,0 +1,54 @@
+{
+ "_id": "2vTcefTLNvsMckjx",
+ "name": "Strange Find",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "fwWt8le2kQ5mMw87",
+ "system": {
+  "description": "<p>A cada sessão, num Teste de Pesca 12+, o Fisher pode em vez disso conseguir um Achado Estranho. Role [[/r 1d12]]:</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Fisher (Profissão 3)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "fisher",
+   "grau": 3,
+   "auto": {
+    "uso": "cada_sessao",
+    "rolar": [
+     {
+      "rotulo": "Achado Estranho",
+      "formula": "1d12",
+      "tipo": "generico"
+     }
+    ],
+    "resultados_d12": {
+     "1": "Um peixe falante que vai bater um papo.",
+     "6": "Item Mundano ou Moedas de Cobre.",
+     "9": "Item Magnífico ou Moedas de Prata.",
+     "12": "Item Mágico."
+    }
+   }
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!2vTcefTLNvsMckjx"
+}

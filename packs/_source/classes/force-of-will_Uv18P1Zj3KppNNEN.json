@@ -1,0 +1,45 @@
+{
+ "_id": "Uv18P1Zj3KppNNEN",
+ "name": "Force of Will",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "ThPTuahMUQwRm3VR",
+ "system": {
+  "description": "<p><em>Wizard Magic</em></p><p>O Wizard pode gastar 2 de Coragem para adicionar uma palavra rúnica a um feitiço além do seu Combo Máximo, ou para aumentar em +1 um Teste de feitiço de palavras rúnicas antes da rolagem (bônus máximo de +3).</p>",
+  "collapsed": true,
+  "source": "Wizard"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio",
+   "classe": "wizard",
+   "grupo": "Wizard Magic",
+   "auto": {
+    "rolar": [
+     {
+      "rotulo": "Gastar 2 de Coragem",
+      "formula": "2",
+      "tipo": "gasto_coragem"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!Uv18P1Zj3KppNNEN"
+}

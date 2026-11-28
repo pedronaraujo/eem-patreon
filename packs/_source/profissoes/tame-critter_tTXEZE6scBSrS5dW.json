@@ -1,0 +1,49 @@
+{
+ "_id": "tTXEZE6scBSrS5dW",
+ "name": "Tame Critter",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "mGlODm4okX6lWZg1",
+ "system": {
+  "description": "<p>@SkillCheck[wilderness]{Teste de Sobrevivência} (Desvantagem num Conflito): Uma vez por sessão, o Beastmaster pode domar um bicho que encontrar para acompanhá-lo pelo resto da sessão.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Beastmaster (Profissão 3)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "beastmaster",
+   "grau": 3,
+   "auto": {
+    "uso": "sessao",
+    "teste": "wilderness",
+    "resultados": {
+     "1": "O bicho ataca!",
+     "3": "O bicho fica desconfiado e na defensiva.",
+     "6": "Dome um Capanga.",
+     "9": "Dome um Bruto ou Capanga.",
+     "12": "Dome um Campeão, Bruto ou Capanga."
+    }
+   }
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!tTXEZE6scBSrS5dW"
+}

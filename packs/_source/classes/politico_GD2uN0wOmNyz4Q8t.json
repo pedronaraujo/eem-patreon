@@ -1,0 +1,43 @@
+{
+ "_id": "GD2uN0wOmNyz4Q8t",
+ "name": "Politico",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "WJTgqMRPiHzl1QVG",
+ "system": {
+  "description": "<p>A influência do Tycoon chegou à esfera política. @SkillCheck[lore]{Teste de Conhecimento}: Uma vez por sessão, crie e invoque uma lei ou portaria local.</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> O grupo foi avisado de um posto de controle rigoroso na entrada da cidade grande.</p><p><strong>Solução do PJ.</strong> “Na verdade, uma lei recente cortou a verba da segurança. Agora os guardas mal acenam com a cabeça quando você passa.”</p></blockquote>",
+  "collapsed": true,
+  "level": 10,
+  "source": "Tycoon",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "tycoon",
+   "nivel": 10,
+   "nome_pt": null,
+   "auto": {
+    "uso": "sessao",
+    "teste": "lore"
+   }
+  }
+ },
+ "sort": 200,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!GD2uN0wOmNyz4Q8t"
+}

@@ -1,0 +1,42 @@
+{
+ "_id": "HKNnhvl7vG4BnGs1",
+ "name": "Thieves Guild",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "Km3OW1oqHSLHIfvv",
+ "system": {
+  "description": "<p>O Thief tem acesso a um esconderijo de colegas ladrões — uma cornucópia de personalidades criminosas. O Thief fala a gíria dos ladrões com outros ladrões e ensinou os membros do grupo a entender a linguagem cifrada. @SkillCheck[realms]{Teste de Terras}: Uma vez por sessão, crie um rumor do submundo que a guilda descobriu sobre uma pessoa ou facção.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Thief (Profissão 3)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "thief",
+   "grau": 3,
+   "auto": {
+    "uso": "sessao",
+    "teste": "realms"
+   }
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!HKNnhvl7vG4BnGs1"
+}

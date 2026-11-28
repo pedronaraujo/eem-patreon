@@ -1,0 +1,329 @@
+{
+ "_id": "E4qhszUGz1YusO4N",
+ "name": "Wizard: Starting Rune Words",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "uutCpoc6Q3iYHFE6",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Beast (Fera)",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!E4qhszUGz1YusO4N.uutCpoc6Q3iYHFE6"
+  },
+  {
+   "_id": "9gw70UGVdJjBNWNx",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Cloud (Nuvem)",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!E4qhszUGz1YusO4N.9gw70UGVdJjBNWNx"
+  },
+  {
+   "_id": "68FemrXAikTCXGSy",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Dream (Sonho)",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!E4qhszUGz1YusO4N.68FemrXAikTCXGSy"
+  },
+  {
+   "_id": "qxCesWuIebLKHvPy",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Earth (Terra)",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!E4qhszUGz1YusO4N.qxCesWuIebLKHvPy"
+  },
+  {
+   "_id": "l6Zv93GLI4EqpkLe",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Fate (Destino)",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!E4qhszUGz1YusO4N.l6Zv93GLI4EqpkLe"
+  },
+  {
+   "_id": "zovfOxIpIYUbH2K2",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Flame (Chama)",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!E4qhszUGz1YusO4N.zovfOxIpIYUbH2K2"
+  },
+  {
+   "_id": "mbnp0pzglYlqON4c",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Fear (Medo)",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!E4qhszUGz1YusO4N.mbnp0pzglYlqON4c"
+  },
+  {
+   "_id": "oXk9bzOd9CZmoPiU",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Hope (Esperança)",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!E4qhszUGz1YusO4N.oXk9bzOd9CZmoPiU"
+  },
+  {
+   "_id": "ffBHHY72eCNx3qXD",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Ice (Gelo)",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!E4qhszUGz1YusO4N.ffBHHY72eCNx3qXD"
+  },
+  {
+   "_id": "adbp1liTHLAf0rXd",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Light (Luz)",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!E4qhszUGz1YusO4N.adbp1liTHLAf0rXd"
+  },
+  {
+   "_id": "HD3mCzSUJIPpGp59",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Love (Amor)",
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!E4qhszUGz1YusO4N.HD3mCzSUJIPpGp59"
+  },
+  {
+   "_id": "ZUUlwG2FMW0OatkW",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Metal (Metal)",
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!E4qhszUGz1YusO4N.ZUUlwG2FMW0OatkW"
+  },
+  {
+   "_id": "RoWIBLZAqN7nt46A",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Shadow (Sombra)",
+   "weight": 1,
+   "range": [
+    13,
+    13
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!E4qhszUGz1YusO4N.RoWIBLZAqN7nt46A"
+  },
+  {
+   "_id": "E9FJj2NJ3CrfhSpR",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Star (Estrela)",
+   "weight": 1,
+   "range": [
+    14,
+    14
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!E4qhszUGz1YusO4N.E9FJj2NJ3CrfhSpR"
+  },
+  {
+   "_id": "nsM1mS7KkJAWUZuM",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Stone (Pedra)",
+   "weight": 1,
+   "range": [
+    15,
+    15
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!E4qhszUGz1YusO4N.nsM1mS7KkJAWUZuM"
+  },
+  {
+   "_id": "iEslqi1cRLW6lib6",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Story (História)",
+   "weight": 1,
+   "range": [
+    16,
+    16
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!E4qhszUGz1YusO4N.iEslqi1cRLW6lib6"
+  },
+  {
+   "_id": "zHQnFcPQjETOz7Vf",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Thunder (Trovão)",
+   "weight": 1,
+   "range": [
+    17,
+    17
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!E4qhszUGz1YusO4N.zHQnFcPQjETOz7Vf"
+  },
+  {
+   "_id": "yj3Air9DsgGKzAS8",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Water (Água)",
+   "weight": 1,
+   "range": [
+    18,
+    18
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!E4qhszUGz1YusO4N.yj3Air9DsgGKzAS8"
+  },
+  {
+   "_id": "VZFDfKwwrLNVx1Ds",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Wind (Vento)",
+   "weight": 1,
+   "range": [
+    19,
+    19
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!E4qhszUGz1YusO4N.VZFDfKwwrLNVx1Ds"
+  },
+  {
+   "_id": "6skSfaFc00s4b9Mw",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Wood (Madeira)",
+   "weight": 1,
+   "range": [
+    20,
+    20
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!E4qhszUGz1YusO4N.6skSfaFc00s4b9Mw"
+  }
+ ],
+ "formula": "1d20",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "aZWW3TzrnSzoNu7E",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!E4qhszUGz1YusO4N"
+}

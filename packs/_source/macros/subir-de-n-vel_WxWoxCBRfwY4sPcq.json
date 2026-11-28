@@ -1,0 +1,27 @@
+{
+ "_id": "WxWoxCBRfwY4sPcq",
+ "name": "Subir de Nível",
+ "type": "script",
+ "img": "icons/magic/control/buff-strength-muscle-damage-orange.webp",
+ "command": "const a = canvas.tokens.controlled[0]?.actor ?? game.user.character\nif (a) EemPatreon.abrirSubirNivel(a)\nelse ui.notifications.warn(\"Selecione um token ou defina o seu personagem.\")",
+ "scope": "global",
+ "author": null,
+ "folder": null,
+ "sort": 3,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!macros!WxWoxCBRfwY4sPcq"
+}

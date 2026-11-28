@@ -1,0 +1,41 @@
+{
+ "_id": "kF4uGxs5OkRBIVe6",
+ "name": "Double or Nothing",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "Z84uAWscCyBiSg84",
+ "system": {
+  "description": "<p>Uma vez por sessão, quando o Gambler tiver Desvantagem num Teste, declare Dobro ou Nada. Em 1–5, é uma Falha Total; em 6–12, é um Sucesso Total.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Gambler (Profissão 2)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "gambler",
+   "grau": 2,
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!kF4uGxs5OkRBIVe6"
+}

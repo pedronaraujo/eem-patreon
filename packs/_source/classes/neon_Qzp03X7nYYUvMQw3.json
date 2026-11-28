@@ -1,0 +1,45 @@
+{
+ "_id": "Qzp03X7nYYUvMQw3",
+ "name": "Neon",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "chtIeKLAsfI5UOGu",
+ "system": {
+  "description": "<p><em>Choose a Hair Color</em></p><p>O Unicorn pode gastar 5 de Coragem para fazer uma Ação ou Movimento adicional numa rodada de Conflito (uma vez por rodada).</p>",
+  "collapsed": true,
+  "source": "Unicorn"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio",
+   "classe": "unicorn",
+   "grupo": "Choose a Hair Color",
+   "auto": {
+    "rolar": [
+     {
+      "rotulo": "Gastar 5 de Coragem",
+      "formula": "5",
+      "tipo": "gasto_coragem"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 4,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!Qzp03X7nYYUvMQw3"
+}

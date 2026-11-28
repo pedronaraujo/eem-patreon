@@ -1,0 +1,42 @@
+{
+ "_id": "m8qk4hAL6l9K129g",
+ "name": "Lend a Hand",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "4hxR48KFcJu0LIUA",
+ "system": {
+  "description": "<p>O Parça Leal está sempre ali para impedir a queda de alguém. Uma vez por sessão, se um aliado fracassar em um Teste, o Parça Leal pode fazer o Teste em seu lugar, substituindo o resultado do aliado. Além disso, ganhe Vantagem ao impedir a queda de alguém, puxá-lo de uma situação de perigo ou algo similar.</p>",
+  "collapsed": true,
+  "level": 1,
+  "source": "Loyal Chum",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "loyal-chum",
+   "nivel": 1,
+   "nome_pt": "Dar Uma Mão",
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 111,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!m8qk4hAL6l9K129g"
+}

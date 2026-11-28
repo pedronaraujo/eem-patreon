@@ -1,0 +1,119 @@
+{
+ "_id": "6imavwzDo4NT8g06",
+ "name": "Wizard: Ideais",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "oEK1f5Gp4FmqtIRI",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Revelar uma verdade oculta ou uma magia perdida.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6imavwzDo4NT8g06.oEK1f5Gp4FmqtIRI"
+  },
+  {
+   "_id": "Qv0rbF9vucXkyNZD",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Ensinar algo novo a alguém.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6imavwzDo4NT8g06.Qv0rbF9vucXkyNZD"
+  },
+  {
+   "_id": "Bw8iPh48prDsLr1u",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Dobrar as leis da natureza sem quebrá-las.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6imavwzDo4NT8g06.Bw8iPh48prDsLr1u"
+  },
+  {
+   "_id": "QivFZwZ6gGzXJW3x",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Fazer alguém sentir encanto e alegria.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6imavwzDo4NT8g06.QivFZwZ6gGzXJW3x"
+  },
+  {
+   "_id": "lcVEVVvSaBCHQzgq",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Ser mais esperto que um inimigo mais poderoso.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6imavwzDo4NT8g06.lcVEVVvSaBCHQzgq"
+  },
+  {
+   "_id": "uKSNvDcP4rSjLagu",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Proteger a magia de Eem daqueles que abusariam dela.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!6imavwzDo4NT8g06.uKSNvDcP4rSjLagu"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "PPZLGew3dRBKFN1X",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!6imavwzDo4NT8g06"
+}

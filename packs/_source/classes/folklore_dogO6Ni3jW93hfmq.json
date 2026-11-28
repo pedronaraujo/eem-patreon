@@ -1,0 +1,44 @@
+{
+ "_id": "dogO6Ni3jW93hfmq",
+ "name": "Folklore",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "4hxR48KFcJu0LIUA",
+ "system": {
+  "description": "<p>Todas as velhas lendas e histórias assustadoras têm um fundo de verdade. @SkillCheck[lore]{Teste de Conhecimento}: Uma vez por sessão, invente uma superstição antiga ou lenda sobre uma criatura, bicho, costume ou conceito. Ação Instantânea</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> O príncipe malvado vai se casar com a princesa amanhã, mas os PJs precisam de mais tempo para colocar seu plano de salvá-la em ação.</p><p><strong>Solução do PJ.</strong> O Parça Leal fala com o rei e diz: — O senhor não pode realizar o casamento amanhã! Qualquer pantaneiro sabe que dá azar casar na véspera de lua cheia.</p></blockquote>",
+  "collapsed": true,
+  "level": 2,
+  "source": "Loyal Chum",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "loyal-chum",
+   "nivel": 2,
+   "nome_pt": "Folclore",
+   "auto": {
+    "uso": "sessao",
+    "teste": "lore",
+    "instantanea": true
+   }
+  }
+ },
+ "sort": 121,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!dogO6Ni3jW93hfmq"
+}

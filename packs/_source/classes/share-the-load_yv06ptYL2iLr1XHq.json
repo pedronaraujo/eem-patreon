@@ -1,0 +1,36 @@
+{
+ "_id": "yv06ptYL2iLr1XHq",
+ "name": "Share the Load",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "4hxR48KFcJu0LIUA",
+ "system": {
+  "description": "<p><em>Choose a Best Chum</em></p><p>Sofra as consequências de um Teste fracassado do Parça de Verdade.</p>",
+  "collapsed": true,
+  "source": "Loyal Chum"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio",
+   "classe": "loyal-chum",
+   "grupo": "Choose a Best Chum"
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!yv06ptYL2iLr1XHq"
+}

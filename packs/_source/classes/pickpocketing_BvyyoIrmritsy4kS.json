@@ -1,0 +1,40 @@
+{
+ "_id": "BvyyoIrmritsy4kS",
+ "name": "Pickpocketing",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "vanX67BxaHSzU3Sh",
+ "system": {
+  "description": "<p><em>Choose a Hustle</em></p><p>Uma vez por sessão, roube um item de um alvo desprevenido. Role na tabela de Itens Mundanos (pág. 88) e pegue o item mais próximo que ocupe (0) ou (1) Espaço de Item.</p>",
+  "collapsed": true,
+  "source": "Rascal"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio",
+   "classe": "rascal",
+   "grupo": "Choose a Hustle",
+   "auto": {
+    "uso": "sessao",
+    "tabela": "mundano"
+   }
+  }
+ },
+ "sort": 5,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!BvyyoIrmritsy4kS"
+}

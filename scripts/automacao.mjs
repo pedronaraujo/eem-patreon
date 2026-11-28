@@ -1,0 +1,348 @@
+// Automação das Habilidades, Benefícios e Profissões: usos, testes, cartões de chat e botões.
+import { ID, SKILLS, CONDICOES, tabelaPorChave, aplicarComoGM, t, tpl, estado } from './util.mjs'
+
+const { DialogV2 } = foundry.applications.api
+const { renderTemplate } = foundry.applications.handlebars
+const TextEditor = foundry.applications.ux.TextEditor.implementation
+
+export const LIMITE = { sessao: 1, sessao2: 2, combate: 1, combate2: 2, cada_sessao: 1 }
+export const ROTULO_USO = {
+  sessao: 'Uma vez por sessão', sessao2: 'Duas vezes por sessão', combate: 'Uma vez por Combate',
+  combate2: 'Duas vezes por Combate', cada_sessao: 'A cada sessão',
+}
+const FAIXAS = [12, 9, 6, 3, 1]
+const RESULTADO = {
+  1: 'Falha Total', 3: 'Falha com um A Mais', 6: 'Sucesso com uma Reviravolta', 9: 'Sucesso', 12: 'Sucesso Total',
+}
+const RESULTADO_ATAQUE = {
+  1: 'Erro Total', 3: 'Erro com um A Mais', 6: 'Acerto com Contra-ataque', 9: 'Acerto', 12: 'Acerto Crítico',
+}
+
+export const autoDe = (item) => item?.getFlag?.(ID, 'auto') ?? null
+const escopo = (uso) => (uso?.startsWith('combate') ? 'combate' : 'sessao')
+const faixa = (total) => FAIXAS.find((f) => total >= f) ?? 1
+
+/** Usos restantes do item (null se não tem limite). */
+export function usosRestantes(item) {
+  const a = autoDe(item)
+  if (!a?.uso || !LIMITE[a.uso]) return null
+  const u = item.getFlag(ID, 'usos') ?? {}
+  return Math.max(0, LIMITE[a.uso] - (u[escopo(a.uso)] ?? 0))
+}
+
+async function marcarUso(item, a) {
+  const u = foundry.utils.deepClone(item.getFlag(ID, 'usos') ?? {})
+  const k = escopo(a.uso)
+  u[k] = (u[k] ?? 0) + 1
+  if (a.uso_extra) u.extra = (u.extra ?? 0) + 1
+  await item.setFlag(ID, 'usos', u)
+}
+
+/** Zera os usos de sessão (e de combate) de todos os PJs. */
+export async function zerarUsos(actors, { sessao = true, combate = true } = {}) {
+  for (const actor of actors) {
+    const updates = []
+    for (const item of actor.items) {
+      const u = item.getFlag(ID, 'usos')
+      if (!u) continue
+      const novo = { ...u }
+      if (sessao) { novo.sessao = 0; novo.extra = 0 }
+      if (combate) novo.combate = 0
+      updates.push({ _id: item.id, [`flags.${ID}.usos`]: novo })
+    }
+    if (updates.length) await actor.updateEmbeddedDocuments('Item', updates)
+  }
+}
+
+/** Diálogo de rolagem: perícia, vantagem, modificadores. */
+async function perguntarRolagem(actor, a, { ataque = false } = {}) {
+  const pericias = Array.isArray(a.teste) ? a.teste : a.teste ? [a.teste] : []
+  const alvo = game.user.targets.first()?.actor
+  const content = await renderTemplate(tpl('dialogo-rolagem.hbs'), {
+    ataque,
+    pericias: pericias.map((p) => ({ id: p, nome: SKILLS[p] ?? p, valor: valorPericia(actor, p) })),
+    modificadores: a.modificadores ?? [],
+    desvantagem: !!a.desvantagem,
+    defesaAlvo: ataque ? (alvo?.system?.defense ?? 0) : 0,
+    alvoNome: alvo?.name,
+    bonusAtaque: a.bonus_ataque ?? 0,
+  })
+  return DialogV2.prompt({
+    window: { title: ataque ? 'Ataque' : 'Teste de Perícia' },
+    content,
+    ok: {
+      label: 'Rolar',
+      callback: (_e, button) => {
+        const f = new foundry.applications.ux.FormDataExtended(button.form).object
+        return f
+      },
+    },
+    rejectClose: false,
+  })
+}
+
+export function valorPericia(actor, p) {
+  if (p === 'treasurehunting') return parseInt(actor.system.treasureHunting) || 0
+  return parseInt(actor.system.skills?.[p]) || 0
+}
+
+function dadoBase(modo) {
+  return { vantagem: '2d12kh', desvantagem: '2d12kl', superior: '3d12kh' }[modo] ?? '1d12'
+}
+
+async function rolarTeste(actor, a, opcoes, { ataque = false } = {}) {
+  const linhas = []
+  let total = 0
+  if (ataque) {
+    const at = parseInt(actor.system.attack) || 0
+    linhas.push({ rotulo: 'Ataque', valor: at })
+    total += at
+    const def = parseInt(opcoes.defesa) || 0
+    if (def) linhas.push({ rotulo: 'Defesa do alvo', valor: def })
+    total += def
+    if (a.bonus_ataque) { linhas.push({ rotulo: 'Bônus da habilidade', valor: a.bonus_ataque }); total += a.bonus_ataque }
+  } else {
+    const p = opcoes.pericia ?? (Array.isArray(a.teste) ? a.teste[0] : a.teste)
+    const v = valorPericia(actor, p)
+    linhas.push({ rotulo: SKILLS[p] ?? p, valor: v })
+    total += v
+  }
+  for (const [i, m] of (a.modificadores ?? []).entries()) {
+    if (opcoes[`mod${i}`]) { linhas.push({ rotulo: m.rotulo, valor: m.valor }); total += m.valor }
+  }
+  const extra = parseInt(opcoes.modificador) || 0
+  if (extra) { linhas.push({ rotulo: 'Modificador', valor: extra }); total += extra }
+  const mod = Math.clamp(total, -3, 3)
+  const roll = await new Roll(`${dadoBase(opcoes.modo)} ${mod < 0 ? '-' : '+'} ${Math.abs(mod)}`).evaluate()
+  return { roll, linhas, mod, total: roll.total, faixa: faixa(roll.total), modo: opcoes.modo ?? 'normal' }
+}
+
+/** Ponto de entrada: usar uma Habilidade/Benefício com automação. */
+export async function usarItem(item, { event = null, semDialogo = false } = {}) {
+  const actor = item.actor
+  const a = autoDe(item) ?? {}
+  if (!actor) return ui.notifications.warn('Arraste o item para um personagem para usar.')
+  const rapido = semDialogo || event?.shiftKey
+
+  let gastouPM = false
+  const resta = usosRestantes(item)
+  if (resta === 0) {
+    const podePM = ['sessao', 'sessao2'].includes(a.uso) && (actor.system.qp?.value ?? 0) > 0
+    if (podePM) {
+      const ok = await DialogV2.confirm({
+        window: { title: item.name },
+        content: `<p>${item.name} já foi usada (${ROTULO_USO[a.uso]}). Gastar 1 Ponto de Missão para usar de novo?</p>`,
+        rejectClose: false,
+      })
+      if (!ok) return
+      await actor.update({ 'system.qp.value': actor.system.qp.value - 1 })
+      gastouPM = true
+    } else if (!game.user.isGM) {
+      return ui.notifications.warn(`${item.name}: sem usos restantes (${ROTULO_USO[a.uso]}).`)
+    } else {
+      const ok = await DialogV2.confirm({
+        window: { title: item.name },
+        content: `<p>${item.name} não tem usos restantes. Usar mesmo assim (Mestre)?</p>`,
+        rejectClose: false,
+      })
+      if (!ok) return
+    }
+  }
+
+  let teste = null
+  const ataque = !!a.ataque
+  if (a.teste || ataque) {
+    let op = { modo: a.desvantagem ? 'desvantagem' : 'normal', defesa: game.user.targets.first()?.actor?.system?.defense ?? 0 }
+    if (!rapido) {
+      op = await perguntarRolagem(actor, a, { ataque })
+      if (!op) return
+    }
+    teste = await rolarTeste(actor, a, op, { ataque })
+  }
+
+  if (a.uso && !gastouPM && resta !== 0) await marcarUso(item, a)
+  else if (a.uso && resta === 0 && gastouPM) {/* uso extra pago com PM */}
+
+  await postarCartao(item, a, teste, { gastouPM })
+}
+
+function botoes(item, a, teste) {
+  const actor = item.actor
+  const nivel = actor?.system?.level ?? 1
+  const out = []
+  const f = teste?.faixa ?? 12
+  const ok = !teste || !a.alvo_min || teste.total >= a.alvo_min
+  const formula = (s) => String(s).replace(/@level|Nível/gi, nivel).replace(/–/g, '-')
+  const add = (acao, rotulo, dados = {}, icone = 'fa-dice') => out.push({ acao, rotulo, icone, dados: JSON.stringify(dados) })
+
+  if (a.ataque && teste && f >= 6) {
+    const pav = `1${actor.system.dreadDie || 'd6'}${actor.system.dreadMod ? (actor.system.dreadMod > 0 ? '+' : '') + actor.system.dreadMod : ''}`
+    const graze = f < 9 && a.distancia
+    add('rolar', graze ? 'Pavor do Tiro de Raspão (1)' : `Rolar Pavor (${pav})`, { formula: graze ? '1' : pav, tipo: 'pavor', vantagem: !!a.vantagem_pavor }, 'fa-skull')
+  }
+  if (ok) {
+    for (const r of a.rolar ?? []) add('rolar', `${r.rotulo} (${formula(r.formula)})`, { formula: formula(r.formula), tipo: r.tipo }, r.tipo?.startsWith('cura') ? 'fa-heart' : r.tipo?.startsWith('pavor') ? 'fa-skull' : 'fa-dice')
+    if (a.cura_resultado && teste) add('aplicar', `Curar ${teste.total} de Coragem`, { tipo: 'cura', valor: teste.total }, 'fa-heart')
+  }
+  const porFaixa = (obj) => {
+    if (!obj) return null
+    const ks = Object.keys(obj).map(Number).sort((x, y) => y - x)
+    if (!teste) return obj[ks[ks.length - 1]] ?? null
+    const k = ks.find((k) => teste.total >= k)
+    return k !== undefined ? obj[k] : null
+  }
+  const ca = porFaixa(a.condicao_alvo)
+  if (ca) add('condicao', `Aplicar ${CONDICOES[ca] ?? ca} no alvo`, { status: ca, quem: 'alvo' }, 'fa-bolt')
+  const cp = porFaixa(a.condicao_propria)
+  if (cp) add('condicao', `Ficar ${CONDICOES[cp] ?? cp}`, { status: cp, quem: 'proprio' }, 'fa-bolt')
+  if (a.condicao_propria_botao) add('condicao', `Ficar ${CONDICOES[a.condicao_propria_botao] ?? a.condicao_propria_botao}`, { status: a.condicao_propria_botao, quem: 'proprio' }, 'fa-bolt')
+  if (ok) {
+    const cc = porFaixa(a.curar_condicoes)
+    for (const s of cc ?? []) add('curar', `Curar ${CONDICOES[s] ?? s}`, { status: s }, 'fa-hand-holding-medical')
+    for (const [lv, ss] of Object.entries(a.curar_condicoes_nivel ?? {})) {
+      if (nivel >= Number(lv)) for (const s of ss) add('curar', `Curar ${CONDICOES[s] ?? s}`, { status: s }, 'fa-hand-holding-medical')
+    }
+    for (const e of a.efeitos_alvo ?? []) add('efeito', e.rotulo, { efeito: e, quem: 'alvo' }, 'fa-wand-sparkles')
+    for (const e of [].concat(a.efeito_proprio ?? [])) add('efeito', e.rotulo, { efeito: e, quem: 'proprio' }, 'fa-wand-sparkles')
+    if (a.efeito_grupo) add('efeito', `${a.efeito_grupo.rotulo} (grupo)`, { efeito: a.efeito_grupo, quem: 'grupo' }, 'fa-users')
+    if (a.tabela) {
+      const n = a.tabela_qtd ?? 1
+      add('tabela', `Rolar ${n > 1 ? n + '× ' : ''}${t(`tabela.${a.tabela}`)}`, { tabela: a.tabela, qtd: n }, 'fa-table-list')
+    }
+    if (a.pnj) add('tabela', 'Rolar PNJ aleatório', { tabela: 'pnj', qtd: 1 }, 'fa-user')
+    if (a.coragem_temporaria) add('aplicar', `Ganhar ${a.coragem_temporaria} de Coragem temporária`, { tipo: 'coragem_temp', valor: a.coragem_temporaria, quem: 'proprio' }, 'fa-shield-heart')
+    if (a.ganhar_pm) add('aplicar', `Ganhar ${a.ganhar_pm} Ponto de Missão`, { tipo: 'pm', valor: a.ganhar_pm, quem: 'proprio' }, 'fa-star')
+    if (a.moedas) add('aplicar', `Ganhar uma bolsa de Moedas (${t(`moeda.${a.moedas}`)})`, { tipo: 'moedas', valor: a.moedas, quem: 'proprio' }, 'fa-coins')
+    if (a.invocar) add('invocar', `Invocar ${a.invocar.nome}`, { invocar: a.invocar }, 'fa-person-circle-plus')
+    if (a.runas) add('runas', 'Rolar Palavras Rúnicas', { runas: a.runas }, 'fa-scroll')
+    if (a.dado_2d6) add('rolar', 'Rolar 2d6', { formula: '2d6', tipo: 'generico' })
+    if (a.transferir_coragem) add('rolar', a.transferir_coragem === 'cura' ? 'Transferir Coragem' : 'Transferir Pavor', { formula: '1d6', tipo: a.transferir_coragem }, 'fa-right-left')
+  }
+  return out
+}
+
+async function postarCartao(item, a, teste, { gastouPM = false } = {}) {
+  const actor = item.actor
+  const resultados = a.resultados ?? a.resultados_d12
+  let textoFaixa = null
+  if (teste && resultados) {
+    const ks = Object.keys(resultados).map(Number).sort((x, y) => y - x)
+    const k = ks.find((k) => teste.total >= k)
+    if (k !== undefined) textoFaixa = resultados[k]
+  }
+  const descricao = await TextEditor.enrichHTML(item.system.description ?? '', { relativeTo: item, rollData: actor?.getRollData?.() })
+  const ctx = {
+    item, actor, uso: a.uso ? ROTULO_USO[a.uso] : null, gastouPM, descricaoHTML: descricao,
+    restantes: usosRestantes(item), limite: LIMITE[a.uso],
+    instantanea: a.instantanea,
+    teste: teste ? {
+      ...teste, rotuloFaixa: (a.ataque ? RESULTADO_ATAQUE : RESULTADO)[teste.faixa],
+      linhas: teste.linhas.map((l) => ({ ...l, sinal: l.valor >= 0 ? '+' : '–', abs: Math.abs(l.valor) })),
+      modSinal: teste.mod >= 0 ? '+' : '–', modAbs: Math.abs(teste.mod),
+      html: await teste.roll.render(), modoRotulo: { vantagem: 'Vantagem', desvantagem: 'Desvantagem', superior: 'Perícia Superior' }[teste.modo],
+      alvoMin: a.alvo_min, sucessoAlvo: a.alvo_min ? teste.total >= a.alvo_min : null,
+    } : null,
+    textoFaixa: textoFaixa ? await TextEditor.enrichHTML(textoFaixa) : null,
+    botoes: botoes(item, a, teste),
+  }
+  const content = await renderTemplate(tpl('cartao-habilidade.hbs'), ctx)
+  return ChatMessage.create({
+    speaker: ChatMessage.getSpeaker({ actor }), content,
+    rolls: teste ? [teste.roll] : [],
+    flags: { [ID]: { item: item.uuid, faixa: teste?.faixa ?? null, total: teste?.total ?? null } },
+  })
+}
+
+// ------------------------------------------------------------------ botões do chat
+function alvos(quem, msg) {
+  if (quem === 'proprio') {
+    const actor = fromUuidSync(msg.getFlag(ID, 'item'))?.actor ?? ChatMessage.getSpeakerActor(msg.speaker)
+    return actor ? [actor] : []
+  }
+  if (quem === 'grupo') {
+    const toks = canvas.tokens?.placeables.filter((t) => t.document.disposition === CONST.TOKEN_DISPOSITIONS.FRIENDLY && t.actor) ?? []
+    return toks.length ? toks.map((t) => t.actor) : game.actors.filter((x) => x.type === 'player' && x.hasPlayerOwner)
+  }
+  const tg = [...game.user.targets].map((t) => t.actor).filter(Boolean)
+  if (tg.length) return tg
+  const sel = canvas.tokens?.controlled.map((t) => t.actor).filter(Boolean) ?? []
+  if (sel.length) return sel
+  ui.notifications.warn('Mire (alvo) ou selecione um token primeiro.')
+  return []
+}
+
+export async function aoClicarBotao(ev, msg) {
+  const btn = ev.currentTarget
+  const acao = btn.dataset.eemAcao
+  const d = JSON.parse(btn.dataset.eemDados || '{}')
+  switch (acao) {
+    case 'rolar': {
+      let formula = d.formula
+      if (d.vantagem) formula = formula.replace(/^1d(\d+)/, '2d$1kh')
+      const roll = await new Roll(formula).evaluate()
+      const tipo = d.tipo ?? 'generico'
+      const rot = { cura: 'Cura', cura_propria: 'Cura', cura_grupo: 'Cura (grupo)', pavor: 'Pavor', pavor_proprio: 'Pavor sofrido', bloqueio: 'Bloqueio', gasto_coragem: 'Coragem gasta', generico: 'Rolagem' }[tipo] ?? tipo
+      const quem = { cura_propria: 'proprio', pavor_proprio: 'proprio', cura_grupo: 'grupo', bloqueio: 'proprio', gasto_coragem: 'proprio' }[tipo] ?? 'alvo'
+      const aplicar = ['cura', 'cura_propria', 'cura_grupo', 'pavor', 'pavor_proprio'].includes(tipo)
+      const tipoAplicar = tipo.startsWith('cura') ? 'cura' : 'pavor'
+      const content = await renderTemplate(tpl('cartao-rolagem.hbs'), {
+        rot, html: await roll.render(), total: roll.total,
+        botao: aplicar ? { acao: 'aplicar', rotulo: `Aplicar ${roll.total} (${tipoAplicar === 'cura' ? 'curar' : 'Pavor'})`, dados: JSON.stringify({ tipo: tipoAplicar, valor: roll.total, quem }) } : null,
+      })
+      return ChatMessage.create({ speaker: msg.speaker, content, rolls: [roll], flags: { [ID]: { item: msg.getFlag(ID, 'item') } } })
+    }
+    case 'aplicar': {
+      for (const actor of alvos(d.quem ?? 'alvo', msg)) await aplicarRecurso(actor, d.tipo, d.valor)
+      return
+    }
+    case 'condicao':
+      for (const actor of alvos(d.quem, msg)) await aplicarComoGM(actor, 'status', { status: d.status, ativo: true })
+      return
+    case 'curar':
+      for (const actor of alvos('alvo', msg)) await aplicarComoGM(actor, 'status', { status: d.status, ativo: false })
+      return
+    case 'efeito':
+      for (const actor of alvos(d.quem, msg)) await aplicarComoGM(actor, 'efeito', { efeito: d.efeito, origem: msg.getFlag(ID, 'item') })
+      return
+    case 'tabela':
+      return rolarTabela(d.tabela, d.qtd ?? 1)
+    case 'runas':
+      return estado.api.rolarRunas(d.runas, msg)
+    case 'invocar':
+      return invocar(d.invocar, msg)
+  }
+}
+
+export async function aplicarRecurso(actor, tipo, valor) {
+  const s = actor.system
+  if (tipo === 'cura') {
+    const novo = Math.min((s.courage?.value ?? 0) + Number(valor), s.courage?.max ?? 999)
+    return aplicarComoGM(actor, 'update', { 'system.courage.value': novo })
+  }
+  if (tipo === 'pavor') {
+    const bloq = parseInt(s.block) || 0
+    const dano = Math.max(0, Number(valor) - bloq)
+    const novo = Math.max(0, (s.courage?.value ?? 0) - dano)
+    ui.notifications.info(`${actor.name}: ${dano} de Pavor${bloq ? ` (${bloq} bloqueado)` : ''}.`)
+    return aplicarComoGM(actor, 'update', { 'system.courage.value': novo })
+  }
+  if (tipo === 'coragem_temp') return aplicarComoGM(actor, 'update', { 'system.courage.value': (s.courage?.value ?? 0) + Number(valor) })
+  if (tipo === 'pm') return aplicarComoGM(actor, 'update', { 'system.qp.value': (s.qp?.value ?? 0) + Number(valor) })
+  if (tipo === 'moedas') return aplicarComoGM(actor, 'update', { [`system.coins.${valor}`]: (s.coins?.[valor] ?? 0) + 1 })
+}
+
+export async function rolarTabela(chave, qtd = 1) {
+  const tabela = await tabelaPorChave(chave)
+  if (!tabela) return ui.notifications.warn(`Tabela não encontrada: ${t(`tabela.${chave}`)}.`)
+  for (let i = 0; i < qtd; i++) await tabela.draw({ displayChat: true })
+}
+
+async function invocar(inv, msg) {
+  if (!game.user.isGM) return ui.notifications.info('Peça ao Mestre para colocar o aliado na cena.')
+  const actor = await Actor.create({
+    name: inv.nome, type: 'adversary', img: `systems/land-of-eem-rpg/assets/tokens/ally.webp`,
+    system: { attack: Math.max(0, inv.ataque ?? 0), defense: inv.defesa ?? 0, courage: { max: inv.coragem, value: inv.coragem }, dreadDie: inv.pavor ?? 'd6', dread: `1${inv.pavor ?? 'd6'}`, type: 'hero', actions: 1 },
+    prototypeToken: { disposition: CONST.TOKEN_DISPOSITIONS.FRIENDLY, actorLink: true },
+  })
+  ui.notifications.info(`${actor.name} criado na aba de Atores. Arraste para a cena.`)
+}

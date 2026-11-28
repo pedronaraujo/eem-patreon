@@ -1,0 +1,119 @@
+{
+ "_id": "fE8vdrh4407aVwGG",
+ "name": "Gnome: Biografia",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>O que você estava fazendo nos últimos cem anos?</p>",
+ "results": [
+  {
+   "_id": "Q0vvWGdP8szviZH2",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Terminando um manuscrito de vários volumes sobre um assunto esotérico.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!fE8vdrh4407aVwGG.Q0vvWGdP8szviZH2"
+  },
+  {
+   "_id": "9r6L4r1GFX2yWFab",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Replantando árvores na Já Foiresta antes que a tarefa se tornasse impossível.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!fE8vdrh4407aVwGG.9r6L4r1GFX2yWFab"
+  },
+  {
+   "_id": "6boN0mRfUygd8ep4",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Procurando um relicário de tesouros perdidos, mas a pista esfriou.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!fE8vdrh4407aVwGG.6boN0mRfUygd8ep4"
+  },
+  {
+   "_id": "GfBxlC95mJdYH9RL",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Treinando para servir na Brigada Arco-Íris gnômica, mas encontrei outra vocação.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!fE8vdrh4407aVwGG.GfBxlC95mJdYH9RL"
+  },
+  {
+   "_id": "gwnzuDg3tQmfH4m4",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Vivendo pacificamente em Tilin-Vale quando recebi notícias de tempos conturbados pela frente.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!fE8vdrh4407aVwGG.gwnzuDg3tQmfH4m4"
+  },
+  {
+   "_id": "cBuyaQ6vI0DMMmhu",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Vigiando um pequeno pedaço de terra, cuidando das plantas e animais.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!fE8vdrh4407aVwGG.cBuyaQ6vI0DMMmhu"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "8ZzYImsKUP9ySu6j",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!fE8vdrh4407aVwGG"
+}

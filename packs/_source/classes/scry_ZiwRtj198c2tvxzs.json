@@ -1,0 +1,43 @@
+{
+ "_id": "ZiwRtj198c2tvxzs",
+ "name": "Scry",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "5D6XSIPSxLKX3NZ0",
+ "system": {
+  "description": "<p>@SkillCheck[search]{Teste de Busca}: Uma vez por sessão, use uma bola de cristal para espionar uma pessoa ou lugar (Desvantagem se a Witch nunca encontrou ou visitou o alvo).</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> Os PJs foram contratados para encontrar uma princesa sequestrada, mas não fazem ideia de quem a levou.</p><p><strong>Solução do PJ.</strong> “Vou tentar ver na minha bola de cristal e, com sorte, ter uma ideia de onde ela está e com quem!”</p></blockquote>",
+  "collapsed": true,
+  "level": 8,
+  "source": "Witch",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "witch",
+   "nivel": 8,
+   "nome_pt": null,
+   "auto": {
+    "uso": "sessao",
+    "teste": "search"
+   }
+  }
+ },
+ "sort": 180,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!ZiwRtj198c2tvxzs"
+}

@@ -1,0 +1,47 @@
+{
+ "_id": "aetFDJ2TN7OuEc3I",
+ "name": "Busking",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "CYAXnmYc7OaV4kIK",
+ "system": {
+  "description": "<p>@SkillCheck[charm]{Teste de Charme}: Uma vez por sessão, passe um Turno de Viagem tocando música para quem passa. Em 6–8, escolha uma opção; em 9–11, escolha duas; em 12+, receba as três.</p><ul><li>Conheça um PNJ interessante.</li><li>Ganhe uma bolsa de Moedas de Cobre.</li><li>Ganhe certa fama na região.</li></ul>",
+  "collapsed": true,
+  "level": null,
+  "source": "Musician (Profissão 1)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "musician",
+   "grau": 1,
+   "auto": {
+    "uso": "sessao",
+    "teste": "charm",
+    "resultados": {
+     "6": "Escolha 1 opção.",
+     "9": "Escolha 2 opções.",
+     "12": "Receba as 3 opções."
+    }
+   }
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!aetFDJ2TN7OuEc3I"
+}

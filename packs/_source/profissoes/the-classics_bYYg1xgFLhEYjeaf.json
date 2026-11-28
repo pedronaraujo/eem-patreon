@@ -1,0 +1,42 @@
+{
+ "_id": "bYYg1xgFLhEYjeaf",
+ "name": "The Classics",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "S2uLOPoQboi2lI0Y",
+ "system": {
+  "description": "<p>O Scholar conhece a literatura clássica de todas as eras, incluindo histórias em quadrinhos. @SkillCheck[lore]{Teste de Conhecimento}: Uma vez por sessão, cite uma história clássica que se relacione e dê uma percepção sobre a situação atual.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Scholar (Profissão 3)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "scholar",
+   "grau": 3,
+   "auto": {
+    "uso": "sessao",
+    "teste": "lore"
+   }
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!bYYg1xgFLhEYjeaf"
+}

@@ -1,0 +1,42 @@
+{
+ "_id": "RelmRq3oiXYPgH5v",
+ "name": "Excelsior!",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "chtIeKLAsfI5UOGu",
+ "system": {
+  "description": "<p>Todos no grupo, incluindo o Unicorn, podem aumentar qualquer Perícia para +3 e aprimorar uma Habilidade de um Nível anterior.</p>",
+  "collapsed": true,
+  "level": 10,
+  "source": "Unicorn",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "unicorn",
+   "nivel": 10,
+   "nome_pt": null,
+   "auto": {
+    "passivo": true
+   }
+  }
+ },
+ "sort": 201,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!RelmRq3oiXYPgH5v"
+}

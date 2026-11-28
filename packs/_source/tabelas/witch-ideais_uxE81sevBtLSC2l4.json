@@ -1,0 +1,119 @@
+{
+ "_id": "uxE81sevBtLSC2l4",
+ "name": "Witch: Ideais",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "VCIncfxPiu0e9Il7",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Ajudar alguém ferido ou apaixonado.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!uxE81sevBtLSC2l4.VCIncfxPiu0e9Il7"
+  },
+  {
+   "_id": "XJzMHNXx1bq7hscE",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Perdoar um inimigo.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!uxE81sevBtLSC2l4.XJzMHNXx1bq7hscE"
+  },
+  {
+   "_id": "5ZfzNm3BJRja0eOE",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Ganhar o respeito de um cético.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!uxE81sevBtLSC2l4.5ZfzNm3BJRja0eOE"
+  },
+  {
+   "_id": "AiiDfFEpD2ooUQQ9",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Provar que a violência não é a resposta.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!uxE81sevBtLSC2l4.AiiDfFEpD2ooUQQ9"
+  },
+  {
+   "_id": "xDJnJfkM2IqXEpCt",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Revelar uma verdade oculta ou uma magia perdida.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!uxE81sevBtLSC2l4.xDJnJfkM2IqXEpCt"
+  },
+  {
+   "_id": "5mhX3T3ZuqzyNzbX",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Fazer um acordo muito a meu favor.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!uxE81sevBtLSC2l4.5mhX3T3ZuqzyNzbX"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "wSXF8ipUwqj2ZbUc",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!uxE81sevBtLSC2l4"
+}

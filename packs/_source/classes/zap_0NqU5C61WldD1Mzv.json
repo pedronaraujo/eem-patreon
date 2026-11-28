@@ -1,0 +1,53 @@
+{
+ "_id": "0NqU5C61WldD1Mzv",
+ "name": "Zap",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "5D6XSIPSxLKX3NZ0",
+ "system": {
+  "description": "<p>Uma vez por Combate, a Witch pode fazer um ataque à distância contra um alvo.</p>",
+  "collapsed": true,
+  "level": 8,
+  "source": "Witch",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "witch",
+   "nivel": 8,
+   "nome_pt": null,
+   "auto": {
+    "uso": "combate",
+    "ataque": true,
+    "resultados": {
+     "1": "A Witch fica ATORDOADA.",
+     "3": "Cause [[/r 1d8]] de Pavor a um Adversário em Curta distância do alvo.",
+     "6": "Cause [[/r 2d8]] de Pavor.",
+     "9": "Cause [[/r 3d8]] de Pavor.",
+     "12": "Cause [[/r 3d8]] de Pavor ao alvo e [[/r 1d8]] de Pavor a todos os Adversários em Curta distância do alvo."
+    },
+    "condicao_propria": {
+     "1": "stunned"
+    }
+   }
+  }
+ },
+ "sort": 181,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!0NqU5C61WldD1Mzv"
+}

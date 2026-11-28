@@ -1,0 +1,43 @@
+{
+ "_id": "CbDnrv4k3cnyz9r5",
+ "name": "High Stakes Bet",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "vanX67BxaHSzU3Sh",
+ "system": {
+  "description": "<p>Às vezes o Malandro prefere resolver as coisas com cartas em vez de pancadaria. @SkillCheck[trickery]{Teste de Trapaça}: Uma vez por sessão, convença um PNJ ou resolva um Conflito com um Adversário, com um jogo de azar: 1–2 Perde e aceita os termos 3–5 Aceita os termos do Adversário, mas o Malandro adiciona um benefício 6–8 Chega a um acordo com o Adversário 9–11 Dita termos favoráveis 12+ Dita termos extremamente favoráveis</p>",
+  "collapsed": true,
+  "level": 10,
+  "source": "Rascal",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "rascal",
+   "nivel": 10,
+   "nome_pt": "Aposta De Alto Risco",
+   "auto": {
+    "uso": "sessao",
+    "teste": "trickery"
+   }
+  }
+ },
+ "sort": 200,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!CbDnrv4k3cnyz9r5"
+}

@@ -1,0 +1,209 @@
+{
+ "_id": "htTc08L7kS0fo4QP",
+ "name": "Wizard: Rune Words Level 9",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "LoHmOZnguwJq3hAX",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Acid (Ácido)",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!htTc08L7kS0fo4QP.LoHmOZnguwJq3hAX"
+  },
+  {
+   "_id": "H05uWXJH7WAPm286",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Arrow (Flecha)",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!htTc08L7kS0fo4QP.H05uWXJH7WAPm286"
+  },
+  {
+   "_id": "ytVX0EJwm3um9kX1",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Crystal (Cristal)",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!htTc08L7kS0fo4QP.ytVX0EJwm3um9kX1"
+  },
+  {
+   "_id": "08PmIVcGJlRRnjVw",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Dragon (Dragão)",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!htTc08L7kS0fo4QP.08PmIVcGJlRRnjVw"
+  },
+  {
+   "_id": "4FvuHKHmcwWcTZFU",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Expand (Expandir)",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!htTc08L7kS0fo4QP.4FvuHKHmcwWcTZFU"
+  },
+  {
+   "_id": "QjKg6rMjOtngoN43",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Hold (Segurar)",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!htTc08L7kS0fo4QP.QjKg6rMjOtngoN43"
+  },
+  {
+   "_id": "wwCySe0LYBjywERe",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Jump (Saltar)",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!htTc08L7kS0fo4QP.wwCySe0LYBjywERe"
+  },
+  {
+   "_id": "jpYHWbjUO1WFrq2A",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Mirror (Espelho)",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!htTc08L7kS0fo4QP.jpYHWbjUO1WFrq2A"
+  },
+  {
+   "_id": "QYFRYamNnsxRmJS9",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Reflect (Refletir)",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!htTc08L7kS0fo4QP.QYFRYamNnsxRmJS9"
+  },
+  {
+   "_id": "3jRtyx1v1mMxJICQ",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Repel (Repelir)",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!htTc08L7kS0fo4QP.3jRtyx1v1mMxJICQ"
+  },
+  {
+   "_id": "qSV8G6e8xT1CSM1X",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Transform (Transformar)",
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!htTc08L7kS0fo4QP.qSV8G6e8xT1CSM1X"
+  },
+  {
+   "_id": "FfyrHHSwtRvrMcnD",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Weird (Esquisito)",
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!htTc08L7kS0fo4QP.FfyrHHSwtRvrMcnD"
+  }
+ ],
+ "formula": "1d12",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "aZWW3TzrnSzoNu7E",
+ "sort": 8,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!htTc08L7kS0fo4QP"
+}

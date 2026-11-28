@@ -1,0 +1,42 @@
+{
+ "_id": "wXnyj03HkwnlLtCr",
+ "name": "High Ground",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "GEmrg75f6NLaBjkE",
+ "system": {
+  "description": "<p>@SkillCheck[search]{Teste de Busca}: Uma vez por sessão, suba num ponto de observação e invente um local conveniente ao longe. Durante o Combate, sempre que o Mountaineer atacar de um ponto elevado, cause +2 de Pavor.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Mountaineer (Profissão 3)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "mountaineer",
+   "grau": 3,
+   "auto": {
+    "uso": "sessao",
+    "teste": "search"
+   }
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!wXnyj03HkwnlLtCr"
+}

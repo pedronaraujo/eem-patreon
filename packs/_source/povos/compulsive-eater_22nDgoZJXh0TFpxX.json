@@ -1,0 +1,39 @@
+{
+ "_id": "22nDgoZJXh0TFpxX",
+ "name": "Compulsive Eater",
+ "type": "quirk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/quirk.webp",
+ "folder": "BJbit7oeg1xhksiQ",
+ "system": {
+  "description": "<p>Todo dia, o PJ precisa fazer um @SkillCheck[mettle]{Teste de Brio}. Num 5–, precisa comer um item próximo, de preferência uma peça de tecnologia.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "peculiaridade",
+   "povo": "gremlin",
+   "nome_pt": null,
+   "auto": {
+    "teste": "mettle"
+   }
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!22nDgoZJXh0TFpxX"
+}

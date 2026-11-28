@@ -1,0 +1,41 @@
+{
+ "_id": "4GJ5ocdYJqIZDKD5",
+ "name": "Wiggly",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "8TpebzZ04MkzYiIN",
+ "system": {
+  "description": "<p>O PJ não pode ficar Enredado por cordas, cipós e afins.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "centiperson",
+   "nome_pt": null,
+   "auto": {
+    "imune": [
+     "entangled"
+    ]
+   }
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!4GJ5ocdYJqIZDKD5"
+}

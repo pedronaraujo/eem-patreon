@@ -1,0 +1,43 @@
+{
+ "_id": "9Yg2ifbrI84NfzKs",
+ "name": "Faerie Magic",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "KKgQIbk4mrVMjRyV",
+ "system": {
+  "description": "<p>Uma vez por sessão, faça uma planta crescer. Uma vez por Combate, atordoe um alvo Capanga ou Bruto.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "faerie",
+   "nome_pt": null,
+   "auto": {
+    "uso": "sessao",
+    "uso_extra": "combate",
+    "condicao_alvo": {
+     "1": "stunned"
+    }
+   }
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!9Yg2ifbrI84NfzKs"
+}

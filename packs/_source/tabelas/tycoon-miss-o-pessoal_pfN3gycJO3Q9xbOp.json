@@ -1,0 +1,119 @@
+{
+ "_id": "pfN3gycJO3Q9xbOp",
+ "name": "Tycoon: Missão Pessoal",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "OL7Pv8pFzi3Pu56b",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Não vou parar até juntar dinheiro suficiente para comprar uma casa para meu(minha) ___ e mimá-lo(a) pela vida toda.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!pfN3gycJO3Q9xbOp.OL7Pv8pFzi3Pu56b"
+  },
+  {
+   "_id": "Lm9c4dZzeQSzYu1z",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Tenho grandes aspirações de me candidatar a um cargo em ___ e realmente fazer a diferença.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!pfN3gycJO3Q9xbOp.Lm9c4dZzeQSzYu1z"
+  },
+  {
+   "_id": "Bca72x35v0vZ9oor",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Vou construir meu próprio império de ___ e pagar salários justos a quem me ajudar.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!pfN3gycJO3Q9xbOp.Bca72x35v0vZ9oor"
+  },
+  {
+   "_id": "fOxqQxERGMgMvlZr",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Minha grande ideia para ___ vai mudar a Land of Eem para sempre.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!pfN3gycJO3Q9xbOp.fOxqQxERGMgMvlZr"
+  },
+  {
+   "_id": "qyHGgVu3vebl3nMK",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Tirar ___ do mercado e do poder.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!pfN3gycJO3Q9xbOp.qyHGgVu3vebl3nMK"
+  },
+  {
+   "_id": "orgY2AihkT6lgrmP",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Encontrar o tesouro perdido de ___.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!pfN3gycJO3Q9xbOp.orgY2AihkT6lgrmP"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "YGKN8Jzzm4t7KSoO",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!pfN3gycJO3Q9xbOp"
+}

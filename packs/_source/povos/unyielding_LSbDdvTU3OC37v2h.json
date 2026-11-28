@@ -1,0 +1,40 @@
+{
+ "_id": "LSbDdvTU3OC37v2h",
+ "name": "Unyielding",
+ "type": "perk",
+ "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "folder": "1jw6eLYIpTL90fgf",
+ "system": {
+  "description": "<p>Uma vez por sessão, rerrole um @SkillCheck[mettle]{Teste de Brio} ou Vitalidade.</p>",
+  "collapsed": true,
+  "source": "Cultural"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "sarpathi",
+   "nome_pt": null,
+   "auto": {
+    "uso": "sessao",
+    "rerrolar": true
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!LSbDdvTU3OC37v2h"
+}

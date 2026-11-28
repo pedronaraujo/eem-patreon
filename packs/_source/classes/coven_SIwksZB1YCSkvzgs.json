@@ -1,0 +1,55 @@
+{
+ "_id": "SIwksZB1YCSkvzgs",
+ "name": "Coven",
+ "type": "ability",
+ "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "folder": "5D6XSIPSxLKX3NZ0",
+ "system": {
+  "description": "<p>@SkillCheck[realms]{Teste de Terras}: Uma vez por sessão, a Witch pode pedir ajuda à sua comunidade de bruxas. Em 6–11, escolha 1 opção; em 12+, escolha 2:</p><ul><li>Receba ajuda em uma tarefa geral.</li><li>Contate uma entidade do mundo espiritual.</li><li>Pesquise ou invente um conhecimento oculto.</li><li>Alimente todos no acampamento e cure [[/r 2d6]] após uma noite de descanso.</li></ul>",
+  "collapsed": true,
+  "level": 7,
+  "source": "Witch",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "witch",
+   "nivel": 7,
+   "nome_pt": null,
+   "auto": {
+    "uso": "sessao",
+    "teste": "realms",
+    "resultados": {
+     "6": "Escolha 1 opção.",
+     "9": "Escolha 1 opção.",
+     "12": "Escolha 2 opções."
+    },
+    "rolar": [
+     {
+      "rotulo": "Cura do acampamento",
+      "formula": "2d6",
+      "tipo": "cura"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 170,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!SIwksZB1YCSkvzgs"
+}

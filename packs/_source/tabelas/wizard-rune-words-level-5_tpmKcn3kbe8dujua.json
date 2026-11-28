@@ -1,0 +1,209 @@
+{
+ "_id": "tpmKcn3kbe8dujua",
+ "name": "Wizard: Rune Words Level 5",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "l9MGHQ38tBtIvGDN",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Claw (Garra)",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!tpmKcn3kbe8dujua.l9MGHQ38tBtIvGDN"
+  },
+  {
+   "_id": "1DOXY9c28rouGU4b",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Eye (Olho)",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!tpmKcn3kbe8dujua.1DOXY9c28rouGU4b"
+  },
+  {
+   "_id": "31uef4n4eE1bZMGL",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Flora (Flora)",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!tpmKcn3kbe8dujua.31uef4n4eE1bZMGL"
+  },
+  {
+   "_id": "ykBFhgHxdMRUkLbJ",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Know (Saber)",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!tpmKcn3kbe8dujua.ykBFhgHxdMRUkLbJ"
+  },
+  {
+   "_id": "Z1ZoDyGlXtYWYK2p",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Mind (Mente)",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!tpmKcn3kbe8dujua.Z1ZoDyGlXtYWYK2p"
+  },
+  {
+   "_id": "ZGHQadaeUdtKYFwG",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Name (Nome)",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!tpmKcn3kbe8dujua.ZGHQadaeUdtKYFwG"
+  },
+  {
+   "_id": "T0ztyqEfqiQQZI9N",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Quake (Tremor)",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!tpmKcn3kbe8dujua.T0ztyqEfqiQQZI9N"
+  },
+  {
+   "_id": "QP3ZzqvP8NwfEPlL",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Rainbow (Arco-íris)",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!tpmKcn3kbe8dujua.QP3ZzqvP8NwfEPlL"
+  },
+  {
+   "_id": "01oO5iuBOJJhqPXj",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Sense (Sentido)",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!tpmKcn3kbe8dujua.01oO5iuBOJJhqPXj"
+  },
+  {
+   "_id": "cam6jLf0t09PWNyD",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Strike (Golpe)",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!tpmKcn3kbe8dujua.cam6jLf0t09PWNyD"
+  },
+  {
+   "_id": "67EqqYp2mkh3fySw",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Tongue (Língua)",
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!tpmKcn3kbe8dujua.67EqqYp2mkh3fySw"
+  },
+  {
+   "_id": "8ncmF21w8rBtnZC1",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Wander (Vagar)",
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!tpmKcn3kbe8dujua.8ncmF21w8rBtnZC1"
+  }
+ ],
+ "formula": "1d12",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "aZWW3TzrnSzoNu7E",
+ "sort": 4,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!tpmKcn3kbe8dujua"
+}
