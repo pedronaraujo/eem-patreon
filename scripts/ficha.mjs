@@ -16,7 +16,7 @@ export const FILTROS = [
 ]
 const ROTULO_USO_EXTRA = { inicio_sessao: 'Início da sessão' }
 // Desenho do dado de Pavor (contorno e linhas internas, viewBox 54×50).
-const DADOS = {
+export const DADOS = {
   d4: ['M27 4 L51 45 L3 45 Z', 'M27 4 L27 45 M3 45 L27 30 L51 45'],
   d6: ['M8 8 H46 V44 H8 Z', 'M8 8 L16 4 H50 L46 8 M46 44 L50 40 V4'],
   d8: ['M27 2 L50 25 L27 48 L4 25 Z', 'M4 25 H50 M27 2 L18 25 L27 48 L36 25 Z'],
@@ -24,7 +24,7 @@ const DADOS = {
   d12: ['M27 2 L50 17 L44 44 L10 44 L4 17 Z', 'M27 12 L39 21 L35 36 L19 36 L15 21 Z M27 2 V12 M50 17 L39 21 M44 44 L35 36 M10 44 L19 36 M4 17 L15 21'],
 }
 
-const sinal = (v) => ((parseInt(v) || 0) >= 0 ? `+${parseInt(v) || 0}` : `${parseInt(v)}`)
+export const sinal = (v) => ((parseInt(v) || 0) >= 0 ? `+${parseInt(v) || 0}` : `${parseInt(v)}`)
 const norm = (s) => String(s ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().trim()
 
 const chaveIcone = (s) => String(s ?? '').normalize('NFD').replace(/[^\x00-\x7f]/g, '').toLowerCase().replaceAll('*', '').split(/\s+/).filter(Boolean).join(' ')
@@ -87,6 +87,12 @@ export function carta(item, dados) {
     teste: a?.teste ? [a.teste].flat().map((p) => SKILLS[p] ?? p).join(' ou ') : '',
     ataque: !!a?.ataque,
   }
+}
+
+/** Condições do sistema (com o nome em português) e se estão ativas no ator. */
+export function listaCondicoes(ativos) {
+  return (CONFIG.statusEffects ?? []).filter((e) => e.flags?.['land-of-eem-rpg']?.condition || CONDICOES[e.id])
+    .map((e) => ({ id: e.id, img: e.img, nome: CONDICOES[e.id] ?? game.i18n.localize(e.name), ativo: ativos.has(e.id) }))
 }
 
 /** Cria a classe da ficha a partir da ficha de personagem do sistema. */
@@ -154,8 +160,7 @@ function criarClasse(Base) {
         filtro: this._eemFiltro,
         coragemPct: `${Math.round(Math.clamp(cval / cmax, 0, 1) * 100)}%`,
         pm: Array.from({ length: Math.max(qmax, qval) }, (_, i) => ({ n: i + 1, cheio: i < qval })),
-        condicoes: (CONFIG.statusEffects ?? []).filter((e) => e.flags?.['land-of-eem-rpg']?.condition || CONDICOES[e.id])
-          .map((e) => ({ id: e.id, img: e.img, nome: CONDICOES[e.id] ?? game.i18n.localize(e.name), ativo: ativos.has(e.id) })),
+        condicoes: listaCondicoes(ativos),
         dadoPavor: { contorno: dado[0], linhas: dado[1] },
         pavorTexto: [s.dreadDie, s.dreadMod ? `${s.dreadMod > 0 ? '+' : '−'}${Math.abs(s.dreadMod)}` : ''].join(''),
         ataque: sinal(s.attack),

@@ -4,7 +4,8 @@ export const ID = 'eem-patreon'
 export const estado = { base: `modules/${'eem-patreon'}`, api: null, dev: false, devItens: null }
 export const tpl = (nome) => `modules/eem-patreon/templates/${nome}`
 export const TEMPLATES = ['dialogo-rolagem.hbs', 'cartao-habilidade.hbs', 'cartao-rolagem.hbs', 'dialogo-runas.hbs', 'painel-mestre.hbs', 'nivel.hbs', 'criacao/nav.hbs', 'criacao/corpo.hbs', 'criacao/rodape.hbs',
-  'ficha/lateral.hbs', 'ficha/cabecalho.hbs', 'ficha/abas.hbs', 'ficha/habilidades.hbs', 'ficha/pericias.hbs', 'ficha/rodape.hbs']
+  'ficha/lateral.hbs', 'ficha/cabecalho.hbs', 'ficha/abas.hbs', 'ficha/habilidades.hbs', 'ficha/pericias.hbs', 'ficha/rodape.hbs',
+  'ficha-adv/lateral.hbs', 'ficha-adv/cabecalho.hbs', 'ficha-adv/secoes.hbs']
 
 /** Documento de item do compêndio (ou do pacote de teste, no modo de teste). */
 export async function dadosItem(uuid) {

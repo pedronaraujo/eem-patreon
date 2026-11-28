@@ -33,6 +33,20 @@ def itens():
             vistos.add(k)
             yield 'sis', None, x, [x['name']], FONTE.get(norm(x['system'].get('source', '')).replace('-', ' '))
 
+def habilidades_bestiario():
+    """Habilidades dos adversários do Bestiário (para as cartas da ficha ilustrada de adversário)."""
+    import re
+    vistos = set()
+    for f in sorted(glob.glob(os.path.join(HOME, 'eem-besti-rio-ptbr/packs/_source/adversarios/*.json'))):
+        d = json.load(open(f))
+        if d.get('type') != 'adversary': continue
+        for n, t in re.findall(r'<p>\s*<strong class="ability">(.*?)</strong>(.*?)</p>', d['system'].get('description', ''), re.S):
+            n = re.sub(r'<[^>]+>', '', n).strip()
+            n = re.sub(r'\s*\(((?:Cp|B|Cm)(?:\s*,\s*(?:Cp|B|Cm))*)\)\s*$', '', n)
+            if n in vistos: continue
+            vistos.add(n)
+            yield n, t
+
 def chave(n):
     return ' '.join(norm(n).replace('*', '').split())
 
@@ -50,6 +64,10 @@ if __name__ == '__main__':
         if f and '--gravar' in sys.argv:
             d['img'] = f'modules/eem-patreon/assets/icones/{m}.svg'
             json.dump(d, open(f, 'w'), ensure_ascii=False, indent=2); open(f, 'a').write('\n')
+    for n, t in habilidades_bestiario():
+        m, onde = motivo([n], t)
+        est[('bestiario', onde or 'padrao')] += 1
+        mapa.setdefault(chave(n), m or 'pata')
     json.dump(dict(sorted(mapa.items())), open(os.path.join(RAIZ, 'data/icones.json'), 'w'), ensure_ascii=False, indent=0)
     print(est); print('motivos usados', len(uso), 'de', len(gerar.M)); print('nunca usados', [m for m in gerar.M if m not in uso])
     open('/tmp/claude-0/-home-user/b71de18b-b531-5709-86ee-9552fa5c841d/scratchpad/sem_icone.txt', 'w').write('\n'.join(sem))

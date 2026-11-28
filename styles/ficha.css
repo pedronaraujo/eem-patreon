@@ -189,3 +189,77 @@
 /* Ícones desenhados nos itens do Inventário */
 .eem-ilustrada .window-content > .tab .item h4 { display: flex; align-items: center; gap: 8px; }
 .eem-ilustrada .eem-icone-item { width: 34px; height: 34px; flex: 0 0 34px; border: none; }
+
+/* ================================================================ Ficha ilustrada do adversário */
+.eem-adversario { --ei-tipo: #2F5D4A; }
+.eem-adversario .eem-stat.baixo { min-height: 100px; }
+.eem-adversario .eem-retrato img { width: 236px; height: 230px; }
+.eem-adversario .eem-cab-adv { align-items: center; }
+.eem-adversario .eem-faixa-tipo { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-top: 6px; }
+.eem-adversario .eem-fita {
+  display: inline-flex; align-items: center; min-height: 28px; padding: 0 18px 0 14px; background: var(--ei-tipo); color: var(--ei-carta);
+  font-family: var(--ei-titulo); font-weight: 900; font-size: 17px; letter-spacing: .05em;
+  clip-path: polygon(0 0, 100% 0, calc(100% - 10px) 50%, 100% 100%, 0 100%);
+}
+.eem-adversario .eem-classe-adv { display: inline-flex; align-items: center; gap: 3px; font-weight: 700; font-size: 16px; }
+.eem-adversario .eem-garra { display: inline-block; width: 13px; height: 13px; transform: rotate(45deg); border: 2px solid var(--ei-ouro-escuro); background: var(--ei-carta); border-radius: 2px; margin-right: 2px; }
+.eem-adversario .eem-garra.cheia { background: #B3452C; border-color: #5E1A0E; }
+.eem-adversario .eem-selo {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; min-width: 92px; padding: 4px 10px; border: 2px solid var(--ei-ouro);
+  border-radius: 12px; background: var(--ei-carta);
+}
+.eem-adversario .eem-selo-valor { font-family: var(--ei-titulo); font-weight: 900; font-size: 24px; line-height: 1.1; }
+.eem-adversario .eem-palavras { flex: 1 1 100%; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.eem-adversario .eem-tag.palavra { font-size: 13px; padding: 3px 11px; border: 1.5px solid var(--ei-ouro-claro); cursor: pointer; }
+.eem-adversario .eem-tag.palavra:hover { background: #F7D98A; text-shadow: none; }
+.eem-adversario .eem-rotulo-campo { display: inline-flex; align-items: center; gap: 4px; font-weight: 700; font-size: 14px; }
+.eem-adversario .eem-linha-form input.curto { width: 5em; }
+
+.eem-adversario .eem-secao-titulo { margin: 0 0 10px; font-size: 22px; }
+.eem-adversario .eem-cartas { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+.eem-adversario .eem-carta-adv { min-height: 120px; }
+.eem-adversario .eem-carta-adv .eem-carta-arte { flex-basis: 64px; align-items: flex-start; }
+.eem-adversario .eem-carta-adv .eem-carta-arte img { width: 64px; height: 64px; }
+.eem-adversario .eem-carta-adv .eem-carta-nome { cursor: default; }
+.eem-adversario .eem-carta-adv.inativa { opacity: .55; }
+.eem-adversario .eem-btn.ouro-p { background: var(--ei-amarelo); }
+.eem-adversario a.eem-dado-link, .eem-adversario a.eem-cond-link {
+  display: inline-flex; align-items: center; gap: 3px; padding: 0 6px; border-radius: 6px; font-weight: 800; white-space: nowrap; cursor: pointer;
+}
+.eem-adversario a.eem-dado-link { background: #EFE0F8; border: 1px solid #A98BC7; color: #4A2C6E; }
+.eem-adversario a.eem-cond-link { background: #F6DCD3; border: 1px solid #C9826E; color: #6E2414; font-size: .92em; letter-spacing: .02em; }
+.eem-adversario a.eem-dado-link:hover, .eem-adversario a.eem-cond-link:hover { filter: brightness(.95); text-shadow: none; }
+.eem-adversario .eem-dado-link i { font-size: .85em; }
+
+.eem-adversario .eem-blocos-adv { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 14px; margin-top: 16px; }
+.eem-adversario .eem-tab > .eem-blocos-adv:first-child { margin-top: 0; }
+.eem-adversario .eem-bloco-adv {
+  background: var(--ei-carta); border: 2px solid var(--ei-ouro); border-radius: 14px; box-shadow: inset 0 0 0 3px var(--ei-carta), inset 0 0 0 4px var(--ei-ouro-claro);
+  padding: 10px 16px 12px; font-size: 14.5px; line-height: 1.4;
+}
+.eem-adversario .eem-bloco-adv h3 { margin: 0 0 6px; font-size: 20px; display: flex; align-items: center; gap: 8px; }
+.eem-adversario .eem-bloco-adv h3::before { content: ''; width: 10px; height: 10px; transform: rotate(45deg); background: var(--ei-ouro); flex: 0 0 auto; }
+.eem-adversario .eem-bloco-adv p { margin: 0 0 .45em; }
+.eem-adversario .eem-bloco-adv.perigo { border-color: #B3452C; background: #FFF1EA; box-shadow: inset 0 0 0 3px #FFF1EA, inset 0 0 0 4px #E7B3A3; }
+.eem-adversario .eem-bloco-adv.perigo h3::before { background: #B3452C; }
+.eem-adversario .eem-bloco-adv.bom h3::before { background: var(--ei-verde); }
+.eem-adversario .eem-bloco-adv.mau h3::before { background: #6B4A26; }
+.eem-adversario .eem-bloco-adv.lore { grid-column: 1 / -1; font-size: 15.5px; }
+.eem-adversario .eem-bloco-adv strong.ability { font-family: var(--ei-titulo); }
+
+/* Cartão de habilidade de adversário no chat */
+.eem-chat-adv header { display: flex; align-items: center; gap: 8px; margin-bottom: 4px; }
+.eem-chat-adv header img { width: 40px; height: 40px; border: none; }
+.eem-chat-adv h3 { margin: 0; border: none; font-family: 'Alegreya SC', serif; font-weight: 900; }
+.eem-chat-adv small { opacity: .7; }
+.eem-adversario .eem-coragem .eem-btn.claro { font-size: 13px; padding: 0 6px; white-space: nowrap; }
+.eem-adversario .eem-coragem .eem-btn.dado { flex: 0 0 36px; padding: 0; }
+.eem-adversario .eem-retrato img { height: 196px; }
+.eem-adversario .eem-stat { min-height: 104px; }
+.eem-adversario .eem-stat.baixo { min-height: 86px; }
+.eem-adversario .eem-stat svg { max-height: 54px; }
+.land-of-eem.sheet.eem-adversario input.eem-num.pequeno { width: 3em; flex: 0 0 auto; }
+.eem-adversario .eem-coragem-valor { white-space: nowrap; }
+.eem-adversario .eem-carta-adv .eem-carta-txt { max-height: 8.4em; }
+.eem-adversario .eem-carta-adv .eem-carta-txt ol, .eem-adversario .eem-carta-adv .eem-carta-txt ul { margin: .2em 0 .4em; padding-left: 1.3em; }
+.land-of-eem.sheet.eem-adversario .eem-coragem input.eem-num.pequeno { width: 2.6em; }

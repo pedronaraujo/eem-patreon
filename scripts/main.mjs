@@ -5,6 +5,7 @@ import { CriacaoPersonagem } from './criacao.mjs'
 import { SubirNivel, classeDoAtor } from './nivel.mjs'
 import { PainelMestre, novaSessao, rolarRunas } from './mestre.mjs'
 import { registrarFicha, CLASSE_FICHA } from './ficha.mjs'
+import { registrarFichaAdversario } from './ficha-adversario.mjs'
 import { gerarCovil, pungeonSala, pungeonChave, registrarConfigGeradores } from './geradores.mjs'
 
 const hooks = []
@@ -27,6 +28,7 @@ const api = {
   subirNivel: (actor) => (classeDoAtor(actor) ? new SubirNivel({ actor }) : new CriacaoPersonagem({ actor })).render(true),
   abrirPainelMestre: () => new PainelMestre().render(true),
   registrarFicha,
+  registrarFichaAdversario,
   _hooks: hooks,
 }
 
@@ -54,6 +56,7 @@ Hooks.once('init', () => {
   registrarConfigGeradores()
   patchAtor()
   registrarFicha()
+  registrarFichaAdversario()
 })
 
 Hooks.once('ready', async () => {
@@ -214,6 +217,7 @@ export async function devBoot(base) {
   if (game.modules.get(ID)) game.modules.get(ID).api = api
   try { registrarConfigGeradores() } catch (err) { console.warn(ID, err) }
   try { registrarFicha() } catch (err) { console.warn(ID, err) }
+  try { registrarFichaAdversario() } catch (err) { console.warn(ID, err) }
   patchAtor()
   for (const n of TEMPLATES) {
     const txt = await (await fetch(`${base}/templates/${n}`)).text()
