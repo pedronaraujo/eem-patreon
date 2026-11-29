@@ -1,0 +1,49 @@
+{
+ "_id": "yTuvrhrVYumkmLro",
+ "name": "Expeditious Pants",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/roupa.svg",
+ "folder": "s4lAmFvyGA8CkuGf",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Calças e Perneiras</p><p>Ganhe +1 em Agilidade ao fugir. @SkillCheck[trickery]{Teste de Trapaça}: uma vez por sessão, engane um alvo para que persiga as calças (com um corpo ilusório), que podem escorregar de quem usa e correr em outra direção.</p><blockquote class=\"eem-im-historia\"><p><em>O diabrete Hermy nem gostava tanto de calças, então deixar estas calças largas e multicoloridas darem uma volta sozinhas era sempre um sopro de ar fresco.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Expeditious Pants",
+   "magico": true,
+   "im": {
+    "n": 189,
+    "tipo": "Legwear",
+    "dx": 1,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao",
+    "teste": "trickery"
+   }
+  }
+ },
+ "sort": 189,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!yTuvrhrVYumkmLro"
+}

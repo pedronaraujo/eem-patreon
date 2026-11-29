@@ -1,0 +1,55 @@
+{
+ "_id": "H4VgLNEz4pAFqNwa",
+ "name": "Scales of the Progenitor",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/armadura.svg",
+ "folder": "wojkdbh3UpisdZx8",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armaduras de Peito (Pesada) · <strong>Amaldiçoado</strong></p><p>Impõe +1 de Defesa. Uma vez por sessão, ganhe a força de um ogro por uma ação (+3 em Potência, com Vantagem); num ataque, ganhe [[/r 1d12]] de Pavor. Cada vez que esta Habilidade é usada, há 3 chances em 6 de quem usa sofrer uma Mutação aleatória.</p><blockquote class=\"eem-im-historia\"><p><em>Forjada com as escamas enormes de uma besta-ogro malnascida de antigamente, esta armadura pesada é rosada e brilha com uma umidade quase orgânica que pode incomodar.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 3,
+  "usage": "",
+  "traitType": "armorHeavy",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Scales of the Progenitor",
+   "magico": true,
+   "im": {
+    "n": 68,
+    "tipo": "Chest Armor",
+    "dx": 4,
+    "amaldicoado": true
+   },
+   "auto": {
+    "uso": "sessao",
+    "rolar": [
+     {
+      "rotulo": "Pavor",
+      "formula": "1d12",
+      "tipo": "pavor"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 68,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!H4VgLNEz4pAFqNwa"
+}

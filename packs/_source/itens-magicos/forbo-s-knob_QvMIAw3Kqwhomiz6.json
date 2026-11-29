@@ -1,0 +1,45 @@
+{
+ "_id": "QvMIAw3Kqwhomiz6",
+ "name": "Forbo’s Knob",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/objeto_estranho.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>3 Cargas. Use 1 Carga para substituir a maçaneta ou o trinco de uma porta, mesmo trancada ou trancada por magia, para abri-la ou trancá-la com segurança.</p><blockquote class=\"eem-im-historia\"><p><em>Forbo era um arrombador esperto que usava uma maçaneta encantada, roubada de Vago, o Tirano, para se infiltrar em cofres de tesouro e bibliotecas secretas.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Forbo’s Knob",
+   "magico": true,
+   "im": {
+    "n": 332,
+    "tipo": "Trinkets",
+    "dx": 12,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 332,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!QvMIAw3Kqwhomiz6"
+}

@@ -1,0 +1,45 @@
+{
+ "_id": "xSlujYaxmwIMhRXL",
+ "name": "Dungeoneer's Eye",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/olho.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>Quem usa vê a verdadeira forma de alguém ou de algo, mesmo disfarçado ou transformado.</p><blockquote class=\"eem-im-historia\"><p><em>Este monóculo da Inexpugnável Cia. foi desenvolvido para reforçar a segurança dos tesouros. Nenhuma magia é forte demais e nenhum bigode é real demais para enganar esta ferramenta maravilhosa topo de linha!</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Dungeoneer's Eye",
+   "magico": true,
+   "im": {
+    "n": 371,
+    "tipo": "Trinkets",
+    "dx": 51,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 371,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!xSlujYaxmwIMhRXL"
+}

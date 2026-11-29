@@ -1,0 +1,54 @@
+{
+ "_id": "F42dD7laZylUvBl1",
+ "name": "The Troll Shooter",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/arco.svg",
+ "folder": "rfRYxJsf0dwuW3WB",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armas à Distância</p><p>Concede +1 em Ataque e causa [[/r 1d12]] de Pavor contra trolls.</p><blockquote class=\"eem-im-historia\"><p><em>Um estilingue desenhado por um kobold que vivia pelo lema: &quot;Dê uma surra no troll e não pague pedágio!&quot;</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "ranged",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "The Troll Shooter",
+   "magico": true,
+   "im": {
+    "n": 255,
+    "tipo": "Ranged Weapons",
+    "dx": 9,
+    "amaldicoado": false
+   },
+   "auto": {
+    "rolar": [
+     {
+      "rotulo": "Pavor",
+      "formula": "1d12",
+      "tipo": "pavor"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 255,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!F42dD7laZylUvBl1"
+}

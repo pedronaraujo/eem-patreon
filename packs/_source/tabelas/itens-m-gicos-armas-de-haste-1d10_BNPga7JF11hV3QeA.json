@@ -1,0 +1,189 @@
+{
+ "_id": "BNPga7JF11hV3QeA",
+ "name": "Itens Mágicos: Armas de Haste (1d10)",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "ZAT3zW33iK7kVCPG",
+   "type": "document",
+   "name": "Larbie’s Projectile Ranseur",
+   "img": "modules/eem-patreon/assets/icones/lanca.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.91C2JsHbun9x862k",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!BNPga7JF11hV3QeA.ZAT3zW33iK7kVCPG"
+  },
+  {
+   "_id": "dN6VtiOoxVpvPL4N",
+   "type": "document",
+   "name": "Crescent Spade of Ogo",
+   "img": "modules/eem-patreon/assets/icones/lanca.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Gb38tmKBKkSxvwjN",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!BNPga7JF11hV3QeA.dN6VtiOoxVpvPL4N"
+  },
+  {
+   "_id": "EafvIqcP0HpmykS9",
+   "type": "document",
+   "name": "Timbersong",
+   "img": "modules/eem-patreon/assets/icones/lanca.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.r2n8XnzkdZos7bEO",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!BNPga7JF11hV3QeA.EafvIqcP0HpmykS9"
+  },
+  {
+   "_id": "IOhz6V1HrVmedRBV",
+   "type": "document",
+   "name": "Spetum of the Tower Guard",
+   "img": "modules/eem-patreon/assets/icones/lanca.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.v6NRitTNf3B0BrtC",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!BNPga7JF11hV3QeA.IOhz6V1HrVmedRBV"
+  },
+  {
+   "_id": "h6BvCFwMdyKBo407",
+   "type": "document",
+   "name": "Farmer's Fork",
+   "img": "modules/eem-patreon/assets/icones/lanca.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.vPcVScomelMG1v6l",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!BNPga7JF11hV3QeA.h6BvCFwMdyKBo407"
+  },
+  {
+   "_id": "6BhEyyEEYVEFfIhT",
+   "type": "document",
+   "name": "Spear of Balar",
+   "img": "modules/eem-patreon/assets/icones/lanca.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.lmgMAOPn9QzekWuS",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!BNPga7JF11hV3QeA.6BhEyyEEYVEFfIhT"
+  },
+  {
+   "_id": "AiIH8qA9cTLt3hNF",
+   "type": "document",
+   "name": "Wing Clipper",
+   "img": "modules/eem-patreon/assets/icones/lanca.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.IBknQ5JlqiZJBmag",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!BNPga7JF11hV3QeA.AiIH8qA9cTLt3hNF"
+  },
+  {
+   "_id": "b0mcMZ8mKek80i2m",
+   "type": "document",
+   "name": "Marsh Devil's Pike",
+   "img": "modules/eem-patreon/assets/icones/lanca.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.jErsstLDuapWp8lA",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!BNPga7JF11hV3QeA.b0mcMZ8mKek80i2m"
+  },
+  {
+   "_id": "Jx9QFpCxmjkkMtdQ",
+   "type": "document",
+   "name": "Monster's Call",
+   "img": "modules/eem-patreon/assets/icones/lanca.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.vmjzFHSa7pDd5jjI",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!BNPga7JF11hV3QeA.Jx9QFpCxmjkkMtdQ"
+  },
+  {
+   "_id": "Bfgxd0DmzZaHYZ07",
+   "type": "document",
+   "name": "Dungeoneer's Expanding Trident",
+   "img": "modules/eem-patreon/assets/icones/lanca.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.TDfAv5WhC9AKQ3s1",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!BNPga7JF11hV3QeA.Bfgxd0DmzZaHYZ07"
+  }
+ ],
+ "formula": "1d10",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "NbkiDKvSXwRE3e1J",
+ "sort": 6,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!BNPga7JF11hV3QeA"
+}

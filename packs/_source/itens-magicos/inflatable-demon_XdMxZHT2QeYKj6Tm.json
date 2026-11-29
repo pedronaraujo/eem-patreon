@@ -1,0 +1,45 @@
+{
+ "_id": "XdMxZHT2QeYKj6Tm",
+ "name": "Inflatable Demon",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/objeto_estranho.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas · <strong>Amaldiçoado</strong></p><p>5 Cargas. Use 1 Carga para deixar <a class=\"eem-cond\" data-eem-condicao=\"frightened\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> APAVORADO</a> um PNJ ou Adversário Capanga. Depois de gastar uma Carga, há 1 chance em 6 de o demônio (como LOBISOMEM) escapar da prisão inflável e tentar assustar os PJs. Com 0 Cargas, o dono pode se livrar do item.</p><blockquote class=\"eem-im-historia\"><p><em>Na festa de aniversário da sobrinha, o grande mago Falfer Windlewake foi atacado pelo Arquidemônio de Xiz. Na hora, a única coisa que Falfer conseguiu pensar foi prender o demônio num balão, capturando a criatura e sua imagem na prisão de borracha para a eternidade. Ou pelo menos até o demônio descobrir um jeito de escapar.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Inflatable Demon",
+   "magico": true,
+   "im": {
+    "n": 325,
+    "tipo": "Trinkets",
+    "dx": 5,
+    "amaldicoado": true
+   }
+  }
+ },
+ "sort": 325,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!XdMxZHT2QeYKj6Tm"
+}

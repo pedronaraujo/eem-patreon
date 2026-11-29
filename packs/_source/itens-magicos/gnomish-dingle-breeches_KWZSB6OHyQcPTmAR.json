@@ -1,0 +1,45 @@
+{
+ "_id": "KWZSB6OHyQcPTmAR",
+ "name": "Gnomish Dingle-Breeches",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/roupa.svg",
+ "folder": "s4lAmFvyGA8CkuGf",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Calças e Perneiras</p><p>Concede a Proficiência Conhecimento Gnomo.</p><blockquote class=\"eem-im-historia\"><p><em>Estes calções justos foram na verdade um presente de brincadeira para P. Gandy Gandermun, enviado anonimamente com um bilhete que dizia só: &quot;Para o Sabichão.&quot;</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Gnomish Dingle-Breeches",
+   "magico": true,
+   "im": {
+    "n": 198,
+    "tipo": "Legwear",
+    "dx": 10,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 198,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!KWZSB6OHyQcPTmAR"
+}

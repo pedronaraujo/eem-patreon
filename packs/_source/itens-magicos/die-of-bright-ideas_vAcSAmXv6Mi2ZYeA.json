@@ -1,0 +1,45 @@
+{
+ "_id": "vAcSAmXv6Mi2ZYeA",
+ "name": "Die of Bright Ideas",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/sol.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>10 Cargas. Use 1 Carga para rolar [[/r 1d6]] e ter um efeito aleatório. 1: Chute Certeiro, role de novo a próxima falha. 2: Palpite, perceba uma entrada ou saída, ou receba uma pista do Mestre. 3: Senso de Direção, ganhe +1 no próximo Teste de Viagem. 4: Revelação Súbita, descubra algo sobre um local ou Adversário. 5: Surto de Inspiração, ganhe Vantagem no próximo Teste de Perícia. 6: Lampejo de Genialidade, @SkillCheck[lore]{Teste de Conhecimento}: invente um fato sobre uma pessoa ou lugar.</p><blockquote class=\"eem-im-historia\"><p><em>Um diabrete muito versado em feitiçaria entalhou um dado de seis lados num osso de ogro para ajudá-lo quando ficasse sem ideias.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Die of Bright Ideas",
+   "magico": true,
+   "im": {
+    "n": 322,
+    "tipo": "Trinkets",
+    "dx": 2,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 322,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!vAcSAmXv6Mi2ZYeA"
+}

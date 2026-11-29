@@ -1,0 +1,45 @@
+{
+ "_id": "Iu7JGe1fBw1wj57s",
+ "name": "The Grumbling Mouth Organ",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/boca_faminta.svg",
+ "folder": "hmDL2fs7tOj42Pkp",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Instrumentos Musicais · <strong>Amaldiçoado</strong></p><p>Nas mãos de um Bardo, Revigorar cura +1 de Coragem. Quem toca esta gaita fica possuído pelo espírito de Slagfoot Grumbleonion, um músico de blues rabugento que quer se vingar do antigo parceiro de música.</p><blockquote class=\"eem-im-historia\"><p><em>Slagfoot Grumbleonion foi traído pelo parceiro de música, Churly Cho. Os dois boggarts disputavam o afeto de uma jovem cantora.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "tool",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "The Grumbling Mouth Organ",
+   "magico": true,
+   "im": {
+    "n": 216,
+    "tipo": "Musical Instruments",
+    "dx": 10,
+    "amaldicoado": true
+   }
+  }
+ },
+ "sort": 216,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!Iu7JGe1fBw1wj57s"
+}

@@ -1,0 +1,45 @@
+{
+ "_id": "5rn8ORpArwQZ9qoN",
+ "name": "Sizeable Mushroom",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/cogumelo.svg",
+ "folder": "ADigyVEs42Vcdlk0",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Comidas e Bebidas</p><p>Cresça até o tamanho de um troll ou encolha até o tamanho de um boggle da floresta por [[/r 1d12]] dias. 1 Uso.</p><blockquote class=\"eem-im-historia\"><p><em>A Selva Fúngica das Subterras é uma imensidão de florestas de cogumelos maravilhosas e vales de chapéus-de-sapo, cheia de crescimentos incríveis.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "consumable",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Sizeable Mushroom",
+   "magico": true,
+   "im": {
+    "n": 121,
+    "tipo": "Food & Drink",
+    "dx": 9,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 121,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!5rn8ORpArwQZ9qoN"
+}

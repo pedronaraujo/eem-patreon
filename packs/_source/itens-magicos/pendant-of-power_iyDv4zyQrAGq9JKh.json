@@ -1,0 +1,55 @@
+{
+ "_id": "iyDv4zyQrAGq9JKh",
+ "name": "Pendant of Power",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/raios_mecanicos.svg",
+ "folder": "2CYXHKdtEmv3NrQM",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Joias</p><p>10 Cargas. Use 1 Carga para fazer uma destas coisas: ganhar +3 num @SkillCheck[might]{Teste de Potência}; atingir até 3 alvos em distância Média, causando [[/r 1d6]] de Pavor; causar +3 de Pavor num Acerto.</p><blockquote class=\"eem-im-historia\"><p><em>Este amuleto roxo brilhante enfeitou o pescoço de Audrastica, a Impiedosa, até a morte dela. Um de seus seguidores passou a vida inteira caçando o Pendant of Power, antes de morrer sem glória numa vala.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Pendant of Power",
+   "magico": true,
+   "im": {
+    "n": 173,
+    "tipo": "Jewelry",
+    "dx": 5,
+    "amaldicoado": false
+   },
+   "auto": {
+    "teste": "might",
+    "rolar": [
+     {
+      "rotulo": "Pavor",
+      "formula": "1d6",
+      "tipo": "pavor"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 173,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!iyDv4zyQrAGq9JKh"
+}

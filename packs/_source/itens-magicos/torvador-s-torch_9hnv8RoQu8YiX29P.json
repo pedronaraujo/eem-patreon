@@ -1,0 +1,49 @@
+{
+ "_id": "9hnv8RoQu8YiX29P",
+ "name": "Torvador’s Torch",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/tocha.svg",
+ "folder": "Ijpt343D0DmoeZT2",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Ferramentas</p><p>Concede +1 em Caça ao Tesouro. Uma vez por sessão, role de novo um @SkillCheck[search]{Teste de Busca} que falhou.</p><blockquote class=\"eem-im-historia\"><p><em>Torvador, o Caçador de Tesouros, salvou a vida de um mágico dweorg preso por um assobiador-de-poço. O mágico encantou a tocha dele para brilhar forte sobre coisas brilhantes.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "tool",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Torvador’s Torch",
+   "magico": true,
+   "im": {
+    "n": 285,
+    "tipo": "Tools",
+    "dx": 5,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao",
+    "teste": "search"
+   }
+  }
+ },
+ "sort": 285,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!9hnv8RoQu8YiX29P"
+}

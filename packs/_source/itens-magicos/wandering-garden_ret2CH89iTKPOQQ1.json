@@ -1,0 +1,45 @@
+{
+ "_id": "ret2CH89iTKPOQQ1",
+ "name": "Wandering Garden",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/varinha.svg",
+ "folder": "QmL7sr0079tdRYMV",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Mascotes e Personalidades</p><p>Este vaso de flores é um jardim andante, capaz de cultivar uma erva de cada vez. Coloque uma erva no jardim e, 3 sessões depois, cresce outra erva do mesmo tipo.</p><blockquote class=\"eem-im-historia\"><p><em>O vaso balança para lá e para cá como se dançasse ao som de música, e deve ter fugido do jardim de algum gnomo.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Wandering Garden",
+   "magico": true,
+   "im": {
+    "n": 233,
+    "tipo": "Pets & Personalities",
+    "dx": 17,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 233,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!ret2CH89iTKPOQQ1"
+}

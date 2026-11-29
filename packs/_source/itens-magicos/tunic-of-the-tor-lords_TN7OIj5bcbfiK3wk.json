@@ -1,0 +1,48 @@
+{
+ "_id": "TN7OIj5bcbfiK3wk",
+ "name": "Tunic of the Tor Lords",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/armadura.svg",
+ "folder": "wojkdbh3UpisdZx8",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armaduras de Peito (Leve)</p><p>Uma vez por sessão, corra tão rápido quanto um cavalo (em Combate, ganhe +1 de Velocidade).</p><blockquote class=\"eem-im-historia\"><p><em>Uma bela túnica de feltro bordada com colinas, árvores e um cavalo em disparada. Esta roupa mágica foi um presente do Rei Feiticeiro centauro, Casco-de-Ouro, o Grande, para sua melhor amiga, uma gnoma chamada D. Darlee Dandelion, que trançava lindamente a cauda do rei com seus dedos mágicos.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "armorLight",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Tunic of the Tor Lords",
+   "magico": true,
+   "im": {
+    "n": 82,
+    "tipo": "Chest Armor",
+    "dx": 18,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 82,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!TN7OIj5bcbfiK3wk"
+}

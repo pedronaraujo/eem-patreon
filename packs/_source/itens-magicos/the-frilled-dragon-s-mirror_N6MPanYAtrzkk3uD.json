@@ -1,0 +1,48 @@
+{
+ "_id": "N6MPanYAtrzkk3uD",
+ "name": "The Frilled Dragon's Mirror",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/objeto_estranho.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>Uma vez por sessão, quem olha nesta escama de dragão vê uma lembrança importante ou relevante do seu passado.</p><blockquote class=\"eem-im-historia\"><p><em>Dragões-de-gola têm vidas longas e memórias mais longas ainda.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "The Frilled Dragon's Mirror",
+   "magico": true,
+   "im": {
+    "n": 373,
+    "tipo": "Trinkets",
+    "dx": 53,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 373,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!N6MPanYAtrzkk3uD"
+}

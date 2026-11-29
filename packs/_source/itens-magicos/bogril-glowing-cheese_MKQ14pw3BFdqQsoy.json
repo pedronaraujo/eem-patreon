@@ -1,0 +1,45 @@
+{
+ "_id": "MKQ14pw3BFdqQsoy",
+ "name": "Bogril Glowing Cheese",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/sol.svg",
+ "folder": "ADigyVEs42Vcdlk0",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Comidas e Bebidas</p><p>Ganhe +2 numa perícia por 1 dia. Dado de Uso [[/r 1d6]].</p><blockquote class=\"eem-im-historia\"><p><em>Nem todo queijo é igual.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "d6",
+  "traitType": "consumable",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Bogril Glowing Cheese",
+   "magico": true,
+   "im": {
+    "n": 117,
+    "tipo": "Food & Drink",
+    "dx": 5,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 117,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!MKQ14pw3BFdqQsoy"
+}

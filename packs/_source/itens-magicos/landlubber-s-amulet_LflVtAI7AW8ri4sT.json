@@ -1,0 +1,45 @@
+{
+ "_id": "LflVtAI7AW8ri4sT",
+ "name": "Landlubber’s Amulet",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/amuleto.svg",
+ "folder": "2CYXHKdtEmv3NrQM",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Joias</p><p>Anula as Peculiaridades do Povo ligadas a clima, água e hidratação.</p><blockquote class=\"eem-im-historia\"><p><em>Uma pérola verde iridescente numa corrente grossa, feita por tecelões-d&#x27;água náiades para que seus emissários pudessem negociar com quem vive em terra firme.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Landlubber’s Amulet",
+   "magico": true,
+   "im": {
+    "n": 179,
+    "tipo": "Jewelry",
+    "dx": 11,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 179,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!LflVtAI7AW8ri4sT"
+}

@@ -1,0 +1,45 @@
+{
+ "_id": "Jh8KRM5LnxfglTYe",
+ "name": "Witch's Figurine",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/chapeu_bruxa.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>2 Cargas. Use 1 Carga e aceite o preço, definido pela bruxa aleatória que criou a estatueta (o Mestre), para curar qualquer maldição.</p><blockquote class=\"eem-im-historia\"><p><em>Uma estatueta de madeira grotesca de um boggart. Não são incomuns entre as bruxas, que as impregnam de um feitiço de troca para que alguém do outro lado do mundo possa usar seus serviços.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Witch's Figurine",
+   "magico": true,
+   "im": {
+    "n": 335,
+    "tipo": "Trinkets",
+    "dx": 15,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 335,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!Jh8KRM5LnxfglTYe"
+}

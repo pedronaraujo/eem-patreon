@@ -1,0 +1,48 @@
+{
+ "_id": "kxDnPouEZpbu85UY",
+ "name": "Lute of the Verdant Glade",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/alaude.svg",
+ "folder": "hmDL2fs7tOj42Pkp",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Instrumentos Musicais</p><p>Nas mãos de um Bardo, Revigorar cura +2 de Coragem. Uma vez por sessão, um ouvinte curado também recupera um Ponto de Missão.</p><blockquote class=\"eem-im-historia\"><p><em>Encordoado com crina de unicórnio, seu som doce faz quem ouve sentir que está descansando numa clareira verdejante.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "tool",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Lute of the Verdant Glade",
+   "magico": true,
+   "im": {
+    "n": 213,
+    "tipo": "Musical Instruments",
+    "dx": 7,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 213,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!kxDnPouEZpbu85UY"
+}

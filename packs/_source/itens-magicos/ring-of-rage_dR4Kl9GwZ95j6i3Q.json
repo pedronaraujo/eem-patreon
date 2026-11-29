@@ -1,0 +1,48 @@
+{
+ "_id": "dR4Kl9GwZ95j6i3Q",
+ "name": "Ring of Rage",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/joia.svg",
+ "folder": "2CYXHKdtEmv3NrQM",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Joias</p><p>Uma vez por Combate, quem usa pode ficar com -1 de Defesa e provocar um Adversário para atacá-lo por [[/r 1d4]] rodadas.</p><blockquote class=\"eem-im-historia\"><p><em>Este anel manchado tem uma pedra marrom e barrenta, e dizem que irrita qualquer um sob comando, mandando a pessoa para um acesso de fúria descontrolada por um momento.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Ring of Rage",
+   "magico": true,
+   "im": {
+    "n": 183,
+    "tipo": "Jewelry",
+    "dx": 15,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "combate"
+   }
+  }
+ },
+ "sort": 183,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!dR4Kl9GwZ95j6i3Q"
+}

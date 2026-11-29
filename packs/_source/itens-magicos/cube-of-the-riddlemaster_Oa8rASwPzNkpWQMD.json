@@ -1,0 +1,45 @@
+{
+ "_id": "Oa8rASwPzNkpWQMD",
+ "name": "Cube of the Riddlemaster",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/objeto_estranho.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>3 Cargas. Use 1 Carga para receber uma dica de um enigma ou quebra-cabeça (o Mestre dá 3 respostas de múltipla escolha).</p><blockquote class=\"eem-im-historia\"><p><em>Depois de perder um terço do grupo de aventura para os Enigmas da Morte de Roogmunder, Elzi, a Alquimista, arranjou este cubo misterioso para ajudá-la a resolver enigmas.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Cube of the Riddlemaster",
+   "magico": true,
+   "im": {
+    "n": 370,
+    "tipo": "Trinkets",
+    "dx": 50,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 370,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!Oa8rASwPzNkpWQMD"
+}

@@ -1,0 +1,45 @@
+{
+ "_id": "eY2iQpkQu3qZZtXb",
+ "name": "The Velvet Sparrow",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/capa.svg",
+ "folder": "0MJBCIus4wGVWe75",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Capas e Mantos</p><p>A realeza e a nobreza costumam achar quem usa encantador (talvez de um jeito irritante). Concede as Proficiências Etiqueta, Heráldica e Dança.</p><blockquote class=\"eem-im-historia\"><p><em>Uma capa de veludo bonita, ainda que espalhafatosa, conhecida por deixar a nobreza com inveja.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "The Velvet Sparrow",
+   "magico": true,
+   "im": {
+    "n": 94,
+    "tipo": "Cloaks & Capes",
+    "dx": 10,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 94,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!eY2iQpkQu3qZZtXb"
+}

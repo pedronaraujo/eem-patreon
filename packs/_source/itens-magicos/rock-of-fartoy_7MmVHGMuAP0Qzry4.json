@@ -1,0 +1,48 @@
+{
+ "_id": "7MmVHGMuAP0Qzry4",
+ "name": "Rock of Fartoy",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/pedra.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>Uma vez por sessão, jogue para um personagem, que precisa pegá-la por impulso, largando o que estiver nas mãos.</p><blockquote class=\"eem-im-historia\"><p><em>Há muito tempo, um insuportável Rei de Fartoy, empunhando um cetro inestimável, insultou uma fada ao se recusar a apertar a mão dela. A fada furiosa jogou a pedra mágica e o rei largou o cetro. A fada o pegou com uma risadinha e sumiu para sempre.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Rock of Fartoy",
+   "magico": true,
+   "im": {
+    "n": 323,
+    "tipo": "Trinkets",
+    "dx": 3,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 323,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!7MmVHGMuAP0Qzry4"
+}

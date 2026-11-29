@@ -7,6 +7,7 @@ import { PainelMestre, novaSessao, rolarRunas } from './mestre.mjs'
 import { registrarFicha, CLASSE_FICHA } from './ficha.mjs'
 import { registrarFichaAdversario } from './ficha-adversario.mjs'
 import { gerarCovil, pungeonSala, pungeonChave, registrarConfigGeradores } from './geradores.mjs'
+import { abrirItensMagicos, sortearItemMagico, itemMagicoNoChat, darItemMagico } from './itens-magicos.mjs'
 
 const hooks = []
 const cfg = (k, def) => (game.settings.settings.has(`${ID}.${k}`) ? game.settings.get(ID, k) : def)
@@ -22,6 +23,10 @@ const api = {
   gerarCovil,
   pungeonSala,
   pungeonChave,
+  abrirItensMagicos,
+  sortearItemMagico,
+  itemMagicoNoChat,
+  darItemMagico,
   abrirCriacao: (actor) => new CriacaoPersonagem({ actor }).render(true),
   abrirSubirNivel: (actor) => new SubirNivel({ actor }).render(true),
   /** Personagem sem classe está no nível 0: subir de nível abre a criação; depois, o Subir de Nível normal. */

@@ -1,0 +1,48 @@
+{
+ "_id": "2rLUXps1wUSI7JlS",
+ "name": "Brilliant Chanfron of Thalatos",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/ferradura.svg",
+ "folder": "hLhn7cwMZOYXA4ix",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armaduras de Montaria</p><p>Concede +1 de Bloqueio ao cavaleiro. Uma vez por sessão, deixe um Capanga ou Bruto <a class=\"eem-cond\" data-eem-condicao=\"blinded\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> CEGO</a> com uma luz cintilante.</p><blockquote class=\"eem-im-historia\"><p><em>Unicórnios não se deixam montar por qualquer um, mas Koldana, a Casco-Brilhante, reconheceu na hora o valor da cavaleira real Eruna Cairn. As duas viraram uma dupla lendária que lutou pela Imperatriz nos dias mais sombrios do império.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "armorMount",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Brilliant Chanfron of Thalatos",
+   "magico": true,
+   "im": {
+    "n": 201,
+    "tipo": "Mount Armor",
+    "dx": 1,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 201,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!2rLUXps1wUSI7JlS"
+}

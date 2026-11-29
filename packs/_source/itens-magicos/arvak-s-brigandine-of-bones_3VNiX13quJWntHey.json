@@ -1,0 +1,45 @@
+{
+ "_id": "3VNiX13quJWntHey",
+ "name": "Arvak’s Brigandine of Bones",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/armadura.svg",
+ "folder": "wojkdbh3UpisdZx8",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armaduras de Peito (Média) · <strong>Amaldiçoado</strong></p><p>Concede +2 de Pavor. Acertos Críticos de Adversários Mortos-vivos convocam um ESQUELETO (N1-B) hostil a quem usa.</p><blockquote class=\"eem-im-historia\"><p><em>Feita com os ossos de um necromante ambicioso e imprudente chamado Arvak. O próprio Rei Sombrio fez esta armadura para lembrar a todos os necromantes que ele não tolera rivais.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "armorMedium",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Arvak’s Brigandine of Bones",
+   "magico": true,
+   "im": {
+    "n": 73,
+    "tipo": "Chest Armor",
+    "dx": 9,
+    "amaldicoado": true
+   }
+  }
+ },
+ "sort": 73,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!3VNiX13quJWntHey"
+}

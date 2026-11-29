@@ -1,0 +1,45 @@
+{
+ "_id": "g55JtQySwU33jlXD",
+ "name": "Eetoo's Tunic",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/roupa.svg",
+ "folder": "9lpRNXR0fz7ixHT0",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Túnicas e Camisas</p><p>Conta como Armadura Pesada, sem nenhuma das desvantagens.</p><blockquote class=\"eem-im-historia\"><p><em>Costurada para o Príncipe Eetoo de Ryloch afastar tentativas de assassinato, esta túnica real é uma maravilha de encantamento. Pena que o Príncipe Eetoo não estava de capacete.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Eetoo's Tunic",
+   "magico": true,
+   "im": {
+    "n": 263,
+    "tipo": "Robes & Shirts",
+    "dx": 5,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 263,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!g55JtQySwU33jlXD"
+}

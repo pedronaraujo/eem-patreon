@@ -1,0 +1,45 @@
+{
+ "_id": "5PjaXaGfhBqf4Eiy",
+ "name": "Wandran's Jewel of Treasure Finding",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/varinha.svg",
+ "folder": "2CYXHKdtEmv3NrQM",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Joias</p><p>Concede +1 em Caça ao Tesouro.</p><blockquote class=\"eem-im-historia\"><p><em>O famoso mágico e caçador de tesouros Wandran fez muitas ferramentas para ajudar nas buscas. Esta é, de longe, a mais preciosa para ele.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Wandran's Jewel of Treasure Finding",
+   "magico": true,
+   "im": {
+    "n": 186,
+    "tipo": "Jewelry",
+    "dx": 18,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 186,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!5PjaXaGfhBqf4Eiy"
+}

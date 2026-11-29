@@ -1,0 +1,45 @@
+{
+ "_id": "hZeBwtqigdY9qikR",
+ "name": "Pocket Buccaneer",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/objeto_estranho.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>5 Cargas. Use 1 Carga para transformar esta estatueta de estanho num lobo do mar charmoso e aventureiro, chamado Buck, pronto para ajudar (Ataque +1, Defesa -1, Coragem 12, Pavor [[/r 1d8]]). O bucaneiro tem +1 em todas as ações no mar.</p><blockquote class=\"eem-im-historia\"><p><em>Esta pequena estatueta encantada foi um presente à menina Imperatriz de Epoli, para protegê-la dos perigos enquanto estudava magia. Diz a lenda que o bucaneiro enfrentou sozinho uma tripulação inteira de piratas que tentou capturá-la.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Pocket Buccaneer",
+   "magico": true,
+   "im": {
+    "n": 345,
+    "tipo": "Trinkets",
+    "dx": 25,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 345,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!hZeBwtqigdY9qikR"
+}

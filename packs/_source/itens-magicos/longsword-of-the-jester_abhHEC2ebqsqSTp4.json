@@ -1,0 +1,48 @@
+{
+ "_id": "abhHEC2ebqsqSTp4",
+ "name": "Longsword of the Jester",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/espada.svg",
+ "folder": "W37Zq3jKnBUlAdHs",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armas Cortantes</p><p>Uma vez por sessão, um Acerto desta lâmina pode fazer o alvo rir histericamente, ficando <a class=\"eem-cond\" data-eem-condicao=\"prone\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> PROSTRADO</a> e <a class=\"eem-cond\" data-eem-condicao=\"stunned\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> ATORDOADO</a>.</p><blockquote class=\"eem-im-historia\"><p><em>Enfeitiçada pelo bobo da corte desiludido Mervyn Framble, esta espada longa arranca gargalhadas dos inimigos a cada golpe vingativo.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "bladed",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Longsword of the Jester",
+   "magico": true,
+   "im": {
+    "n": 48,
+    "tipo": "Bladed Weapons",
+    "dx": 16,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 48,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!abhHEC2ebqsqSTp4"
+}

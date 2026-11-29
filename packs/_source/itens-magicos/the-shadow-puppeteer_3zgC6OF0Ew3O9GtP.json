@@ -1,0 +1,48 @@
+{
+ "_id": "3zgC6OF0Ew3O9GtP",
+ "name": "The Shadow Puppeteer",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/fantoche.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>Uma vez por sessão, projete numa superfície iluminada uma sombra grande e realista de uma pessoa ou Adversário.</p><blockquote class=\"eem-im-historia\"><p><em>Uma de um par perdido de meias mágicas criadas pelo mago Norwhimple, o Maravilhoso. É feita de lã preta grossa, tecida com fios da barba de um ser das trevas.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "The Shadow Puppeteer",
+   "magico": true,
+   "im": {
+    "n": 350,
+    "tipo": "Trinkets",
+    "dx": 30,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 350,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!3zgC6OF0Ew3O9GtP"
+}

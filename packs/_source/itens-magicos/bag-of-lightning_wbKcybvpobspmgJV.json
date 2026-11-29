@@ -1,0 +1,54 @@
+{
+ "_id": "wbKcybvpobspmgJV",
+ "name": "Bag of Lightning",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/raio.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>Cheia de raios. 3 Cargas. Use 1 Carga para causar [[/r 1d12]] de Pavor a absolutamente qualquer um em distância Curta e Média.</p><blockquote class=\"eem-im-historia\"><p><em>O ladrão-feiticeiro kobold Snarlyx Shyx achou que conseguiria capturar o poder de uma tempestade. E conseguiu, mas não sobreviveu para soltá-lo sobre seus inimigos gnomos.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Bag of Lightning",
+   "magico": true,
+   "im": {
+    "n": 362,
+    "tipo": "Trinkets",
+    "dx": 42,
+    "amaldicoado": false
+   },
+   "auto": {
+    "rolar": [
+     {
+      "rotulo": "Pavor",
+      "formula": "1d12",
+      "tipo": "pavor"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 362,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!wbKcybvpobspmgJV"
+}

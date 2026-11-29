@@ -1,0 +1,45 @@
+{
+ "_id": "eJHcj0i6KRBRHjPL",
+ "name": "Kobold Whistle",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/flauta.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>Assusta kobolds, que passam a obedecer aos comandos de quem usa por [Nível] horas.</p><blockquote class=\"eem-im-historia\"><p><em>Raríssimo, o apito kobold é entalhado pelas mãos mágicas dos gnomos para lidar com puxa-sacos e bruxas kobolds travessos.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Kobold Whistle",
+   "magico": true,
+   "im": {
+    "n": 385,
+    "tipo": "Trinkets",
+    "dx": 65,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 385,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!eJHcj0i6KRBRHjPL"
+}

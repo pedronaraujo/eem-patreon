@@ -1,0 +1,45 @@
+{
+ "_id": "GQfdsoDZQOpWMGKh",
+ "name": "Hourglass of the Wolf",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/ampulheta.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas · <strong>Amaldiçoado</strong></p><p>Quem virar esta ampulheta vira lobisomem depois de 1 minuto, quando a areia passar toda para o bulbo de baixo.</p><blockquote class=\"eem-im-historia\"><p><em>Um presente de casamento para Kaled Khasadar, Conde da Ordem da Vela Negra e Governante de Felmog. O convidado que o deu nunca mais foi visto.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Hourglass of the Wolf",
+   "magico": true,
+   "im": {
+    "n": 400,
+    "tipo": "Trinkets",
+    "dx": 80,
+    "amaldicoado": true
+   }
+  }
+ },
+ "sort": 400,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!GQfdsoDZQOpWMGKh"
+}

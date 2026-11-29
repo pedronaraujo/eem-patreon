@@ -1,0 +1,48 @@
+{
+ "_id": "JMrDWvDTH47FZVUL",
+ "name": "Hershel’s Useful Satchel",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/mochila.svg",
+ "folder": "0wymJ3NaAuuGbZZB",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Recipientes</p><p>Uma vez por sessão, tire um item Mundano aleatório de 0 ou 1 Espaço. Em outros resultados da tabela, escolha o item de 0 ou 1 Espaço mais próximo.</p><blockquote class=\"eem-im-historia\"><p><em>Hershel, o Mágico, criou a bolsa porque sempre sentia que precisava de algo útil e inesperado num aperto. Infelizmente, a segunda vez que ele tirou uma almofada de pum na Fortaleza de Audrastica foi a última.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "containerMedium",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Hershel’s Useful Satchel",
+   "magico": true,
+   "im": {
+    "n": 100,
+    "tipo": "Containers",
+    "dx": 4,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 100,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!JMrDWvDTH47FZVUL"
+}

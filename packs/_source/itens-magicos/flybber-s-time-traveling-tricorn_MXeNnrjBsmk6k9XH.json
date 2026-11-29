@@ -1,0 +1,45 @@
+{
+ "_id": "MXeNnrjBsmk6k9XH",
+ "name": "Flybber’s Time-traveling Tricorn",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/mapa.svg",
+ "folder": "0VZHbE27XDuMpeC1",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Chapéus e Elmos</p><p>3 Cargas. Fora de Conflito, quem usa pode voltar no tempo até 3 minutos. Essa passa a ser a nova linha do tempo da realidade.</p><blockquote class=\"eem-im-historia\"><p><em>Dado a um capitão do mar selkie chamado Flybber por um mago misterioso que precisava atravessar os Estreitos Assombrados inteiro.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Flybber’s Time-traveling Tricorn",
+   "magico": true,
+   "im": {
+    "n": 154,
+    "tipo": "Headwear",
+    "dx": 6,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 154,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!MXeNnrjBsmk6k9XH"
+}

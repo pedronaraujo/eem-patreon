@@ -1,0 +1,45 @@
+{
+ "_id": "d2k7b4uvwPHRPPEM",
+ "name": "Light-Heart Barding",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/ferradura.svg",
+ "folder": "hLhn7cwMZOYXA4ix",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armaduras de Montaria</p><p>Concede +1 em Agilidade e a Habilidade do Cavaleiro Andante ORDENS INSPIRADORAS ao cavaleiro ou Unicórnio.</p><blockquote class=\"eem-im-historia\"><p><em>Com escamas de prata tilintando e amarrada com magias antigas, esta barda esplêndida era dada à cavalaria real de Kril para inspirar o povo. Cada armadura tinha uma runa única gravada, dando potência extra.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "armorMount",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Light-Heart Barding",
+   "magico": true,
+   "im": {
+    "n": 203,
+    "tipo": "Mount Armor",
+    "dx": 3,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 203,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!d2k7b4uvwPHRPPEM"
+}

@@ -1,0 +1,45 @@
+{
+ "_id": "d1JKntDTXfaCeYq5",
+ "name": "The Will o' the Wisp",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/capa.svg",
+ "folder": "0MJBCIus4wGVWe75",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Capas e Mantos</p><p>Concede +1 em Furtividade. Quem usa pode ficar incorpóreo à vontade em terreno de brejo, pântano ou alagado. Incorpóreo, não pode sofrer nem causar Pavor nem tocar em nada.</p><blockquote class=\"eem-im-historia\"><p><em>Os lodaçais de Quagmash são traiçoeiros, então a encantadora Sharash, da Ordem da Língua Bífida, encantou uma capa que a deixava atravessar qualquer perigo.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "The Will o' the Wisp",
+   "magico": true,
+   "im": {
+    "n": 92,
+    "tipo": "Cloaks & Capes",
+    "dx": 8,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 92,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!d1JKntDTXfaCeYq5"
+}

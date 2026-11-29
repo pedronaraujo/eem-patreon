@@ -1,0 +1,48 @@
+{
+ "_id": "UjJKzXGksA4id00R",
+ "name": "Bludgeoning Bagpipes",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/flauta.svg",
+ "folder": "hmDL2fs7tOj42Pkp",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Instrumentos Musicais</p><p>Uma vez por Combate, pode deixar um alvo <a class=\"eem-cond\" data-eem-condicao=\"prone\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> PROSTRADO</a> com uma cacofonia ventosa.</p><blockquote class=\"eem-im-historia\"><p><em>Música bogril não é sutil, e as gaitas de foles deles também não. Estas são especialmente ousadas, porque uma bruxa as enfeitiçou para derrubar a plateia literalmente.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 3,
+  "usage": "",
+  "traitType": "tool",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Bludgeoning Bagpipes",
+   "magico": true,
+   "im": {
+    "n": 211,
+    "tipo": "Musical Instruments",
+    "dx": 5,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "combate"
+   }
+  }
+ },
+ "sort": 211,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!UjJKzXGksA4id00R"
+}

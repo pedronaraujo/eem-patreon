@@ -1,0 +1,45 @@
+{
+ "_id": "Yc9wvxacnmmP376D",
+ "name": "Crystal Ballgown",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/bola_cristal.svg",
+ "folder": "9lpRNXR0fz7ixHT0",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Túnicas e Camisas</p><p>Concede +1 Ponto de Missão. 3 Cargas. Use 1 Carga para receber do Mestre uma revelação sobre qualquer assunto escolhido. As Cargas não se recuperam.</p><blockquote class=\"eem-im-historia\"><p><em>Tecido por uma fada-madrinha lendária, Gilda do Cristal, que nos contos de fadas oferecia sabedoria e sorte a seus protegidos. Dizem que o espírito de Gilda mora no vestido, e quem quiser pode pedir a ajuda direta dela um número limitado de vezes.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Crystal Ballgown",
+   "magico": true,
+   "im": {
+    "n": 262,
+    "tipo": "Robes & Shirts",
+    "dx": 4,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 262,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!Yc9wvxacnmmP376D"
+}

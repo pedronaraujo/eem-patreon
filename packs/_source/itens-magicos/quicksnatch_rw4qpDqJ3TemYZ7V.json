@@ -1,0 +1,48 @@
+{
+ "_id": "rw4qpDqJ3TemYZ7V",
+ "name": "Quicksnatch",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/chicote.svg",
+ "folder": "BT01bwUOKCiL4RBo",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armas Flexíveis</p><p>Concede +1 de Pavor. Uma vez por Combate, quem empunha pode desviar um Acerto à distância, exceto um Acerto Crítico.</p><blockquote class=\"eem-im-historia\"><p><em>Um chicote de couro branco bem-feito, impregnado de uma rapidez incrível para afastar assassinos. Dizem que é feito da cauda de um bicho extinto das Terras de Fora conhecido só como gato-relâmpago.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "flexible",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Quicksnatch",
+   "magico": true,
+   "im": {
+    "n": 110,
+    "tipo": "Flexible Weapons",
+    "dx": 8,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "combate"
+   }
+  }
+ },
+ "sort": 110,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!rw4qpDqJ3TemYZ7V"
+}

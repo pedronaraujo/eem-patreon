@@ -1,0 +1,221 @@
+{
+ "_id": "yQ6fxo8fx8fJOEF3",
+ "name": "Itens Mágicos: Armas à Distância (1d12)",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "oDCWzuqcCbJWfVHb",
+   "type": "document",
+   "name": "Aromatic Arrows",
+   "img": "modules/eem-patreon/assets/icones/arco.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.9wbjo7LYXur89vsi",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!yQ6fxo8fx8fJOEF3.oDCWzuqcCbJWfVHb"
+  },
+  {
+   "_id": "x56geO2Tya0cM6WR",
+   "type": "document",
+   "name": "Azure Shortbow of Skash",
+   "img": "modules/eem-patreon/assets/icones/arco.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.MmKfGO29rsfdnMXd",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!yQ6fxo8fx8fJOEF3.x56geO2Tya0cM6WR"
+  },
+  {
+   "_id": "HK4yaXrksU8I9uRQ",
+   "type": "document",
+   "name": "Shattergun",
+   "img": "modules/eem-patreon/assets/icones/arco.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Tm0kjy6Zc3fgr8ZF",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!yQ6fxo8fx8fJOEF3.HK4yaXrksU8I9uRQ"
+  },
+  {
+   "_id": "X5sxSNgkGEwANhQO",
+   "type": "document",
+   "name": "Spectral Arrows",
+   "img": "modules/eem-patreon/assets/icones/arco.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Q92tZBwgrysrcOOg",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!yQ6fxo8fx8fJOEF3.X5sxSNgkGEwANhQO"
+  },
+  {
+   "_id": "vDcOCMfQ8uNFht6w",
+   "type": "document",
+   "name": "Tinker’s Cannon",
+   "img": "modules/eem-patreon/assets/icones/bacamarte.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.sCOhYeH9baMMKTw6",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!yQ6fxo8fx8fJOEF3.vDcOCMfQ8uNFht6w"
+  },
+  {
+   "_id": "GcZctPnlzmjyxs4B",
+   "type": "document",
+   "name": "Korbyl’s Double Whammy Crossbow",
+   "img": "modules/eem-patreon/assets/icones/arco.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.rC9yDSGPd8X3Hd7E",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!yQ6fxo8fx8fJOEF3.GcZctPnlzmjyxs4B"
+  },
+  {
+   "_id": "s74x4KmXlIBZqgQ1",
+   "type": "document",
+   "name": "Snake Skewer Longbow",
+   "img": "modules/eem-patreon/assets/icones/arco.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.8JxW0XDr6VnLxgdU",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!yQ6fxo8fx8fJOEF3.s74x4KmXlIBZqgQ1"
+  },
+  {
+   "_id": "NwdUAZwvYr1qrY3D",
+   "type": "document",
+   "name": "Quiver of Flames",
+   "img": "modules/eem-patreon/assets/icones/arco.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.hu3bP03yIZ6DELvh",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!yQ6fxo8fx8fJOEF3.NwdUAZwvYr1qrY3D"
+  },
+  {
+   "_id": "UemKu0FVOl3vf8O5",
+   "type": "document",
+   "name": "The Troll Shooter",
+   "img": "modules/eem-patreon/assets/icones/arco.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.F42dD7laZylUvBl1",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!yQ6fxo8fx8fJOEF3.UemKu0FVOl3vf8O5"
+  },
+  {
+   "_id": "3mTC0YnItPRFcqxP",
+   "type": "document",
+   "name": "Tonguespitter",
+   "img": "modules/eem-patreon/assets/icones/arco.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.1gKcNqSKWxExDMIM",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!yQ6fxo8fx8fJOEF3.3mTC0YnItPRFcqxP"
+  },
+  {
+   "_id": "qhbaFOFlmjEbFGz7",
+   "type": "document",
+   "name": "Boomerang of Incapacitating",
+   "img": "modules/eem-patreon/assets/icones/estilingue.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.u0eDGdSWHhfP8JBp",
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!yQ6fxo8fx8fJOEF3.qhbaFOFlmjEbFGz7"
+  },
+  {
+   "_id": "wZGrAEzPUTader2y",
+   "type": "document",
+   "name": "Tamer's Arrow",
+   "img": "modules/eem-patreon/assets/icones/arco.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.3zhpEelWVT5YjTNa",
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!yQ6fxo8fx8fJOEF3.wZGrAEzPUTader2y"
+  }
+ ],
+ "formula": "1d12",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "NbkiDKvSXwRE3e1J",
+ "sort": 8,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!yQ6fxo8fx8fJOEF3"
+}

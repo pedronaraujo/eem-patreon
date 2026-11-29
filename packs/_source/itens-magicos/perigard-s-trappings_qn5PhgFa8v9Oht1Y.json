@@ -1,0 +1,48 @@
+{
+ "_id": "qn5PhgFa8v9Oht1Y",
+ "name": "Perigard’s Trappings",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/armadilha.svg",
+ "folder": "s4lAmFvyGA8CkuGf",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Calças e Perneiras</p><p>Concede +1 em Charme e -1 em Furtividade. Uma vez por sessão, distraia um Capanga com sininhos tilintando.</p><blockquote class=\"eem-im-historia\"><p><em>Chiques, cor de arco-íris e enfeitados com centenas de sininhos. Estes pantalonas gloriosos são a marca registrada de Perigard, o Bardo, uma famosa banda de um homem só que se apresentava para a Corte de Prata de Pelano.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Perigard’s Trappings",
+   "magico": true,
+   "im": {
+    "n": 194,
+    "tipo": "Legwear",
+    "dx": 6,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 194,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!qn5PhgFa8v9Oht1Y"
+}

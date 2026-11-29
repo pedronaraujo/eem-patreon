@@ -1,0 +1,49 @@
+{
+ "_id": "iFDepDujPSbQRzwI",
+ "name": "Lion’s Roar Breastplate",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/armadura.svg",
+ "folder": "wojkdbh3UpisdZx8",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armaduras de Peito (Pesada)</p><p>Uma vez por Combate, todos os Capangas e Brutos que sofreram Pavor precisam fazer um @SkillCheck[mettle]{Teste de Brio}. Num 5-, Capangas fogem e Brutos sofrem -1 em Ataque contra quem usa.</p><blockquote class=\"eem-im-historia\"><p><em>Usado por generais de alta patente do exército de Lionen, o leão entalhado com detalhes neste peitoral dourado pode ganhar vida e rugir.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 3,
+  "usage": "",
+  "traitType": "armorHeavy",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Lion’s Roar Breastplate",
+   "magico": true,
+   "im": {
+    "n": 65,
+    "tipo": "Chest Armor",
+    "dx": 1,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "combate",
+    "teste": "mettle"
+   }
+  }
+ },
+ "sort": 65,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!iFDepDujPSbQRzwI"
+}

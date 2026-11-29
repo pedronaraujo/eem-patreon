@@ -1,0 +1,55 @@
+{
+ "_id": "Yj8bQ9xZPTyj4cMp",
+ "name": "Warwolf’s Collar",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/joia.svg",
+ "folder": "2CYXHKdtEmv3NrQM",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Joias</p><p>Colar que conta como Armadura Leve. Não pode ficar <a class=\"eem-cond\" data-eem-condicao=\"entangled\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> ENREDADO</a>. Uma vez por sessão, bloqueie [[/r 1d4]] de Pavor.</p><blockquote class=\"eem-im-historia\"><p><em>Saqueadores das Terras de Fora costumam colocar estas coleiras em lobos de guerra. São impregnadas de magia poderosa dos caldeirões dos videntes deles, chamados Smokehearts.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Warwolf’s Collar",
+   "magico": true,
+   "im": {
+    "n": 176,
+    "tipo": "Jewelry",
+    "dx": 8,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao",
+    "rolar": [
+     {
+      "rotulo": "Pavor",
+      "formula": "1d4",
+      "tipo": "pavor"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 176,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!Yj8bQ9xZPTyj4cMp"
+}

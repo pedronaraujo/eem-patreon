@@ -1,0 +1,60 @@
+{
+ "_id": "Xx7HHLe9KrxsKNzF",
+ "name": "The Eel Wrap",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/roupa.svg",
+ "folder": "cpjjSJPCwcGKq11t",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Cintos</p><p>Uma enguia-elétrica mágica e consciente, que se chama Neal, faz as vezes de cinto. Uma vez por sessão, quem usa pode soltar o cinto para fazer uma destas coisas: • Perguntar a Neal sobre um bicho do mar. • Ganhar Vantagem em Natação. • Dar um choque num alvo em distância Média, causando [[/r 1d8]] de Pavor. Num 8, dá um choque em outro alvo em distância Média com [[/r 1d8]] de Pavor.</p><blockquote class=\"eem-im-historia\"><p><em>O Eel Wrap foi criado por acidente quando um feiticeiro poderoso derramou uma Poção de Consciência no próprio almoço. A enguia ganhou vida, mas entendeu mal a ordem do criador para se ajoelhar e começou a tagarelar sobre salmões e quimeras marinhas.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "The Eel Wrap",
+   "magico": true,
+   "im": {
+    "n": 27,
+    "tipo": "Belts",
+    "dx": 7,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao",
+    "rolar": [
+     {
+      "rotulo": "Pavor",
+      "formula": "1d8",
+      "tipo": "pavor"
+     },
+     {
+      "rotulo": "Pavor",
+      "formula": "1d8",
+      "tipo": "pavor"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 27,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!Xx7HHLe9KrxsKNzF"
+}

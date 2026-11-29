@@ -1,0 +1,45 @@
+{
+ "_id": "glGfi40j2z5VOMma",
+ "name": "Deck of Clowns",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/teatro.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>6 Cartas. Use uma carta para invocar um palhaço goblin diferente; depois a carta some. 1: Sammo, faz alguém rir histericamente. 2: Borpo, enoja alguém. 3: Jolno, assusta alguém. 4: Zupo, irrita alguém. 5: Oneego, confunde alguém. 6: Yago, faz alguém chorar.</p><blockquote class=\"eem-im-historia\"><p><em>Há muito tempo, a primeira matriarca viajante da Família Munch encomendou a uma bruxa kobold que capturasse uma semana de entretenimento num único baralho de bolso. Muito divertido para a matriarca, nem tanto para os palhaços.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Deck of Clowns",
+   "magico": true,
+   "im": {
+    "n": 390,
+    "tipo": "Trinkets",
+    "dx": 70,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 390,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!glGfi40j2z5VOMma"
+}

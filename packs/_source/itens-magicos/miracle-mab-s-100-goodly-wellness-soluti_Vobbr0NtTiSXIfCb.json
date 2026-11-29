@@ -1,0 +1,45 @@
+{
+ "_id": "Vobbr0NtTiSXIfCb",
+ "name": "Miracle Mab’s 100% Goodly Wellness Solution",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/alvo.svg",
+ "folder": "ADigyVEs42Vcdlk0",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Comidas e Bebidas</p><p>Cura qualquer Condição e dá +5 de Coragem temporária. Ganhe +3 em Brio pelo resto da sessão.</p><blockquote class=\"eem-im-historia\"><p><em>Uma garrafa verde cheia de um líquido preto com um gosto vago de alcaçuz. Era o produto mais vendido da Milagrosa Mab, antes de ela ser expulsa de Bogswain depois de um incidente envolvendo uma cabra, um nabo e um paciente do dentista.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "consumable",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Miracle Mab’s 100% Goodly Wellness Solution",
+   "magico": true,
+   "im": {
+    "n": 113,
+    "tipo": "Food & Drink",
+    "dx": 1,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 113,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!Vobbr0NtTiSXIfCb"
+}

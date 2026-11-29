@@ -1,0 +1,45 @@
+{
+ "_id": "MW2iMz5zwPjmdocv",
+ "name": "Barding of the Ember",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/ferradura.svg",
+ "folder": "hLhn7cwMZOYXA4ix",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armaduras de Montaria</p><p>Concede +1 de Coragem em Combate a todos os aliados em distância Curta e Média, e +1 de Pavor ao cavaleiro da montaria.</p><blockquote class=\"eem-im-historia\"><p><em>Forjada em metal-estelar em Epoli, esta barda extraordinária passou por gerações entre os Cavaleiros Andantes da Ordem da Brasa.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 3,
+  "usage": "",
+  "traitType": "armorMount",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Barding of the Ember",
+   "magico": true,
+   "im": {
+    "n": 205,
+    "tipo": "Mount Armor",
+    "dx": 5,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 205,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!MW2iMz5zwPjmdocv"
+}

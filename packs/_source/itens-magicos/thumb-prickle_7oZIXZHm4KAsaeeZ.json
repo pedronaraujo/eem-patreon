@@ -1,0 +1,48 @@
+{
+ "_id": "7oZIXZHm4KAsaeeZ",
+ "name": "Thumb Prickle",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/joia.svg",
+ "folder": "2CYXHKdtEmv3NrQM",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Joias</p><p>Um anel de polegar com lâmina que concede +2 de Pavor em Contra-ataques. Ataque: uma vez por Combate, o PJ pode tentar desarmar o alvo.</p><blockquote class=\"eem-im-historia\"><p><em>O infame salteador Thumb Tack Jack usava esta faca-bruxa maldosa para vencer brigas nos becos de Bogtown e nas estradas solitárias que levam a Junktown.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Thumb Prickle",
+   "magico": true,
+   "im": {
+    "n": 175,
+    "tipo": "Jewelry",
+    "dx": 7,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "combate"
+   }
+  }
+ },
+ "sort": 175,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!7oZIXZHm4KAsaeeZ"
+}

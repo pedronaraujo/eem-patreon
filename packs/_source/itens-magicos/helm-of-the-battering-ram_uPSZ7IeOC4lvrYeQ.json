@@ -1,0 +1,49 @@
+{
+ "_id": "uPSZ7IeOC4lvrYeQ",
+ "name": "Helm of the Battering Ram",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/elmo.svg",
+ "folder": "0VZHbE27XDuMpeC1",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Chapéus e Elmos</p><p>@SkillCheck[might]{Teste de Potência}: uma vez por sessão, abra qualquer porta ou portão com uma cabeçada.</p><blockquote class=\"eem-im-historia\"><p><em>Enormes chifres de carneiro-gore saem em espiral deste elmo de proteção nasal, de resto simples. Feito por anões das Terras de Fora há eras, o elmo ficou famoso na Batalha de Key&#x27;Ty, onde derrubou os portões da fortaleza de Glowrag, o Usurpador. O dragão Glowrag, que tinha tomado a cidade anã de Key&#x27;Ty, foi destruído pouco depois.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Helm of the Battering Ram",
+   "magico": true,
+   "im": {
+    "n": 150,
+    "tipo": "Headwear",
+    "dx": 2,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao",
+    "teste": "might"
+   }
+  }
+ },
+ "sort": 150,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!uPSZ7IeOC4lvrYeQ"
+}

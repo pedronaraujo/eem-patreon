@@ -1,0 +1,45 @@
+{
+ "_id": "PIG79uAksAT8GHcZ",
+ "name": "The Wizard's Apprentice",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/cajado.svg",
+ "folder": "QlRHdxJkM1Szm3nh",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Escudos</p><p>Escudo médio. No começo da sessão, o escudo guarda um feitiço aleatório que pode ser lançado uma vez; senão, ele some.</p><blockquote class=\"eem-im-historia\"><p><em>Ser aprendiz de mago de beira de estrada é trabalho perigoso, e costumava ser melhor andar protegido.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "armorMediumShield",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "The Wizard's Apprentice",
+   "magico": true,
+   "im": {
+    "n": 277,
+    "tipo": "Shields",
+    "dx": 7,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 277,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!PIG79uAksAT8GHcZ"
+}

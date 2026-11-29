@@ -1,0 +1,45 @@
+{
+ "_id": "YZCjvL48tHD1IR2T",
+ "name": "Stouthold Girdle",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/coracao_bravo.svg",
+ "folder": "cpjjSJPCwcGKq11t",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Cintos</p><p>Quem usa não pode ser derrubado <a class=\"eem-cond\" data-eem-condicao=\"prone\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> PROSTRADO</a>, empurrado para trás nem levantado contra a vontade.</p><blockquote class=\"eem-im-historia\"><p><em>Um motivo de dragão gravado, cercado por uma antiga escrita anã que diz: Eu Não Me Mexo. Dizem as lendas que o trabalho anão já foi tão potente que eles conseguiam tecer as ideias mais esotéricas nas suas obras e torná-las reais. Neste caso, o criador provavelmente era tão teimoso que não cederia terreno nem para um dragão.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Stouthold Girdle",
+   "magico": true,
+   "im": {
+    "n": 24,
+    "tipo": "Belts",
+    "dx": 4,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 24,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!YZCjvL48tHD1IR2T"
+}

@@ -1,0 +1,45 @@
+{
+ "_id": "MU5oqvmcayGmx3ou",
+ "name": "Guardian Golem",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/distintivo.svg",
+ "folder": "QmL7sr0079tdRYMV",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Mascotes e Personalidades</p><p>Guarda portas e objetos com uma ferocidade implacável (Ataque +1, Defesa -1, Coragem 15, Pavor [[/r 1d10]], Bloqueio +2).</p><blockquote class=\"eem-im-historia\"><p><em>Na Era da Chama, todo mago que se prezasse tinha um golem de pedra guardando a biblioteca.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": "",
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Guardian Golem",
+   "magico": true,
+   "im": {
+    "n": 229,
+    "tipo": "Pets & Personalities",
+    "dx": 13,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 229,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!MU5oqvmcayGmx3ou"
+}

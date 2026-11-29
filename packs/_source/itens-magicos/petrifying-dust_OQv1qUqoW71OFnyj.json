@@ -1,0 +1,45 @@
+{
+ "_id": "OQv1qUqoW71OFnyj",
+ "name": "Petrifying Dust",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/pocao.svg",
+ "folder": "eyB4VNMRcMq2iEe2",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Alquímicos</p><p>Polvilhe num alvo para paralisá-lo por [[/r 1d4]] + Nível minutos.</p><blockquote class=\"eem-im-historia\"><p><em>Um reagente raro usado em necromancia proibida e bruxaria profana, este pó é feito dos ossos moídos de mortos-vivos. Iniciados do Círculo Partido costumam usá-lo como moeda para cair nas graças dos acólitos mais velhos.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "alchemical",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Petrifying Dust",
+   "magico": true,
+   "im": {
+    "n": 7,
+    "tipo": "Alchemicals",
+    "dx": 7,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 7,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!OQv1qUqoW71OFnyj"
+}

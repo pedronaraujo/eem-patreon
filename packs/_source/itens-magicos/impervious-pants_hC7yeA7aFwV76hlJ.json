@@ -1,0 +1,45 @@
+{
+ "_id": "hC7yeA7aFwV76hlJ",
+ "name": "Impervious Pants",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/roupa.svg",
+ "folder": "s4lAmFvyGA8CkuGf",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Calças e Perneiras</p><p>3 Cargas. Use 1 Carga para bloquear o Pavor físico de uma fonte.</p><blockquote class=\"eem-im-historia\"><p><em>A criação acidental de um gnomo cansado de furar as calças. Ficaram tão mais resistentes do que ele queria que foram o último par que ele teve, e passaram por três gerações antes de serem doadas para caridade, outro acidente.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Impervious Pants",
+   "magico": true,
+   "im": {
+    "n": 191,
+    "tipo": "Legwear",
+    "dx": 3,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 191,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!hC7yeA7aFwV76hlJ"
+}

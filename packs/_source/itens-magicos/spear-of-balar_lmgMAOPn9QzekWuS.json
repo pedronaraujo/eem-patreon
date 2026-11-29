@@ -1,0 +1,55 @@
+{
+ "_id": "lmgMAOPn9QzekWuS",
+ "name": "Spear of Balar",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/lanca.svg",
+ "folder": "sx6zeppyLZIM16fP",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armas de Haste</p><p>Concede +1 em Ataque e Pavor sempre que o grupo de quem empunha estiver em menor número. Uma vez por Combate, cure [[/r 1d6]] de Coragem de todos os aliados em distância Curta.</p><blockquote class=\"eem-im-historia\"><p><em>A arma do poderoso Balar, bugbear guardião do vale. Balar foi um grande herói que defendeu a hoje desaparecida cidade bugbear de Balook de um enxame saqueador de vespas de guerra chamado os Ferrões de Sydan.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 3,
+  "usage": "",
+  "traitType": "polearm",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Spear of Balar",
+   "magico": true,
+   "im": {
+    "n": 242,
+    "tipo": "Polearms",
+    "dx": 6,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "combate",
+    "rolar": [
+     {
+      "rotulo": "Cura",
+      "formula": "1d6",
+      "tipo": "cura"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 242,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!lmgMAOPn9QzekWuS"
+}

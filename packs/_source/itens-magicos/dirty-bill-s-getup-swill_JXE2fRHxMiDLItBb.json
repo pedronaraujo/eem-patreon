@@ -1,0 +1,45 @@
+{
+ "_id": "JXE2fRHxMiDLItBb",
+ "name": "Dirty Bill’s Getup Swill",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/lama.svg",
+ "folder": "ADigyVEs42Vcdlk0",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Comidas e Bebidas</p><p>Beba esta pinga caseira para recuperar toda a Coragem e ganhar +3 em Percepção até o fim da sessão.</p><blockquote class=\"eem-im-historia\"><p><em>A receita se perdeu na mata alagada de Quagmash. Ainda existem algumas bexigas de jacaré antigas com a bebida, mas são raras. Preparada pelo hoje lendário aventureiro pioneiro Dirty Bill, esta bebida infame dá em quem bebe um tranco inacreditável.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "consumable",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Dirty Bill’s Getup Swill",
+   "magico": true,
+   "im": {
+    "n": 114,
+    "tipo": "Food & Drink",
+    "dx": 2,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 114,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!JXE2fRHxMiDLItBb"
+}

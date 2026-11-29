@@ -1,0 +1,45 @@
+{
+ "_id": "NCLKf5aDKn8ynZyb",
+ "name": "The Book Cooker",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/livro.svg",
+ "folder": "Ijpt343D0DmoeZT2",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Ferramentas</p><p>Esta pena concede a Proficiência Falsificar Documentos enquanto é usada.</p><blockquote class=\"eem-im-historia\"><p><em>Roubada do tesouro de um feiticeiro por bandidos, esta pena ajudou um desses mesmos bandidos a construir um império fraudulento.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "tool",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "The Book Cooker",
+   "magico": true,
+   "im": {
+    "n": 315,
+    "tipo": "Tools",
+    "dx": 35,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 315,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!NCLKf5aDKn8ynZyb"
+}

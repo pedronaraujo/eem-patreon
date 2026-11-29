@@ -1,0 +1,48 @@
+{
+ "_id": "qb4dAeLBh45CHHrh",
+ "name": "Brush of Beast Flight",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/pata.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>Uma vez por sessão, escove um bicho para ele poder voar por uma hora.</p><blockquote class=\"eem-im-historia\"><p><em>Domar um dragão dá muito trabalho e não vale a pena. Então os gnomos acharam outra solução: fazer porcos voarem.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Brush of Beast Flight",
+   "magico": true,
+   "im": {
+    "n": 367,
+    "tipo": "Trinkets",
+    "dx": 47,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 367,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!qb4dAeLBh45CHHrh"
+}

@@ -1,0 +1,45 @@
+{
+ "_id": "KusYQToKSwHASlkA",
+ "name": "Gauntlets of the Giant",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/armadura.svg",
+ "folder": "FsF9GPN5ydKYjfjW",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Luvas</p><p>Concede +1 em Ataque, e quem usa rola Pavor com Vantagem.</p><blockquote class=\"eem-im-historia\"><p><em>Marteladas em aço mágico pelo Feiticeiro-ferreiro de Maax, estas manoplas de ferro foscas foram usadas por um Cavaleiro Felmog que lutou cara a cara com um gigante.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Gauntlets of the Giant",
+   "magico": true,
+   "im": {
+    "n": 144,
+    "tipo": "Gloves",
+    "dx": 8,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 144,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!KusYQToKSwHASlkA"
+}

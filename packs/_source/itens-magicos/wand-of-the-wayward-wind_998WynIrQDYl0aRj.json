@@ -1,0 +1,48 @@
+{
+ "_id": "998WynIrQDYl0aRj",
+ "name": "Wand of the Wayward Wind",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/varinha.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>Uma vez por sessão, lance o feitiço Rajada.</p><blockquote class=\"eem-im-historia\"><p><em>Um galho fino e delicado, com uma única folha em forma de estrela que sempre parece balançar na brisa. Esta varinha era o bem mais precioso de um pescador gnomo que não gostava de esperar pelo tempo.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Wand of the Wayward Wind",
+   "magico": true,
+   "im": {
+    "n": 343,
+    "tipo": "Trinkets",
+    "dx": 23,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 343,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!998WynIrQDYl0aRj"
+}

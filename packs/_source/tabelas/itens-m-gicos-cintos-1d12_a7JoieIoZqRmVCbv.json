@@ -1,0 +1,221 @@
+{
+ "_id": "a7JoieIoZqRmVCbv",
+ "name": "Itens Mágicos: Cintos (1d12)",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "QtgK1BeYBSMHYvMn",
+   "type": "document",
+   "name": "Cora’s Buckle",
+   "img": "modules/eem-patreon/assets/icones/espadas_cruzadas.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.aJ5nd6aDSfztNPmx",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!a7JoieIoZqRmVCbv.QtgK1BeYBSMHYvMn"
+  },
+  {
+   "_id": "ePDYRIPy4qIPKypN",
+   "type": "document",
+   "name": "Bullseye Bandolier",
+   "img": "modules/eem-patreon/assets/icones/mochila.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.V1f2vHCkd2mpUP5O",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!a7JoieIoZqRmVCbv.ePDYRIPy4qIPKypN"
+  },
+  {
+   "_id": "izQca9jQ1ZjozwZ9",
+   "type": "document",
+   "name": "Glynda’s Glittering Sash",
+   "img": "modules/eem-patreon/assets/icones/roupa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.yxcMW35g8md85GUo",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!a7JoieIoZqRmVCbv.izQca9jQ1ZjozwZ9"
+  },
+  {
+   "_id": "TypfkEJwkhx47j0h",
+   "type": "document",
+   "name": "Stouthold Girdle",
+   "img": "modules/eem-patreon/assets/icones/coracao_bravo.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.YZCjvL48tHD1IR2T",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!a7JoieIoZqRmVCbv.TypfkEJwkhx47j0h"
+  },
+  {
+   "_id": "HlKast96j1GLxcsi",
+   "type": "document",
+   "name": "Griddle Girdle of Gram Bambahoo",
+   "img": "modules/eem-patreon/assets/icones/roupa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.QCtHhpfgH1ZEGMRS",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!a7JoieIoZqRmVCbv.HlKast96j1GLxcsi"
+  },
+  {
+   "_id": "hngBWWhdbXxqyFL8",
+   "type": "document",
+   "name": "The Cod Piece",
+   "img": "modules/eem-patreon/assets/icones/roupa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.EoRfGjeFdGNeBc3Y",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!a7JoieIoZqRmVCbv.hngBWWhdbXxqyFL8"
+  },
+  {
+   "_id": "aPyLhC7d9QvYYLct",
+   "type": "document",
+   "name": "The Eel Wrap",
+   "img": "modules/eem-patreon/assets/icones/roupa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Xx7HHLe9KrxsKNzF",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!a7JoieIoZqRmVCbv.aPyLhC7d9QvYYLct"
+  },
+  {
+   "_id": "rAzRC0Jjrfy3XmB8",
+   "type": "document",
+   "name": "Belt of Champions",
+   "img": "modules/eem-patreon/assets/icones/trofeu.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.qDBKW5uQCdvViTIf",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!a7JoieIoZqRmVCbv.rAzRC0Jjrfy3XmB8"
+  },
+  {
+   "_id": "9km5iGe4GPqxoxRt",
+   "type": "document",
+   "name": "Silver Link",
+   "img": "modules/eem-patreon/assets/icones/moedas.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.ZDWzzWVC4NT8fQAW",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!a7JoieIoZqRmVCbv.9km5iGe4GPqxoxRt"
+  },
+  {
+   "_id": "in5jD8cI8A0qOpTL",
+   "type": "document",
+   "name": "Loro's Loop",
+   "img": "modules/eem-patreon/assets/icones/roupa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.kxregxEnEExVZqDN",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!a7JoieIoZqRmVCbv.in5jD8cI8A0qOpTL"
+  },
+  {
+   "_id": "CC3w3HzcVbcdoSmn",
+   "type": "document",
+   "name": "Reflecting Girdle",
+   "img": "modules/eem-patreon/assets/icones/roupa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.KRL2Vk0TwVyirPe2",
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!a7JoieIoZqRmVCbv.CC3w3HzcVbcdoSmn"
+  },
+  {
+   "_id": "EFVrT9blzbQ4xJa6",
+   "type": "document",
+   "name": "Belt of the Road",
+   "img": "modules/eem-patreon/assets/icones/mapa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.2FCBjhdy4q3TsDWK",
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!a7JoieIoZqRmVCbv.EFVrT9blzbQ4xJa6"
+  }
+ ],
+ "formula": "1d12",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "NbkiDKvSXwRE3e1J",
+ "sort": 14,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!a7JoieIoZqRmVCbv"
+}

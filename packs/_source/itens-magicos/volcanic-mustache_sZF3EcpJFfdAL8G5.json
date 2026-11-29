@@ -1,0 +1,55 @@
+{
+ "_id": "sZF3EcpJFfdAL8G5",
+ "name": "Volcanic Mustache",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/chapeu.svg",
+ "folder": "0VZHbE27XDuMpeC1",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Chapéus e Elmos</p><p>Concede +5 de Bloqueio contra fogo. Uma vez por sessão, pode cuspir fogo num alvo em distância Curta ou Média, causando [[/r 1d10]] de Pavor.</p><blockquote class=\"eem-im-historia\"><p><em>Esta máscara foi martelada pelo ferreiro titã Vulkor, que arrancou três de seus próprios bigodes de ferro para forjá-la.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Volcanic Mustache",
+   "magico": true,
+   "im": {
+    "n": 163,
+    "tipo": "Headwear",
+    "dx": 15,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao",
+    "rolar": [
+     {
+      "rotulo": "Pavor",
+      "formula": "1d10",
+      "tipo": "pavor"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 163,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!sZF3EcpJFfdAL8G5"
+}

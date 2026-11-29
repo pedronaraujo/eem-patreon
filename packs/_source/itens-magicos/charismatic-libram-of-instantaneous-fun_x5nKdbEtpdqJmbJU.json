@@ -1,0 +1,45 @@
+{
+ "_id": "x5nKdbEtpdqJmbJU",
+ "name": "Charismatic Libram of Instantaneous Fun",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/objeto_estranho.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>O dono pode mudar o tom de qualquer situação para diversão caótica; nessa hora, o livro some.</p><blockquote class=\"eem-im-historia\"><p><em>Escrito por uma trupe de atores cômicos que se apresentava para a corte nobre de Zam, muito exigente com seu entretenimento.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Charismatic Libram of Instantaneous Fun",
+   "magico": true,
+   "im": {
+    "n": 353,
+    "tipo": "Trinkets",
+    "dx": 33,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 353,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!x5nKdbEtpdqJmbJU"
+}

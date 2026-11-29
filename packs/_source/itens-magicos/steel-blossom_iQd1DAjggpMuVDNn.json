@@ -1,0 +1,45 @@
+{
+ "_id": "iQd1DAjggpMuVDNn",
+ "name": "Steel Blossom",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/espada.svg",
+ "folder": "W37Zq3jKnBUlAdHs",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armas Cortantes</p><p>Faz brotar uma flor sempre que acerta um Adversário, curando 1 de Coragem de quem empunha.</p><blockquote class=\"eem-im-historia\"><p><em>Uma espada curta forjada pela ferreira pixie Oon. Ela acreditava com orgulho que, para cada gota de sangue derramada na guerra, devia haver um presente de vida.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "bladed",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Steel Blossom",
+   "magico": true,
+   "im": {
+    "n": 50,
+    "tipo": "Bladed Weapons",
+    "dx": 18,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 50,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!iQd1DAjggpMuVDNn"
+}

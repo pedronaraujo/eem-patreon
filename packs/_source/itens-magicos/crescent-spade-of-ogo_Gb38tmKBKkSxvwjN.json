@@ -1,0 +1,45 @@
+{
+ "_id": "Gb38tmKBKkSxvwjN",
+ "name": "Crescent Spade of Ogo",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/lanca.svg",
+ "folder": "sx6zeppyLZIM16fP",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armas de Haste</p><p>Concede -1 de Defesa. Os Adversários sempre atacam quem empunha pelo menos uma vez antes dos outros PJs.</p><blockquote class=\"eem-im-historia\"><p><em>Um presente pessoal de Ogo, o Folha-Larga, a um de seus seguidores há muito tempo. Esta arma de haste simples, de ferro bruto, ajuda quem se dedica a defender os indefesos.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 3,
+  "usage": "",
+  "traitType": "polearm",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Crescent Spade of Ogo",
+   "magico": true,
+   "im": {
+    "n": 238,
+    "tipo": "Polearms",
+    "dx": 2,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 238,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!Gb38tmKBKkSxvwjN"
+}

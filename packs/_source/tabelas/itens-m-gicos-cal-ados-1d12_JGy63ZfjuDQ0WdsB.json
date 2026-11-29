@@ -1,0 +1,221 @@
+{
+ "_id": "JGy63ZfjuDQ0WdsB",
+ "name": "Itens Mágicos: Calçados (1d12)",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "wu61VlC4e5Deqmy1",
+   "type": "document",
+   "name": "The Juke Socks",
+   "img": "modules/eem-patreon/assets/icones/bota.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.ViZlR9blWUoaNiqa",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!JGy63ZfjuDQ0WdsB.wu61VlC4e5Deqmy1"
+  },
+  {
+   "_id": "UL8YROL3v2WSdYd5",
+   "type": "document",
+   "name": "Cloudkicks",
+   "img": "modules/eem-patreon/assets/icones/nuvem_tempo.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.dPct69ndk31TlTLr",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!JGy63ZfjuDQ0WdsB.UL8YROL3v2WSdYd5"
+  },
+  {
+   "_id": "v7vHtKCTELD8oeVy",
+   "type": "document",
+   "name": "Willowfeet",
+   "img": "modules/eem-patreon/assets/icones/bota.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.srjVE30SweKuBeyH",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!JGy63ZfjuDQ0WdsB.v7vHtKCTELD8oeVy"
+  },
+  {
+   "_id": "NaKLibs01l1hLxut",
+   "type": "document",
+   "name": "Stone Clogs",
+   "img": "modules/eem-patreon/assets/icones/cinzel.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.hjyIgqkwuzKeAqG9",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!JGy63ZfjuDQ0WdsB.NaKLibs01l1hLxut"
+  },
+  {
+   "_id": "MBb6QspY1PnewJpb",
+   "type": "document",
+   "name": "Molten Sabatons",
+   "img": "modules/eem-patreon/assets/icones/bota.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.LdToR0OoRaXSQTGr",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!JGy63ZfjuDQ0WdsB.MBb6QspY1PnewJpb"
+  },
+  {
+   "_id": "cWrulFchX7cxTojA",
+   "type": "document",
+   "name": "Ratwalkers",
+   "img": "modules/eem-patreon/assets/icones/bota.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.TPwCGFbchPhikOsM",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!JGy63ZfjuDQ0WdsB.cWrulFchX7cxTojA"
+  },
+  {
+   "_id": "5f1buKhuUdsyvcvL",
+   "type": "document",
+   "name": "Clogs of Comedy",
+   "img": "modules/eem-patreon/assets/icones/teatro.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.pVyf1iB8jewlbQhX",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!JGy63ZfjuDQ0WdsB.5f1buKhuUdsyvcvL"
+  },
+  {
+   "_id": "p8bSJvMUjX10Wl96",
+   "type": "document",
+   "name": "The Twinkletoes",
+   "img": "modules/eem-patreon/assets/icones/bota.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.XTSCFtoMdhDvHhep",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!JGy63ZfjuDQ0WdsB.p8bSJvMUjX10Wl96"
+  },
+  {
+   "_id": "RA8AqdQOOODcChw2",
+   "type": "document",
+   "name": "Imp-Winged Boots",
+   "img": "modules/eem-patreon/assets/icones/asa_morcego.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.BrHjUjCcj2fRoob6",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!JGy63ZfjuDQ0WdsB.RA8AqdQOOODcChw2"
+  },
+  {
+   "_id": "INKEPhstC7eplj5c",
+   "type": "document",
+   "name": "Solomun's Scalers",
+   "img": "modules/eem-patreon/assets/icones/bota.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.YoDM8GFBb62xSOnM",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!JGy63ZfjuDQ0WdsB.INKEPhstC7eplj5c"
+  },
+  {
+   "_id": "CU7MByxoWMDJwGST",
+   "type": "document",
+   "name": "Spritely Sandals",
+   "img": "modules/eem-patreon/assets/icones/bota.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.ueuNgW8v1CXliIQM",
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!JGy63ZfjuDQ0WdsB.CU7MByxoWMDJwGST"
+  },
+  {
+   "_id": "ftZieEJQUUZ36Kzr",
+   "type": "document",
+   "name": "The Yowling Dogs",
+   "img": "modules/eem-patreon/assets/icones/cachorro.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.KtZKccinoQVG8GR8",
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!JGy63ZfjuDQ0WdsB.ftZieEJQUUZ36Kzr"
+  }
+ ],
+ "formula": "1d12",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "NbkiDKvSXwRE3e1J",
+ "sort": 10,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!JGy63ZfjuDQ0WdsB"
+}

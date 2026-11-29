@@ -1,0 +1,55 @@
+{
+ "_id": "FaVCy01AM8JfzohA",
+ "name": "Collar of the Warden",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/armadura.svg",
+ "folder": "wojkdbh3UpisdZx8",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armaduras de Peito (Pesada)</p><p>Concede +2 de Bloqueio. Uma vez por Combate, convoque os espíritos da armadura para Bloquear [[/r 1d12]] de Pavor contra quem usa ou contra um aliado em distância Curta ou Média.</p><blockquote class=\"eem-im-historia\"><p><em>Um gorjal de prata brilhante impregnado com os espíritos de todos que o usaram antes.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 3,
+  "usage": "",
+  "traitType": "armorHeavy",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Collar of the Warden",
+   "magico": true,
+   "im": {
+    "n": 69,
+    "tipo": "Chest Armor",
+    "dx": 5,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "combate",
+    "rolar": [
+     {
+      "rotulo": "Pavor",
+      "formula": "1d12",
+      "tipo": "pavor"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 69,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!FaVCy01AM8JfzohA"
+}

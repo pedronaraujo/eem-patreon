@@ -1,0 +1,100 @@
+{
+ "_id": "y5lYteUfn4vjvlry",
+ "name": "Vestments of Larbie's Make",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/roupa.svg",
+ "folder": "9lpRNXR0fz7ixHT0",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Túnicas e Camisas</p><p>Concede +10 Espaços de Inventário. Os bolsos mágicos escondem itens do tamanho de um pernil assado.</p><blockquote class=\"eem-im-historia\"><p><em>O gnomo Larbie Flabishum era um gambiarreiro famoso que sempre precisava de mais espaço nos bolsos para suas geringonças e bugigangas.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [
+  {
+   "_id": "89KR73YOZh6VuMzp",
+   "name": "Vestments of Larbie's Make",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.inventory.max",
+      "type": "add",
+      "value": "10",
+      "priority": null,
+      "phase": "initial"
+     }
+    ]
+   },
+   "disabled": false,
+   "start": null,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "transfer": true,
+   "statuses": [],
+   "showIcon": 1,
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!items.effects!y5lYteUfn4vjvlry.89KR73YOZh6VuMzp"
+  }
+ ],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Vestments of Larbie's Make",
+   "magico": true,
+   "im": {
+    "n": 269,
+    "tipo": "Robes & Shirts",
+    "dx": 11,
+    "amaldicoado": false
+   },
+   "auto": {
+    "efeitos": [
+     {
+      "key": "system.inventory.max",
+      "type": "add",
+      "value": 10
+     }
+    ]
+   }
+  }
+ },
+ "sort": 269,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!y5lYteUfn4vjvlry"
+}

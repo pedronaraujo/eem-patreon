@@ -1,0 +1,45 @@
+{
+ "_id": "vSi6tK7zBinPfnuK",
+ "name": "Eladoria’s Cape",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/capa.svg",
+ "folder": "0MJBCIus4wGVWe75",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Capas e Mantos</p><p>Concede Vantagem em Natação. 10 Cargas. Ganhe a capacidade de respirar na água por 1 dia.</p><blockquote class=\"eem-im-historia\"><p><em>Uma capa verde-mar resplandecente, bordada com o brasão do peixe verde de Ryloch. A capa da Princesa Eladoria foi relíquia da casa nobre de Ryloch por séculos, antes do cataclismo.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Eladoria’s Cape",
+   "magico": true,
+   "im": {
+    "n": 85,
+    "tipo": "Cloaks & Capes",
+    "dx": 1,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 85,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!vSi6tK7zBinPfnuK"
+}

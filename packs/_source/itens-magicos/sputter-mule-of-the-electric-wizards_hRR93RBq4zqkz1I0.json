@@ -1,0 +1,45 @@
+{
+ "_id": "hRR93RBq4zqkz1I0",
+ "name": "Sputter-Mule of the Electric Wizards",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/cajado.svg",
+ "folder": "QmL7sr0079tdRYMV",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Mascotes e Personalidades</p><p>+20 de Inventário. Consome lixo e restos em vez de combustível. Esta antiga mula-motor é ágil como um bode montanhês e segue o dono para qualquer lugar.</p><blockquote class=\"eem-im-historia\"><p><em>Uma mula-motor de latão cintilante, regulada com perfeição. Esta invenção de mestre foi criada pelos Magos Elétricos de Shrym há eras, mas é de qualidade tão alta que as engrenagens ronronam no tempo certo e não tem um arranhão sequer.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": "",
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Sputter-Mule of the Electric Wizards",
+   "magico": true,
+   "im": {
+    "n": 220,
+    "tipo": "Pets & Personalities",
+    "dx": 4,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 220,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!hRR93RBq4zqkz1I0"
+}

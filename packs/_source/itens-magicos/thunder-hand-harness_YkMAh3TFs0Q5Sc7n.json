@@ -1,0 +1,54 @@
+{
+ "_id": "YkMAh3TFs0Q5Sc7n",
+ "name": "Thunder Hand Harness",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/armadura.svg",
+ "folder": "wojkdbh3UpisdZx8",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armaduras de Peito (Média)</p><p>Indestrutível. Acertos críticos contra quem usa causam [[/r 1d6]] de Pavor a quem atacou, na forma de um trovão crepitante.</p><blockquote class=\"eem-im-historia\"><p><em>Batizada em homenagem ao matador de dragões anão Thurgol da Mão Trovejante, esta cota de escamas cintilante está carregada com a força de um raio para afastar os adversários mais perigosos.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "armorMedium",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Thunder Hand Harness",
+   "magico": true,
+   "im": {
+    "n": 75,
+    "tipo": "Chest Armor",
+    "dx": 11,
+    "amaldicoado": false
+   },
+   "auto": {
+    "rolar": [
+     {
+      "rotulo": "Pavor",
+      "formula": "1d6",
+      "tipo": "pavor"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 75,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!YkMAh3TFs0Q5Sc7n"
+}

@@ -1,0 +1,45 @@
+{
+ "_id": "kmaNfI11SsC1ifkz",
+ "name": "Gong of the Dead",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/tambor.svg",
+ "folder": "hmDL2fs7tOj42Pkp",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Instrumentos Musicais</p><p>3 Cargas. Use 1 Carga para invocar [[/r 1d6]] esqueletos, que chegam ao local em [[/r 1d6]] dias. Os esqueletos (Ataque +0, Defesa -1, Coragem 5, Pavor [[/r 1d8]]) lutam até a morte e trabalham dia e noite conforme o comando.</p><blockquote class=\"eem-im-historia\"><p><em>Um feiticeiro, com inveja do poder do Rei Sombrio, forjou este gongo para roubar os lacaios esqueletos do senhor das trevas.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "tool",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Gong of the Dead",
+   "magico": true,
+   "im": {
+    "n": 207,
+    "tipo": "Musical Instruments",
+    "dx": 1,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 207,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!kmaNfI11SsC1ifkz"
+}

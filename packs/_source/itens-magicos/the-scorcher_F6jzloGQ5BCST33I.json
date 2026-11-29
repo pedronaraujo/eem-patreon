@@ -1,0 +1,48 @@
+{
+ "_id": "F6jzloGQ5BCST33I",
+ "name": "The Scorcher",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/chicote.svg",
+ "folder": "BT01bwUOKCiL4RBo",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armas Flexíveis</p><p>Concede +1 de Pavor. Uma vez por sessão, quem empunha pode manter um bicho afastado por uma rodada. 1 Carga. Use 1 Carga para domar um bicho ou criatura bestial.</p><blockquote class=\"eem-im-historia\"><p><em>Um chicote em chamas usado para domar uma mantícora voraz chamada Racksorrow, que aterrorizava a cidade de Kril.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "flexible",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "The Scorcher",
+   "magico": true,
+   "im": {
+    "n": 104,
+    "tipo": "Flexible Weapons",
+    "dx": 2,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 104,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!F6jzloGQ5BCST33I"
+}

@@ -1,0 +1,221 @@
+{
+ "_id": "JMisDbKeJSIwyT3y",
+ "name": "Itens Mágicos: Armas de Impacto (1d12)",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "8TciywLu0p2dIoGu",
+   "type": "document",
+   "name": "Gauntlets of the Minotaur",
+   "img": "modules/eem-patreon/assets/icones/armadura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.CfW7b3OehGSIFCBf",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!JMisDbKeJSIwyT3y.8TciywLu0p2dIoGu"
+  },
+  {
+   "_id": "FCE95oWS9onhQITv",
+   "type": "document",
+   "name": "Flail of the Frog Prince",
+   "img": "modules/eem-patreon/assets/icones/chicote.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.0QRB1f8zz2T1oaZU",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!JMisDbKeJSIwyT3y.FCE95oWS9onhQITv"
+  },
+  {
+   "_id": "LL1gayKxq7HwxxZQ",
+   "type": "document",
+   "name": "Elfin Staff of Swarming Ants",
+   "img": "modules/eem-patreon/assets/icones/martelo_guerra.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.kTjx0BbVCWnLnLA0",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!JMisDbKeJSIwyT3y.LL1gayKxq7HwxxZQ"
+  },
+  {
+   "_id": "JvwtfLAjJ1eKZeN5",
+   "type": "document",
+   "name": "The Bear Club",
+   "img": "modules/eem-patreon/assets/icones/martelo_guerra.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.wtgBDJKqdZYn7oxo",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!JMisDbKeJSIwyT3y.JvwtfLAjJ1eKZeN5"
+  },
+  {
+   "_id": "A7EDzjELgqfG9PdS",
+   "type": "document",
+   "name": "Brownie's Morning Star",
+   "img": "modules/eem-patreon/assets/icones/martelo_guerra.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Q3Bfqj8ckiBkmhFH",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!JMisDbKeJSIwyT3y.A7EDzjELgqfG9PdS"
+  },
+  {
+   "_id": "Kt0lwrH4L51ztz1R",
+   "type": "document",
+   "name": "Mallet of Kargamak",
+   "img": "modules/eem-patreon/assets/icones/martelo.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.z8OFjYE2RxNvpiaB",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!JMisDbKeJSIwyT3y.Kt0lwrH4L51ztz1R"
+  },
+  {
+   "_id": "kG9KqgLiHj7wrEv2",
+   "type": "document",
+   "name": "Brigand's Ball and Chain",
+   "img": "modules/eem-patreon/assets/icones/martelo_guerra.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.jtM2AL5MFrVbO0fQ",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!JMisDbKeJSIwyT3y.kG9KqgLiHj7wrEv2"
+  },
+  {
+   "_id": "Sb8RQJlf7P8xsHl6",
+   "type": "document",
+   "name": "Staff of Corridors",
+   "img": "modules/eem-patreon/assets/icones/martelo_guerra.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.7RQs6L2fdMXqJWCm",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!JMisDbKeJSIwyT3y.Sb8RQJlf7P8xsHl6"
+  },
+  {
+   "_id": "LQWW5l8P9v7XsK23",
+   "type": "document",
+   "name": "The Night Watchman",
+   "img": "modules/eem-patreon/assets/icones/martelo_guerra.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.VEN2sF4PLI4PE91X",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!JMisDbKeJSIwyT3y.LQWW5l8P9v7XsK23"
+  },
+  {
+   "_id": "Svcb7k4qwPaTXPwc",
+   "type": "document",
+   "name": "Windywhirl",
+   "img": "modules/eem-patreon/assets/icones/martelo_guerra.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.jSaW5uXWQEB83cxM",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!JMisDbKeJSIwyT3y.Svcb7k4qwPaTXPwc"
+  },
+  {
+   "_id": "lkCvZV4fa7bf9nXw",
+   "type": "document",
+   "name": "Winged Staff of Hamarung",
+   "img": "modules/eem-patreon/assets/icones/martelo_guerra.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.aelFJ6kK3cvwrIkB",
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!JMisDbKeJSIwyT3y.lkCvZV4fa7bf9nXw"
+  },
+  {
+   "_id": "3LtSlMZLFFTeLOGw",
+   "type": "document",
+   "name": "Pommel of the Lion",
+   "img": "modules/eem-patreon/assets/icones/martelo_guerra.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.BVmZfPXsOF9z6wU3",
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!JMisDbKeJSIwyT3y.3LtSlMZLFFTeLOGw"
+  }
+ ],
+ "formula": "1d12",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "NbkiDKvSXwRE3e1J",
+ "sort": 7,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!JMisDbKeJSIwyT3y"
+}

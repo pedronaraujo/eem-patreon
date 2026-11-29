@@ -1,0 +1,48 @@
+{
+ "_id": "K8lLZARnkyHivjLL",
+ "name": "Orim’s Battlecoat",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/espadas_cruzadas.svg",
+ "folder": "wojkdbh3UpisdZx8",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armaduras de Peito (Pesada)</p><p>Concede +2 de Coragem. Uma vez por Combate, bloqueie um projétil à distância e faça um Contra-ataque para jogá-lo de volta no alvo.</p><blockquote class=\"eem-im-historia\"><p><em>Orim, o Malandro, era famoso entre os seus pela incrível rapidez de reflexos. Mas o segredo não era agilidade. Era um gibão encantado, que ele ganhou depois de roubar o tesouro mais valioso de um mago: o coração enfeitiçado dele.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 3,
+  "usage": "",
+  "traitType": "armorHeavy",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Orim’s Battlecoat",
+   "magico": true,
+   "im": {
+    "n": 66,
+    "tipo": "Chest Armor",
+    "dx": 2,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "combate"
+   }
+  }
+ },
+ "sort": 66,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!K8lLZARnkyHivjLL"
+}

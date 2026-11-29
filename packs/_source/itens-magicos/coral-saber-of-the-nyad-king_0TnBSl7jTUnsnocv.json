@@ -1,0 +1,48 @@
+{
+ "_id": "0TnBSl7jTUnsnocv",
+ "name": "Coral Saber of the Nyad King",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/espada.svg",
+ "folder": "W37Zq3jKnBUlAdHs",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armas Cortantes</p><p>Uma vez por sessão, pode lançar uma onda poderosa de água. Em Combate, todos os Capangas e Brutos de tamanho Grande ou menor em distância Curta e Média ficam PROSTRADOS e são levados pela correnteza.</p><blockquote class=\"eem-im-historia\"><p><em>Sabres de Coral são as armas laterais finamente trabalhadas dos nyads honrados nos reinos submersos. Muito raros, e o do Rei é mais raro ainda!</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "bladed",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Coral Saber of the Nyad King",
+   "magico": true,
+   "im": {
+    "n": 45,
+    "tipo": "Bladed Weapons",
+    "dx": 13,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 45,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!0TnBSl7jTUnsnocv"
+}

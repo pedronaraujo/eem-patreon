@@ -1,0 +1,48 @@
+{
+ "_id": "bE6IB8zCXjcgIMX7",
+ "name": "Lock of the Lone Warrior",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/cadeado.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>Uma vez por sessão, some +1 a um Teste de Perícia de Ímpeto ou Vigor depois de rolado.</p><blockquote class=\"eem-im-historia\"><p><em>A trança escura de um guerreiro desconhecido de grande mérito. Às vezes, memórias são bem mais poderosas que magia.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Lock of the Lone Warrior",
+   "magico": true,
+   "im": {
+    "n": 378,
+    "tipo": "Trinkets",
+    "dx": 58,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 378,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!bE6IB8zCXjcgIMX7"
+}

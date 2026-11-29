@@ -1,0 +1,49 @@
+{
+ "_id": "ueuNgW8v1CXliIQM",
+ "name": "Spritely Sandals",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/bota.svg",
+ "folder": "Bb8EKPjlg7sguj0i",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Calçados</p><p>Uma vez por sessão, quem usa pode rolar de novo um @SkillCheck[nimbleness]{Teste de Agilidade}.</p><blockquote class=\"eem-im-historia\"><p><em>Estas sandálias brilhantes foram feitas pelos gnomos de Dingledell, onde nada vai mais longe que uma boa história e um bom par de calçados.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Spritely Sandals",
+   "magico": true,
+   "im": {
+    "n": 135,
+    "tipo": "Footwear",
+    "dx": 11,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao",
+    "teste": "nimbleness"
+   }
+  }
+ },
+ "sort": 135,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!ueuNgW8v1CXliIQM"
+}

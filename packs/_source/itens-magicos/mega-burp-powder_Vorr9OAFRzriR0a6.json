@@ -1,0 +1,45 @@
+{
+ "_id": "Vorr9OAFRzriR0a6",
+ "name": "Mega Burp Powder",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/pocao.svg",
+ "folder": "eyB4VNMRcMq2iEe2",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Alquímicos</p><p>Uma pitada deste pó na língua e quem prova arrota com tanta força que pode deslocar até uma tonelada de entulho ou empurrar Adversários em distância Curta [[/r 2d20]] pés para trás.</p><blockquote class=\"eem-im-historia\"><p><em>Uma latinha em forma de disco com um pó verde, azedo e fedorento. Antigos dweorgs desidratavam esta substância para usar como explosivo discreto e limpar entulho de poços de mina.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "alchemical",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Mega Burp Powder",
+   "magico": true,
+   "im": {
+    "n": 5,
+    "tipo": "Alchemicals",
+    "dx": 5,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 5,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!Vorr9OAFRzriR0a6"
+}

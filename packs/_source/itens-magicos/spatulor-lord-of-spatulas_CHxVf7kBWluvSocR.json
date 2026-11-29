@@ -1,0 +1,45 @@
+{
+ "_id": "CHxVf7kBWluvSocR",
+ "name": "Spatulor, Lord of Spatulas",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/chave_inglesa.svg",
+ "folder": "Ijpt343D0DmoeZT2",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Ferramentas</p><p>Esta espátula consciente acredita ser a senhora de todas as espátulas. Concede +1 em Testes de Culinária. Num Teste de Culinária de 1–5, o PJ ainda cozinha um prato decente (alimenta 2 pessoas).</p><blockquote class=\"eem-im-historia\"><p><em>Spatulor morava na despensa de uma famosa chef gnoma que, antes de morrer, deu vida a todos os seus utensílios de cozinha. Nos anos seguintes, Spatulor desenvolveu um delírio de grandeza bem específico.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "tool",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Spatulor, Lord of Spatulas",
+   "magico": true,
+   "im": {
+    "n": 283,
+    "tipo": "Tools",
+    "dx": 3,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 283,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!CHxVf7kBWluvSocR"
+}

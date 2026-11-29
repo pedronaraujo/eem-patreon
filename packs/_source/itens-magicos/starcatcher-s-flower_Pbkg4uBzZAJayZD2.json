@@ -1,0 +1,45 @@
+{
+ "_id": "Pbkg4uBzZAJayZD2",
+ "name": "Starcatcher’s Flower",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/flor.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>Uma flor steorra de vidro vermelho, cintilando com poeira de estrelas. Concede +1 de Coragem. Toda noite ao ar livre, há 1 chance em 6 de a flor pegar os raios de uma estrela cadente. Se pegar, o dono ganha um Ponto de Missão para a sessão.</p><blockquote class=\"eem-im-historia\"><p><em>Nos tempos antigos, dwelfs e magos pegavam estrelas como vaga-lumes, faziam pedidos e se maravilhavam com seu brilho que nunca se apagava.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Starcatcher’s Flower",
+   "magico": true,
+   "im": {
+    "n": 329,
+    "tipo": "Trinkets",
+    "dx": 9,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 329,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!Pbkg4uBzZAJayZD2"
+}

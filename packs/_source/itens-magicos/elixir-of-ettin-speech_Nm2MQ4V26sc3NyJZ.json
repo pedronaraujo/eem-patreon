@@ -1,0 +1,45 @@
+{
+ "_id": "Nm2MQ4V26sc3NyJZ",
+ "name": "Elixir of Ettin Speech",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/pocao.svg",
+ "folder": "eyB4VNMRcMq2iEe2",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Alquímicos</p><p>Beba para aprender para sempre a língua dos ettins e ganhar Vantagem ao Negociar com ettins. Dado de Uso [[/r 1d6]].</p><blockquote class=\"eem-im-historia\"><p><em>Ettins são rabugentos e difíceis de convencer, a não ser que você fale a língua deles.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "d6",
+  "traitType": "alchemical",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Elixir of Ettin Speech",
+   "magico": true,
+   "im": {
+    "n": 14,
+    "tipo": "Alchemicals",
+    "dx": 14,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 14,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!Nm2MQ4V26sc3NyJZ"
+}

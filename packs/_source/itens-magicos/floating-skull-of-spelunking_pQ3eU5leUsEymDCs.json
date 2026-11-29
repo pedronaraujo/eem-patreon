@@ -1,0 +1,45 @@
+{
+ "_id": "pQ3eU5leUsEymDCs",
+ "name": "Floating Skull of Spelunking",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/caveira.svg",
+ "folder": "QmL7sr0079tdRYMV",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Mascotes e Personalidades</p><p>Esta caveira espectral de voz rouca pode ser mandada para explorar à frente, mas só funciona no subterrâneo ou na escuridão.</p><blockquote class=\"eem-im-historia\"><p><em>A caveira fantasmagórica do falecido mineiro Nicodel Kavish foi a única coisa que sobrou depois do desastre da Mina de Helgroathe.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Floating Skull of Spelunking",
+   "magico": true,
+   "im": {
+    "n": 236,
+    "tipo": "Pets & Personalities",
+    "dx": 20,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 236,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!pQ3eU5leUsEymDCs"
+}

@@ -1,0 +1,54 @@
+{
+ "_id": "JUiRk3iVN6N3WHx0",
+ "name": "Angry Manacles",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/raiva.svg",
+ "folder": "Ijpt343D0DmoeZT2",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Ferramentas</p><p>Se quem usa tentar fugir, as algemas o mordem, causando [[/r 1d8]] de Pavor.</p><blockquote class=\"eem-im-historia\"><p><em>Reservadas só para os criminosos mais notórios das masmorras úmidas da Velha Munch.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "tool",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Angry Manacles",
+   "magico": true,
+   "im": {
+    "n": 302,
+    "tipo": "Tools",
+    "dx": 22,
+    "amaldicoado": false
+   },
+   "auto": {
+    "rolar": [
+     {
+      "rotulo": "Pavor",
+      "formula": "1d8",
+      "tipo": "pavor"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 302,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!JUiRk3iVN6N3WHx0"
+}

@@ -1,0 +1,45 @@
+{
+ "_id": "SMJaS9rtbD2azREK",
+ "name": "The Salt Shaker",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/bota.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>Dado de Uso [[/r 1d20]]. Sacuda o sal e escolha uma: 1: tenha sucesso com resultado 12 num Teste de Culinária. 2: deixe <a class=\"eem-cond\" data-eem-condicao=\"blinded\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> CEGO</a> um alvo em distância Curta. 3: PARALISE uma criatura ou bicho gosmento, ou neutralize um rastejante gosmento.</p><blockquote class=\"eem-im-historia\"><p><em>Um saleiro enorme entalhado numa cabaça. Pertenceu a um ogro chamado Porga, o Chef, que adorava cozinhar os convidados do jantar, para surpresa deles.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "d20",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "The Salt Shaker",
+   "magico": true,
+   "im": {
+    "n": 326,
+    "tipo": "Trinkets",
+    "dx": 6,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 326,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!SMJaS9rtbD2azREK"
+}

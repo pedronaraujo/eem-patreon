@@ -1,0 +1,49 @@
+{
+ "_id": "23xHrUuZoV9F9llA",
+ "name": "Gargantua Grips",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/punho.svg",
+ "folder": "FsF9GPN5ydKYjfjW",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Luvas</p><p>Concede +1 em Potência. @SkillCheck[might]{Teste de Potência}: uma vez por sessão, entorte barras, levante portões ou force uma porta.</p><blockquote class=\"eem-im-historia\"><p><em>Levando o nome de quem as criou, estas luvas vermelhas aveludadas são encantadas com a capacidade de ligar pensamentos por movimentos secretos das mãos.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Gargantua Grips",
+   "magico": true,
+   "im": {
+    "n": 140,
+    "tipo": "Gloves",
+    "dx": 4,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao",
+    "teste": "might"
+   }
+  }
+ },
+ "sort": 140,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!23xHrUuZoV9F9llA"
+}

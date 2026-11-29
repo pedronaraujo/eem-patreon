@@ -1,0 +1,45 @@
+{
+ "_id": "RjQt4ciS9FXZrjFc",
+ "name": "Dog of Rengwere",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/cachorro.svg",
+ "folder": "QmL7sr0079tdRYMV",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Mascotes e Personalidades</p><p>Quando o dono sofre um Acerto corpo a corpo ou fica <a class=\"eem-cond\" data-eem-condicao=\"unconscious\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> INCONSCIENTE</a>, o cão ataca o Adversário (Ataque +1, Defesa +1, Pavor [[/r 1d6]], Coragem 10). Quando Derrotado, o cão não ataca pelo resto da sessão.</p><blockquote class=\"eem-im-historia\"><p><em>Um bom menino. Este galgo-lobo cinzento, peludo e ferozmente leal era o companheiro de um Batedor Felmog que morreu há pouco. A coleira preta com espinhos diz: &quot;Confiança - Coragem - Bravura&quot;</em></p></blockquote>",
+  "collapsed": true,
+  "slots": "",
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Dog of Rengwere",
+   "magico": true,
+   "im": {
+    "n": 217,
+    "tipo": "Pets & Personalities",
+    "dx": 1,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 217,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!RjQt4ciS9FXZrjFc"
+}

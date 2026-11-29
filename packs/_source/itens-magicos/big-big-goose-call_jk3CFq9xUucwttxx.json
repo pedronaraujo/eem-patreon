@@ -1,0 +1,45 @@
+{
+ "_id": "jk3CFq9xUucwttxx",
+ "name": "Big, Big Goose Call",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/pedra.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>1 Carga. Use 1 Carga para invocar um HUMONGANSO selvagem. Quem chama, que se cuide.</p><blockquote class=\"eem-im-historia\"><p><em>Mais ou menos do tamanho de uma tuba, este enorme chamariz de pássaro foi entalhado em wurlwood por um gnomo preservacionista para afastar os humongansos de cidades e aldeias. Mas, durante a primeira invasão goblin de Dingledell, foi usado para achatar um acampamento do exército.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Big, Big Goose Call",
+   "magico": true,
+   "im": {
+    "n": 349,
+    "tipo": "Trinkets",
+    "dx": 29,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 349,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!jk3CFq9xUucwttxx"
+}

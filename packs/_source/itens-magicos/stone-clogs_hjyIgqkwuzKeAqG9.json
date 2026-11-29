@@ -1,0 +1,45 @@
+{
+ "_id": "hjyIgqkwuzKeAqG9",
+ "name": "Stone Clogs",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/cinzel.svg",
+ "folder": "Bb8EKPjlg7sguj0i",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Calçados</p><p>5 Cargas. Use 1 Carga para não ser arremessado, jogado ou movido de qualquer jeito, por qualquer força, natural ou mágica.</p><blockquote class=\"eem-im-historia\"><p><em>Guerreiros anões mão-de-pedra costumavam usar estes calçados mágicos para desafiar inimigos muito maiores que eles. Restam só alguns pares em toda a Terra de Eem.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 3,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Stone Clogs",
+   "magico": true,
+   "im": {
+    "n": 128,
+    "tipo": "Footwear",
+    "dx": 4,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 128,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!hjyIgqkwuzKeAqG9"
+}

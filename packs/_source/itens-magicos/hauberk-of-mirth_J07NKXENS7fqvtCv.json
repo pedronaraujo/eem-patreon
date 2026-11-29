@@ -1,0 +1,45 @@
+{
+ "_id": "J07NKXENS7fqvtCv",
+ "name": "Hauberk of Mirth",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/armadura.svg",
+ "folder": "wojkdbh3UpisdZx8",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armaduras de Peito (Média)</p><p>Concede a quem usa e a cada aliado em distância Curta +5 de Coragem no início de qualquer Combate.</p><blockquote class=\"eem-im-historia\"><p><em>Uma cota de malha prismática e brilhante forjada na cidade gnoma de Mirth.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "armorMedium",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Hauberk of Mirth",
+   "magico": true,
+   "im": {
+    "n": 77,
+    "tipo": "Chest Armor",
+    "dx": 13,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 77,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!J07NKXENS7fqvtCv"
+}

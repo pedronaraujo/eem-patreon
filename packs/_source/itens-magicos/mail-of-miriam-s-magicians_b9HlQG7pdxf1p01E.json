@@ -1,0 +1,45 @@
+{
+ "_id": "b9HlQG7pdxf1p01E",
+ "name": "Mail of Miriam's Magicians",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/armadura.svg",
+ "folder": "wojkdbh3UpisdZx8",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armaduras de Peito (Média)</p><p>Concede -1 de Defesa contra magia, maldições e ataques à distância. 2 Cargas. Use 1 Carga para lançar um feitiço aleatório.</p><blockquote class=\"eem-im-historia\"><p><em>Esta cota de anéis azul e cintilante é extremamente leve, mas firme. Traz o símbolo da Estrela e da Chama de Epoli e equipava uma tropa de elite conhecida como os Magos de Miriam.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "armorMedium",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Mail of Miriam's Magicians",
+   "magico": true,
+   "im": {
+    "n": 74,
+    "tipo": "Chest Armor",
+    "dx": 10,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 74,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!b9HlQG7pdxf1p01E"
+}

@@ -1,0 +1,54 @@
+{
+ "_id": "6jWDkBm6ZTe3bJDi",
+ "name": "Flaming Decanter",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/objeto_estranho.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>5 Cargas. Use 1 Carga para transformar qualquer líquido puro em óleo de fogo incendiário. Ataque: jogue o decantador num alvo em distância Média. O alvo e qualquer um em distância Curta dele sofrem [[/r 2d6]] de Pavor. [[/r 1d4]] Cargas se recuperam enchendo o decantador com magma.</p><blockquote class=\"eem-im-historia\"><p><em>Quem não é nativo das Subterras sabe que, se tem uma coisa de que você precisa para sobreviver, é fogo. Este decantador goblin transmutador garante que qualquer andarilho tenha bastante óleo de fogo para causar caos e destruição.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Flaming Decanter",
+   "magico": true,
+   "im": {
+    "n": 363,
+    "tipo": "Trinkets",
+    "dx": 43,
+    "amaldicoado": false
+   },
+   "auto": {
+    "rolar": [
+     {
+      "rotulo": "Pavor",
+      "formula": "2d6",
+      "tipo": "pavor"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 363,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!6jWDkBm6ZTe3bJDi"
+}

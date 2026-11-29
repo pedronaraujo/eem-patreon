@@ -1,0 +1,45 @@
+{
+ "_id": "5dVTKNl4mUEyLS7Y",
+ "name": "Potato of Storms",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/nuvem_tempo.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>Replantada na terra, invoca uma tempestade de chuva tremenda que inunda um Grupo de Hexágonos inteiro. 1 Uso.</p><blockquote class=\"eem-im-historia\"><p><em>Uma batata lendária cultivada pelo fazendeiro gnomo W. Oldrip Nobb para salvar o povoado de Buttonhollow da seca e da fome. Há uma estátua do gnomo ao lado do moinho da cidade.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Potato of Storms",
+   "magico": true,
+   "im": {
+    "n": 395,
+    "tipo": "Trinkets",
+    "dx": 75,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 395,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!5dVTKNl4mUEyLS7Y"
+}

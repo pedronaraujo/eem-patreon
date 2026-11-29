@@ -1,0 +1,45 @@
+{
+ "_id": "hXzrsOHOr5jpNOCT",
+ "name": "Homunculus Cookies",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/panela.svg",
+ "folder": "ADigyVEs42Vcdlk0",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Comidas e Bebidas</p><p>Ao comer, estes biscoitos em forma de gente conjuram um HOMÚNCULO de 1,2 metro e corpo atarracado. O homúnculo obedece ao dono e luta em Combate (Ataque +1, Defesa +0, Coragem 8, Pavor [[/r 1d10]]); dura pelo resto da sessão ou até ser destruído, quando explode numa pilha de migalhas.</p><blockquote class=\"eem-im-historia\"><p><em>Uma padeira gnoma fazia estes biscoitos saborosos para suas excursões pela Floresta Grimly e pela Corrida da Rota do Meio, que podiam ficar bem perigosas sem proteção.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "consumable",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Homunculus Cookies",
+   "magico": true,
+   "im": {
+    "n": 116,
+    "tipo": "Food & Drink",
+    "dx": 4,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 116,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!hXzrsOHOr5jpNOCT"
+}

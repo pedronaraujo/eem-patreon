@@ -1,0 +1,45 @@
+{
+ "_id": "0hLNq96NijsoXqJf",
+ "name": "Beacon of the Starless Midnight",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/sol.svg",
+ "folder": "Ijpt343D0DmoeZT2",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Ferramentas</p><p>Uma engenhoca cúbica que lança um sinal de luz para o céu noturno. Qualquer um procurando o sinal consegue encontrar quem usa.</p><blockquote class=\"eem-im-historia\"><p><em>Criado em tempos antigos para ajudar os cavaleiros de missão que se perdiam em Quagmash.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "tool",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Beacon of the Starless Midnight",
+   "magico": true,
+   "im": {
+    "n": 316,
+    "tipo": "Tools",
+    "dx": 36,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 316,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!0hLNq96NijsoXqJf"
+}

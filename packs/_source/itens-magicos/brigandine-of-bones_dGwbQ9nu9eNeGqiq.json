@@ -1,0 +1,45 @@
+{
+ "_id": "dGwbQ9nu9eNeGqiq",
+ "name": "Brigandine of Bones",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/armadura.svg",
+ "folder": "wojkdbh3UpisdZx8",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armaduras de Peito (Média)</p><p>Acertos Críticos de Adversários Mortos-vivos contam como Acertos normais.</p><blockquote class=\"eem-im-historia\"><p><em>Feita com esqueletos de gente dos povos, esta armadura foi encantada por um necromante chamado Arvak, que se achava rival do Rei Sombrio. Segundo a história, existe uma segunda armadura destas.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "armorMedium",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Brigandine of Bones",
+   "magico": true,
+   "im": {
+    "n": 72,
+    "tipo": "Chest Armor",
+    "dx": 8,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 72,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!dGwbQ9nu9eNeGqiq"
+}

@@ -1,0 +1,45 @@
+{
+ "_id": "v6NRitTNf3B0BrtC",
+ "name": "Spetum of the Tower Guard",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/lanca.svg",
+ "folder": "sx6zeppyLZIM16fP",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armas de Haste</p><p>Quem empunha pode Contra-atacar toda vez que sofrer um Acerto.</p><blockquote class=\"eem-im-historia\"><p><em>Um soldado sem nome usou este spetum enferrujado para impedir que uma legião de esqueletos entrasse na torre da Imperatriz durante a Queda de Epoli.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 3,
+  "usage": "",
+  "traitType": "polearm",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Spetum of the Tower Guard",
+   "magico": true,
+   "im": {
+    "n": 240,
+    "tipo": "Polearms",
+    "dx": 4,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 240,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!v6NRitTNf3B0BrtC"
+}

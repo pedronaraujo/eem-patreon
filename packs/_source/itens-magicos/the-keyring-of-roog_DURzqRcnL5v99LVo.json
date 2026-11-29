@@ -1,0 +1,49 @@
+{
+ "_id": "DURzqRcnL5v99LVo",
+ "name": "The Keyring of Roog",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/chave_inglesa.svg",
+ "folder": "Ijpt343D0DmoeZT2",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Ferramentas</p><p>Uma vez por sessão, abra uma porta trancada (@SkillCheck[tinker]{Teste de Gambiarra} se estiver trancada por magia). Se a porta estiver trancada com um enigma, o chaveiro dá uma dica.</p><blockquote class=\"eem-im-historia\"><p><em>Feito por um dos Magos Elétricos mais prolíficos de Shrym, esta chave-motor muda de forma na hora para se alinhar com os pinos de qualquer fechadura.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "tool",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "The Keyring of Roog",
+   "magico": true,
+   "im": {
+    "n": 299,
+    "tipo": "Tools",
+    "dx": 19,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao",
+    "teste": "tinker"
+   }
+  }
+ },
+ "sort": 299,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!DURzqRcnL5v99LVo"
+}

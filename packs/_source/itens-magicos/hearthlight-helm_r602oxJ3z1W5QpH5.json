@@ -1,0 +1,55 @@
+{
+ "_id": "r602oxJ3z1W5QpH5",
+ "name": "Hearthlight Helm",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/coracao.svg",
+ "folder": "0VZHbE27XDuMpeC1",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Chapéus e Elmos</p><p>Uma vez por sessão, fora de Conflito, quem usa pode curar [[/r 1d6]] de Coragem.</p><blockquote class=\"eem-im-historia\"><p><em>A lenda fala de espíritos bondosos que encantavam o equipamento de aventureiros cansados, longe de casa, na Noite do Lar. Este elmo é a prova da lenda. Usá-lo é como dar um abraço quentinho no cérebro.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Hearthlight Helm",
+   "magico": true,
+   "im": {
+    "n": 157,
+    "tipo": "Headwear",
+    "dx": 9,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao",
+    "rolar": [
+     {
+      "rotulo": "Cura",
+      "formula": "1d6",
+      "tipo": "cura"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 157,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!r602oxJ3z1W5QpH5"
+}

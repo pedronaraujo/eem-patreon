@@ -1,0 +1,48 @@
+{
+ "_id": "fwCxBYHUvjytrVQu",
+ "name": "Elastica’s Mallet",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/martelo.svg",
+ "folder": "Ijpt343D0DmoeZT2",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Ferramentas</p><p>Uma vez por sessão, quebre um item ou objeto não mágico em seus materiais básicos (de acordo com o número de Espaços).</p><blockquote class=\"eem-im-historia\"><p><em>Um martelo macio e borrachudo, cômico de empunhar, mas poderoso quando usado para o fim certo. Foi criado pela maga Elastica, a Ágil.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 3,
+  "usage": "",
+  "traitType": "tool",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Elastica’s Mallet",
+   "magico": true,
+   "im": {
+    "n": 289,
+    "tipo": "Tools",
+    "dx": 9,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 289,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!fwCxBYHUvjytrVQu"
+}

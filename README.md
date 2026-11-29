@@ -53,3 +53,9 @@ python3 tools/extrair_arte.py <pasta-dos-pdfs>   # arte das classes e povos
 ```
 
 Os textos ficam em `dados/` (YAML). Cada item tem um bloco `auto` que descreve a automação (uso, teste, rolagens, condições, efeitos, tabelas). Itens sem `auto` recebem uma automação inferida do texto.
+
+## Itens Mágicos
+
+O compêndio **Patreon: Itens Mágicos** traz os 400 itens do Magic Item Compendium (nomes no original, propriedades e histórias em português), em pastas por tipo, com Espaços, Dado de Uso e tipo de traço do sistema. Na pasta de tabelas **Itens Mágicos** estão a tabela 1d400 e uma tabela por tipo (1dN).
+
+No Painel do Mestre, **Sortear Item Mágico** abre a interface de sorteio: escolha qualquer tipo (1d4 para a centena e 1d100 para o item) ou um tipo específico, inclua ou não os amaldiçoados e a quantidade. Cada resultado pode ir para o chat, ser entregue a um PJ, ser aberto ou rolado de novo. A aba Catálogo permite procurar por nome ou efeito. Pela API: `EemPatreon.abrirItensMagicos()` e `EemPatreon.sortearItemMagico({ tipo, amaldicoados })`.

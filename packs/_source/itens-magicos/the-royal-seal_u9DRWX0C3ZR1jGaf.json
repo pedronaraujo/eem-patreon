@@ -1,0 +1,45 @@
+{
+ "_id": "u9DRWX0C3ZR1jGaf",
+ "name": "The Royal Seal",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/coroa.svg",
+ "folder": "Ijpt343D0DmoeZT2",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Ferramentas</p><p>Esta cera cola dois objetos para sempre. Dado de Uso [[/r 1d6]].</p><blockquote class=\"eem-im-historia\"><p><em>Este simples bastão de cera e selo de bronze foi criado pelo famoso Mago e Bibliotecário Real Asmod, o Brilhante, para lacrar sua biblioteca para sempre e protegê-la de ladrões.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "d6",
+  "traitType": "tool",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "The Royal Seal",
+   "magico": true,
+   "im": {
+    "n": 318,
+    "tipo": "Tools",
+    "dx": 38,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 318,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!u9DRWX0C3ZR1jGaf"
+}

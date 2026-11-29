@@ -1,0 +1,48 @@
+{
+ "_id": "4tf3lqJkqNF7au4k",
+ "name": "Filo Symm, the Welkin Ghost",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/fantasma.svg",
+ "folder": "QmL7sr0079tdRYMV",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Mascotes e Personalidades</p><p>Uma vez por sessão, o espírito de Filo Symm dá informações sobre um assunto de Conhecimento desejado como se tivesse rolado 12.</p><blockquote class=\"eem-im-historia\"><p><em>Filo Symm era um acadêmico welkin, estudioso de arqueologia e história antiga. Mas não tinha nenhuma prática de masmorra de verdade e bateu as botas ao errar o tempo de um pulo sobre um poço escancarado. Lamenta nunca ter terminado sua tese sobre Montes Funerários Antigos dos Bugbears e Sua Relação com Ideações Pós-modernas do Eu na Sociedade Bugbear.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Filo Symm, the Welkin Ghost",
+   "magico": true,
+   "im": {
+    "n": 228,
+    "tipo": "Pets & Personalities",
+    "dx": 12,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 228,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!4tf3lqJkqNF7au4k"
+}

@@ -1,0 +1,49 @@
+{
+ "_id": "3WnCBaphiovn17ff",
+ "name": "Egg of Insight",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/pao.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>Faça uma pergunta ao ovo e sacuda. @SkillCheck[mettle]{Teste de Brio}: num 9+, uma fênix sai do ovo e responde à pergunta com verdade e precisão antes de voar embora para sempre.</p><blockquote class=\"eem-im-historia\"><p><em>Quando os videntes e profetas não sabem o que fazer, sacodem um ovo de fênix e torcem pelo melhor.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Egg of Insight",
+   "magico": true,
+   "im": {
+    "n": 372,
+    "tipo": "Trinkets",
+    "dx": 52,
+    "amaldicoado": false
+   },
+   "auto": {
+    "teste": "mettle",
+    "alvo_min": 9
+   }
+  }
+ },
+ "sort": 372,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!3WnCBaphiovn17ff"
+}

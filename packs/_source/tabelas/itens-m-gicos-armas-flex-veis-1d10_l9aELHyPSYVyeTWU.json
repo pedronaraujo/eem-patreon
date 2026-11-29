@@ -1,0 +1,189 @@
+{
+ "_id": "l9aELHyPSYVyeTWU",
+ "name": "Itens Mágicos: Armas Flexíveis (1d10)",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "ERVEZywSP1CjDdjM",
+   "type": "document",
+   "name": "Talagornia’s Tendril",
+   "img": "modules/eem-patreon/assets/icones/chicote.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.r6FPeyy3rEArjIv6",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!l9aELHyPSYVyeTWU.ERVEZywSP1CjDdjM"
+  },
+  {
+   "_id": "oGrjTS1wSmH5QSdh",
+   "type": "document",
+   "name": "The Scorcher",
+   "img": "modules/eem-patreon/assets/icones/chicote.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.F6jzloGQ5BCST33I",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!l9aELHyPSYVyeTWU.oGrjTS1wSmH5QSdh"
+  },
+  {
+   "_id": "rjZJyA2ZRm638qxi",
+   "type": "document",
+   "name": "Mystical Meteor Hammer",
+   "img": "modules/eem-patreon/assets/icones/chicote.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.PzaAKU05JfmwH6dO",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!l9aELHyPSYVyeTWU.rjZJyA2ZRm638qxi"
+  },
+  {
+   "_id": "IuObvbBoCGaIn4PZ",
+   "type": "document",
+   "name": "Pricklevine",
+   "img": "modules/eem-patreon/assets/icones/chicote.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.nUTLAYLCP5CEU6Jd",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!l9aELHyPSYVyeTWU.IuObvbBoCGaIn4PZ"
+  },
+  {
+   "_id": "W9BcqqwMQXPOWC1e",
+   "type": "document",
+   "name": "Chains of Morja",
+   "img": "modules/eem-patreon/assets/icones/corda.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.C7rSWyI5cJi2bw7f",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!l9aELHyPSYVyeTWU.W9BcqqwMQXPOWC1e"
+  },
+  {
+   "_id": "ExLvySzNgEQsIJSS",
+   "type": "document",
+   "name": "The Scorpion",
+   "img": "modules/eem-patreon/assets/icones/chicote.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.KOgtRtye1WfuE17t",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!l9aELHyPSYVyeTWU.ExLvySzNgEQsIJSS"
+  },
+  {
+   "_id": "OhsX1fl0Jd2CeDhz",
+   "type": "document",
+   "name": "Polar Bolas",
+   "img": "modules/eem-patreon/assets/icones/estilingue.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.bZnIf7S1YP2oQmtK",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!l9aELHyPSYVyeTWU.OhsX1fl0Jd2CeDhz"
+  },
+  {
+   "_id": "j4iZLnVTUj3ALDXn",
+   "type": "document",
+   "name": "Quicksnatch",
+   "img": "modules/eem-patreon/assets/icones/chicote.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.rw4qpDqJ3TemYZ7V",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!l9aELHyPSYVyeTWU.j4iZLnVTUj3ALDXn"
+  },
+  {
+   "_id": "m0O2L1UHA7gRdKDE",
+   "type": "document",
+   "name": "Bolas of Persuasion",
+   "img": "modules/eem-patreon/assets/icones/estilingue.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.aCjQ5OjzSmexdjOz",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!l9aELHyPSYVyeTWU.m0O2L1UHA7gRdKDE"
+  },
+  {
+   "_id": "911usvq7jdYpXjlk",
+   "type": "document",
+   "name": "Expanding Whip",
+   "img": "modules/eem-patreon/assets/icones/chicote.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.0Gpxo8zzNhfSof82",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!l9aELHyPSYVyeTWU.911usvq7jdYpXjlk"
+  }
+ ],
+ "formula": "1d10",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "NbkiDKvSXwRE3e1J",
+ "sort": 5,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!l9aELHyPSYVyeTWU"
+}

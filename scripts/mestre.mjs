@@ -2,6 +2,7 @@
 import { ID, tpl, estado, tabelaPorChave, lerFlag, gravarFlag } from './util.mjs'
 import { zerarUsos, autoDe, usarItem, rolarTabela } from './automacao.mjs'
 import { gerarCovil, pungeonSala, pungeonChave } from './geradores.mjs'
+import { abrirItensMagicos } from './itens-magicos.mjs'
 
 const { ApplicationV2, HandlebarsApplicationMixin, DialogV2 } = foundry.applications.api
 const { renderTemplate } = foundry.applications.handlebars
@@ -9,7 +10,7 @@ const { renderTemplate } = foundry.applications.handlebars
 const RAPIDAS = [
   ['bencaos', 'Bênção', 'fa-hand-sparkles'], ['alquimia', 'Receita Alquímica', 'fa-flask'],
   ['feiticos', 'Feitiço', 'fa-hat-wizard'], ['maldicoes', 'Maldição', 'fa-skull-crossbones'],
-  ['mutacoes', 'Mutação', 'fa-dna'], ['mundano', 'Item Mundano', 'fa-box-open'],
+  ['mutacoes', 'Mutação', 'fa-dna'], ['mundano', 'Item Mundano', 'fa-box-open'], ['itens-magicos', 'Item Mágico', 'fa-gem'],
   ['pnj', 'PNJ Aleatório', 'fa-user'], ['intruso', 'Reação do Intruso', 'fa-person-walking'],
 ]
 
@@ -46,6 +47,7 @@ export class PainelMestre extends HandlebarsApplicationMixin(ApplicationV2) {
       gerarCovil: () => gerarCovil(),
       pungeonSala: () => pungeonSala(),
       pungeonChave: () => pungeonChave(),
+      itensMagicos: () => abrirItensMagicos(),
       abrirDiario: (_e, el) => fromUuid(el.dataset.uuid).then((d) => d?.sheet.render(true)),
     },
   }

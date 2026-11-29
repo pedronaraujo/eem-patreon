@@ -1,0 +1,45 @@
+{
+ "_id": "ViZlR9blWUoaNiqa",
+ "name": "The Juke Socks",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/bota.svg",
+ "folder": "Bb8EKPjlg7sguj0i",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Calçados</p><p>As pegadas de quem usa aparecem ao contrário, e é difícil rastreá-lo (impõe Desvantagem em Testes opostos para rastrear e anula a Atenção Indesejada gerada pelo PJ).</p><blockquote class=\"eem-im-historia\"><p><em>Tão aconchegantes quanto astutas, as Juke Socks eram o acessório favorito da ladra boggle Jeanie, a Finta. Diz a lenda que ela teceu fios da crina de um unicórnio na lã e fez um pedido a uma estrela cadente para conseguir o encantamento.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "The Juke Socks",
+   "magico": true,
+   "im": {
+    "n": 125,
+    "tipo": "Footwear",
+    "dx": 1,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 125,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!ViZlR9blWUoaNiqa"
+}

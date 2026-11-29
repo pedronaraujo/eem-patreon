@@ -1,0 +1,45 @@
+{
+ "_id": "MmKfGO29rsfdnMXd",
+ "name": "Azure Shortbow of Skash",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/arco.svg",
+ "folder": "rfRYxJsf0dwuW3WB",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armas à Distância</p><p>Concede +1 de Pavor. Quem empunha pode fazer Contra-ataques à distância contra Tiros de Raspão.</p><blockquote class=\"eem-im-historia\"><p><em>Sentinelas skash defendem seus refúgios escondidos contra intrusos, empoleiradas em muralhas altas.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "ranged",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Azure Shortbow of Skash",
+   "magico": true,
+   "im": {
+    "n": 248,
+    "tipo": "Ranged Weapons",
+    "dx": 2,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 248,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!MmKfGO29rsfdnMXd"
+}

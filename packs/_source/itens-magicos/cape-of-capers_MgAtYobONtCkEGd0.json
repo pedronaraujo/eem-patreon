@@ -1,0 +1,48 @@
+{
+ "_id": "MgAtYobONtCkEGd0",
+ "name": "Cape of Capers",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/capa.svg",
+ "folder": "0MJBCIus4wGVWe75",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Capas e Mantos</p><p>Concede +1 em Trapaça quando quem usa se passa por outra pessoa. Uma vez por sessão, ganhe Vantagem num Teste durante uma travessura, roubo ou golpe.</p><blockquote class=\"eem-im-historia\"><p><em>O feiticeiro que criou esta capa azul-escura de gola alta roubou as habilidades de um mestre ladrão chamado Reemo, o Hesitante, e impregnou cada fio com as décadas de experiência dele. Reemo, abalado com a súbita mudança de sorte, mudou de vida e virou monge de Ogo.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Cape of Capers",
+   "magico": true,
+   "im": {
+    "n": 86,
+    "tipo": "Cloaks & Capes",
+    "dx": 2,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 86,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!MgAtYobONtCkEGd0"
+}

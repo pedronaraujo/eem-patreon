@@ -1,0 +1,45 @@
+{
+ "_id": "UlmJWB1Lwkcvph1S",
+ "name": "Immovable Long Johns",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/roupa.svg",
+ "folder": "s4lAmFvyGA8CkuGf",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Calças e Perneiras</p><p>Concede +1 de Bloqueio. Quem usa não pode ser tirado do lugar por força física.</p><blockquote class=\"eem-im-historia\"><p><em>Centenas de anos atrás, os lenhadores do Monte Hetch usavam ceroulas como estas para aguentar os ventos fortes e as tempestades de granizo dos picos assustadores.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Immovable Long Johns",
+   "magico": true,
+   "im": {
+    "n": 197,
+    "tipo": "Legwear",
+    "dx": 9,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 197,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!UlmJWB1Lwkcvph1S"
+}

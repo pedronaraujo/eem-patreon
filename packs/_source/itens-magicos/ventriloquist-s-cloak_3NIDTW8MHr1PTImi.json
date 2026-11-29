@@ -1,0 +1,48 @@
+{
+ "_id": "3NIDTW8MHr1PTImi",
+ "name": "Ventriloquist's Cloak",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/fantoche.svg",
+ "folder": "0MJBCIus4wGVWe75",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Capas e Mantos</p><p>Uma vez por sessão, quem usa pode projetar ou mudar a voz para ficar irreconhecível.</p><blockquote class=\"eem-im-historia\"><p><em>Uma capa pequena demais, com capuz vermelho vivo, costurada para um boneco de madeira antes de um ladrão boggle dar a ela um uso melhor.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Ventriloquist's Cloak",
+   "magico": true,
+   "im": {
+    "n": 93,
+    "tipo": "Cloaks & Capes",
+    "dx": 9,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 93,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!3NIDTW8MHr1PTImi"
+}

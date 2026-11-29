@@ -1,0 +1,45 @@
+{
+ "_id": "GPtYCGMBJKOSmdoa",
+ "name": "Fireheart",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/fogo.svg",
+ "folder": "2CYXHKdtEmv3NrQM",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Joias</p><p>1 Carga. Ao chegar a 0 de Coragem, use 1 Carga para curar [[/r 1d12]] + Nível de Coragem. Recupera 1 Carga depois que quem usa sofre uma Lesão Duradoura.</p><blockquote class=\"eem-im-historia\"><p><em>Um amuleto de âmbar numa corrente de ouro, morno ao toque. Foi feito por um gênio de uma era esquecida, alguns dizem que para uma rainha, para protegê-la de assassinos e outros perigos imprevisíveis.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Fireheart",
+   "magico": true,
+   "im": {
+    "n": 177,
+    "tipo": "Jewelry",
+    "dx": 9,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 177,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!GPtYCGMBJKOSmdoa"
+}

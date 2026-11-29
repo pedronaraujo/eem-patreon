@@ -1,0 +1,55 @@
+{
+ "_id": "jSaW5uXWQEB83cxM",
+ "name": "Windywhirl",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/martelo_guerra.svg",
+ "folder": "jYWgqxPOzZZwNduL",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armas de Impacto</p><p>Concede +2 de Pavor. 4 Cargas: uma vez por sessão, use 1 Carga para convocar um redemoinho de poeira que deixa ENREDADOS [[/r 1d4]] Adversários em distância Curta ou Média, causando [[/r 1d6]] de Pavor por rodada. Recupere [[/r 1d4]] Cargas no meio de uma tempestade de vento.</p><blockquote class=\"eem-im-historia\"><p><em>Uma maça poderosa forjada por elfos do deserto e dada à heroína shrym Irizz, a Ventosa, que guiou seu povo pelas estepes de Shrym para retomar seu lar dos Ettins Loucos de Orss.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "blunt",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Windywhirl",
+   "magico": true,
+   "im": {
+    "n": 62,
+    "tipo": "Blunt Weapons",
+    "dx": 10,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao",
+    "rolar": [
+     {
+      "rotulo": "Pavor",
+      "formula": "1d6",
+      "tipo": "pavor"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 62,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!jSaW5uXWQEB83cxM"
+}

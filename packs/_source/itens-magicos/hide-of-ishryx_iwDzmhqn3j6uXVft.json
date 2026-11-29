@@ -1,0 +1,45 @@
+{
+ "_id": "iwDzmhqn3j6uXVft",
+ "name": "Hide of Ishryx",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/armadura.svg",
+ "folder": "wojkdbh3UpisdZx8",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armaduras de Peito (Leve)</p><p>Concede -1 de Defesa, +2 de Bloqueio e imunidade ao frio.</p><blockquote class=\"eem-im-historia\"><p><em>Uma cota de escamas branca como pó, tecida com as escamas de Ishryx, o Frio, depois que ele foi derrotado por Sir Maglamore de Waed.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "armorLight",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Hide of Ishryx",
+   "magico": true,
+   "im": {
+    "n": 83,
+    "tipo": "Chest Armor",
+    "dx": 19,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 83,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!iwDzmhqn3j6uXVft"
+}

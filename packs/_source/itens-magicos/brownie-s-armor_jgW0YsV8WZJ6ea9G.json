@@ -1,0 +1,45 @@
+{
+ "_id": "jgW0YsV8WZJ6ea9G",
+ "name": "Brownie’s Armor",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/armadura.svg",
+ "folder": "wojkdbh3UpisdZx8",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armaduras de Peito (Leve)</p><p>Esta armadura em miniatura de folhas de bronze ajusta o tamanho a quem usa e pode ser tirada e guardada no bolso. Concede -1 de Defesa quando usada junto com a Brownie's Morning Star.</p><blockquote class=\"eem-im-historia\"><p><em>Feita de bronze em forma de folhas sobrepostas por Crumji Crumsturgeon, esta armadura serve tão bem num pixie quanto num wug. Quando a armadura e a maça-estrela de Crumji estão juntas, as duas brilham num laranja vibrante.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": "0-1",
+  "usage": "",
+  "traitType": "armorLight",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Brownie’s Armor",
+   "magico": true,
+   "im": {
+    "n": 79,
+    "tipo": "Chest Armor",
+    "dx": 15,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 79,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!jgW0YsV8WZJ6ea9G"
+}

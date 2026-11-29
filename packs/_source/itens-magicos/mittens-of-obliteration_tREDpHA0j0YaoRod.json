@@ -1,0 +1,48 @@
+{
+ "_id": "tREDpHA0j0YaoRod",
+ "name": "Mittens of Obliteration",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/punho.svg",
+ "folder": "FsF9GPN5ydKYjfjW",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Luvas</p><p>Uma vez por sessão, pode disparar feixes poderosos de energia, destruindo toda matéria não mágica e não viva num caminho de 1 metro de largura e até 6 metros de comprimento.</p><blockquote class=\"eem-im-historia\"><p><em>Mães gnomas tricotam luvas que afastam mais do que só o frio.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Mittens of Obliteration",
+   "magico": true,
+   "im": {
+    "n": 147,
+    "tipo": "Gloves",
+    "dx": 11,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 147,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!tREDpHA0j0YaoRod"
+}

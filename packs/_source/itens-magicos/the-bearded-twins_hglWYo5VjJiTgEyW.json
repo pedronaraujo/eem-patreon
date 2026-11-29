@@ -1,0 +1,45 @@
+{
+ "_id": "hglWYo5VjJiTgEyW",
+ "name": "The Bearded Twins",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/espada.svg",
+ "folder": "W37Zq3jKnBUlAdHs",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armas Cortantes</p><p>No início de cada rodada de Combate, quem empunha pode escolher ganhar +1 de Bloqueio ou +2 de Pavor.</p><blockquote class=\"eem-im-historia\"><p><em>Forjados pelo ferreiro anão Yar dos Sete Picos, estes machados gêmeos têm motivos de dragão nas lâminas largas. O primeiro mostra um dragão de peito largo desviando uma lança, e o segundo, um dragão cuspindo fogo.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "bladed",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "The Bearded Twins",
+   "magico": true,
+   "im": {
+    "n": 43,
+    "tipo": "Bladed Weapons",
+    "dx": 11,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 43,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!hglWYo5VjJiTgEyW"
+}

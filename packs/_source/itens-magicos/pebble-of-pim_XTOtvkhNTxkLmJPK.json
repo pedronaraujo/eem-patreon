@@ -1,0 +1,45 @@
+{
+ "_id": "XTOtvkhNTxkLmJPK",
+ "name": "Pebble of Pim",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/objeto_estranho.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>Sob comando, a pedrinha cresce até virar um pedregulho de 1 tonelada, e isso não pode ser desfeito.</p><blockquote class=\"eem-im-historia\"><p><em>A última das sessenta antigas Pebbles of Pim, esta pedra assombrosa foi criada para armar fundas de guerreiros na batalha contra o titânico Kurgonn, o Devorador de Montanhas, o monstro ogro dos tempos antigos.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Pebble of Pim",
+   "magico": true,
+   "im": {
+    "n": 344,
+    "tipo": "Trinkets",
+    "dx": 24,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 344,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!XTOtvkhNTxkLmJPK"
+}

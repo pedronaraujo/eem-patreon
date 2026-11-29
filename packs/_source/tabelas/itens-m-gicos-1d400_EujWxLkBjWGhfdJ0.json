@@ -1,0 +1,6429 @@
+{
+ "_id": "EujWxLkBjWGhfdJ0",
+ "name": "Itens Mágicos (1d400)",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Para rolar [[/r 1d400]], role [[/r 1d4]] (1: 1–100, 2: 101–200, 3: 201–300, 4: 301–400) e depois [[/r 1d100]]. Para um item de um tipo específico, use a tabela do tipo.</p>",
+ "results": [
+  {
+   "_id": "6gDP5MzYx3C6Pfc1",
+   "type": "document",
+   "name": "Elixir of Wind",
+   "img": "modules/eem-patreon/assets/icones/pocao.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.TEvg89kx9N7lhGwf",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.6gDP5MzYx3C6Pfc1"
+  },
+  {
+   "_id": "CXcbdyVxZonCiDsH",
+   "type": "document",
+   "name": "Vapor Potion",
+   "img": "modules/eem-patreon/assets/icones/pocao.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.D3Gq94eSBtQBaIlz",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.CXcbdyVxZonCiDsH"
+  },
+  {
+   "_id": "YjlyqgoW4CrkQ4n0",
+   "type": "document",
+   "name": "Doubling Potion",
+   "img": "modules/eem-patreon/assets/icones/pocao.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.E6Ud7bqAzO6j2r6u",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.YjlyqgoW4CrkQ4n0"
+  },
+  {
+   "_id": "A3d3cRASXkTz9TDA",
+   "type": "document",
+   "name": "Blazing Bubbles",
+   "img": "modules/eem-patreon/assets/icones/pocao.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.LU62ptDsqdovXWWI",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.A3d3cRASXkTz9TDA"
+  },
+  {
+   "_id": "kwogxSkdVkJ6y3tQ",
+   "type": "document",
+   "name": "Mega Burp Powder",
+   "img": "modules/eem-patreon/assets/icones/pocao.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Vorr9OAFRzriR0a6",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.kwogxSkdVkJ6y3tQ"
+  },
+  {
+   "_id": "eqmLAhfSUfqlkmlt",
+   "type": "document",
+   "name": "Vial of Liquid Midnight",
+   "img": "modules/eem-patreon/assets/icones/pocao.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.ClE8oy67drOhx9rO",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.eqmLAhfSUfqlkmlt"
+  },
+  {
+   "_id": "sqBNnCrAIcGnaj0i",
+   "type": "document",
+   "name": "Petrifying Dust",
+   "img": "modules/eem-patreon/assets/icones/pocao.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.OQv1qUqoW71OFnyj",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.sqBNnCrAIcGnaj0i"
+  },
+  {
+   "_id": "VIaAg0lqu7yxwMc4",
+   "type": "document",
+   "name": "Elixir of Cloud Running",
+   "img": "modules/eem-patreon/assets/icones/pocao.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.y4OrR8wA5PVAJZjI",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.VIaAg0lqu7yxwMc4"
+  },
+  {
+   "_id": "f8d23sgBtPiBhJIj",
+   "type": "document",
+   "name": "Balm of Fury",
+   "img": "modules/eem-patreon/assets/icones/pocao.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.R8Fh6PTbGukhNxb3",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.f8d23sgBtPiBhJIj"
+  },
+  {
+   "_id": "54d5JJ6N9oJ5AYhU",
+   "type": "document",
+   "name": "Epolian Poultice",
+   "img": "modules/eem-patreon/assets/icones/bandagem.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.ZMG2Memli0hfSPFW",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.54d5JJ6N9oJ5AYhU"
+  },
+  {
+   "_id": "JPEbuUmrBB70ypFQ",
+   "type": "document",
+   "name": "Unicorn Shampoo",
+   "img": "modules/eem-patreon/assets/icones/unicornio.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.akNryf0u7ulZZsuV",
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.JPEbuUmrBB70ypFQ"
+  },
+  {
+   "_id": "VsRi2Bs7xbt2uRAU",
+   "type": "document",
+   "name": "Welkin Ointment",
+   "img": "modules/eem-patreon/assets/icones/passaro.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.4xWD8VXnHkjYj6il",
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.VsRi2Bs7xbt2uRAU"
+  },
+  {
+   "_id": "fp0aKLf0KbPxApp7",
+   "type": "document",
+   "name": "Dust of Banishment",
+   "img": "modules/eem-patreon/assets/icones/pocao.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.4L0FG1nQ2sIMzj7s",
+   "weight": 1,
+   "range": [
+    13,
+    13
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.fp0aKLf0KbPxApp7"
+  },
+  {
+   "_id": "OTilwYYiuQXaDXHh",
+   "type": "document",
+   "name": "Elixir of Ettin Speech",
+   "img": "modules/eem-patreon/assets/icones/pocao.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Nm2MQ4V26sc3NyJZ",
+   "weight": 1,
+   "range": [
+    14,
+    14
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.OTilwYYiuQXaDXHh"
+  },
+  {
+   "_id": "a8tRQBjntXu02JeU",
+   "type": "document",
+   "name": "Elixir of Gliding",
+   "img": "modules/eem-patreon/assets/icones/pocao.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.sflhZbRVDpmum0nI",
+   "weight": 1,
+   "range": [
+    15,
+    15
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.a8tRQBjntXu02JeU"
+  },
+  {
+   "_id": "OsSTeIz6g4P0y27x",
+   "type": "document",
+   "name": "Elixir of Mimicry",
+   "img": "modules/eem-patreon/assets/icones/pocao.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Eqdpc7fi8TdVxC4T",
+   "weight": 1,
+   "range": [
+    16,
+    16
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.OsSTeIz6g4P0y27x"
+  },
+  {
+   "_id": "ExUCDgZfECEHqLS5",
+   "type": "document",
+   "name": "Jumping Blood",
+   "img": "modules/eem-patreon/assets/icones/bota.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.HJUjRrcLrIUeJi1k",
+   "weight": 1,
+   "range": [
+    17,
+    17
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.ExUCDgZfECEHqLS5"
+  },
+  {
+   "_id": "epCQMLcHSTZldVE6",
+   "type": "document",
+   "name": "Potion of Dreams",
+   "img": "modules/eem-patreon/assets/icones/lua_estrelas.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.F2wvlhlbxFaHNhlc",
+   "weight": 1,
+   "range": [
+    18,
+    18
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.epCQMLcHSTZldVE6"
+  },
+  {
+   "_id": "loHSaK6WH1xAAgnn",
+   "type": "document",
+   "name": "Cagey Potion",
+   "img": "modules/eem-patreon/assets/icones/pocao.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.KidC23cmVYeStvXQ",
+   "weight": 1,
+   "range": [
+    19,
+    19
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.loHSaK6WH1xAAgnn"
+  },
+  {
+   "_id": "DpzaCv8FJUqVBcrY",
+   "type": "document",
+   "name": "Tonic of Shouting",
+   "img": "modules/eem-patreon/assets/icones/pocao.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.NsJxP2iqA16xtAkU",
+   "weight": 1,
+   "range": [
+    20,
+    20
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.DpzaCv8FJUqVBcrY"
+  },
+  {
+   "_id": "kzyLaeE9FjnCVNzR",
+   "type": "document",
+   "name": "Cora’s Buckle",
+   "img": "modules/eem-patreon/assets/icones/espadas_cruzadas.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.aJ5nd6aDSfztNPmx",
+   "weight": 1,
+   "range": [
+    21,
+    21
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.kzyLaeE9FjnCVNzR"
+  },
+  {
+   "_id": "mKoLn13IooZdrigb",
+   "type": "document",
+   "name": "Bullseye Bandolier",
+   "img": "modules/eem-patreon/assets/icones/mochila.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.V1f2vHCkd2mpUP5O",
+   "weight": 1,
+   "range": [
+    22,
+    22
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.mKoLn13IooZdrigb"
+  },
+  {
+   "_id": "plD7raiTN4umBqJE",
+   "type": "document",
+   "name": "Glynda’s Glittering Sash",
+   "img": "modules/eem-patreon/assets/icones/roupa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.yxcMW35g8md85GUo",
+   "weight": 1,
+   "range": [
+    23,
+    23
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.plD7raiTN4umBqJE"
+  },
+  {
+   "_id": "6OjeeDdaWbiukTkx",
+   "type": "document",
+   "name": "Stouthold Girdle",
+   "img": "modules/eem-patreon/assets/icones/coracao_bravo.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.YZCjvL48tHD1IR2T",
+   "weight": 1,
+   "range": [
+    24,
+    24
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.6OjeeDdaWbiukTkx"
+  },
+  {
+   "_id": "Qo6nkfI0MU2yTxwQ",
+   "type": "document",
+   "name": "Griddle Girdle of Gram Bambahoo",
+   "img": "modules/eem-patreon/assets/icones/roupa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.QCtHhpfgH1ZEGMRS",
+   "weight": 1,
+   "range": [
+    25,
+    25
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.Qo6nkfI0MU2yTxwQ"
+  },
+  {
+   "_id": "HnINru2SfNPrbNqZ",
+   "type": "document",
+   "name": "The Cod Piece",
+   "img": "modules/eem-patreon/assets/icones/roupa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.EoRfGjeFdGNeBc3Y",
+   "weight": 1,
+   "range": [
+    26,
+    26
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.HnINru2SfNPrbNqZ"
+  },
+  {
+   "_id": "jRf4sJ8OSFE0pyTP",
+   "type": "document",
+   "name": "The Eel Wrap",
+   "img": "modules/eem-patreon/assets/icones/roupa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Xx7HHLe9KrxsKNzF",
+   "weight": 1,
+   "range": [
+    27,
+    27
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.jRf4sJ8OSFE0pyTP"
+  },
+  {
+   "_id": "DkWgCbkD7Zh7KLHK",
+   "type": "document",
+   "name": "Belt of Champions",
+   "img": "modules/eem-patreon/assets/icones/trofeu.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.qDBKW5uQCdvViTIf",
+   "weight": 1,
+   "range": [
+    28,
+    28
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.DkWgCbkD7Zh7KLHK"
+  },
+  {
+   "_id": "X53syyGKwTAmBNdk",
+   "type": "document",
+   "name": "Silver Link",
+   "img": "modules/eem-patreon/assets/icones/moedas.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.ZDWzzWVC4NT8fQAW",
+   "weight": 1,
+   "range": [
+    29,
+    29
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.X53syyGKwTAmBNdk"
+  },
+  {
+   "_id": "ymUW2DY20F83RqHW",
+   "type": "document",
+   "name": "Loro's Loop",
+   "img": "modules/eem-patreon/assets/icones/roupa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.kxregxEnEExVZqDN",
+   "weight": 1,
+   "range": [
+    30,
+    30
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.ymUW2DY20F83RqHW"
+  },
+  {
+   "_id": "Ju6j3iRr7V72euZq",
+   "type": "document",
+   "name": "Reflecting Girdle",
+   "img": "modules/eem-patreon/assets/icones/roupa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.KRL2Vk0TwVyirPe2",
+   "weight": 1,
+   "range": [
+    31,
+    31
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.Ju6j3iRr7V72euZq"
+  },
+  {
+   "_id": "TSemmmTWcsvtm6Vl",
+   "type": "document",
+   "name": "Belt of the Road",
+   "img": "modules/eem-patreon/assets/icones/mapa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.2FCBjhdy4q3TsDWK",
+   "weight": 1,
+   "range": [
+    32,
+    32
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.TSemmmTWcsvtm6Vl"
+  },
+  {
+   "_id": "8WGqVyGVrLtv4Pq6",
+   "type": "document",
+   "name": "Beatrice the Bold",
+   "img": "modules/eem-patreon/assets/icones/espada.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.1eGClxjsPvfldFNn",
+   "weight": 1,
+   "range": [
+    33,
+    33
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.8WGqVyGVrLtv4Pq6"
+  },
+  {
+   "_id": "MNMpmK3XMHZYWdTp",
+   "type": "document",
+   "name": "Longbiter",
+   "img": "modules/eem-patreon/assets/icones/espada.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.uDeJdmkNGHing5vg",
+   "weight": 1,
+   "range": [
+    34,
+    34
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.MNMpmK3XMHZYWdTp"
+  },
+  {
+   "_id": "OQVaxqi2UCZV8dIO",
+   "type": "document",
+   "name": "Radwake’s Riposte",
+   "img": "modules/eem-patreon/assets/icones/espada.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.bitTKAQyC9mZdtCr",
+   "weight": 1,
+   "range": [
+    35,
+    35
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.OQVaxqi2UCZV8dIO"
+  },
+  {
+   "_id": "QwiJn9A2cHnCXOME",
+   "type": "document",
+   "name": "The Harrower Sword",
+   "img": "modules/eem-patreon/assets/icones/espada.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Fl2oVyaskz3k6yT3",
+   "weight": 1,
+   "range": [
+    36,
+    36
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.QwiJn9A2cHnCXOME"
+  },
+  {
+   "_id": "pjAXUOhwj4xjpwyr",
+   "type": "document",
+   "name": "Dragonward",
+   "img": "modules/eem-patreon/assets/icones/espada.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.KzL8wQ09X0C87r0k",
+   "weight": 1,
+   "range": [
+    37,
+    37
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.pjAXUOhwj4xjpwyr"
+  },
+  {
+   "_id": "SPRcOlZdQcxn4e4I",
+   "type": "document",
+   "name": "Horker’s Chopper",
+   "img": "modules/eem-patreon/assets/icones/espada.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.oq9cndcpxeoQm6Us",
+   "weight": 1,
+   "range": [
+    38,
+    38
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.SPRcOlZdQcxn4e4I"
+  },
+  {
+   "_id": "AYJUW7e6sFOfxLXD",
+   "type": "document",
+   "name": "Battleaxe of the Ember",
+   "img": "modules/eem-patreon/assets/icones/espadas_cruzadas.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.UHBFizri6CVqGJwJ",
+   "weight": 1,
+   "range": [
+    39,
+    39
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.AYJUW7e6sFOfxLXD"
+  },
+  {
+   "_id": "G4vx09I6IrKpAE7E",
+   "type": "document",
+   "name": "Sword of Sleighing",
+   "img": "modules/eem-patreon/assets/icones/espada.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.FXnLbHd8QlBV9qCH",
+   "weight": 1,
+   "range": [
+    40,
+    40
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.G4vx09I6IrKpAE7E"
+  },
+  {
+   "_id": "msjl9epNF6ESbJR5",
+   "type": "document",
+   "name": "Whirling Main Gauche",
+   "img": "modules/eem-patreon/assets/icones/adaga_costas.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.vI4kiJNnejPaohEd",
+   "weight": 1,
+   "range": [
+    41,
+    41
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.msjl9epNF6ESbJR5"
+  },
+  {
+   "_id": "EnI78Gcm6BXuHA2E",
+   "type": "document",
+   "name": "Serio’s Saber",
+   "img": "modules/eem-patreon/assets/icones/espadas_cruzadas.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.3B19xuik9URjvNkn",
+   "weight": 1,
+   "range": [
+    42,
+    42
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.EnI78Gcm6BXuHA2E"
+  },
+  {
+   "_id": "fe5KM0yfmCNh5VFi",
+   "type": "document",
+   "name": "The Bearded Twins",
+   "img": "modules/eem-patreon/assets/icones/espada.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.hglWYo5VjJiTgEyW",
+   "weight": 1,
+   "range": [
+    43,
+    43
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.fe5KM0yfmCNh5VFi"
+  },
+  {
+   "_id": "3NZr2KmgVPDtdkbk",
+   "type": "document",
+   "name": "Skyfire",
+   "img": "modules/eem-patreon/assets/icones/espada.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.B9XzFXOx7qcvLJLl",
+   "weight": 1,
+   "range": [
+    44,
+    44
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.3NZr2KmgVPDtdkbk"
+  },
+  {
+   "_id": "gepbVIW1akwSkNTY",
+   "type": "document",
+   "name": "Coral Saber of the Nyad King",
+   "img": "modules/eem-patreon/assets/icones/espada.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.0TnBSl7jTUnsnocv",
+   "weight": 1,
+   "range": [
+    45,
+    45
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.gepbVIW1akwSkNTY"
+  },
+  {
+   "_id": "2S3p4ZtYFGSPLzHW",
+   "type": "document",
+   "name": "The Diamond Cleaver of Skash",
+   "img": "modules/eem-patreon/assets/icones/machado.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.FgiQcJ6ATM0gGft2",
+   "weight": 1,
+   "range": [
+    46,
+    46
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.2S3p4ZtYFGSPLzHW"
+  },
+  {
+   "_id": "fFZqgh1rzOycXXRI",
+   "type": "document",
+   "name": "Fedwor, Great Axe of the Octopus",
+   "img": "modules/eem-patreon/assets/icones/machado.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.RnZHMwCCzOrcL2uA",
+   "weight": 1,
+   "range": [
+    47,
+    47
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.fFZqgh1rzOycXXRI"
+  },
+  {
+   "_id": "bMkw9CVFxpD2oNRj",
+   "type": "document",
+   "name": "Longsword of the Jester",
+   "img": "modules/eem-patreon/assets/icones/espada.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.abhHEC2ebqsqSTp4",
+   "weight": 1,
+   "range": [
+    48,
+    48
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.bMkw9CVFxpD2oNRj"
+  },
+  {
+   "_id": "XKbEwKEIttotBHuM",
+   "type": "document",
+   "name": "Soothsayer's Word",
+   "img": "modules/eem-patreon/assets/icones/espada.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.wGdanjLcuX3tEsVt",
+   "weight": 1,
+   "range": [
+    49,
+    49
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.XKbEwKEIttotBHuM"
+  },
+  {
+   "_id": "J1BM9rpZbdX0dmp2",
+   "type": "document",
+   "name": "Steel Blossom",
+   "img": "modules/eem-patreon/assets/icones/espada.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.iQd1DAjggpMuVDNn",
+   "weight": 1,
+   "range": [
+    50,
+    50
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.J1BM9rpZbdX0dmp2"
+  },
+  {
+   "_id": "t9oncU9RTZa3Da22",
+   "type": "document",
+   "name": "Vrang's Dual Axes of the Conquering Crab",
+   "img": "modules/eem-patreon/assets/icones/machado.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.FzmWVjRo5JkLeGAf",
+   "weight": 1,
+   "range": [
+    51,
+    51
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.t9oncU9RTZa3Da22"
+  },
+  {
+   "_id": "UFiktD4hSciL3VWF",
+   "type": "document",
+   "name": "Battleaxe of the Shedu",
+   "img": "modules/eem-patreon/assets/icones/espadas_cruzadas.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.IYGcUGAnEck0g7Ky",
+   "weight": 1,
+   "range": [
+    52,
+    52
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.UFiktD4hSciL3VWF"
+  },
+  {
+   "_id": "j40xPDFvFnhQgL15",
+   "type": "document",
+   "name": "Gauntlets of the Minotaur",
+   "img": "modules/eem-patreon/assets/icones/armadura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.CfW7b3OehGSIFCBf",
+   "weight": 1,
+   "range": [
+    53,
+    53
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.j40xPDFvFnhQgL15"
+  },
+  {
+   "_id": "4cG73FYW9tPUMycE",
+   "type": "document",
+   "name": "Flail of the Frog Prince",
+   "img": "modules/eem-patreon/assets/icones/chicote.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.0QRB1f8zz2T1oaZU",
+   "weight": 1,
+   "range": [
+    54,
+    54
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.4cG73FYW9tPUMycE"
+  },
+  {
+   "_id": "m2VixBv9zmjH2PaA",
+   "type": "document",
+   "name": "Elfin Staff of Swarming Ants",
+   "img": "modules/eem-patreon/assets/icones/martelo_guerra.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.kTjx0BbVCWnLnLA0",
+   "weight": 1,
+   "range": [
+    55,
+    55
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.m2VixBv9zmjH2PaA"
+  },
+  {
+   "_id": "E98aIWAkrCeOfddK",
+   "type": "document",
+   "name": "The Bear Club",
+   "img": "modules/eem-patreon/assets/icones/martelo_guerra.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.wtgBDJKqdZYn7oxo",
+   "weight": 1,
+   "range": [
+    56,
+    56
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.E98aIWAkrCeOfddK"
+  },
+  {
+   "_id": "5hphiCrVp37RFhGH",
+   "type": "document",
+   "name": "Brownie's Morning Star",
+   "img": "modules/eem-patreon/assets/icones/martelo_guerra.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Q3Bfqj8ckiBkmhFH",
+   "weight": 1,
+   "range": [
+    57,
+    57
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.5hphiCrVp37RFhGH"
+  },
+  {
+   "_id": "Lr5Y0ZlKiA8RzNVK",
+   "type": "document",
+   "name": "Mallet of Kargamak",
+   "img": "modules/eem-patreon/assets/icones/martelo.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.z8OFjYE2RxNvpiaB",
+   "weight": 1,
+   "range": [
+    58,
+    58
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.Lr5Y0ZlKiA8RzNVK"
+  },
+  {
+   "_id": "ILKA57SAa7BmWi6x",
+   "type": "document",
+   "name": "Brigand's Ball and Chain",
+   "img": "modules/eem-patreon/assets/icones/martelo_guerra.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.jtM2AL5MFrVbO0fQ",
+   "weight": 1,
+   "range": [
+    59,
+    59
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.ILKA57SAa7BmWi6x"
+  },
+  {
+   "_id": "vQWoXXMOkydPAotG",
+   "type": "document",
+   "name": "Staff of Corridors",
+   "img": "modules/eem-patreon/assets/icones/martelo_guerra.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.7RQs6L2fdMXqJWCm",
+   "weight": 1,
+   "range": [
+    60,
+    60
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.vQWoXXMOkydPAotG"
+  },
+  {
+   "_id": "0LFljyjqhznGoOTA",
+   "type": "document",
+   "name": "The Night Watchman",
+   "img": "modules/eem-patreon/assets/icones/martelo_guerra.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.VEN2sF4PLI4PE91X",
+   "weight": 1,
+   "range": [
+    61,
+    61
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.0LFljyjqhznGoOTA"
+  },
+  {
+   "_id": "Kspr6VaavEdkIBza",
+   "type": "document",
+   "name": "Windywhirl",
+   "img": "modules/eem-patreon/assets/icones/martelo_guerra.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.jSaW5uXWQEB83cxM",
+   "weight": 1,
+   "range": [
+    62,
+    62
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.Kspr6VaavEdkIBza"
+  },
+  {
+   "_id": "3oIMb48Znobi2E5T",
+   "type": "document",
+   "name": "Winged Staff of Hamarung",
+   "img": "modules/eem-patreon/assets/icones/martelo_guerra.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.aelFJ6kK3cvwrIkB",
+   "weight": 1,
+   "range": [
+    63,
+    63
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.3oIMb48Znobi2E5T"
+  },
+  {
+   "_id": "2qCQfI0umuM7H0K8",
+   "type": "document",
+   "name": "Pommel of the Lion",
+   "img": "modules/eem-patreon/assets/icones/martelo_guerra.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.BVmZfPXsOF9z6wU3",
+   "weight": 1,
+   "range": [
+    64,
+    64
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.2qCQfI0umuM7H0K8"
+  },
+  {
+   "_id": "b08UbYqNSUUJbUfL",
+   "type": "document",
+   "name": "Lion’s Roar Breastplate",
+   "img": "modules/eem-patreon/assets/icones/armadura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.iFDepDujPSbQRzwI",
+   "weight": 1,
+   "range": [
+    65,
+    65
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.b08UbYqNSUUJbUfL"
+  },
+  {
+   "_id": "mqDb5yHVU8gem3Q5",
+   "type": "document",
+   "name": "Orim’s Battlecoat",
+   "img": "modules/eem-patreon/assets/icones/espadas_cruzadas.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.K8lLZARnkyHivjLL",
+   "weight": 1,
+   "range": [
+    66,
+    66
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.mqDb5yHVU8gem3Q5"
+  },
+  {
+   "_id": "WnfNW9YBawWP5eb3",
+   "type": "document",
+   "name": "Volcanoid Armor",
+   "img": "modules/eem-patreon/assets/icones/armadura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.hLwFx4H4RGtWm9sM",
+   "weight": 1,
+   "range": [
+    67,
+    67
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.WnfNW9YBawWP5eb3"
+  },
+  {
+   "_id": "aG1fIB08PNgwuAIq",
+   "type": "document",
+   "name": "Scales of the Progenitor",
+   "img": "modules/eem-patreon/assets/icones/armadura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.H4VgLNEz4pAFqNwa",
+   "weight": 1,
+   "range": [
+    68,
+    68
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.aG1fIB08PNgwuAIq"
+  },
+  {
+   "_id": "n3X1QDWdR2sltgy4",
+   "type": "document",
+   "name": "Collar of the Warden",
+   "img": "modules/eem-patreon/assets/icones/armadura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.FaVCy01AM8JfzohA",
+   "weight": 1,
+   "range": [
+    69,
+    69
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.n3X1QDWdR2sltgy4"
+  },
+  {
+   "_id": "BwEV0aKrIoFWLx0d",
+   "type": "document",
+   "name": "Raiment of the Violet Knight",
+   "img": "modules/eem-patreon/assets/icones/escudo_brasao.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.IeKEc3IUwS54Qqop",
+   "weight": 1,
+   "range": [
+    70,
+    70
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.BwEV0aKrIoFWLx0d"
+  },
+  {
+   "_id": "9L3eMo5ceXFApnIl",
+   "type": "document",
+   "name": "Thundering Armor",
+   "img": "modules/eem-patreon/assets/icones/armadura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.9LHMZsH7EEivpkv5",
+   "weight": 1,
+   "range": [
+    71,
+    71
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.9L3eMo5ceXFApnIl"
+  },
+  {
+   "_id": "j5llkP7PV77efyq7",
+   "type": "document",
+   "name": "Brigandine of Bones",
+   "img": "modules/eem-patreon/assets/icones/armadura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.dGwbQ9nu9eNeGqiq",
+   "weight": 1,
+   "range": [
+    72,
+    72
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.j5llkP7PV77efyq7"
+  },
+  {
+   "_id": "rNR4MJ7NgQ0hXLF7",
+   "type": "document",
+   "name": "Arvak’s Brigandine of Bones",
+   "img": "modules/eem-patreon/assets/icones/armadura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.3VNiX13quJWntHey",
+   "weight": 1,
+   "range": [
+    73,
+    73
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.rNR4MJ7NgQ0hXLF7"
+  },
+  {
+   "_id": "boCdS3shaR7D5z9K",
+   "type": "document",
+   "name": "Mail of Miriam's Magicians",
+   "img": "modules/eem-patreon/assets/icones/armadura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.b9HlQG7pdxf1p01E",
+   "weight": 1,
+   "range": [
+    74,
+    74
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.boCdS3shaR7D5z9K"
+  },
+  {
+   "_id": "PZA5K6zIhZSQV9FX",
+   "type": "document",
+   "name": "Thunder Hand Harness",
+   "img": "modules/eem-patreon/assets/icones/armadura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.YkMAh3TFs0Q5Sc7n",
+   "weight": 1,
+   "range": [
+    75,
+    75
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.PZA5K6zIhZSQV9FX"
+  },
+  {
+   "_id": "wsfhlO6GH3ij1BlM",
+   "type": "document",
+   "name": "Shirt of Shadows",
+   "img": "modules/eem-patreon/assets/icones/armadura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.T5zh21GZ7TkQC5oy",
+   "weight": 1,
+   "range": [
+    76,
+    76
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.wsfhlO6GH3ij1BlM"
+  },
+  {
+   "_id": "uqfaDsPZZBed8hej",
+   "type": "document",
+   "name": "Hauberk of Mirth",
+   "img": "modules/eem-patreon/assets/icones/armadura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.J07NKXENS7fqvtCv",
+   "weight": 1,
+   "range": [
+    77,
+    77
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.uqfaDsPZZBed8hej"
+  },
+  {
+   "_id": "btTZjtvdLSC6hOIN",
+   "type": "document",
+   "name": "Ring Mail of the Pirate King",
+   "img": "modules/eem-patreon/assets/icones/armadura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.UYwzW5UUlm2LKYUh",
+   "weight": 1,
+   "range": [
+    78,
+    78
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.btTZjtvdLSC6hOIN"
+  },
+  {
+   "_id": "ODp8JHcRV104d7ZP",
+   "type": "document",
+   "name": "Brownie’s Armor",
+   "img": "modules/eem-patreon/assets/icones/armadura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.jgW0YsV8WZJ6ea9G",
+   "weight": 1,
+   "range": [
+    79,
+    79
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.ODp8JHcRV104d7ZP"
+  },
+  {
+   "_id": "6GoEi9CdNpwuph4P",
+   "type": "document",
+   "name": "Trap-Tester’s Leather",
+   "img": "modules/eem-patreon/assets/icones/armadura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.qFIoRqOt76jsp4s9",
+   "weight": 1,
+   "range": [
+    80,
+    80
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.6GoEi9CdNpwuph4P"
+  },
+  {
+   "_id": "Tzp4ril6WyzljZMe",
+   "type": "document",
+   "name": "Furs of the Trickster",
+   "img": "modules/eem-patreon/assets/icones/armadura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Ysma1NuCaP2ZdxDb",
+   "weight": 1,
+   "range": [
+    81,
+    81
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.Tzp4ril6WyzljZMe"
+  },
+  {
+   "_id": "jfCZLjyBTVI1Nvwu",
+   "type": "document",
+   "name": "Tunic of the Tor Lords",
+   "img": "modules/eem-patreon/assets/icones/armadura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.TN7OIj5bcbfiK3wk",
+   "weight": 1,
+   "range": [
+    82,
+    82
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.jfCZLjyBTVI1Nvwu"
+  },
+  {
+   "_id": "ECXuTAHNu35cPmG0",
+   "type": "document",
+   "name": "Hide of Ishryx",
+   "img": "modules/eem-patreon/assets/icones/armadura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.iwDzmhqn3j6uXVft",
+   "weight": 1,
+   "range": [
+    83,
+    83
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.ECXuTAHNu35cPmG0"
+  },
+  {
+   "_id": "BQq7Gifgwf6Qf4Ix",
+   "type": "document",
+   "name": "Scumseer Chains",
+   "img": "modules/eem-patreon/assets/icones/corda.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.aEZPbrewfjSItoev",
+   "weight": 1,
+   "range": [
+    84,
+    84
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.BQq7Gifgwf6Qf4Ix"
+  },
+  {
+   "_id": "UkX6zk2vUs8BxKVH",
+   "type": "document",
+   "name": "Eladoria’s Cape",
+   "img": "modules/eem-patreon/assets/icones/capa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.vSi6tK7zBinPfnuK",
+   "weight": 1,
+   "range": [
+    85,
+    85
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.UkX6zk2vUs8BxKVH"
+  },
+  {
+   "_id": "rtxHpd46Yqm4K49H",
+   "type": "document",
+   "name": "Cape of Capers",
+   "img": "modules/eem-patreon/assets/icones/capa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.MgAtYobONtCkEGd0",
+   "weight": 1,
+   "range": [
+    86,
+    86
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.rtxHpd46Yqm4K49H"
+  },
+  {
+   "_id": "TF94coWG6NWIEAY7",
+   "type": "document",
+   "name": "Razor Tips",
+   "img": "modules/eem-patreon/assets/icones/tesoura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.L4oBxLKMItkkd82G",
+   "weight": 1,
+   "range": [
+    87,
+    87
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.TF94coWG6NWIEAY7"
+  },
+  {
+   "_id": "kvJFbhTLfaPecOnz",
+   "type": "document",
+   "name": "Cowl of the Destroyer",
+   "img": "modules/eem-patreon/assets/icones/capa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.vmnRPcUkzagE5iyb",
+   "weight": 1,
+   "range": [
+    88,
+    88
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.kvJFbhTLfaPecOnz"
+  },
+  {
+   "_id": "3Plpv2NNHsttKuEE",
+   "type": "document",
+   "name": "Glider of the Tree-Witch",
+   "img": "modules/eem-patreon/assets/icones/chapeu_bruxa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.HsmYpTZYTKH7rqwN",
+   "weight": 1,
+   "range": [
+    89,
+    89
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.3Plpv2NNHsttKuEE"
+  },
+  {
+   "_id": "enBo9FYkPoenvT3h",
+   "type": "document",
+   "name": "Cloak of Elusiveness",
+   "img": "modules/eem-patreon/assets/icones/capa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.HbXussimLdQXW0Ve",
+   "weight": 1,
+   "range": [
+    90,
+    90
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.enBo9FYkPoenvT3h"
+  },
+  {
+   "_id": "19fRgwKM8WjiBbY5",
+   "type": "document",
+   "name": "Bearskin of Trivia",
+   "img": "modules/eem-patreon/assets/icones/capa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.XSepQJGQbvjCilpO",
+   "weight": 1,
+   "range": [
+    91,
+    91
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.19fRgwKM8WjiBbY5"
+  },
+  {
+   "_id": "RFZkRX5kqpRou0Tc",
+   "type": "document",
+   "name": "The Will o' the Wisp",
+   "img": "modules/eem-patreon/assets/icones/capa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.d1JKntDTXfaCeYq5",
+   "weight": 1,
+   "range": [
+    92,
+    92
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.RFZkRX5kqpRou0Tc"
+  },
+  {
+   "_id": "T3QLHeEjFeNfFJIy",
+   "type": "document",
+   "name": "Ventriloquist's Cloak",
+   "img": "modules/eem-patreon/assets/icones/fantoche.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.3NIDTW8MHr1PTImi",
+   "weight": 1,
+   "range": [
+    93,
+    93
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.T3QLHeEjFeNfFJIy"
+  },
+  {
+   "_id": "iD8yCXb5FQOH1Xbi",
+   "type": "document",
+   "name": "The Velvet Sparrow",
+   "img": "modules/eem-patreon/assets/icones/capa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.eY2iQpkQu3qZZtXb",
+   "weight": 1,
+   "range": [
+    94,
+    94
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.iD8yCXb5FQOH1Xbi"
+  },
+  {
+   "_id": "AzyjfZW6KKRfOnkM",
+   "type": "document",
+   "name": "Humphree's Flowing Cape",
+   "img": "modules/eem-patreon/assets/icones/capa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.CHTj9l9eCXBpBYR7",
+   "weight": 1,
+   "range": [
+    95,
+    95
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.AzyjfZW6KKRfOnkM"
+  },
+  {
+   "_id": "Ihf1ddTUOBdJcN9H",
+   "type": "document",
+   "name": "Cloak of Coordination",
+   "img": "modules/eem-patreon/assets/icones/capa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.7jcModuYM753S5NE",
+   "weight": 1,
+   "range": [
+    96,
+    96
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.Ihf1ddTUOBdJcN9H"
+  },
+  {
+   "_id": "ofGTl5Vmu0acfjwU",
+   "type": "document",
+   "name": "Ezrica’s Elastic Strongbox",
+   "img": "modules/eem-patreon/assets/icones/cadeado.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.oi4KPxKWEPVHy0u5",
+   "weight": 1,
+   "range": [
+    97,
+    97
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.ofGTl5Vmu0acfjwU"
+  },
+  {
+   "_id": "rESbFbf42RZWUPnZ",
+   "type": "document",
+   "name": "Burping Backpack",
+   "img": "modules/eem-patreon/assets/icones/mochila.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.RP3gXcnlaIyzveVH",
+   "weight": 1,
+   "range": [
+    98,
+    98
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.rESbFbf42RZWUPnZ"
+  },
+  {
+   "_id": "xCoqhSJZ22rL5m6f",
+   "type": "document",
+   "name": "The Buried Chest",
+   "img": "modules/eem-patreon/assets/icones/bau.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.eHm7CwCms1leAqrv",
+   "weight": 1,
+   "range": [
+    99,
+    99
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.xCoqhSJZ22rL5m6f"
+  },
+  {
+   "_id": "VdpfnppfcggNGtJe",
+   "type": "document",
+   "name": "Hershel’s Useful Satchel",
+   "img": "modules/eem-patreon/assets/icones/mochila.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.JMrDWvDTH47FZVUL",
+   "weight": 1,
+   "range": [
+    100,
+    100
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.VdpfnppfcggNGtJe"
+  },
+  {
+   "_id": "RU79Sp5eEAnDTqrv",
+   "type": "document",
+   "name": "Jar of the Pickle Wizard",
+   "img": "modules/eem-patreon/assets/icones/cajado.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.iGUlJjrm4nDkTFv8",
+   "weight": 1,
+   "range": [
+    101,
+    101
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.RU79Sp5eEAnDTqrv"
+  },
+  {
+   "_id": "v57N5sWZdIONyFMh",
+   "type": "document",
+   "name": "The Bat Pack",
+   "img": "modules/eem-patreon/assets/icones/asa_morcego.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.6r9s4SmNYcyO6SQY",
+   "weight": 1,
+   "range": [
+    102,
+    102
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.v57N5sWZdIONyFMh"
+  },
+  {
+   "_id": "w5Wn7m6vI6oIywWp",
+   "type": "document",
+   "name": "Talagornia’s Tendril",
+   "img": "modules/eem-patreon/assets/icones/chicote.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.r6FPeyy3rEArjIv6",
+   "weight": 1,
+   "range": [
+    103,
+    103
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.w5Wn7m6vI6oIywWp"
+  },
+  {
+   "_id": "MV58WMJf1yAOhQVi",
+   "type": "document",
+   "name": "The Scorcher",
+   "img": "modules/eem-patreon/assets/icones/chicote.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.F6jzloGQ5BCST33I",
+   "weight": 1,
+   "range": [
+    104,
+    104
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.MV58WMJf1yAOhQVi"
+  },
+  {
+   "_id": "mKps6oQcojPkcnv6",
+   "type": "document",
+   "name": "Mystical Meteor Hammer",
+   "img": "modules/eem-patreon/assets/icones/chicote.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.PzaAKU05JfmwH6dO",
+   "weight": 1,
+   "range": [
+    105,
+    105
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.mKps6oQcojPkcnv6"
+  },
+  {
+   "_id": "vtVKbi4HJ5hSlGMu",
+   "type": "document",
+   "name": "Pricklevine",
+   "img": "modules/eem-patreon/assets/icones/chicote.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.nUTLAYLCP5CEU6Jd",
+   "weight": 1,
+   "range": [
+    106,
+    106
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.vtVKbi4HJ5hSlGMu"
+  },
+  {
+   "_id": "JfreF1B8nwvrLQRL",
+   "type": "document",
+   "name": "Chains of Morja",
+   "img": "modules/eem-patreon/assets/icones/corda.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.C7rSWyI5cJi2bw7f",
+   "weight": 1,
+   "range": [
+    107,
+    107
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.JfreF1B8nwvrLQRL"
+  },
+  {
+   "_id": "ZDArQmTySRydeENv",
+   "type": "document",
+   "name": "The Scorpion",
+   "img": "modules/eem-patreon/assets/icones/chicote.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.KOgtRtye1WfuE17t",
+   "weight": 1,
+   "range": [
+    108,
+    108
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.ZDArQmTySRydeENv"
+  },
+  {
+   "_id": "y02yxPTk4jeTZeT4",
+   "type": "document",
+   "name": "Polar Bolas",
+   "img": "modules/eem-patreon/assets/icones/estilingue.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.bZnIf7S1YP2oQmtK",
+   "weight": 1,
+   "range": [
+    109,
+    109
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.y02yxPTk4jeTZeT4"
+  },
+  {
+   "_id": "3RRx2k0KnWaEJmZu",
+   "type": "document",
+   "name": "Quicksnatch",
+   "img": "modules/eem-patreon/assets/icones/chicote.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.rw4qpDqJ3TemYZ7V",
+   "weight": 1,
+   "range": [
+    110,
+    110
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.3RRx2k0KnWaEJmZu"
+  },
+  {
+   "_id": "zGaCEhSS9mQwWWlo",
+   "type": "document",
+   "name": "Bolas of Persuasion",
+   "img": "modules/eem-patreon/assets/icones/estilingue.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.aCjQ5OjzSmexdjOz",
+   "weight": 1,
+   "range": [
+    111,
+    111
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.zGaCEhSS9mQwWWlo"
+  },
+  {
+   "_id": "PgIouWc28yUgFZr6",
+   "type": "document",
+   "name": "Expanding Whip",
+   "img": "modules/eem-patreon/assets/icones/chicote.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.0Gpxo8zzNhfSof82",
+   "weight": 1,
+   "range": [
+    112,
+    112
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.PgIouWc28yUgFZr6"
+  },
+  {
+   "_id": "GqMyOBjwfpo2dLP9",
+   "type": "document",
+   "name": "Miracle Mab’s 100% Goodly Wellness Solution",
+   "img": "modules/eem-patreon/assets/icones/alvo.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Vobbr0NtTiSXIfCb",
+   "weight": 1,
+   "range": [
+    113,
+    113
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.GqMyOBjwfpo2dLP9"
+  },
+  {
+   "_id": "saBfMp9Jd2oK2akV",
+   "type": "document",
+   "name": "Dirty Bill’s Getup Swill",
+   "img": "modules/eem-patreon/assets/icones/lama.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.JXE2fRHxMiDLItBb",
+   "weight": 1,
+   "range": [
+    114,
+    114
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.saBfMp9Jd2oK2akV"
+  },
+  {
+   "_id": "zT6Lkk70qTFpirif",
+   "type": "document",
+   "name": "Rummy Tum Yums",
+   "img": "modules/eem-patreon/assets/icones/comida.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.4bLD1ivPlN2RKH9Y",
+   "weight": 1,
+   "range": [
+    115,
+    115
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.zT6Lkk70qTFpirif"
+  },
+  {
+   "_id": "CVz0I7o4esLEFwu2",
+   "type": "document",
+   "name": "Homunculus Cookies",
+   "img": "modules/eem-patreon/assets/icones/panela.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.hXzrsOHOr5jpNOCT",
+   "weight": 1,
+   "range": [
+    116,
+    116
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.CVz0I7o4esLEFwu2"
+  },
+  {
+   "_id": "ByuPQUkMPhkf6hmE",
+   "type": "document",
+   "name": "Bogril Glowing Cheese",
+   "img": "modules/eem-patreon/assets/icones/sol.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.MKQ14pw3BFdqQsoy",
+   "weight": 1,
+   "range": [
+    117,
+    117
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.ByuPQUkMPhkf6hmE"
+  },
+  {
+   "_id": "xSgOGwGBFXnpuGwd",
+   "type": "document",
+   "name": "Draught of the Campfire",
+   "img": "modules/eem-patreon/assets/icones/tenda.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.MYUhyhePVQBqBIpv",
+   "weight": 1,
+   "range": [
+    118,
+    118
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.xSgOGwGBFXnpuGwd"
+  },
+  {
+   "_id": "j3c62g38pY3UkZHn",
+   "type": "document",
+   "name": "Hasted Pastry of the Tycoon",
+   "img": "modules/eem-patreon/assets/icones/cartola.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.cocrcd1cRj06QNAG",
+   "weight": 1,
+   "range": [
+    119,
+    119
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.j3c62g38pY3UkZHn"
+  },
+  {
+   "_id": "jIdPrq13rAYDySbQ",
+   "type": "document",
+   "name": "Friendship Breath Mints",
+   "img": "modules/eem-patreon/assets/icones/aperto_mao.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.ylL0cEZ72e5JrNQ8",
+   "weight": 1,
+   "range": [
+    120,
+    120
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.jIdPrq13rAYDySbQ"
+  },
+  {
+   "_id": "41yjm6yRL0JG3UuF",
+   "type": "document",
+   "name": "Sizeable Mushroom",
+   "img": "modules/eem-patreon/assets/icones/cogumelo.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.5rn8ORpArwQZ9qoN",
+   "weight": 1,
+   "range": [
+    121,
+    121
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.41yjm6yRL0JG3UuF"
+  },
+  {
+   "_id": "jFU1O5mPp76QTUle",
+   "type": "document",
+   "name": "Radish of Truth",
+   "img": "modules/eem-patreon/assets/icones/comida.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.H4KhKxwg0JlzcicM",
+   "weight": 1,
+   "range": [
+    122,
+    122
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.jFU1O5mPp76QTUle"
+  },
+  {
+   "_id": "0rb04XYwL7zyY2Dk",
+   "type": "document",
+   "name": "Frying Pan of the Fortress",
+   "img": "modules/eem-patreon/assets/icones/castelo.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.fWKiDqF2zvoOvErg",
+   "weight": 1,
+   "range": [
+    123,
+    123
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.0rb04XYwL7zyY2Dk"
+  },
+  {
+   "_id": "pt4MWMzGZgXNhN6u",
+   "type": "document",
+   "name": "The Everlasting Boghopper",
+   "img": "modules/eem-patreon/assets/icones/comida.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.GAUFvTL8rJ8uZzkT",
+   "weight": 1,
+   "range": [
+    124,
+    124
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.pt4MWMzGZgXNhN6u"
+  },
+  {
+   "_id": "hTem3pRkn6idU2mJ",
+   "type": "document",
+   "name": "The Juke Socks",
+   "img": "modules/eem-patreon/assets/icones/bota.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.ViZlR9blWUoaNiqa",
+   "weight": 1,
+   "range": [
+    125,
+    125
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.hTem3pRkn6idU2mJ"
+  },
+  {
+   "_id": "VM1uxfMlSEzcN8mK",
+   "type": "document",
+   "name": "Cloudkicks",
+   "img": "modules/eem-patreon/assets/icones/nuvem_tempo.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.dPct69ndk31TlTLr",
+   "weight": 1,
+   "range": [
+    126,
+    126
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.VM1uxfMlSEzcN8mK"
+  },
+  {
+   "_id": "vIgoZjdSArgURqAb",
+   "type": "document",
+   "name": "Willowfeet",
+   "img": "modules/eem-patreon/assets/icones/bota.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.srjVE30SweKuBeyH",
+   "weight": 1,
+   "range": [
+    127,
+    127
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.vIgoZjdSArgURqAb"
+  },
+  {
+   "_id": "ys6BGnDDZiTgebrj",
+   "type": "document",
+   "name": "Stone Clogs",
+   "img": "modules/eem-patreon/assets/icones/cinzel.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.hjyIgqkwuzKeAqG9",
+   "weight": 1,
+   "range": [
+    128,
+    128
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.ys6BGnDDZiTgebrj"
+  },
+  {
+   "_id": "lUeYauzp1Yc727yd",
+   "type": "document",
+   "name": "Molten Sabatons",
+   "img": "modules/eem-patreon/assets/icones/bota.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.LdToR0OoRaXSQTGr",
+   "weight": 1,
+   "range": [
+    129,
+    129
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.lUeYauzp1Yc727yd"
+  },
+  {
+   "_id": "1mSh8BadwEvuoc3T",
+   "type": "document",
+   "name": "Ratwalkers",
+   "img": "modules/eem-patreon/assets/icones/bota.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.TPwCGFbchPhikOsM",
+   "weight": 1,
+   "range": [
+    130,
+    130
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.1mSh8BadwEvuoc3T"
+  },
+  {
+   "_id": "wNGAqS1MeBASfhcX",
+   "type": "document",
+   "name": "Clogs of Comedy",
+   "img": "modules/eem-patreon/assets/icones/teatro.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.pVyf1iB8jewlbQhX",
+   "weight": 1,
+   "range": [
+    131,
+    131
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.wNGAqS1MeBASfhcX"
+  },
+  {
+   "_id": "MHCgkn5D7pNcbgc9",
+   "type": "document",
+   "name": "The Twinkletoes",
+   "img": "modules/eem-patreon/assets/icones/bota.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.XTSCFtoMdhDvHhep",
+   "weight": 1,
+   "range": [
+    132,
+    132
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.MHCgkn5D7pNcbgc9"
+  },
+  {
+   "_id": "NbGCmQ8LFx53Rd9v",
+   "type": "document",
+   "name": "Imp-Winged Boots",
+   "img": "modules/eem-patreon/assets/icones/asa_morcego.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.BrHjUjCcj2fRoob6",
+   "weight": 1,
+   "range": [
+    133,
+    133
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.NbGCmQ8LFx53Rd9v"
+  },
+  {
+   "_id": "9TjGrDGq6oUiQyto",
+   "type": "document",
+   "name": "Solomun's Scalers",
+   "img": "modules/eem-patreon/assets/icones/bota.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.YoDM8GFBb62xSOnM",
+   "weight": 1,
+   "range": [
+    134,
+    134
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.9TjGrDGq6oUiQyto"
+  },
+  {
+   "_id": "W04TP7uYCpPpigQl",
+   "type": "document",
+   "name": "Spritely Sandals",
+   "img": "modules/eem-patreon/assets/icones/bota.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.ueuNgW8v1CXliIQM",
+   "weight": 1,
+   "range": [
+    135,
+    135
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.W04TP7uYCpPpigQl"
+  },
+  {
+   "_id": "a4j06FrVYra4iLha",
+   "type": "document",
+   "name": "The Yowling Dogs",
+   "img": "modules/eem-patreon/assets/icones/cachorro.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.KtZKccinoQVG8GR8",
+   "weight": 1,
+   "range": [
+    136,
+    136
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.a4j06FrVYra4iLha"
+  },
+  {
+   "_id": "AbOt7PSzfQS9M1Gm",
+   "type": "document",
+   "name": "Cloud Catcher’s Mitt",
+   "img": "modules/eem-patreon/assets/icones/nuvem_tempo.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.7GfZ9E42rBSg5wuU",
+   "weight": 1,
+   "range": [
+    137,
+    137
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.AbOt7PSzfQS9M1Gm"
+  },
+  {
+   "_id": "EkOjAVGUgUDNjjV3",
+   "type": "document",
+   "name": "Tabla & Fenn",
+   "img": "modules/eem-patreon/assets/icones/punho.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.p6ci0KhBFGjPtjAf",
+   "weight": 1,
+   "range": [
+    138,
+    138
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.EkOjAVGUgUDNjjV3"
+  },
+  {
+   "_id": "dvaQ78Ge8PLh1yLr",
+   "type": "document",
+   "name": "Spithra Bracers",
+   "img": "modules/eem-patreon/assets/icones/punho.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.WT97k16ibnOwiQDy",
+   "weight": 1,
+   "range": [
+    139,
+    139
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.dvaQ78Ge8PLh1yLr"
+  },
+  {
+   "_id": "HbH5z0l6bT7I0MhX",
+   "type": "document",
+   "name": "Gargantua Grips",
+   "img": "modules/eem-patreon/assets/icones/punho.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.23xHrUuZoV9F9llA",
+   "weight": 1,
+   "range": [
+    140,
+    140
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.HbH5z0l6bT7I0MhX"
+  },
+  {
+   "_id": "uu0lSdLogb3lJbJE",
+   "type": "document",
+   "name": "Shalyndria’s Speakers",
+   "img": "modules/eem-patreon/assets/icones/fala.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.1IJ2wayjE2jNqQVM",
+   "weight": 1,
+   "range": [
+    141,
+    141
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.uu0lSdLogb3lJbJE"
+  },
+  {
+   "_id": "GptGzFko73pnlNaf",
+   "type": "document",
+   "name": "Nailbiters",
+   "img": "modules/eem-patreon/assets/icones/punho.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.L2SlUqsQPpVUb8dn",
+   "weight": 1,
+   "range": [
+    142,
+    142
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.GptGzFko73pnlNaf"
+  },
+  {
+   "_id": "eNHTQMXxC03EWV4u",
+   "type": "document",
+   "name": "Tenderheart Gloves",
+   "img": "modules/eem-patreon/assets/icones/punho.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.tNPrUOm4Q9ojlxYc",
+   "weight": 1,
+   "range": [
+    143,
+    143
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.eNHTQMXxC03EWV4u"
+  },
+  {
+   "_id": "8F0nEncARwnyeLd6",
+   "type": "document",
+   "name": "Gauntlets of the Giant",
+   "img": "modules/eem-patreon/assets/icones/armadura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.KusYQToKSwHASlkA",
+   "weight": 1,
+   "range": [
+    144,
+    144
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.8F0nEncARwnyeLd6"
+  },
+  {
+   "_id": "Z9Mlaups6du9iijp",
+   "type": "document",
+   "name": "Hands of Sleight",
+   "img": "modules/eem-patreon/assets/icones/punho.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.sWM19rDzI2s04Ct0",
+   "weight": 1,
+   "range": [
+    145,
+    145
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.Z9Mlaups6du9iijp"
+  },
+  {
+   "_id": "pq3MwvXVesRtcKtw",
+   "type": "document",
+   "name": "Dazzling Detectors",
+   "img": "modules/eem-patreon/assets/icones/espiral.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.SRTuUZCKdTUS1eJb",
+   "weight": 1,
+   "range": [
+    146,
+    146
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.pq3MwvXVesRtcKtw"
+  },
+  {
+   "_id": "0RHOr5OqaNfSKynr",
+   "type": "document",
+   "name": "Mittens of Obliteration",
+   "img": "modules/eem-patreon/assets/icones/punho.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.tREDpHA0j0YaoRod",
+   "weight": 1,
+   "range": [
+    147,
+    147
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.0RHOr5OqaNfSKynr"
+  },
+  {
+   "_id": "qraIFDKS7unTriKw",
+   "type": "document",
+   "name": "Kobold Gloves of Pickpocketing",
+   "img": "modules/eem-patreon/assets/icones/mao_leve.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Bgou3joymsavz6tA",
+   "weight": 1,
+   "range": [
+    148,
+    148
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.qraIFDKS7unTriKw"
+  },
+  {
+   "_id": "bvoeH63eKCZJnCCH",
+   "type": "document",
+   "name": "The Rat Hat",
+   "img": "modules/eem-patreon/assets/icones/chapeu.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.FE00LJYYyrmCfhk3",
+   "weight": 1,
+   "range": [
+    149,
+    149
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.bvoeH63eKCZJnCCH"
+  },
+  {
+   "_id": "AmtlhCeUkNkvsm4E",
+   "type": "document",
+   "name": "Helm of the Battering Ram",
+   "img": "modules/eem-patreon/assets/icones/elmo.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.uPSZ7IeOC4lvrYeQ",
+   "weight": 1,
+   "range": [
+    150,
+    150
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.AmtlhCeUkNkvsm4E"
+  },
+  {
+   "_id": "ir6tf4aiiHAk6FyT",
+   "type": "document",
+   "name": "The Harmonious Hat of Hetch",
+   "img": "modules/eem-patreon/assets/icones/chapeu.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.nAYOaQ2omoUzryyl",
+   "weight": 1,
+   "range": [
+    151,
+    151
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.ir6tf4aiiHAk6FyT"
+  },
+  {
+   "_id": "jlWaZyZbpLUYd4av",
+   "type": "document",
+   "name": "Vyn’s Visor",
+   "img": "modules/eem-patreon/assets/icones/chapeu.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.NQtQLIRypa1pMiTr",
+   "weight": 1,
+   "range": [
+    152,
+    152
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.jlWaZyZbpLUYd4av"
+  },
+  {
+   "_id": "XaMeOBTAh7kCISE8",
+   "type": "document",
+   "name": "Pardood’s Parabola",
+   "img": "modules/eem-patreon/assets/icones/chapeu.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.w1kqsOZiBLhcZb8O",
+   "weight": 1,
+   "range": [
+    153,
+    153
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.XaMeOBTAh7kCISE8"
+  },
+  {
+   "_id": "yOvi10h3UVK7E1mj",
+   "type": "document",
+   "name": "Flybber’s Time-traveling Tricorn",
+   "img": "modules/eem-patreon/assets/icones/mapa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.MXeNnrjBsmk6k9XH",
+   "weight": 1,
+   "range": [
+    154,
+    154
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.yOvi10h3UVK7E1mj"
+  },
+  {
+   "_id": "303bj3fVlZqx9AZ5",
+   "type": "document",
+   "name": "The Librarian’s Cap",
+   "img": "modules/eem-patreon/assets/icones/chapeu.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.xlBA0nV1p32dAgwo",
+   "weight": 1,
+   "range": [
+    155,
+    155
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.303bj3fVlZqx9AZ5"
+  },
+  {
+   "_id": "ryfPTdanHTidG3wE",
+   "type": "document",
+   "name": "The Fish Head",
+   "img": "modules/eem-patreon/assets/icones/peixe.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.6e1Tta1A0brgMHhD",
+   "weight": 1,
+   "range": [
+    156,
+    156
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.ryfPTdanHTidG3wE"
+  },
+  {
+   "_id": "1q33w77uAWjhwNwg",
+   "type": "document",
+   "name": "Hearthlight Helm",
+   "img": "modules/eem-patreon/assets/icones/coracao.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.r602oxJ3z1W5QpH5",
+   "weight": 1,
+   "range": [
+    157,
+    157
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.1q33w77uAWjhwNwg"
+  },
+  {
+   "_id": "AuhuR9cyD8KrM4RU",
+   "type": "document",
+   "name": "The Wisecracking Headband",
+   "img": "modules/eem-patreon/assets/icones/chapeu.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.pyn2rjpgIaELxs9M",
+   "weight": 1,
+   "range": [
+    158,
+    158
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.AuhuR9cyD8KrM4RU"
+  },
+  {
+   "_id": "ljLU48fZySFyYzKx",
+   "type": "document",
+   "name": "Hollow Helm of the Iron Sun",
+   "img": "modules/eem-patreon/assets/icones/elmo.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.d3DFHcn6O2dyp1Hb",
+   "weight": 1,
+   "range": [
+    159,
+    159
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.ljLU48fZySFyYzKx"
+  },
+  {
+   "_id": "3OBXfNiuGUdFg5tt",
+   "type": "document",
+   "name": "The Dragoon's Guile",
+   "img": "modules/eem-patreon/assets/icones/chapeu.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.91MRj3uJ0t9yOJcJ",
+   "weight": 1,
+   "range": [
+    160,
+    160
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.3OBXfNiuGUdFg5tt"
+  },
+  {
+   "_id": "73hxUQZ6OswdOaRf",
+   "type": "document",
+   "name": "The Taskmaster's Hat",
+   "img": "modules/eem-patreon/assets/icones/chapeu.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.7WGqZDtuKdZiaf4s",
+   "weight": 1,
+   "range": [
+    161,
+    161
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.73hxUQZ6OswdOaRf"
+  },
+  {
+   "_id": "cWcXPRlsrOQbmZ1D",
+   "type": "document",
+   "name": "The General's Visor",
+   "img": "modules/eem-patreon/assets/icones/chapeu.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.IbgRjEfJlFc5cwgK",
+   "weight": 1,
+   "range": [
+    162,
+    162
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.cWcXPRlsrOQbmZ1D"
+  },
+  {
+   "_id": "QDb69L9qSmVw30kz",
+   "type": "document",
+   "name": "Volcanic Mustache",
+   "img": "modules/eem-patreon/assets/icones/chapeu.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.sZF3EcpJFfdAL8G5",
+   "weight": 1,
+   "range": [
+    163,
+    163
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.QDb69L9qSmVw30kz"
+  },
+  {
+   "_id": "ilszi6q6GHaCyw2g",
+   "type": "document",
+   "name": "Cloven Cowl of Concealment",
+   "img": "modules/eem-patreon/assets/icones/chapeu.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.uZlzMPSvBqCT6wob",
+   "weight": 1,
+   "range": [
+    164,
+    164
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.ilszi6q6GHaCyw2g"
+  },
+  {
+   "_id": "pdotmDaa2IRZiVTS",
+   "type": "document",
+   "name": "Junkmonger's Goggles",
+   "img": "modules/eem-patreon/assets/icones/oculos.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.wh4jyKilBBJOYsGq",
+   "weight": 1,
+   "range": [
+    165,
+    165
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.pdotmDaa2IRZiVTS"
+  },
+  {
+   "_id": "11aFlT8MjU2D9SLO",
+   "type": "document",
+   "name": "The Clay Mask",
+   "img": "modules/eem-patreon/assets/icones/mascara.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.uTOR9nKUUuggQYat",
+   "weight": 1,
+   "range": [
+    166,
+    166
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.11aFlT8MjU2D9SLO"
+  },
+  {
+   "_id": "TSsRFmtT7RwQcZa0",
+   "type": "document",
+   "name": "Top Hat of the Pirate King",
+   "img": "modules/eem-patreon/assets/icones/coroa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.8zhPHuO3to5JttQj",
+   "weight": 1,
+   "range": [
+    167,
+    167
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.TSsRFmtT7RwQcZa0"
+  },
+  {
+   "_id": "VR6mQOb5KvhWQnQH",
+   "type": "document",
+   "name": "Ursat's Ersatz Ur Hat",
+   "img": "modules/eem-patreon/assets/icones/chapeu.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.LfTrSzD0oIeSWNOo",
+   "weight": 1,
+   "range": [
+    168,
+    168
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.VR6mQOb5KvhWQnQH"
+  },
+  {
+   "_id": "5mgc0k9TFbhogTiI",
+   "type": "document",
+   "name": "Amulet of Amplification",
+   "img": "modules/eem-patreon/assets/icones/amuleto.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.z592NUqvDxRk3JmF",
+   "weight": 1,
+   "range": [
+    169,
+    169
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.5mgc0k9TFbhogTiI"
+  },
+  {
+   "_id": "OJcOIGyG1srkDLNt",
+   "type": "document",
+   "name": "Ring of Reclamation",
+   "img": "modules/eem-patreon/assets/icones/joia.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.ER8su0gTsmQG615k",
+   "weight": 1,
+   "range": [
+    170,
+    170
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.OJcOIGyG1srkDLNt"
+  },
+  {
+   "_id": "bE0a0JjnkQktR8zB",
+   "type": "document",
+   "name": "Pixie Shield",
+   "img": "modules/eem-patreon/assets/icones/escudo.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.VQjcPihTacK4yBsG",
+   "weight": 1,
+   "range": [
+    171,
+    171
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.bE0a0JjnkQktR8zB"
+  },
+  {
+   "_id": "RbpVFZByIy86mX7U",
+   "type": "document",
+   "name": "Rasheeda’s Rowdy Ring",
+   "img": "modules/eem-patreon/assets/icones/joia.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.jGuEXLWSJl09NZtL",
+   "weight": 1,
+   "range": [
+    172,
+    172
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.RbpVFZByIy86mX7U"
+  },
+  {
+   "_id": "nLfxt9lCHhivQUi5",
+   "type": "document",
+   "name": "Pendant of Power",
+   "img": "modules/eem-patreon/assets/icones/raios_mecanicos.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.iyDv4zyQrAGq9JKh",
+   "weight": 1,
+   "range": [
+    173,
+    173
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.nLfxt9lCHhivQUi5"
+  },
+  {
+   "_id": "KEeLgiJ46XSWsz1E",
+   "type": "document",
+   "name": "Wilderheart",
+   "img": "modules/eem-patreon/assets/icones/pata.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.j3iaHwNVPkCQTwrk",
+   "weight": 1,
+   "range": [
+    174,
+    174
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.KEeLgiJ46XSWsz1E"
+  },
+  {
+   "_id": "TFs1WCqQLdHaxktZ",
+   "type": "document",
+   "name": "Thumb Prickle",
+   "img": "modules/eem-patreon/assets/icones/joia.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.7oZIXZHm4KAsaeeZ",
+   "weight": 1,
+   "range": [
+    175,
+    175
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.TFs1WCqQLdHaxktZ"
+  },
+  {
+   "_id": "blqPcWIfdpSCiS87",
+   "type": "document",
+   "name": "Warwolf’s Collar",
+   "img": "modules/eem-patreon/assets/icones/joia.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Yj8bQ9xZPTyj4cMp",
+   "weight": 1,
+   "range": [
+    176,
+    176
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.blqPcWIfdpSCiS87"
+  },
+  {
+   "_id": "kTJNTfPBWroPnbM5",
+   "type": "document",
+   "name": "Fireheart",
+   "img": "modules/eem-patreon/assets/icones/fogo.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.GPtYCGMBJKOSmdoa",
+   "weight": 1,
+   "range": [
+    177,
+    177
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.kTJNTfPBWroPnbM5"
+  },
+  {
+   "_id": "Bue67g6dw2xbSDxi",
+   "type": "document",
+   "name": "Bone-Hand Brooch",
+   "img": "modules/eem-patreon/assets/icones/chapeu.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.swLvMVyJyNsL3DIU",
+   "weight": 1,
+   "range": [
+    178,
+    178
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.Bue67g6dw2xbSDxi"
+  },
+  {
+   "_id": "8RGaEn8z1JQTYWgp",
+   "type": "document",
+   "name": "Landlubber’s Amulet",
+   "img": "modules/eem-patreon/assets/icones/amuleto.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.LflVtAI7AW8ri4sT",
+   "weight": 1,
+   "range": [
+    179,
+    179
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.8RGaEn8z1JQTYWgp"
+  },
+  {
+   "_id": "nGnOL5FLuaeXBs89",
+   "type": "document",
+   "name": "Jewel of Schlemrick",
+   "img": "modules/eem-patreon/assets/icones/gema.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.t1Rx5SE2uyHHv3ZV",
+   "weight": 1,
+   "range": [
+    180,
+    180
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.nGnOL5FLuaeXBs89"
+  },
+  {
+   "_id": "L1UTxOKzt8EsSSnr",
+   "type": "document",
+   "name": "Korvack's Pinky Ring",
+   "img": "modules/eem-patreon/assets/icones/joia.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.B94bY32wPpeOQ817",
+   "weight": 1,
+   "range": [
+    181,
+    181
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.L1UTxOKzt8EsSSnr"
+  },
+  {
+   "_id": "zZKoIpxg9dl6Dlo8",
+   "type": "document",
+   "name": "The Amber Cage",
+   "img": "modules/eem-patreon/assets/icones/joia.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.s03wuhlhTp58uw8x",
+   "weight": 1,
+   "range": [
+    182,
+    182
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.zZKoIpxg9dl6Dlo8"
+  },
+  {
+   "_id": "JyczvCY8NuD12UgZ",
+   "type": "document",
+   "name": "Ring of Rage",
+   "img": "modules/eem-patreon/assets/icones/joia.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.dR4Kl9GwZ95j6i3Q",
+   "weight": 1,
+   "range": [
+    183,
+    183
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.JyczvCY8NuD12UgZ"
+  },
+  {
+   "_id": "jm3tPFUAlvZ8x3of",
+   "type": "document",
+   "name": "Cloven Tongue Anklet of the Vulture",
+   "img": "modules/eem-patreon/assets/icones/fala.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.upbE83rWTFRLuh72",
+   "weight": 1,
+   "range": [
+    184,
+    184
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.jm3tPFUAlvZ8x3of"
+  },
+  {
+   "_id": "YDt6Ad0V38SdCOtt",
+   "type": "document",
+   "name": "Brooch of the Sailing Star",
+   "img": "modules/eem-patreon/assets/icones/lua_estrelas.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.KkYDUyqttoVx9pzg",
+   "weight": 1,
+   "range": [
+    185,
+    185
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.YDt6Ad0V38SdCOtt"
+  },
+  {
+   "_id": "g1RiXuaT36PXuwZG",
+   "type": "document",
+   "name": "Wandran's Jewel of Treasure Finding",
+   "img": "modules/eem-patreon/assets/icones/varinha.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.5PjaXaGfhBqf4Eiy",
+   "weight": 1,
+   "range": [
+    186,
+    186
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.g1RiXuaT36PXuwZG"
+  },
+  {
+   "_id": "Q6DP15D7r7P7Re2z",
+   "type": "document",
+   "name": "The Gnome Ring",
+   "img": "modules/eem-patreon/assets/icones/joia.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.2UzSLT0YFbCrHtE0",
+   "weight": 1,
+   "range": [
+    187,
+    187
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.Q6DP15D7r7P7Re2z"
+  },
+  {
+   "_id": "e1Kaao3SIxkkY6oT",
+   "type": "document",
+   "name": "Finger of Shadow-Walking",
+   "img": "modules/eem-patreon/assets/icones/capuz.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.6teMx0hxs9M3nR05",
+   "weight": 1,
+   "range": [
+    188,
+    188
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.e1Kaao3SIxkkY6oT"
+  },
+  {
+   "_id": "6bFqLJIJynEMB0i6",
+   "type": "document",
+   "name": "Expeditious Pants",
+   "img": "modules/eem-patreon/assets/icones/roupa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.yTuvrhrVYumkmLro",
+   "weight": 1,
+   "range": [
+    189,
+    189
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.6bFqLJIJynEMB0i6"
+  },
+  {
+   "_id": "ASchsqEatJy33T9v",
+   "type": "document",
+   "name": "Tornado Trunks",
+   "img": "modules/eem-patreon/assets/icones/roupa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.lPSZCwt477V0y9eG",
+   "weight": 1,
+   "range": [
+    190,
+    190
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.ASchsqEatJy33T9v"
+  },
+  {
+   "_id": "5UukysK8hkbJkO6h",
+   "type": "document",
+   "name": "Impervious Pants",
+   "img": "modules/eem-patreon/assets/icones/roupa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.hC7yeA7aFwV76hlJ",
+   "weight": 1,
+   "range": [
+    191,
+    191
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.5UukysK8hkbJkO6h"
+  },
+  {
+   "_id": "5C6g41elU0ZfTiuC",
+   "type": "document",
+   "name": "Elsastica’s Leggings",
+   "img": "modules/eem-patreon/assets/icones/roupa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.gcVhrx8UEzejcgRi",
+   "weight": 1,
+   "range": [
+    192,
+    192
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.5C6g41elU0ZfTiuC"
+  },
+  {
+   "_id": "ftiqzRR69M3sNqNT",
+   "type": "document",
+   "name": "Jorts of Crooning",
+   "img": "modules/eem-patreon/assets/icones/roupa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.H50OmLJ8VS39AcVi",
+   "weight": 1,
+   "range": [
+    193,
+    193
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.ftiqzRR69M3sNqNT"
+  },
+  {
+   "_id": "un9MnzomvhXuNNLP",
+   "type": "document",
+   "name": "Perigard’s Trappings",
+   "img": "modules/eem-patreon/assets/icones/armadilha.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.qn5PhgFa8v9Oht1Y",
+   "weight": 1,
+   "range": [
+    194,
+    194
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.un9MnzomvhXuNNLP"
+  },
+  {
+   "_id": "B98w9ktOMWZAI0R7",
+   "type": "document",
+   "name": "Crab Leggings",
+   "img": "modules/eem-patreon/assets/icones/pinca.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.VNHH6HP9ZHCh1lHr",
+   "weight": 1,
+   "range": [
+    195,
+    195
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.B98w9ktOMWZAI0R7"
+  },
+  {
+   "_id": "xMiDOsVrl7LlqH47",
+   "type": "document",
+   "name": "Flytrap Trousers",
+   "img": "modules/eem-patreon/assets/icones/roupa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.VHiyOJovEDv2csaq",
+   "weight": 1,
+   "range": [
+    196,
+    196
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.xMiDOsVrl7LlqH47"
+  },
+  {
+   "_id": "m68LlNrXuJTSujwP",
+   "type": "document",
+   "name": "Immovable Long Johns",
+   "img": "modules/eem-patreon/assets/icones/roupa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.UlmJWB1Lwkcvph1S",
+   "weight": 1,
+   "range": [
+    197,
+    197
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.m68LlNrXuJTSujwP"
+  },
+  {
+   "_id": "dEY7flkMxGfXY0Qa",
+   "type": "document",
+   "name": "Gnomish Dingle-Breeches",
+   "img": "modules/eem-patreon/assets/icones/roupa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.KWZSB6OHyQcPTmAR",
+   "weight": 1,
+   "range": [
+    198,
+    198
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.dEY7flkMxGfXY0Qa"
+  },
+  {
+   "_id": "lgBxZHHUd5dNwPuN",
+   "type": "document",
+   "name": "Pantaloons of the Wandering Monster",
+   "img": "modules/eem-patreon/assets/icones/varinha.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.YzbxIu5p7CjZbTdj",
+   "weight": 1,
+   "range": [
+    199,
+    199
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.lgBxZHHUd5dNwPuN"
+  },
+  {
+   "_id": "XAanoypPyF1RQR6l",
+   "type": "document",
+   "name": "Kilt of Telekinesis",
+   "img": "modules/eem-patreon/assets/icones/roupa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.54RsGswmkkyvPsqE",
+   "weight": 1,
+   "range": [
+    200,
+    200
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.XAanoypPyF1RQR6l"
+  },
+  {
+   "_id": "p3jDzeDnHOQ7MftB",
+   "type": "document",
+   "name": "Brilliant Chanfron of Thalatos",
+   "img": "modules/eem-patreon/assets/icones/ferradura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.2rLUXps1wUSI7JlS",
+   "weight": 1,
+   "range": [
+    201,
+    201
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.p3jDzeDnHOQ7MftB"
+  },
+  {
+   "_id": "vKLKQs09VfYncXJR",
+   "type": "document",
+   "name": "Horseshoes of the Flame",
+   "img": "modules/eem-patreon/assets/icones/ferradura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Mknrhv7e9xfLBTEi",
+   "weight": 1,
+   "range": [
+    202,
+    202
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.vKLKQs09VfYncXJR"
+  },
+  {
+   "_id": "DzeLnGJ1jE1CmDNW",
+   "type": "document",
+   "name": "Light-Heart Barding",
+   "img": "modules/eem-patreon/assets/icones/ferradura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.d2k7b4uvwPHRPPEM",
+   "weight": 1,
+   "range": [
+    203,
+    203
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.DzeLnGJ1jE1CmDNW"
+  },
+  {
+   "_id": "jzl883B3wWFaq0UV",
+   "type": "document",
+   "name": "Poitrel of the Juggernaut",
+   "img": "modules/eem-patreon/assets/icones/ferradura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.QuclabItQcNS4cbq",
+   "weight": 1,
+   "range": [
+    204,
+    204
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.jzl883B3wWFaq0UV"
+  },
+  {
+   "_id": "uVH2kVpTgtLkWjz0",
+   "type": "document",
+   "name": "Barding of the Ember",
+   "img": "modules/eem-patreon/assets/icones/ferradura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.MW2iMz5zwPjmdocv",
+   "weight": 1,
+   "range": [
+    205,
+    205
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.uVH2kVpTgtLkWjz0"
+  },
+  {
+   "_id": "2HDOrMymkow67wyG",
+   "type": "document",
+   "name": "Barding of the Messenger",
+   "img": "modules/eem-patreon/assets/icones/ferradura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.QJu9tjJBJZRx5bno",
+   "weight": 1,
+   "range": [
+    206,
+    206
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.2HDOrMymkow67wyG"
+  },
+  {
+   "_id": "aQjBG6S8f6wek9xN",
+   "type": "document",
+   "name": "Gong of the Dead",
+   "img": "modules/eem-patreon/assets/icones/tambor.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.kmaNfI11SsC1ifkz",
+   "weight": 1,
+   "range": [
+    207,
+    207
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.aQjBG6S8f6wek9xN"
+  },
+  {
+   "_id": "2psYLpWBNTt4tUXB",
+   "type": "document",
+   "name": "The Silver Sax of Maax",
+   "img": "modules/eem-patreon/assets/icones/moedas.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.T0QViKaqrGykEtKj",
+   "weight": 1,
+   "range": [
+    208,
+    208
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.2psYLpWBNTt4tUXB"
+  },
+  {
+   "_id": "D6JxHgWUIImuJO2N",
+   "type": "document",
+   "name": "Trumpet of Law",
+   "img": "modules/eem-patreon/assets/icones/trompete.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.B9EAxYF5dS6t9V0Y",
+   "weight": 1,
+   "range": [
+    209,
+    209
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.D6JxHgWUIImuJO2N"
+  },
+  {
+   "_id": "qBwVlzjQycu7uiBi",
+   "type": "document",
+   "name": "Freeda’s Fiddle",
+   "img": "modules/eem-patreon/assets/icones/alaude.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.bMRnHJoyEmNFHy1R",
+   "weight": 1,
+   "range": [
+    210,
+    210
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.qBwVlzjQycu7uiBi"
+  },
+  {
+   "_id": "Ca8UDHmSyU8aExis",
+   "type": "document",
+   "name": "Bludgeoning Bagpipes",
+   "img": "modules/eem-patreon/assets/icones/flauta.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.UjJKzXGksA4id00R",
+   "weight": 1,
+   "range": [
+    211,
+    211
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.Ca8UDHmSyU8aExis"
+  },
+  {
+   "_id": "XmKjKQKRjflzDBJu",
+   "type": "document",
+   "name": "The Secret Concertina",
+   "img": "modules/eem-patreon/assets/icones/sussurro.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.e90QR2xfGNbx9De8",
+   "weight": 1,
+   "range": [
+    212,
+    212
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.XmKjKQKRjflzDBJu"
+  },
+  {
+   "_id": "yCjAb8mhivr1gAOD",
+   "type": "document",
+   "name": "Lute of the Verdant Glade",
+   "img": "modules/eem-patreon/assets/icones/alaude.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.kxDnPouEZpbu85UY",
+   "weight": 1,
+   "range": [
+    213,
+    213
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.yCjAb8mhivr1gAOD"
+  },
+  {
+   "_id": "8VYybpMSXtmllJAr",
+   "type": "document",
+   "name": "Swashbuckler's Cowbell",
+   "img": "modules/eem-patreon/assets/icones/espadas_cruzadas.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.pvW5eGNNk22h2mIh",
+   "weight": 1,
+   "range": [
+    214,
+    214
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.8VYybpMSXtmllJAr"
+  },
+  {
+   "_id": "fH8hKW78zXhLLSpV",
+   "type": "document",
+   "name": "The Muck Plucker",
+   "img": "modules/eem-patreon/assets/icones/brejo.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.pkoSDOAZcBqdhbcz",
+   "weight": 1,
+   "range": [
+    215,
+    215
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.fH8hKW78zXhLLSpV"
+  },
+  {
+   "_id": "UDVpcYc21Ezt1klO",
+   "type": "document",
+   "name": "The Grumbling Mouth Organ",
+   "img": "modules/eem-patreon/assets/icones/boca_faminta.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Iu7JGe1fBw1wj57s",
+   "weight": 1,
+   "range": [
+    216,
+    216
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.UDVpcYc21Ezt1klO"
+  },
+  {
+   "_id": "x6RuJgv7Wrj31Woi",
+   "type": "document",
+   "name": "Dog of Rengwere",
+   "img": "modules/eem-patreon/assets/icones/cachorro.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.RjQt4ciS9FXZrjFc",
+   "weight": 1,
+   "range": [
+    217,
+    217
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.x6RuJgv7Wrj31Woi"
+  },
+  {
+   "_id": "Vxr5fR6QtkYyVkNf",
+   "type": "document",
+   "name": "Inkvale Gargoyle",
+   "img": "modules/eem-patreon/assets/icones/pata.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.5FJ1fJXep2AzxgY5",
+   "weight": 1,
+   "range": [
+    218,
+    218
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.Vxr5fR6QtkYyVkNf"
+  },
+  {
+   "_id": "amHWzzt3PIqYQjNj",
+   "type": "document",
+   "name": "Reefrunner’s Mount",
+   "img": "modules/eem-patreon/assets/icones/cavalo.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.4utVIedQvWgIOESJ",
+   "weight": 1,
+   "range": [
+    219,
+    219
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.amHWzzt3PIqYQjNj"
+  },
+  {
+   "_id": "HLzHfjUHkzbiVzug",
+   "type": "document",
+   "name": "Sputter-Mule of the Electric Wizards",
+   "img": "modules/eem-patreon/assets/icones/cajado.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.hRR93RBq4zqkz1I0",
+   "weight": 1,
+   "range": [
+    220,
+    220
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.HLzHfjUHkzbiVzug"
+  },
+  {
+   "_id": "mtiisQdPfZj24mpe",
+   "type": "document",
+   "name": "Penny the High Wheeler",
+   "img": "modules/eem-patreon/assets/icones/pata.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.2Va6bEQzaUZP3Uth",
+   "weight": 1,
+   "range": [
+    221,
+    221
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.mtiisQdPfZj24mpe"
+  },
+  {
+   "_id": "XzHWiVeLjH7JkwU9",
+   "type": "document",
+   "name": "The Ogre Baby",
+   "img": "modules/eem-patreon/assets/icones/pata.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.7QiGRFaXMwbx3ElV",
+   "weight": 1,
+   "range": [
+    222,
+    222
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.XzHWiVeLjH7JkwU9"
+  },
+  {
+   "_id": "84VXdT3H7rE4kLIa",
+   "type": "document",
+   "name": "Hank the Homunculus",
+   "img": "modules/eem-patreon/assets/icones/pata.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.fixJ7lSSjLP1z7gy",
+   "weight": 1,
+   "range": [
+    223,
+    223
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.84VXdT3H7rE4kLIa"
+  },
+  {
+   "_id": "LSXnnpKR4vY7eSNf",
+   "type": "document",
+   "name": "Crystal Dragon Whelp",
+   "img": "modules/eem-patreon/assets/icones/cristal.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.kQVAogDNLGW0l8Eo",
+   "weight": 1,
+   "range": [
+    224,
+    224
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.LSXnnpKR4vY7eSNf"
+  },
+  {
+   "_id": "RBCye8DrEaMGPdNY",
+   "type": "document",
+   "name": "Thimble Thym",
+   "img": "modules/eem-patreon/assets/icones/pata.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.xVzFNhmApzblsp95",
+   "weight": 1,
+   "range": [
+    225,
+    225
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.RBCye8DrEaMGPdNY"
+  },
+  {
+   "_id": "T12ubfyR1PjAdR0v",
+   "type": "document",
+   "name": "Odwolp the Oyster",
+   "img": "modules/eem-patreon/assets/icones/pata.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.wkKEO0khwuuLFrPv",
+   "weight": 1,
+   "range": [
+    226,
+    226
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.T12ubfyR1PjAdR0v"
+  },
+  {
+   "_id": "XIEt7TmhHJzqRsNt",
+   "type": "document",
+   "name": "The Amazing Elastic Snail",
+   "img": "modules/eem-patreon/assets/icones/pata.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.nDfm3n2XkaOcyfYy",
+   "weight": 1,
+   "range": [
+    227,
+    227
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.XIEt7TmhHJzqRsNt"
+  },
+  {
+   "_id": "MYGKnOEnxYDm0ruM",
+   "type": "document",
+   "name": "Filo Symm, the Welkin Ghost",
+   "img": "modules/eem-patreon/assets/icones/fantasma.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.4tf3lqJkqNF7au4k",
+   "weight": 1,
+   "range": [
+    228,
+    228
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.MYGKnOEnxYDm0ruM"
+  },
+  {
+   "_id": "8OXxGrwfPozL8cki",
+   "type": "document",
+   "name": "Guardian Golem",
+   "img": "modules/eem-patreon/assets/icones/distintivo.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.MU5oqvmcayGmx3ou",
+   "weight": 1,
+   "range": [
+    229,
+    229
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.8OXxGrwfPozL8cki"
+  },
+  {
+   "_id": "Ih1YymzZv3ALvBBF",
+   "type": "document",
+   "name": "Ishta, the Cat Familiar",
+   "img": "modules/eem-patreon/assets/icones/gato.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.8muOAzxQz8owmvEi",
+   "weight": 1,
+   "range": [
+    230,
+    230
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.Ih1YymzZv3ALvBBF"
+  },
+  {
+   "_id": "GvpZBR80gCLyEYgu",
+   "type": "document",
+   "name": "The Thespian's Talking Clam",
+   "img": "modules/eem-patreon/assets/icones/fala.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.nTDdevPQEqdf3kuw",
+   "weight": 1,
+   "range": [
+    231,
+    231
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.GvpZBR80gCLyEYgu"
+  },
+  {
+   "_id": "mQ8pEh7D0wBcZm19",
+   "type": "document",
+   "name": "The Wordsmith's Dorgon",
+   "img": "modules/eem-patreon/assets/icones/fala.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.H2IGOIpx3LUx3lal",
+   "weight": 1,
+   "range": [
+    232,
+    232
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.mQ8pEh7D0wBcZm19"
+  },
+  {
+   "_id": "bk4IOz8cImWgFIVp",
+   "type": "document",
+   "name": "Wandering Garden",
+   "img": "modules/eem-patreon/assets/icones/varinha.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.ret2CH89iTKPOQQ1",
+   "weight": 1,
+   "range": [
+    233,
+    233
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.bk4IOz8cImWgFIVp"
+  },
+  {
+   "_id": "GvafUezbr3ZvABbe",
+   "type": "document",
+   "name": "Whispering Goo",
+   "img": "modules/eem-patreon/assets/icones/sussurro.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.yND5b9iZtI4zkiOM",
+   "weight": 1,
+   "range": [
+    234,
+    234
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.GvafUezbr3ZvABbe"
+  },
+  {
+   "_id": "YTFXhhkG3IFkixal",
+   "type": "document",
+   "name": "Smith's Homunculus",
+   "img": "modules/eem-patreon/assets/icones/bigorna.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.I3WIqmO3hkgoN1ly",
+   "weight": 1,
+   "range": [
+    235,
+    235
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.YTFXhhkG3IFkixal"
+  },
+  {
+   "_id": "cogG7C3xFDUGaKdB",
+   "type": "document",
+   "name": "Floating Skull of Spelunking",
+   "img": "modules/eem-patreon/assets/icones/caveira.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.pQ3eU5leUsEymDCs",
+   "weight": 1,
+   "range": [
+    236,
+    236
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.cogG7C3xFDUGaKdB"
+  },
+  {
+   "_id": "EjUAW8C8bzx5VNs2",
+   "type": "document",
+   "name": "Larbie’s Projectile Ranseur",
+   "img": "modules/eem-patreon/assets/icones/lanca.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.91C2JsHbun9x862k",
+   "weight": 1,
+   "range": [
+    237,
+    237
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.EjUAW8C8bzx5VNs2"
+  },
+  {
+   "_id": "JHcAB3ZDWFL4Fy6w",
+   "type": "document",
+   "name": "Crescent Spade of Ogo",
+   "img": "modules/eem-patreon/assets/icones/lanca.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Gb38tmKBKkSxvwjN",
+   "weight": 1,
+   "range": [
+    238,
+    238
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.JHcAB3ZDWFL4Fy6w"
+  },
+  {
+   "_id": "upf8WvczqhaYUyPC",
+   "type": "document",
+   "name": "Timbersong",
+   "img": "modules/eem-patreon/assets/icones/lanca.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.r2n8XnzkdZos7bEO",
+   "weight": 1,
+   "range": [
+    239,
+    239
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.upf8WvczqhaYUyPC"
+  },
+  {
+   "_id": "pMWF55F3jXpoqPXk",
+   "type": "document",
+   "name": "Spetum of the Tower Guard",
+   "img": "modules/eem-patreon/assets/icones/lanca.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.v6NRitTNf3B0BrtC",
+   "weight": 1,
+   "range": [
+    240,
+    240
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.pMWF55F3jXpoqPXk"
+  },
+  {
+   "_id": "gCDQwd2kKZVS8HsA",
+   "type": "document",
+   "name": "Farmer's Fork",
+   "img": "modules/eem-patreon/assets/icones/lanca.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.vPcVScomelMG1v6l",
+   "weight": 1,
+   "range": [
+    241,
+    241
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.gCDQwd2kKZVS8HsA"
+  },
+  {
+   "_id": "MtXhYkBegsTaXVkd",
+   "type": "document",
+   "name": "Spear of Balar",
+   "img": "modules/eem-patreon/assets/icones/lanca.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.lmgMAOPn9QzekWuS",
+   "weight": 1,
+   "range": [
+    242,
+    242
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.MtXhYkBegsTaXVkd"
+  },
+  {
+   "_id": "Gh6t7z3pJnqscDb8",
+   "type": "document",
+   "name": "Wing Clipper",
+   "img": "modules/eem-patreon/assets/icones/lanca.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.IBknQ5JlqiZJBmag",
+   "weight": 1,
+   "range": [
+    243,
+    243
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.Gh6t7z3pJnqscDb8"
+  },
+  {
+   "_id": "jsJKO3BE7GFhdhrk",
+   "type": "document",
+   "name": "Marsh Devil's Pike",
+   "img": "modules/eem-patreon/assets/icones/lanca.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.jErsstLDuapWp8lA",
+   "weight": 1,
+   "range": [
+    244,
+    244
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.jsJKO3BE7GFhdhrk"
+  },
+  {
+   "_id": "EaMYfKavriHZcUTg",
+   "type": "document",
+   "name": "Monster's Call",
+   "img": "modules/eem-patreon/assets/icones/lanca.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.vmjzFHSa7pDd5jjI",
+   "weight": 1,
+   "range": [
+    245,
+    245
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.EaMYfKavriHZcUTg"
+  },
+  {
+   "_id": "O1aPlDznrHyyTeMS",
+   "type": "document",
+   "name": "Dungeoneer's Expanding Trident",
+   "img": "modules/eem-patreon/assets/icones/lanca.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.TDfAv5WhC9AKQ3s1",
+   "weight": 1,
+   "range": [
+    246,
+    246
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.O1aPlDznrHyyTeMS"
+  },
+  {
+   "_id": "6Zrl7vcdVmSi4sPT",
+   "type": "document",
+   "name": "Aromatic Arrows",
+   "img": "modules/eem-patreon/assets/icones/arco.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.9wbjo7LYXur89vsi",
+   "weight": 1,
+   "range": [
+    247,
+    247
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.6Zrl7vcdVmSi4sPT"
+  },
+  {
+   "_id": "TrsWDiPgt7nP8875",
+   "type": "document",
+   "name": "Azure Shortbow of Skash",
+   "img": "modules/eem-patreon/assets/icones/arco.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.MmKfGO29rsfdnMXd",
+   "weight": 1,
+   "range": [
+    248,
+    248
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.TrsWDiPgt7nP8875"
+  },
+  {
+   "_id": "Ib9QWEtEy1xYLQ39",
+   "type": "document",
+   "name": "Shattergun",
+   "img": "modules/eem-patreon/assets/icones/arco.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Tm0kjy6Zc3fgr8ZF",
+   "weight": 1,
+   "range": [
+    249,
+    249
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.Ib9QWEtEy1xYLQ39"
+  },
+  {
+   "_id": "RqDu1q0STsCC7DdN",
+   "type": "document",
+   "name": "Spectral Arrows",
+   "img": "modules/eem-patreon/assets/icones/arco.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Q92tZBwgrysrcOOg",
+   "weight": 1,
+   "range": [
+    250,
+    250
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.RqDu1q0STsCC7DdN"
+  },
+  {
+   "_id": "KDYR2HG3lGen2bxD",
+   "type": "document",
+   "name": "Tinker’s Cannon",
+   "img": "modules/eem-patreon/assets/icones/bacamarte.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.sCOhYeH9baMMKTw6",
+   "weight": 1,
+   "range": [
+    251,
+    251
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.KDYR2HG3lGen2bxD"
+  },
+  {
+   "_id": "frTi4GglKEDNwPr6",
+   "type": "document",
+   "name": "Korbyl’s Double Whammy Crossbow",
+   "img": "modules/eem-patreon/assets/icones/arco.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.rC9yDSGPd8X3Hd7E",
+   "weight": 1,
+   "range": [
+    252,
+    252
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.frTi4GglKEDNwPr6"
+  },
+  {
+   "_id": "37Ejzpv2oOW55oVO",
+   "type": "document",
+   "name": "Snake Skewer Longbow",
+   "img": "modules/eem-patreon/assets/icones/arco.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.8JxW0XDr6VnLxgdU",
+   "weight": 1,
+   "range": [
+    253,
+    253
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.37Ejzpv2oOW55oVO"
+  },
+  {
+   "_id": "sEXeIeYpLekGvNkK",
+   "type": "document",
+   "name": "Quiver of Flames",
+   "img": "modules/eem-patreon/assets/icones/arco.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.hu3bP03yIZ6DELvh",
+   "weight": 1,
+   "range": [
+    254,
+    254
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.sEXeIeYpLekGvNkK"
+  },
+  {
+   "_id": "ZzWKHUeOqTBsKisH",
+   "type": "document",
+   "name": "The Troll Shooter",
+   "img": "modules/eem-patreon/assets/icones/arco.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.F42dD7laZylUvBl1",
+   "weight": 1,
+   "range": [
+    255,
+    255
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.ZzWKHUeOqTBsKisH"
+  },
+  {
+   "_id": "fZWAHxIuSmmDNeAj",
+   "type": "document",
+   "name": "Tonguespitter",
+   "img": "modules/eem-patreon/assets/icones/arco.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.1gKcNqSKWxExDMIM",
+   "weight": 1,
+   "range": [
+    256,
+    256
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.fZWAHxIuSmmDNeAj"
+  },
+  {
+   "_id": "tbXFlZHVTNtRnaqn",
+   "type": "document",
+   "name": "Boomerang of Incapacitating",
+   "img": "modules/eem-patreon/assets/icones/estilingue.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.u0eDGdSWHhfP8JBp",
+   "weight": 1,
+   "range": [
+    257,
+    257
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.tbXFlZHVTNtRnaqn"
+  },
+  {
+   "_id": "61oDdQsZGLmgjpU5",
+   "type": "document",
+   "name": "Tamer's Arrow",
+   "img": "modules/eem-patreon/assets/icones/arco.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.3zhpEelWVT5YjTNa",
+   "weight": 1,
+   "range": [
+    258,
+    258
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.61oDdQsZGLmgjpU5"
+  },
+  {
+   "_id": "xXMQg6HzevwkVSJk",
+   "type": "document",
+   "name": "Tabard of Crests",
+   "img": "modules/eem-patreon/assets/icones/armadura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.wZiHDvYB0RkxlIC6",
+   "weight": 1,
+   "range": [
+    259,
+    259
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.xXMQg6HzevwkVSJk"
+  },
+  {
+   "_id": "5fm5ascTu3F8v1hm",
+   "type": "document",
+   "name": "Vest of Wings",
+   "img": "modules/eem-patreon/assets/icones/asas.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.3LW3IJ6IRfoDjv9E",
+   "weight": 1,
+   "range": [
+    260,
+    260
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.5fm5ascTu3F8v1hm"
+  },
+  {
+   "_id": "krugeaFcDmMQglUr",
+   "type": "document",
+   "name": "The Black Threads",
+   "img": "modules/eem-patreon/assets/icones/agulha_linha.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.AdMbaxy25Rb9PkPB",
+   "weight": 1,
+   "range": [
+    261,
+    261
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.krugeaFcDmMQglUr"
+  },
+  {
+   "_id": "LXkeA9pMon71xfK8",
+   "type": "document",
+   "name": "Crystal Ballgown",
+   "img": "modules/eem-patreon/assets/icones/bola_cristal.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Yc9wvxacnmmP376D",
+   "weight": 1,
+   "range": [
+    262,
+    262
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.LXkeA9pMon71xfK8"
+  },
+  {
+   "_id": "1O1HYxiQRxU0NUFl",
+   "type": "document",
+   "name": "Eetoo's Tunic",
+   "img": "modules/eem-patreon/assets/icones/roupa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.g55JtQySwU33jlXD",
+   "weight": 1,
+   "range": [
+    263,
+    263
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.1O1HYxiQRxU0NUFl"
+  },
+  {
+   "_id": "xb62ULY4lcXzRVOI",
+   "type": "document",
+   "name": "The Fluent Robes",
+   "img": "modules/eem-patreon/assets/icones/roupa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.gwRsPlIB3smCwlkW",
+   "weight": 1,
+   "range": [
+    264,
+    264
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.xb62ULY4lcXzRVOI"
+  },
+  {
+   "_id": "Y2UeVSLxXscugT0k",
+   "type": "document",
+   "name": "Spiked Blouse",
+   "img": "modules/eem-patreon/assets/icones/roupa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.CuoZGRCtxkrVI91h",
+   "weight": 1,
+   "range": [
+    265,
+    265
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.Y2UeVSLxXscugT0k"
+  },
+  {
+   "_id": "7K6Wv70Rpc0PNeV1",
+   "type": "document",
+   "name": "Suspenders of Shadows",
+   "img": "modules/eem-patreon/assets/icones/capuz.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.2Y3pPeMYBgdDoWlL",
+   "weight": 1,
+   "range": [
+    266,
+    266
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.7K6Wv70Rpc0PNeV1"
+  },
+  {
+   "_id": "3FCoM8L8hnteXdIg",
+   "type": "document",
+   "name": "Turtle's Neck Turtleneck",
+   "img": "modules/eem-patreon/assets/icones/tartaruga.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.OQIP1m6nj36RjBwe",
+   "weight": 1,
+   "range": [
+    267,
+    267
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.3FCoM8L8hnteXdIg"
+  },
+  {
+   "_id": "3SlhgUzAPQbfbvcX",
+   "type": "document",
+   "name": "Valorous Frock of the Centipede",
+   "img": "modules/eem-patreon/assets/icones/besouro.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.O1yD1hZIReO5YmrC",
+   "weight": 1,
+   "range": [
+    268,
+    268
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.3SlhgUzAPQbfbvcX"
+  },
+  {
+   "_id": "QiBjvt99hQsEtuW7",
+   "type": "document",
+   "name": "Vestments of Larbie's Make",
+   "img": "modules/eem-patreon/assets/icones/roupa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.y5lYteUfn4vjvlry",
+   "weight": 1,
+   "range": [
+    269,
+    269
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.QiBjvt99hQsEtuW7"
+  },
+  {
+   "_id": "Zw7CAFCQWsTVQqrP",
+   "type": "document",
+   "name": "Tabard of the Hanged Man",
+   "img": "modules/eem-patreon/assets/icones/armadura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.9RRL5y9QZZzR9AQO",
+   "weight": 1,
+   "range": [
+    270,
+    270
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.Zw7CAFCQWsTVQqrP"
+  },
+  {
+   "_id": "nF7q4TagSoZD3eOM",
+   "type": "document",
+   "name": "Areginord's Glorious Mustache",
+   "img": "modules/eem-patreon/assets/icones/escudo.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.kfmZcHq1EyYfn7ce",
+   "weight": 1,
+   "range": [
+    271,
+    271
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.nF7q4TagSoZD3eOM"
+  },
+  {
+   "_id": "x5GWsCSD1YVj2qk8",
+   "type": "document",
+   "name": "The Wing of Star Spire",
+   "img": "modules/eem-patreon/assets/icones/escudo.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.y2Qi2mGoH31E9LRx",
+   "weight": 1,
+   "range": [
+    272,
+    272
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.x5GWsCSD1YVj2qk8"
+  },
+  {
+   "_id": "Jii90opaNVQSwJ9A",
+   "type": "document",
+   "name": "Chromatic Tower Shield",
+   "img": "modules/eem-patreon/assets/icones/escudo.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.bXdMJInzYysvSihN",
+   "weight": 1,
+   "range": [
+    273,
+    273
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.Jii90opaNVQSwJ9A"
+  },
+  {
+   "_id": "nhonGMscXqYuRcNK",
+   "type": "document",
+   "name": "The Moon Cheeser",
+   "img": "modules/eem-patreon/assets/icones/escudo.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.nXVOaZGJsyW0BSf7",
+   "weight": 1,
+   "range": [
+    274,
+    274
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.nhonGMscXqYuRcNK"
+  },
+  {
+   "_id": "EvMmltwv2gHbihJW",
+   "type": "document",
+   "name": "Red Rondache",
+   "img": "modules/eem-patreon/assets/icones/escudo.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.KpPaweXGTv9csqIu",
+   "weight": 1,
+   "range": [
+    275,
+    275
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.EvMmltwv2gHbihJW"
+  },
+  {
+   "_id": "ncivf4KQxvyDfryN",
+   "type": "document",
+   "name": "Dragon Horn Buckler",
+   "img": "modules/eem-patreon/assets/icones/escudo.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.xl94IPXqYRGv81bO",
+   "weight": 1,
+   "range": [
+    276,
+    276
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.ncivf4KQxvyDfryN"
+  },
+  {
+   "_id": "MM7O6XJW7A4blYiO",
+   "type": "document",
+   "name": "The Wizard's Apprentice",
+   "img": "modules/eem-patreon/assets/icones/cajado.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.PIG79uAksAT8GHcZ",
+   "weight": 1,
+   "range": [
+    277,
+    277
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.MM7O6XJW7A4blYiO"
+  },
+  {
+   "_id": "gb4uonghL4RMOh6q",
+   "type": "document",
+   "name": "The Beetle's Back",
+   "img": "modules/eem-patreon/assets/icones/escudo.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.1XgIb1EuiZtil9Qj",
+   "weight": 1,
+   "range": [
+    278,
+    278
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.gb4uonghL4RMOh6q"
+  },
+  {
+   "_id": "I6ceXPuTL0mAVfpw",
+   "type": "document",
+   "name": "Buckler of the Goblin's Grin",
+   "img": "modules/eem-patreon/assets/icones/espadas_cruzadas.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Yve7DraNTjLMWWdT",
+   "weight": 1,
+   "range": [
+    279,
+    279
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.I6ceXPuTL0mAVfpw"
+  },
+  {
+   "_id": "wDXuZH9OrwRXbpIq",
+   "type": "document",
+   "name": "Woebegone",
+   "img": "modules/eem-patreon/assets/icones/escudo.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.7xa76IuiOWTsDU8p",
+   "weight": 1,
+   "range": [
+    280,
+    280
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.wDXuZH9OrwRXbpIq"
+  },
+  {
+   "_id": "himCO1IAmmp2kBM3",
+   "type": "document",
+   "name": "Bucket of Everlasting Chum",
+   "img": "modules/eem-patreon/assets/icones/aperto_mao.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Feq2STeeRTKDhlNL",
+   "weight": 1,
+   "range": [
+    281,
+    281
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.himCO1IAmmp2kBM3"
+  },
+  {
+   "_id": "Jj4bBp5WgcFYIVjv",
+   "type": "document",
+   "name": "The Invisible Cauldron",
+   "img": "modules/eem-patreon/assets/icones/caldeirao.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.XGlWqgJoGMVhyQ3l",
+   "weight": 1,
+   "range": [
+    282,
+    282
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.Jj4bBp5WgcFYIVjv"
+  },
+  {
+   "_id": "0NbmX5nCzb2g9Kd0",
+   "type": "document",
+   "name": "Spatulor, Lord of Spatulas",
+   "img": "modules/eem-patreon/assets/icones/chave_inglesa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.CHxVf7kBWluvSocR",
+   "weight": 1,
+   "range": [
+    283,
+    283
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.0NbmX5nCzb2g9Kd0"
+  },
+  {
+   "_id": "ZQII3Q37NIlZ1cAQ",
+   "type": "document",
+   "name": "Spyglass of the Faerie Princess",
+   "img": "modules/eem-patreon/assets/icones/espiral.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Z3fFgE22w1EYUnaU",
+   "weight": 1,
+   "range": [
+    284,
+    284
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.ZQII3Q37NIlZ1cAQ"
+  },
+  {
+   "_id": "gEclyvaIGYDdoxN1",
+   "type": "document",
+   "name": "Torvador’s Torch",
+   "img": "modules/eem-patreon/assets/icones/tocha.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.9hnv8RoQu8YiX29P",
+   "weight": 1,
+   "range": [
+    285,
+    285
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.gEclyvaIGYDdoxN1"
+  },
+  {
+   "_id": "l16UnsxMqDdXHRkG",
+   "type": "document",
+   "name": "Underling's Mop",
+   "img": "modules/eem-patreon/assets/icones/chave_inglesa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.TpcS1v2ruAO1hIXI",
+   "weight": 1,
+   "range": [
+    286,
+    286
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.l16UnsxMqDdXHRkG"
+  },
+  {
+   "_id": "VDeSjvL2rpNzVxCA",
+   "type": "document",
+   "name": "Walking Clipboard",
+   "img": "modules/eem-patreon/assets/icones/bota.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Ai4nwUHLKA8qyJPq",
+   "weight": 1,
+   "range": [
+    287,
+    287
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.VDeSjvL2rpNzVxCA"
+  },
+  {
+   "_id": "OgKFj1KWNMoUkEaK",
+   "type": "document",
+   "name": "Nillmocker’s Pole Net",
+   "img": "modules/eem-patreon/assets/icones/rede.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.LMeqywFaibKjv9wD",
+   "weight": 1,
+   "range": [
+    288,
+    288
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.OgKFj1KWNMoUkEaK"
+  },
+  {
+   "_id": "a1zt3wnOZZh4pOy1",
+   "type": "document",
+   "name": "Elastica’s Mallet",
+   "img": "modules/eem-patreon/assets/icones/martelo.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.fwCxBYHUvjytrVQu",
+   "weight": 1,
+   "range": [
+    289,
+    289
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.a1zt3wnOZZh4pOy1"
+  },
+  {
+   "_id": "RQQp5uF3JkMYdCLS",
+   "type": "document",
+   "name": "The Counting Crowbar",
+   "img": "modules/eem-patreon/assets/icones/calculo.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.W3fUMlWEGNVt9cUO",
+   "weight": 1,
+   "range": [
+    290,
+    290
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.RQQp5uF3JkMYdCLS"
+  },
+  {
+   "_id": "gCO6aaZIoc3Jff8S",
+   "type": "document",
+   "name": "Expanding Foam",
+   "img": "modules/eem-patreon/assets/icones/chave_inglesa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.ubpNX9fAi9Ncu8zf",
+   "weight": 1,
+   "range": [
+    291,
+    291
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.gCO6aaZIoc3Jff8S"
+  },
+  {
+   "_id": "6PqFi3EVUEqdCQwb",
+   "type": "document",
+   "name": "Wimp Whistle",
+   "img": "modules/eem-patreon/assets/icones/flauta.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.rNqxiHE7Cucvj4ZC",
+   "weight": 1,
+   "range": [
+    292,
+    292
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.6PqFi3EVUEqdCQwb"
+  },
+  {
+   "_id": "8ARj8ob3MAbWJfGb",
+   "type": "document",
+   "name": "The Infinity Wig",
+   "img": "modules/eem-patreon/assets/icones/chapeu.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.vBZ2EDsR1s7N1pwf",
+   "weight": 1,
+   "range": [
+    293,
+    293
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.8ARj8ob3MAbWJfGb"
+  },
+  {
+   "_id": "38pElWXSuoFNRFnh",
+   "type": "document",
+   "name": "Star Brand Hammer",
+   "img": "modules/eem-patreon/assets/icones/lua_estrelas.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Blz0P2xXK6hR8hWu",
+   "weight": 1,
+   "range": [
+    294,
+    294
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.38pElWXSuoFNRFnh"
+  },
+  {
+   "_id": "4ZwZihtp2luBe7O5",
+   "type": "document",
+   "name": "The Fisherman's Muzzle",
+   "img": "modules/eem-patreon/assets/icones/peixe.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.GLm2Kl4VxHDxs8yc",
+   "weight": 1,
+   "range": [
+    295,
+    295
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.4ZwZihtp2luBe7O5"
+  },
+  {
+   "_id": "RXMAXWE8DLvxaC46",
+   "type": "document",
+   "name": "The Kettle of Kyr",
+   "img": "modules/eem-patreon/assets/icones/chave_inglesa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.hwNWr8e0whOSykP4",
+   "weight": 1,
+   "range": [
+    296,
+    296
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.RXMAXWE8DLvxaC46"
+  },
+  {
+   "_id": "QdcAPicbbPY98ZHo",
+   "type": "document",
+   "name": "Blinking Cave Wincher",
+   "img": "modules/eem-patreon/assets/icones/olhos_escuro.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.27Fqfm6ZZHr6P7KO",
+   "weight": 1,
+   "range": [
+    297,
+    297
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.QdcAPicbbPY98ZHo"
+  },
+  {
+   "_id": "l3cqtJOq6gSrLwDz",
+   "type": "document",
+   "name": "Storm Skis",
+   "img": "modules/eem-patreon/assets/icones/nuvem_tempo.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.4Naa5TfHmD4D0XrE",
+   "weight": 1,
+   "range": [
+    298,
+    298
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.l3cqtJOq6gSrLwDz"
+  },
+  {
+   "_id": "yXEB7F3G1aNeVHd1",
+   "type": "document",
+   "name": "The Keyring of Roog",
+   "img": "modules/eem-patreon/assets/icones/chave_inglesa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.DURzqRcnL5v99LVo",
+   "weight": 1,
+   "range": [
+    299,
+    299
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.yXEB7F3G1aNeVHd1"
+  },
+  {
+   "_id": "HyQPvQk5bz88NCrh",
+   "type": "document",
+   "name": "Dragon Tooth Snippers",
+   "img": "modules/eem-patreon/assets/icones/chave_inglesa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Ohx9HgHTI2uBORPB",
+   "weight": 1,
+   "range": [
+    300,
+    300
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.HyQPvQk5bz88NCrh"
+  },
+  {
+   "_id": "DG6afQFOFbFAsr0v",
+   "type": "document",
+   "name": "Cavalry's Saddlebags",
+   "img": "modules/eem-patreon/assets/icones/cavalo.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.xTBYPZPB9X7j1zNn",
+   "weight": 1,
+   "range": [
+    301,
+    301
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.DG6afQFOFbFAsr0v"
+  },
+  {
+   "_id": "t7VAODR7NJ6rrBkn",
+   "type": "document",
+   "name": "Angry Manacles",
+   "img": "modules/eem-patreon/assets/icones/raiva.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.JUiRk3iVN6N3WHx0",
+   "weight": 1,
+   "range": [
+    302,
+    302
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.t7VAODR7NJ6rrBkn"
+  },
+  {
+   "_id": "P2FCnHiQGzCJGrrs",
+   "type": "document",
+   "name": "Bellows of Separation",
+   "img": "modules/eem-patreon/assets/icones/chave_inglesa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Ox8ipvWHK4cqH81Z",
+   "weight": 1,
+   "range": [
+    303,
+    303
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.P2FCnHiQGzCJGrrs"
+  },
+  {
+   "_id": "h9zZFmmZdPjVCgaB",
+   "type": "document",
+   "name": "Quonnet's Trusty Crowbar",
+   "img": "modules/eem-patreon/assets/icones/chave_inglesa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.mXAznuRJXq4fFKXC",
+   "weight": 1,
+   "range": [
+    304,
+    304
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.h9zZFmmZdPjVCgaB"
+  },
+  {
+   "_id": "RVMAggZxtbV1gpKp",
+   "type": "document",
+   "name": "Draconic Leash",
+   "img": "modules/eem-patreon/assets/icones/laco.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.STxSBprq37v5bjt3",
+   "weight": 1,
+   "range": [
+    305,
+    305
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.RVMAggZxtbV1gpKp"
+  },
+  {
+   "_id": "QU4LOnYi3ouBG4g3",
+   "type": "document",
+   "name": "Druidic Rope",
+   "img": "modules/eem-patreon/assets/icones/arvore.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.ffxpdVcPpqModvzq",
+   "weight": 1,
+   "range": [
+    306,
+    306
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.QU4LOnYi3ouBG4g3"
+  },
+  {
+   "_id": "ixhAOjGdCtS8wQvg",
+   "type": "document",
+   "name": "Dungeon Keeper's Divining Rod",
+   "img": "modules/eem-patreon/assets/icones/bola_cristal.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.kehLPaG9PT58RlHg",
+   "weight": 1,
+   "range": [
+    307,
+    307
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.ixhAOjGdCtS8wQvg"
+  },
+  {
+   "_id": "0FvbOryeiNDPZAkp",
+   "type": "document",
+   "name": "Dwimmertongs",
+   "img": "modules/eem-patreon/assets/icones/estrela_magica.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.rikKPi0fplKDFobI",
+   "weight": 1,
+   "range": [
+    308,
+    308
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.0FvbOryeiNDPZAkp"
+  },
+  {
+   "_id": "86VL3HSUDtdJxont",
+   "type": "document",
+   "name": "Stilts of Striding",
+   "img": "modules/eem-patreon/assets/icones/chave_inglesa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.4MeUZMcCdrsu0ltt",
+   "weight": 1,
+   "range": [
+    309,
+    309
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.86VL3HSUDtdJxont"
+  },
+  {
+   "_id": "nKyq9gHOtSSAT6cZ",
+   "type": "document",
+   "name": "Irving the Intelligent Shovel",
+   "img": "modules/eem-patreon/assets/icones/pa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.lDdEv77z7uDagHM6",
+   "weight": 1,
+   "range": [
+    310,
+    310
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.nKyq9gHOtSSAT6cZ"
+  },
+  {
+   "_id": "cp7iEwMp218XTBKV",
+   "type": "document",
+   "name": "Ladder of the Rainbow Brigade",
+   "img": "modules/eem-patreon/assets/icones/arco_iris.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.uoeVoWWjOSzucWXs",
+   "weight": 1,
+   "range": [
+    311,
+    311
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.cp7iEwMp218XTBKV"
+  },
+  {
+   "_id": "5rDj46Ppy7xZgCgL",
+   "type": "document",
+   "name": "Magic Fishing Pole",
+   "img": "modules/eem-patreon/assets/icones/estrela_magica.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.FdgPqQlLVWh3ypSQ",
+   "weight": 1,
+   "range": [
+    312,
+    312
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.5rDj46Ppy7xZgCgL"
+  },
+  {
+   "_id": "JtZ0g3XIB3m4Fz46",
+   "type": "document",
+   "name": "Parthanaul's Printing Press",
+   "img": "modules/eem-patreon/assets/icones/chave_inglesa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.eWP8Hequ4xNBybIt",
+   "weight": 1,
+   "range": [
+    313,
+    313
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.JtZ0g3XIB3m4Fz46"
+  },
+  {
+   "_id": "r1zVTkb65gHVh7AR",
+   "type": "document",
+   "name": "Singing Rope",
+   "img": "modules/eem-patreon/assets/icones/nota_musical.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.sbVL9mIy0FrLHiUW",
+   "weight": 1,
+   "range": [
+    314,
+    314
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.r1zVTkb65gHVh7AR"
+  },
+  {
+   "_id": "0mAKrmt89pt2n4KA",
+   "type": "document",
+   "name": "The Book Cooker",
+   "img": "modules/eem-patreon/assets/icones/livro.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.NCLKf5aDKn8ynZyb",
+   "weight": 1,
+   "range": [
+    315,
+    315
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.0mAKrmt89pt2n4KA"
+  },
+  {
+   "_id": "4hgzXpDQ52V6JlDN",
+   "type": "document",
+   "name": "Beacon of the Starless Midnight",
+   "img": "modules/eem-patreon/assets/icones/sol.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.0hLNq96NijsoXqJf",
+   "weight": 1,
+   "range": [
+    316,
+    316
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.4hgzXpDQ52V6JlDN"
+  },
+  {
+   "_id": "krGmaKiYG6kpVFoi",
+   "type": "document",
+   "name": "The Doggy Paddler",
+   "img": "modules/eem-patreon/assets/icones/cachorro.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.cyrqfgUsL9SlaXEj",
+   "weight": 1,
+   "range": [
+    317,
+    317
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.krGmaKiYG6kpVFoi"
+  },
+  {
+   "_id": "JVJXI310NhH1NrEJ",
+   "type": "document",
+   "name": "The Royal Seal",
+   "img": "modules/eem-patreon/assets/icones/coroa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.u9DRWX0C3ZR1jGaf",
+   "weight": 1,
+   "range": [
+    318,
+    318
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.JVJXI310NhH1NrEJ"
+  },
+  {
+   "_id": "tDxwlFSBDdQHdl3A",
+   "type": "document",
+   "name": "Parachute Pot",
+   "img": "modules/eem-patreon/assets/icones/asas.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.6RUrMFgi854LzTpS",
+   "weight": 1,
+   "range": [
+    319,
+    319
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.tDxwlFSBDdQHdl3A"
+  },
+  {
+   "_id": "HxVBZFin3bblbzP7",
+   "type": "document",
+   "name": "Handcuffs of the Wraith Warden",
+   "img": "modules/eem-patreon/assets/icones/protecao.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.5S8McDN2rMfy0liO",
+   "weight": 1,
+   "range": [
+    320,
+    320
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.HxVBZFin3bblbzP7"
+  },
+  {
+   "_id": "nf2yMKNg8pkHgHA4",
+   "type": "document",
+   "name": "The Glass Egg",
+   "img": "modules/eem-patreon/assets/icones/pao.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.mOT73DwBLdb11csA",
+   "weight": 1,
+   "range": [
+    321,
+    321
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.nf2yMKNg8pkHgHA4"
+  },
+  {
+   "_id": "kgOd0sH3kuhbOZBH",
+   "type": "document",
+   "name": "Die of Bright Ideas",
+   "img": "modules/eem-patreon/assets/icones/sol.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.vAcSAmXv6Mi2ZYeA",
+   "weight": 1,
+   "range": [
+    322,
+    322
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.kgOd0sH3kuhbOZBH"
+  },
+  {
+   "_id": "2UTO9i3QXoHFcvPB",
+   "type": "document",
+   "name": "Rock of Fartoy",
+   "img": "modules/eem-patreon/assets/icones/pedra.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.7MmVHGMuAP0Qzry4",
+   "weight": 1,
+   "range": [
+    323,
+    323
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.2UTO9i3QXoHFcvPB"
+  },
+  {
+   "_id": "3caq7N0I5lykUnQm",
+   "type": "document",
+   "name": "The Golden Bean of Truth",
+   "img": "modules/eem-patreon/assets/icones/moedas.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.WQpJkie9vebNLasZ",
+   "weight": 1,
+   "range": [
+    324,
+    324
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.3caq7N0I5lykUnQm"
+  },
+  {
+   "_id": "0JvJ7zJ4P1zTMNR7",
+   "type": "document",
+   "name": "Inflatable Demon",
+   "img": "modules/eem-patreon/assets/icones/objeto_estranho.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.XdMxZHT2QeYKj6Tm",
+   "weight": 1,
+   "range": [
+    325,
+    325
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.0JvJ7zJ4P1zTMNR7"
+  },
+  {
+   "_id": "jCSuqGr3p3HWRFrK",
+   "type": "document",
+   "name": "The Salt Shaker",
+   "img": "modules/eem-patreon/assets/icones/bota.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.SMJaS9rtbD2azREK",
+   "weight": 1,
+   "range": [
+    326,
+    326
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.jCSuqGr3p3HWRFrK"
+  },
+  {
+   "_id": "oqWLwDxYfM1NrZVA",
+   "type": "document",
+   "name": "Volcanic Detonator",
+   "img": "modules/eem-patreon/assets/icones/bomba.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.gfjOqF0NDF4nBfnX",
+   "weight": 1,
+   "range": [
+    327,
+    327
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.oqWLwDxYfM1NrZVA"
+  },
+  {
+   "_id": "Bx7YZCndKEHnFlKr",
+   "type": "document",
+   "name": "Tricky Imp Thimblerig",
+   "img": "modules/eem-patreon/assets/icones/asa_morcego.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.POaX1UwRxHjZQ67g",
+   "weight": 1,
+   "range": [
+    328,
+    328
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.Bx7YZCndKEHnFlKr"
+  },
+  {
+   "_id": "4Rm6xnOAEeXr7yTE",
+   "type": "document",
+   "name": "Starcatcher’s Flower",
+   "img": "modules/eem-patreon/assets/icones/flor.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Pbkg4uBzZAJayZD2",
+   "weight": 1,
+   "range": [
+    329,
+    329
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.4Rm6xnOAEeXr7yTE"
+  },
+  {
+   "_id": "3SODHS8DOElcMzii",
+   "type": "document",
+   "name": "Book of Suffering",
+   "img": "modules/eem-patreon/assets/icones/livro.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.mEf4U9RUxDJpnVsP",
+   "weight": 1,
+   "range": [
+    330,
+    330
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.3SODHS8DOElcMzii"
+  },
+  {
+   "_id": "FAis8Urj18rfot8h",
+   "type": "document",
+   "name": "Elastica’s Handkerchief",
+   "img": "modules/eem-patreon/assets/icones/objeto_estranho.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.xvGt1GAKf4DPn884",
+   "weight": 1,
+   "range": [
+    331,
+    331
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.FAis8Urj18rfot8h"
+  },
+  {
+   "_id": "qvNdP7IRX3APGMy2",
+   "type": "document",
+   "name": "Forbo’s Knob",
+   "img": "modules/eem-patreon/assets/icones/objeto_estranho.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.QvMIAw3Kqwhomiz6",
+   "weight": 1,
+   "range": [
+    332,
+    332
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.qvNdP7IRX3APGMy2"
+  },
+  {
+   "_id": "R7ed5yXOj18mOtJE",
+   "type": "document",
+   "name": "The Lost Lamp of Lork",
+   "img": "modules/eem-patreon/assets/icones/bussola.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Tppud2psqeFTVgtA",
+   "weight": 1,
+   "range": [
+    333,
+    333
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.R7ed5yXOj18mOtJE"
+  },
+  {
+   "_id": "p0DtNXo0lQZSRMeq",
+   "type": "document",
+   "name": "Evil Gum",
+   "img": "modules/eem-patreon/assets/icones/objeto_estranho.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.kTfbp3dbCoKcShux",
+   "weight": 1,
+   "range": [
+    334,
+    334
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.p0DtNXo0lQZSRMeq"
+  },
+  {
+   "_id": "BsBJCtxQiVm1hMoW",
+   "type": "document",
+   "name": "Witch's Figurine",
+   "img": "modules/eem-patreon/assets/icones/chapeu_bruxa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Jh8KRM5LnxfglTYe",
+   "weight": 1,
+   "range": [
+    335,
+    335
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.BsBJCtxQiVm1hMoW"
+  },
+  {
+   "_id": "rjjmZo11YR2qAzId",
+   "type": "document",
+   "name": "Witherwode",
+   "img": "modules/eem-patreon/assets/icones/objeto_estranho.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.hppdqiPUio8TTKcD",
+   "weight": 1,
+   "range": [
+    336,
+    336
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.rjjmZo11YR2qAzId"
+  },
+  {
+   "_id": "ghHZkgBfQ0ExO2gf",
+   "type": "document",
+   "name": "Palermozan’s Plug",
+   "img": "modules/eem-patreon/assets/icones/objeto_estranho.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.6sj3XBQvFHtGep1I",
+   "weight": 1,
+   "range": [
+    337,
+    337
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.ghHZkgBfQ0ExO2gf"
+  },
+  {
+   "_id": "84xWbjT1hUslMOka",
+   "type": "document",
+   "name": "The Wailing Wand",
+   "img": "modules/eem-patreon/assets/icones/varinha.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.GlrB3EMklprR8bVm",
+   "weight": 1,
+   "range": [
+    338,
+    338
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.84xWbjT1hUslMOka"
+  },
+  {
+   "_id": "Oycq1LnomoDJVog6",
+   "type": "document",
+   "name": "Shrimp of Destiny",
+   "img": "modules/eem-patreon/assets/icones/objeto_estranho.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.fvCwRbzvVkap404b",
+   "weight": 1,
+   "range": [
+    339,
+    339
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.Oycq1LnomoDJVog6"
+  },
+  {
+   "_id": "ATvwsvrYpbN1aJwC",
+   "type": "document",
+   "name": "Bertram’s Portable Pantry",
+   "img": "modules/eem-patreon/assets/icones/porta_masmorra.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.CXrqYLQd8eHJI1L2",
+   "weight": 1,
+   "range": [
+    340,
+    340
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.ATvwsvrYpbN1aJwC"
+  },
+  {
+   "_id": "6tsDW53e72FkTgn3",
+   "type": "document",
+   "name": "Necromancer’s Coin",
+   "img": "modules/eem-patreon/assets/icones/caveira.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.IEX2cao8WXzO5mIU",
+   "weight": 1,
+   "range": [
+    341,
+    341
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.6tsDW53e72FkTgn3"
+  },
+  {
+   "_id": "lgpsfVjT5NuzGvI3",
+   "type": "document",
+   "name": "Dr. Farthingtin's Balloon Bauble",
+   "img": "modules/eem-patreon/assets/icones/balao.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.hB1jvaE1K8UwPiya",
+   "weight": 1,
+   "range": [
+    342,
+    342
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.lgpsfVjT5NuzGvI3"
+  },
+  {
+   "_id": "0ZM3uBrEEE1vqxPW",
+   "type": "document",
+   "name": "Wand of the Wayward Wind",
+   "img": "modules/eem-patreon/assets/icones/varinha.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.998WynIrQDYl0aRj",
+   "weight": 1,
+   "range": [
+    343,
+    343
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.0ZM3uBrEEE1vqxPW"
+  },
+  {
+   "_id": "izdKXO5mcS5KK5GN",
+   "type": "document",
+   "name": "Pebble of Pim",
+   "img": "modules/eem-patreon/assets/icones/objeto_estranho.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.XTOtvkhNTxkLmJPK",
+   "weight": 1,
+   "range": [
+    344,
+    344
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.izdKXO5mcS5KK5GN"
+  },
+  {
+   "_id": "nbYRr3PeGsB8ILpQ",
+   "type": "document",
+   "name": "Pocket Buccaneer",
+   "img": "modules/eem-patreon/assets/icones/objeto_estranho.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.hZeBwtqigdY9qikR",
+   "weight": 1,
+   "range": [
+    345,
+    345
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.nbYRr3PeGsB8ILpQ"
+  },
+  {
+   "_id": "OYxy2sPZbzrKvWq4",
+   "type": "document",
+   "name": "Book of Bugs",
+   "img": "modules/eem-patreon/assets/icones/livro.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.7MFtZWTNmiiKCxQV",
+   "weight": 1,
+   "range": [
+    346,
+    346
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.OYxy2sPZbzrKvWq4"
+  },
+  {
+   "_id": "d6RL7BxlksQYVk6W",
+   "type": "document",
+   "name": "Chin’chand’rilla’s Egg",
+   "img": "modules/eem-patreon/assets/icones/pao.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.JResmw0KM4JB1Hu3",
+   "weight": 1,
+   "range": [
+    347,
+    347
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.d6RL7BxlksQYVk6W"
+  },
+  {
+   "_id": "Y3X0BqoluHK2g6yD",
+   "type": "document",
+   "name": "Turkeytale Wand",
+   "img": "modules/eem-patreon/assets/icones/varinha.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.QQ3sK85ci1lR0kwy",
+   "weight": 1,
+   "range": [
+    348,
+    348
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.Y3X0BqoluHK2g6yD"
+  },
+  {
+   "_id": "Ufl2hq7cpQyn2d8a",
+   "type": "document",
+   "name": "Big, Big Goose Call",
+   "img": "modules/eem-patreon/assets/icones/pedra.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.jk3CFq9xUucwttxx",
+   "weight": 1,
+   "range": [
+    349,
+    349
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.Ufl2hq7cpQyn2d8a"
+  },
+  {
+   "_id": "FJmBgyzAhwjyyujo",
+   "type": "document",
+   "name": "The Shadow Puppeteer",
+   "img": "modules/eem-patreon/assets/icones/fantoche.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.3zgC6OF0Ew3O9GtP",
+   "weight": 1,
+   "range": [
+    350,
+    350
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.FJmBgyzAhwjyyujo"
+  },
+  {
+   "_id": "HEVs9mmjmcjEc1Ko",
+   "type": "document",
+   "name": "Prop Comic's Grimoire",
+   "img": "modules/eem-patreon/assets/icones/objeto_estranho.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.37Avn9ZNb7RAi1f7",
+   "weight": 1,
+   "range": [
+    351,
+    351
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.HEVs9mmjmcjEc1Ko"
+  },
+  {
+   "_id": "lZv2p6PCG3d8GzUj",
+   "type": "document",
+   "name": "Shandworth's Book of Machination",
+   "img": "modules/eem-patreon/assets/icones/livro.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.XsdiZRQPLe3Wbs33",
+   "weight": 1,
+   "range": [
+    352,
+    352
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.lZv2p6PCG3d8GzUj"
+  },
+  {
+   "_id": "oyYM5vPe7M5KEOVr",
+   "type": "document",
+   "name": "Charismatic Libram of Instantaneous Fun",
+   "img": "modules/eem-patreon/assets/icones/objeto_estranho.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.x5nKdbEtpdqJmbJU",
+   "weight": 1,
+   "range": [
+    353,
+    353
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.oyYM5vPe7M5KEOVr"
+  },
+  {
+   "_id": "vfqY22Zq4zCG9Tjd",
+   "type": "document",
+   "name": "Schlemrick's Book of Useful Excuses",
+   "img": "modules/eem-patreon/assets/icones/livro.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.75BF4uT4efwCdME2",
+   "weight": 1,
+   "range": [
+    354,
+    354
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.vfqY22Zq4zCG9Tjd"
+  },
+  {
+   "_id": "ZRvr1BdrUHjxGYN9",
+   "type": "document",
+   "name": "Meesus’s Magic Bird",
+   "img": "modules/eem-patreon/assets/icones/estrela_magica.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.VGQd5LkFUQqdKoxp",
+   "weight": 1,
+   "range": [
+    355,
+    355
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.ZRvr1BdrUHjxGYN9"
+  },
+  {
+   "_id": "ACntQonfsEmmravu",
+   "type": "document",
+   "name": "Gnomish Tuning Fork of Matrimony",
+   "img": "modules/eem-patreon/assets/icones/harpa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.1H74UsLrQsH3yRTb",
+   "weight": 1,
+   "range": [
+    356,
+    356
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.ACntQonfsEmmravu"
+  },
+  {
+   "_id": "w1SjrvuMEVtNx2Sj",
+   "type": "document",
+   "name": "Molten Spoon",
+   "img": "modules/eem-patreon/assets/icones/objeto_estranho.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.TowPkbN73SEO94LG",
+   "weight": 1,
+   "range": [
+    357,
+    357
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.w1SjrvuMEVtNx2Sj"
+  },
+  {
+   "_id": "x4UnthevWB6GypxP",
+   "type": "document",
+   "name": "Whistle of Monster Tongues",
+   "img": "modules/eem-patreon/assets/icones/flauta.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.5YFcc3dYYSlQwpzD",
+   "weight": 1,
+   "range": [
+    358,
+    358
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.x4UnthevWB6GypxP"
+  },
+  {
+   "_id": "hCQn6kyMFypxrto6",
+   "type": "document",
+   "name": "Pocket Hang Glider",
+   "img": "modules/eem-patreon/assets/icones/asas.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Lx9ToaUGhOPVKsT5",
+   "weight": 1,
+   "range": [
+    359,
+    359
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.hCQn6kyMFypxrto6"
+  },
+  {
+   "_id": "czRaZGprKtYeqPJS",
+   "type": "document",
+   "name": "Skrimplenek's Pencil",
+   "img": "modules/eem-patreon/assets/icones/objeto_estranho.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.1FoATE2ttgPvjkRp",
+   "weight": 1,
+   "range": [
+    360,
+    360
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.czRaZGprKtYeqPJS"
+  },
+  {
+   "_id": "SNOJeNCwcmauEqed",
+   "type": "document",
+   "name": "Canned Skrokwing",
+   "img": "modules/eem-patreon/assets/icones/objeto_estranho.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.y3apehyQ3u0Yln7J",
+   "weight": 1,
+   "range": [
+    361,
+    361
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.SNOJeNCwcmauEqed"
+  },
+  {
+   "_id": "Sv0M7De41bP84WVi",
+   "type": "document",
+   "name": "Bag of Lightning",
+   "img": "modules/eem-patreon/assets/icones/raio.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.wbKcybvpobspmgJV",
+   "weight": 1,
+   "range": [
+    362,
+    362
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.Sv0M7De41bP84WVi"
+  },
+  {
+   "_id": "y9qWcO897s9PG8Zv",
+   "type": "document",
+   "name": "Flaming Decanter",
+   "img": "modules/eem-patreon/assets/icones/objeto_estranho.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.6jWDkBm6ZTe3bJDi",
+   "weight": 1,
+   "range": [
+    363,
+    363
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.y9qWcO897s9PG8Zv"
+  },
+  {
+   "_id": "EqtgrmDmwa1HhLOf",
+   "type": "document",
+   "name": "The Woodcutter's Deck",
+   "img": "modules/eem-patreon/assets/icones/cartas.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.sAeXe8PGdAU9cAWZ",
+   "weight": 1,
+   "range": [
+    364,
+    364
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.EqtgrmDmwa1HhLOf"
+  },
+  {
+   "_id": "1vDnOnoHn9CJeQ3X",
+   "type": "document",
+   "name": "Mung Rock",
+   "img": "modules/eem-patreon/assets/icones/pedra.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.F5rdocekJYbgF8Bp",
+   "weight": 1,
+   "range": [
+    365,
+    365
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.1vDnOnoHn9CJeQ3X"
+  },
+  {
+   "_id": "xfDKDFPonA90Q5Lg",
+   "type": "document",
+   "name": "Carrot of Pain",
+   "img": "modules/eem-patreon/assets/icones/objeto_estranho.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.AGqewQoiRGCmV38U",
+   "weight": 1,
+   "range": [
+    366,
+    366
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.xfDKDFPonA90Q5Lg"
+  },
+  {
+   "_id": "lP4gNM0zjelE4TVi",
+   "type": "document",
+   "name": "Brush of Beast Flight",
+   "img": "modules/eem-patreon/assets/icones/pata.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.qb4dAeLBh45CHHrh",
+   "weight": 1,
+   "range": [
+    367,
+    367
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.lP4gNM0zjelE4TVi"
+  },
+  {
+   "_id": "iMSsk5Fw84ZUh1SN",
+   "type": "document",
+   "name": "Gum of Clairvoyance",
+   "img": "modules/eem-patreon/assets/icones/objeto_estranho.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.BsuBCVljgRAoeUIa",
+   "weight": 1,
+   "range": [
+    368,
+    368
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.iMSsk5Fw84ZUh1SN"
+  },
+  {
+   "_id": "KxeXsiqQ3ZGM6rgb",
+   "type": "document",
+   "name": "Larbie Flabishum's Astrolabe",
+   "img": "modules/eem-patreon/assets/icones/lua_estrelas.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.rlra2WsiDARe0zy5",
+   "weight": 1,
+   "range": [
+    369,
+    369
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.KxeXsiqQ3ZGM6rgb"
+  },
+  {
+   "_id": "WytiVShVsdGihhN2",
+   "type": "document",
+   "name": "Cube of the Riddlemaster",
+   "img": "modules/eem-patreon/assets/icones/objeto_estranho.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Oa8rASwPzNkpWQMD",
+   "weight": 1,
+   "range": [
+    370,
+    370
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.WytiVShVsdGihhN2"
+  },
+  {
+   "_id": "aQ7lPhsX7do0Pbdt",
+   "type": "document",
+   "name": "Dungeoneer's Eye",
+   "img": "modules/eem-patreon/assets/icones/olho.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.xSlujYaxmwIMhRXL",
+   "weight": 1,
+   "range": [
+    371,
+    371
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.aQ7lPhsX7do0Pbdt"
+  },
+  {
+   "_id": "WhVuyBMyGpuFc8K6",
+   "type": "document",
+   "name": "Egg of Insight",
+   "img": "modules/eem-patreon/assets/icones/pao.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.3WnCBaphiovn17ff",
+   "weight": 1,
+   "range": [
+    372,
+    372
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.WhVuyBMyGpuFc8K6"
+  },
+  {
+   "_id": "b1sexp6RC4q8k0ah",
+   "type": "document",
+   "name": "The Frilled Dragon's Mirror",
+   "img": "modules/eem-patreon/assets/icones/objeto_estranho.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.N6MPanYAtrzkk3uD",
+   "weight": 1,
+   "range": [
+    373,
+    373
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.b1sexp6RC4q8k0ah"
+  },
+  {
+   "_id": "jWX36DqeHcL1hjUb",
+   "type": "document",
+   "name": "Burbling Mirror of Useless Knowledge",
+   "img": "modules/eem-patreon/assets/icones/livro.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.XAaHe7btKZrBv7ky",
+   "weight": 1,
+   "range": [
+    374,
+    374
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.jWX36DqeHcL1hjUb"
+  },
+  {
+   "_id": "rtYv0pqhxNj0DJsb",
+   "type": "document",
+   "name": "Disc of the Flame and Star",
+   "img": "modules/eem-patreon/assets/icones/lua_estrelas.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.iLjjOMeGxksOmyqZ",
+   "weight": 1,
+   "range": [
+    375,
+    375
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.rtYv0pqhxNj0DJsb"
+  },
+  {
+   "_id": "cu4gChNMLosaxQb7",
+   "type": "document",
+   "name": "Gem of True Aim",
+   "img": "modules/eem-patreon/assets/icones/alvo.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.zkqJH3V5oxBPV2QT",
+   "weight": 1,
+   "range": [
+    376,
+    376
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.cu4gChNMLosaxQb7"
+  },
+  {
+   "_id": "5INLOh1rbmlluEIU",
+   "type": "document",
+   "name": "Gleaming Doohickey",
+   "img": "modules/eem-patreon/assets/icones/objeto_estranho.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.zIlmi8ZZDu6BefNL",
+   "weight": 1,
+   "range": [
+    377,
+    377
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.5INLOh1rbmlluEIU"
+  },
+  {
+   "_id": "pgtjwoUlgsyGFgdc",
+   "type": "document",
+   "name": "Lock of the Lone Warrior",
+   "img": "modules/eem-patreon/assets/icones/cadeado.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.bE6IB8zCXjcgIMX7",
+   "weight": 1,
+   "range": [
+    378,
+    378
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.pgtjwoUlgsyGFgdc"
+  },
+  {
+   "_id": "85Shz8sKWOErD10s",
+   "type": "document",
+   "name": "Unicorn Tchotchke",
+   "img": "modules/eem-patreon/assets/icones/unicornio.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.kfn5gzIzl6PNOjE9",
+   "weight": 1,
+   "range": [
+    379,
+    379
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.85Shz8sKWOErD10s"
+  },
+  {
+   "_id": "Zr4x9WtHh8JGjwaj",
+   "type": "document",
+   "name": "Rug of Misdirection",
+   "img": "modules/eem-patreon/assets/icones/objeto_estranho.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Zt7Kz4lC6qUElXLa",
+   "weight": 1,
+   "range": [
+    380,
+    380
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.Zr4x9WtHh8JGjwaj"
+  },
+  {
+   "_id": "Cr1cbY9hyjuLlX0Y",
+   "type": "document",
+   "name": "Bag of Marbles",
+   "img": "modules/eem-patreon/assets/icones/mochila.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.lKPMPoKmZbns5iGg",
+   "weight": 1,
+   "range": [
+    381,
+    381
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.Cr1cbY9hyjuLlX0Y"
+  },
+  {
+   "_id": "Dr1UQ1gpFX5s5ftb",
+   "type": "document",
+   "name": "Dweorg Lure",
+   "img": "modules/eem-patreon/assets/icones/objeto_estranho.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.OkXla1gnNGonFoog",
+   "weight": 1,
+   "range": [
+    382,
+    382
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.Dr1UQ1gpFX5s5ftb"
+  },
+  {
+   "_id": "PXy2WI5teXknAdRR",
+   "type": "document",
+   "name": "Electric Marbles",
+   "img": "modules/eem-patreon/assets/icones/raios_mecanicos.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.2UUQwDjvpySJCP8N",
+   "weight": 1,
+   "range": [
+    383,
+    383
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.PXy2WI5teXknAdRR"
+  },
+  {
+   "_id": "IFNcu2QNsHXjz3PG",
+   "type": "document",
+   "name": "Gizmo of the Chronomancer",
+   "img": "modules/eem-patreon/assets/icones/objeto_estranho.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Xzac33Iw8TCowyk7",
+   "weight": 1,
+   "range": [
+    384,
+    384
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.IFNcu2QNsHXjz3PG"
+  },
+  {
+   "_id": "y7wnXJvU3n0y3jLR",
+   "type": "document",
+   "name": "Kobold Whistle",
+   "img": "modules/eem-patreon/assets/icones/flauta.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.eJHcj0i6KRBRHjPL",
+   "weight": 1,
+   "range": [
+    385,
+    385
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.y7wnXJvU3n0y3jLR"
+  },
+  {
+   "_id": "bDkrFNobrqUFMpei",
+   "type": "document",
+   "name": "Miraculous Cube",
+   "img": "modules/eem-patreon/assets/icones/alvo.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.gmlpIkTjH4ob4DdT",
+   "weight": 1,
+   "range": [
+    386,
+    386
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.bDkrFNobrqUFMpei"
+  },
+  {
+   "_id": "AM0xaWqQLbhtqBSO",
+   "type": "document",
+   "name": "Pulmo's Automatic Yo-Yo",
+   "img": "modules/eem-patreon/assets/icones/robo.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.reICFmm2dSwjevPH",
+   "weight": 1,
+   "range": [
+    387,
+    387
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.AM0xaWqQLbhtqBSO"
+  },
+  {
+   "_id": "8OEtCWDizILmBKS9",
+   "type": "document",
+   "name": "Rapscallion's Alarm",
+   "img": "modules/eem-patreon/assets/icones/objeto_estranho.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.JTxZ7SUAf1fbez9y",
+   "weight": 1,
+   "range": [
+    388,
+    388
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.8OEtCWDizILmBKS9"
+  },
+  {
+   "_id": "hTbmbySVeabRZjI6",
+   "type": "document",
+   "name": "The Cropduster",
+   "img": "modules/eem-patreon/assets/icones/objeto_estranho.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.xHWE3l8oQLByfa94",
+   "weight": 1,
+   "range": [
+    389,
+    389
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.hTbmbySVeabRZjI6"
+  },
+  {
+   "_id": "sdTPFEmI6CJHv4e9",
+   "type": "document",
+   "name": "Deck of Clowns",
+   "img": "modules/eem-patreon/assets/icones/teatro.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.glGfi40j2z5VOMma",
+   "weight": 1,
+   "range": [
+    390,
+    390
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.sdTPFEmI6CJHv4e9"
+  },
+  {
+   "_id": "JuxT3U1bpd5f9wCu",
+   "type": "document",
+   "name": "Prismatic Twig",
+   "img": "modules/eem-patreon/assets/icones/objeto_estranho.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.PoKns8wcmmlbMIC4",
+   "weight": 1,
+   "range": [
+    391,
+    391
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.JuxT3U1bpd5f9wCu"
+  },
+  {
+   "_id": "53kxppl6C9dR5Z1p",
+   "type": "document",
+   "name": "Balloon of Forecasting",
+   "img": "modules/eem-patreon/assets/icones/lua_estrelas.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.FyqbLuonEl6SqVT0",
+   "weight": 1,
+   "range": [
+    392,
+    392
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.53kxppl6C9dR5Z1p"
+  },
+  {
+   "_id": "Vwnkn4OnsxAGpD5A",
+   "type": "document",
+   "name": "The Treetamer",
+   "img": "modules/eem-patreon/assets/icones/arvore.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.X0X4oPFU5kZiPkFc",
+   "weight": 1,
+   "range": [
+    393,
+    393
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.Vwnkn4OnsxAGpD5A"
+  },
+  {
+   "_id": "LM9s8UHY4opIGaLh",
+   "type": "document",
+   "name": "Seed of Hurricanes",
+   "img": "modules/eem-patreon/assets/icones/erva.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.MD6RjFTkdRpfKhxn",
+   "weight": 1,
+   "range": [
+    394,
+    394
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.LM9s8UHY4opIGaLh"
+  },
+  {
+   "_id": "atGb1I7naUBFvTQR",
+   "type": "document",
+   "name": "Potato of Storms",
+   "img": "modules/eem-patreon/assets/icones/nuvem_tempo.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.5dVTKNl4mUEyLS7Y",
+   "weight": 1,
+   "range": [
+    395,
+    395
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.atGb1I7naUBFvTQR"
+  },
+  {
+   "_id": "DAG7ykuFs3QktEne",
+   "type": "document",
+   "name": "Pen of Might",
+   "img": "modules/eem-patreon/assets/icones/punho.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.PbpjzHopcuOD83qv",
+   "weight": 1,
+   "range": [
+    396,
+    396
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.DAG7ykuFs3QktEne"
+  },
+  {
+   "_id": "h8VBv6B3GPyzNwbH",
+   "type": "document",
+   "name": "Paw of Necromancy",
+   "img": "modules/eem-patreon/assets/icones/caveira.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.RzMrocICNRWp36cy",
+   "weight": 1,
+   "range": [
+    397,
+    397
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.h8VBv6B3GPyzNwbH"
+  },
+  {
+   "_id": "6x1klc65Jf3gFSUZ",
+   "type": "document",
+   "name": "Comb of Vanity",
+   "img": "modules/eem-patreon/assets/icones/objeto_estranho.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.dqTdIHa8MKHVmuWY",
+   "weight": 1,
+   "range": [
+    398,
+    398
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.6x1klc65Jf3gFSUZ"
+  },
+  {
+   "_id": "RauBJ0u3dfOsUREM",
+   "type": "document",
+   "name": "Chime of the Old Fog",
+   "img": "modules/eem-patreon/assets/icones/objeto_estranho.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.hpnuWQmbYh5lxQoU",
+   "weight": 1,
+   "range": [
+    399,
+    399
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.RauBJ0u3dfOsUREM"
+  },
+  {
+   "_id": "lErZJW4vLChyS86b",
+   "type": "document",
+   "name": "Hourglass of the Wolf",
+   "img": "modules/eem-patreon/assets/icones/ampulheta.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.GQfdsoDZQOpWMGKh",
+   "weight": 1,
+   "range": [
+    400,
+    400
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EujWxLkBjWGhfdJ0.lErZJW4vLChyS86b"
+  }
+ ],
+ "formula": "1d400",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "NbkiDKvSXwRE3e1J",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!EujWxLkBjWGhfdJ0"
+}

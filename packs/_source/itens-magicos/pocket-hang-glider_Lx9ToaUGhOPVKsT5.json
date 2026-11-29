@@ -1,0 +1,45 @@
+{
+ "_id": "Lx9ToaUGhOPVKsT5",
+ "name": "Pocket Hang Glider",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/asas.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>Uma asa-delta dobrável do tamanho de um bolso.</p><blockquote class=\"eem-im-historia\"><p><em>Projetada pela excêntrica inventora goblin Geegie Nando para ajudar na fuga de um assalto ousado ao Tesouro da Inexpugnável Cia.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Pocket Hang Glider",
+   "magico": true,
+   "im": {
+    "n": 359,
+    "tipo": "Trinkets",
+    "dx": 39,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 359,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!Lx9ToaUGhOPVKsT5"
+}

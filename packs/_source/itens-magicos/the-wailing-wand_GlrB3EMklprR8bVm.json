@@ -1,0 +1,54 @@
+{
+ "_id": "GlrB3EMklprR8bVm",
+ "name": "The Wailing Wand",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/varinha.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>3 Cargas. Use 1 Carga para imitar uma voz; gritar como uma banshee, causando [[/r 1d10]] de Pavor e deixando <a class=\"eem-cond\" data-eem-condicao=\"deafened\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> SURDO</a> todos que ouvirem; ou cantar uma canção de ninar que faz Capangas e Brutos dormirem por [[/r 1d10]] minutos. As Cargas se recuperam se um fantasma lamentar perto da varinha.</p><blockquote class=\"eem-im-historia\"><p><em>Nem toda assombração é causada por fantasmas furiosos. Algumas são causadas por magos espertos querendo confundir, assustar ou acalmar criaturas que encontram na busca por conhecimento e mistério. A Wailing Wand foi criada em parceria com o fantasma de um mago, justamente para isso.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "The Wailing Wand",
+   "magico": true,
+   "im": {
+    "n": 338,
+    "tipo": "Trinkets",
+    "dx": 18,
+    "amaldicoado": false
+   },
+   "auto": {
+    "rolar": [
+     {
+      "rotulo": "Pavor",
+      "formula": "1d10",
+      "tipo": "pavor"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 338,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!GlrB3EMklprR8bVm"
+}

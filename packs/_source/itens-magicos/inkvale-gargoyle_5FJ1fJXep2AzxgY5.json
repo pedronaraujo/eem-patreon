@@ -1,0 +1,48 @@
+{
+ "_id": "5FJ1fJXep2AzxgY5",
+ "name": "Inkvale Gargoyle",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/pata.svg",
+ "folder": "QmL7sr0079tdRYMV",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Mascotes e Personalidades</p><p>Uma vez por sessão, à noite ou numa masmorra, pode ganhar vida e ajudar numa tarefa, como guardar uma entrada, vigiar, espionar ou lutar em combate (Ataque +1, Defesa -1, Coragem 10, Pavor [[/r 1d10]]). Quando derrotada, vira pedra e não pode ser usada pelo resto da sessão.</p><blockquote class=\"eem-im-historia\"><p><em>Esculpida pelas mãos hábeis de Corwyn, o Vampiro, para ser sentinela da oficina dele. Mesmo inerte, a gárgula de pedra deixa escapar um sorrisinho maroto.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 3,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Inkvale Gargoyle",
+   "magico": true,
+   "im": {
+    "n": 218,
+    "tipo": "Pets & Personalities",
+    "dx": 2,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 218,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!5FJ1fJXep2AzxgY5"
+}

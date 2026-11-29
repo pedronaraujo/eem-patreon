@@ -1,0 +1,48 @@
+{
+ "_id": "0QRB1f8zz2T1oaZU",
+ "name": "Flail of the Frog Prince",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/chicote.svg",
+ "folder": "jYWgqxPOzZZwNduL",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armas de Impacto</p><p>Uma vez por Combate, ataque até três alvos em distância Curta ou Média. 3 Cargas. Use 1 Carga para virar um sapo por 3 + Nível minutos.</p><blockquote class=\"eem-im-historia\"><p><em>Um mangual de três cabeças, mas em vez de correntes as cabeças são presas por línguas de sapo vermelhas, longas e elásticas. Há muito tempo, os Druidas de Quort governavam as colinas da Terra do Rio, e diziam que um príncipe entre eles podia virar sapo quando quisesse.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "blunt",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Flail of the Frog Prince",
+   "magico": true,
+   "im": {
+    "n": 54,
+    "tipo": "Blunt Weapons",
+    "dx": 2,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "combate"
+   }
+  }
+ },
+ "sort": 54,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!0QRB1f8zz2T1oaZU"
+}

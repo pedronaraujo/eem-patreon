@@ -1,0 +1,48 @@
+{
+ "_id": "TpcS1v2ruAO1hIXI",
+ "name": "Underling's Mop",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/chave_inglesa.svg",
+ "folder": "Ijpt343D0DmoeZT2",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Ferramentas</p><p>Uma vez por sessão, este esfregão mágico limpa sozinho uma bagunça do tamanho de uma sala em [[/r 1d4]] minutos.</p><blockquote class=\"eem-im-historia\"><p><em>Familiares espertos de origem mágica costumam passar um pouco de seus dons para as ferramentas de trabalho.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "tool",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Underling's Mop",
+   "magico": true,
+   "im": {
+    "n": 286,
+    "tipo": "Tools",
+    "dx": 6,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 286,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!TpcS1v2ruAO1hIXI"
+}

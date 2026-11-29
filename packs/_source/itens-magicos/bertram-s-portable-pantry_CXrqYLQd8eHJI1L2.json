@@ -1,0 +1,48 @@
+{
+ "_id": "CXrqYLQd8eHJI1L2",
+ "name": "Bertram’s Portable Pantry",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/porta_masmorra.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>Uma vez por sessão, consiga um Componente aleatório de Erva, Peixe ou Fera da região atual.</p><blockquote class=\"eem-im-historia\"><p><em>Bertram Belvador não era de passar aperto na longa estrada da aventura. Às vezes uma receita depende de tempero! E onde há um armário mágico cheio de gostosuras, logo vem uma refeição deliciosa.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 3,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Bertram’s Portable Pantry",
+   "magico": true,
+   "im": {
+    "n": 340,
+    "tipo": "Trinkets",
+    "dx": 20,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 340,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!CXrqYLQd8eHJI1L2"
+}

@@ -1,0 +1,45 @@
+{
+ "_id": "I3WIqmO3hkgoN1ly",
+ "name": "Smith's Homunculus",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/bigorna.svg",
+ "folder": "QmL7sr0079tdRYMV",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Mascotes e Personalidades</p><p>Uma forja ambulante que diminui em [[/r 1d6]] os Materiais necessários para fabricar um item (mínimo 1).</p><blockquote class=\"eem-im-historia\"><p><em>Magos pegam atalhos quando podem, e esta forja ambulante conhece alguns.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 12,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Smith's Homunculus",
+   "magico": true,
+   "im": {
+    "n": 235,
+    "tipo": "Pets & Personalities",
+    "dx": 19,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 235,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!I3WIqmO3hkgoN1ly"
+}

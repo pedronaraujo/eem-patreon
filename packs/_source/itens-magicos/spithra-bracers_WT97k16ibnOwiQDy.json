@@ -1,0 +1,48 @@
+{
+ "_id": "WT97k16ibnOwiQDy",
+ "name": "Spithra Bracers",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/punho.svg",
+ "folder": "FsF9GPN5ydKYjfjW",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Luvas</p><p>Uma vez por sessão, teça uma teia de aranha para algum uso prático ou dispare teia grudenta num alvo em distância Curta ou Média para deixá-lo <a class=\"eem-cond\" data-eem-condicao=\"entangled\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> ENREDADO</a>.</p><blockquote class=\"eem-im-historia\"><p><em>Usadas pelo atirador de teias fora da lei Quickdraw McThwip, estas braçadeiras decidiram um duelo grudento entre o infame bandido e uma aranha-tinteiro gigante muito irritada.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Spithra Bracers",
+   "magico": true,
+   "im": {
+    "n": 139,
+    "tipo": "Gloves",
+    "dx": 3,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 139,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!WT97k16ibnOwiQDy"
+}

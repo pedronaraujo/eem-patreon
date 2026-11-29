@@ -1,0 +1,48 @@
+{
+ "_id": "hwNWr8e0whOSykP4",
+ "name": "The Kettle of Kyr",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/chave_inglesa.svg",
+ "folder": "Ijpt343D0DmoeZT2",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Ferramentas</p><p>Esta chaleira nunca fica sem chá de twifflemoot quente e fresquinho. Uma vez por sessão, acampando, role [[/r 1d12]]: 1–2: queime a língua. 3–5: cure 1 de Coragem. 6–8: cure a Condição <a class=\"eem-cond\" data-eem-condicao=\"tired\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> CANSADO</a> ou cure 3 de Coragem. 9–11: cure a Condição <a class=\"eem-cond\" data-eem-condicao=\"tired\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> CANSADO</a> ou cure 4 de Coragem. 12+: cure qualquer Condição ou cure 5 de Coragem.</p><blockquote class=\"eem-im-historia\"><p><em>Marteladas em aço mágico pelo Feiticeiro-ferreiro de Maax, estas manoplas de ferro foscas foram usadas por um Cavaleiro Felmog que lutou cara a cara com um gigante.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "tool",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "The Kettle of Kyr",
+   "magico": true,
+   "im": {
+    "n": 296,
+    "tipo": "Tools",
+    "dx": 16,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 296,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!hwNWr8e0whOSykP4"
+}

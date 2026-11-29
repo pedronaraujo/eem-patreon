@@ -1,0 +1,49 @@
+{
+ "_id": "Ai4nwUHLKA8qyJPq",
+ "name": "Walking Clipboard",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/bota.svg",
+ "folder": "Ijpt343D0DmoeZT2",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Ferramentas</p><p>Esta prancheta animada faz anotações detalhadas e abundantes conforme o comando. @SkillCheck[sneak]{Teste de Furtividade}: uma vez por sessão, anote em segredo a atividade e as conversas dentro de uma sala.</p><blockquote class=\"eem-im-historia\"><p><em>Esta prancheta comum já foi a fiel companheira de anotações do mago Ambrosius Isdemus Ix.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "tool",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Walking Clipboard",
+   "magico": true,
+   "im": {
+    "n": 287,
+    "tipo": "Tools",
+    "dx": 7,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao",
+    "teste": "sneak"
+   }
+  }
+ },
+ "sort": 287,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!Ai4nwUHLKA8qyJPq"
+}

@@ -1,0 +1,45 @@
+{
+ "_id": "dPct69ndk31TlTLr",
+ "name": "Cloudkicks",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/nuvem_tempo.svg",
+ "folder": "Bb8EKPjlg7sguj0i",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Calçados</p><p>10 Cargas. Use 1 Carga para criar uma nuvem sólida de 1 metro onde alguém pode ficar de pé ou sentar. A nuvem dura até ninguém estar nela.</p><blockquote class=\"eem-im-historia\"><p><em>Diziam que a famosa mensageira welkin Talos, a Veloz, cruzou a Terra de Eem voando uma dúzia de vezes. Sempre que precisava de uma pausa, estas botas de asas brancas vinham a calhar.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Cloudkicks",
+   "magico": true,
+   "im": {
+    "n": 126,
+    "tipo": "Footwear",
+    "dx": 2,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 126,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!dPct69ndk31TlTLr"
+}

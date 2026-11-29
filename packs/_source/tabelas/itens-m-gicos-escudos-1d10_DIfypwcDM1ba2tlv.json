@@ -1,0 +1,189 @@
+{
+ "_id": "DIfypwcDM1ba2tlv",
+ "name": "Itens Mágicos: Escudos (1d10)",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "MQDx6kNgRZLoTWG2",
+   "type": "document",
+   "name": "Areginord's Glorious Mustache",
+   "img": "modules/eem-patreon/assets/icones/escudo.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.kfmZcHq1EyYfn7ce",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!DIfypwcDM1ba2tlv.MQDx6kNgRZLoTWG2"
+  },
+  {
+   "_id": "XuCSR2O27uj5GQMh",
+   "type": "document",
+   "name": "The Wing of Star Spire",
+   "img": "modules/eem-patreon/assets/icones/escudo.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.y2Qi2mGoH31E9LRx",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!DIfypwcDM1ba2tlv.XuCSR2O27uj5GQMh"
+  },
+  {
+   "_id": "E022LOKdynIyqqpa",
+   "type": "document",
+   "name": "Chromatic Tower Shield",
+   "img": "modules/eem-patreon/assets/icones/escudo.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.bXdMJInzYysvSihN",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!DIfypwcDM1ba2tlv.E022LOKdynIyqqpa"
+  },
+  {
+   "_id": "hujNfe2A8vaE2Pny",
+   "type": "document",
+   "name": "The Moon Cheeser",
+   "img": "modules/eem-patreon/assets/icones/escudo.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.nXVOaZGJsyW0BSf7",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!DIfypwcDM1ba2tlv.hujNfe2A8vaE2Pny"
+  },
+  {
+   "_id": "8BP5RhQETJuRoUrR",
+   "type": "document",
+   "name": "Red Rondache",
+   "img": "modules/eem-patreon/assets/icones/escudo.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.KpPaweXGTv9csqIu",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!DIfypwcDM1ba2tlv.8BP5RhQETJuRoUrR"
+  },
+  {
+   "_id": "oUXJJklyMKWHFRdg",
+   "type": "document",
+   "name": "Dragon Horn Buckler",
+   "img": "modules/eem-patreon/assets/icones/escudo.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.xl94IPXqYRGv81bO",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!DIfypwcDM1ba2tlv.oUXJJklyMKWHFRdg"
+  },
+  {
+   "_id": "sETQAKu6qG0Y09Z7",
+   "type": "document",
+   "name": "The Wizard's Apprentice",
+   "img": "modules/eem-patreon/assets/icones/cajado.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.PIG79uAksAT8GHcZ",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!DIfypwcDM1ba2tlv.sETQAKu6qG0Y09Z7"
+  },
+  {
+   "_id": "mbklpy4eM9wkXd5F",
+   "type": "document",
+   "name": "The Beetle's Back",
+   "img": "modules/eem-patreon/assets/icones/escudo.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.1XgIb1EuiZtil9Qj",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!DIfypwcDM1ba2tlv.mbklpy4eM9wkXd5F"
+  },
+  {
+   "_id": "UbTPCFJ9E7zN8yay",
+   "type": "document",
+   "name": "Buckler of the Goblin's Grin",
+   "img": "modules/eem-patreon/assets/icones/espadas_cruzadas.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Yve7DraNTjLMWWdT",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!DIfypwcDM1ba2tlv.UbTPCFJ9E7zN8yay"
+  },
+  {
+   "_id": "cxhrjxy6j934OdXE",
+   "type": "document",
+   "name": "Woebegone",
+   "img": "modules/eem-patreon/assets/icones/escudo.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.7xa76IuiOWTsDU8p",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!DIfypwcDM1ba2tlv.cxhrjxy6j934OdXE"
+  }
+ ],
+ "formula": "1d10",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "NbkiDKvSXwRE3e1J",
+ "sort": 16,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!DIfypwcDM1ba2tlv"
+}

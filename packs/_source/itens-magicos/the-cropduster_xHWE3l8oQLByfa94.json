@@ -1,0 +1,45 @@
+{
+ "_id": "xHWE3l8oQLByfa94",
+ "name": "The Cropduster",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/objeto_estranho.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>5 Cargas. Use 1 Carga para soltar da esfera nuvens fedorentas de pum de troll, como uma bomba-relógio.</p><blockquote class=\"eem-im-historia\"><p><em>O feiticeiro troll Sharnwold, o Pútrido, achou que seria engraçado guardar os próprios puns numa esfera e estragar festas no momento perfeito.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "The Cropduster",
+   "magico": true,
+   "im": {
+    "n": 389,
+    "tipo": "Trinkets",
+    "dx": 69,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 389,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!xHWE3l8oQLByfa94"
+}

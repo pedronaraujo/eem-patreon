@@ -1,0 +1,45 @@
+{
+ "_id": "Zt7Kz4lC6qUElXLa",
+ "name": "Rug of Misdirection",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/objeto_estranho.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>Qualquer indivíduo Grande ou menor que pisa no tapete cai num buraco extradimensional e fica preso por [Nível] horas.</p><blockquote class=\"eem-im-historia\"><p><em>Um belo tapete tecido como armadilha mortal para proteger os segredos de um mágico. E ainda dá um toque especial à sala.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 3,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Rug of Misdirection",
+   "magico": true,
+   "im": {
+    "n": 380,
+    "tipo": "Trinkets",
+    "dx": 60,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 380,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!Zt7Kz4lC6qUElXLa"
+}

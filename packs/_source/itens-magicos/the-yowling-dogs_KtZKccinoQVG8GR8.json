@@ -1,0 +1,45 @@
+{
+ "_id": "KtZKccinoQVG8GR8",
+ "name": "The Yowling Dogs",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/cachorro.svg",
+ "folder": "Bb8EKPjlg7sguj0i",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Calçados</p><p>Estas botas latem e farejam como um cachorro. Conseguem seguir um cheiro como um cão de caça, concedendo Vantagem em Testes de Busca quando recebem um cheiro para seguir.</p><blockquote class=\"eem-im-historia\"><p><em>Não é o par de calçados mais discreto de Eem, já que foram encantadas sem querer com o espírito de um velho cão de caça chamado Yowler.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "The Yowling Dogs",
+   "magico": true,
+   "im": {
+    "n": 136,
+    "tipo": "Footwear",
+    "dx": 12,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 136,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!KtZKccinoQVG8GR8"
+}

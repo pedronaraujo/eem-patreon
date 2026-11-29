@@ -1,0 +1,48 @@
+{
+ "_id": "xlBA0nV1p32dAgwo",
+ "name": "The Librarian’s Cap",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/chapeu.svg",
+ "folder": "0VZHbE27XDuMpeC1",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Chapéus e Elmos</p><p>Uma vez por sessão, role um Livro aleatório ou invente um livro e seu título absurdo para fins narrativos.</p><blockquote class=\"eem-im-historia\"><p><em>Este chapéu é literalmente uma pilha de livros que sempre mudam, usado pelo Arquibibliotecário de Mirth.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 3,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "The Librarian’s Cap",
+   "magico": true,
+   "im": {
+    "n": 155,
+    "tipo": "Headwear",
+    "dx": 7,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 155,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!xlBA0nV1p32dAgwo"
+}

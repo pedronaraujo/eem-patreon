@@ -1,0 +1,48 @@
+{
+ "_id": "mXAznuRJXq4fFKXC",
+ "name": "Quonnet's Trusty Crowbar",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/chave_inglesa.svg",
+ "folder": "Ijpt343D0DmoeZT2",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Ferramentas</p><p>Uma vez por sessão, abre qualquer porta, baú ou recipiente trancado ou selado.</p><blockquote class=\"eem-im-historia\"><p><em>Uma ferramenta favorita do ladrão Quonnet Fimp, famoso por saquear a propriedade do Conde Louco de Scrunk.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "tool",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Quonnet's Trusty Crowbar",
+   "magico": true,
+   "im": {
+    "n": 304,
+    "tipo": "Tools",
+    "dx": 24,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 304,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!mXAznuRJXq4fFKXC"
+}

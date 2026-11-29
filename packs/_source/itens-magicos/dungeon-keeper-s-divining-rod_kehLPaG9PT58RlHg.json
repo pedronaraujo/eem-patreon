@@ -1,0 +1,45 @@
+{
+ "_id": "kehLPaG9PT58RlHg",
+ "name": "Dungeon Keeper's Divining Rod",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/bola_cristal.svg",
+ "folder": "Ijpt343D0DmoeZT2",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Ferramentas</p><p>Concede +1 em Caça ao Tesouro e +1 em Busca para encontrar água, óleo, ossos e minerais.</p><blockquote class=\"eem-im-historia\"><p><em>Orfong, o Profanador, fez as primeiras fortunas com esta forquilha, até deixá-la cair sem querer num abismo ao escapar das garras de Fangrath, a Aranha-Tinteiro Gigante.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "tool",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Dungeon Keeper's Divining Rod",
+   "magico": true,
+   "im": {
+    "n": 307,
+    "tipo": "Tools",
+    "dx": 27,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 307,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!kehLPaG9PT58RlHg"
+}

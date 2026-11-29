@@ -1,0 +1,45 @@
+{
+ "_id": "1FoATE2ttgPvjkRp",
+ "name": "Skrimplenek's Pencil",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/objeto_estranho.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas · <strong>Amaldiçoado</strong></p><p>Obriga quem usa a riscar todas as palavras de todo livro que vir.</p><blockquote class=\"eem-im-historia\"><p><em>Quando o bruxo boggle Deeder Skrimplenek enlouqueceu ao ler um trecho do Necronimatat, fez de sua missão riscar cada palavra de cada livro existente.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Skrimplenek's Pencil",
+   "magico": true,
+   "im": {
+    "n": 360,
+    "tipo": "Trinkets",
+    "dx": 40,
+    "amaldicoado": true
+   }
+  }
+ },
+ "sort": 360,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!1FoATE2ttgPvjkRp"
+}

@@ -1,0 +1,45 @@
+{
+ "_id": "zkqJH3V5oxBPV2QT",
+ "name": "Gem of True Aim",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/alvo.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>Quando encravada para sempre num arco, a arma concede +1 em Ataque e +2 de Pavor.</p><blockquote class=\"eem-im-historia\"><p><em>Lapidada e polida por um mago guerreiro conhecido só pelo apelido: o Tiro Certeiro.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Gem of True Aim",
+   "magico": true,
+   "im": {
+    "n": 376,
+    "tipo": "Trinkets",
+    "dx": 56,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 376,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!zkqJH3V5oxBPV2QT"
+}

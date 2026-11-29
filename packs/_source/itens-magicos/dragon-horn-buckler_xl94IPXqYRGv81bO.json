@@ -1,0 +1,45 @@
+{
+ "_id": "xl94IPXqYRGv81bO",
+ "name": "Dragon Horn Buckler",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/escudo.svg",
+ "folder": "QlRHdxJkM1Szm3nh",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Escudos</p><p>Escudo pequeno. Quando um Adversário causa 5 ou menos de Pavor a quem empunha, ele também sofre a mesma quantidade.</p><blockquote class=\"eem-im-historia\"><p><em>Os dragões mais velhos são conhecidos pelo couro duro e espinhoso. Este escudo foi feito talvez do mais velho e cruel da espécie, porque a superfície é tão afiada que até quem empunha precisa tomar cuidado.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "armorSmallShield",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Dragon Horn Buckler",
+   "magico": true,
+   "im": {
+    "n": 276,
+    "tipo": "Shields",
+    "dx": 6,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 276,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!xl94IPXqYRGv81bO"
+}

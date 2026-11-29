@@ -1,0 +1,45 @@
+{
+ "_id": "uZlzMPSvBqCT6wob",
+ "name": "Cloven Cowl of Concealment",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/chapeu.svg",
+ "folder": "0VZHbE27XDuMpeC1",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Chapéus e Elmos</p><p>Deixa três itens escolhidos de quem usa totalmente indetectáveis por meios comuns.</p><blockquote class=\"eem-im-historia\"><p><em>Poucos são mais astutos que os cavaleiros Felmog da Ordem da Língua Bífida. O verdadeiro propósito deles quase sempre está escondido por ilusão e engano.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Cloven Cowl of Concealment",
+   "magico": true,
+   "im": {
+    "n": 164,
+    "tipo": "Headwear",
+    "dx": 16,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 164,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!uZlzMPSvBqCT6wob"
+}

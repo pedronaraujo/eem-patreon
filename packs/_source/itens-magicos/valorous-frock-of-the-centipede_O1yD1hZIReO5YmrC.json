@@ -1,0 +1,45 @@
+{
+ "_id": "O1yD1hZIReO5YmrC",
+ "name": "Valorous Frock of the Centipede",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/besouro.svg",
+ "folder": "9lpRNXR0fz7ixHT0",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Túnicas e Camisas</p><p>Quem usa não sofre Pavor nem Condições de Adversários insetos.</p><blockquote class=\"eem-im-historia\"><p><em>Esta sobrecasaca foi um presente dos gnomos de Mirth ao povo que vive nas colinas dos campos de twifflemoot, cuja plantação de chá já foi ameaçada por uma legião de centopeias gigantes.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Valorous Frock of the Centipede",
+   "magico": true,
+   "im": {
+    "n": 268,
+    "tipo": "Robes & Shirts",
+    "dx": 10,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 268,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!O1yD1hZIReO5YmrC"
+}

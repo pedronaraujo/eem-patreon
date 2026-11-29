@@ -1,0 +1,48 @@
+{
+ "_id": "rC9yDSGPd8X3Hd7E",
+ "name": "Korbyl’s Double Whammy Crossbow",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/arco.svg",
+ "folder": "rfRYxJsf0dwuW3WB",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armas à Distância</p><p>Ataque: duas vezes por Combate, dispare dois virotes ao mesmo tempo, contra o mesmo alvo ou alvos diferentes.</p><blockquote class=\"eem-im-historia\"><p><em>O welkin de óculos conhecido como Korbyl modificou esta besta notável para dar uma pancada forte nos adversários que o atacavam em seus longos voos da cidade de Cloudcap até Shrym.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 3,
+  "usage": "",
+  "traitType": "ranged",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Korbyl’s Double Whammy Crossbow",
+   "magico": true,
+   "im": {
+    "n": 252,
+    "tipo": "Ranged Weapons",
+    "dx": 6,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "combate2"
+   }
+  }
+ },
+ "sort": 252,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!rC9yDSGPd8X3Hd7E"
+}

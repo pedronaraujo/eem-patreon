@@ -1,0 +1,45 @@
+{
+ "_id": "hpnuWQmbYh5lxQoU",
+ "name": "Chime of the Old Fog",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/objeto_estranho.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas · <strong>Amaldiçoado</strong></p><p>Este sino não toca com o vento, mas, se tocado à mão, invoca uma nuvem de MELANCOLIA hostil.</p><blockquote class=\"eem-im-historia\"><p><em>A lenda fala de um Taumatat chamado Zhadazar, um fazedor de milagres sombrio e terrível, servo do Rei Sombrio.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Chime of the Old Fog",
+   "magico": true,
+   "im": {
+    "n": 399,
+    "tipo": "Trinkets",
+    "dx": 79,
+    "amaldicoado": true
+   }
+  }
+ },
+ "sort": 399,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!hpnuWQmbYh5lxQoU"
+}

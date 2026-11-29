@@ -1,0 +1,49 @@
+{
+ "_id": "1H74UsLrQsH3yRTb",
+ "name": "Gnomish Tuning Fork of Matrimony",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/harpa.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>@SkillCheck[charm]{Teste de Charme}: uma vez por sessão, faça dois alvos se apaixonarem por uma sessão.</p><blockquote class=\"eem-im-historia\"><p><em>Embora fazer duas pessoas se apaixonarem seja, no mínimo, moralmente duvidoso, os gnomos nunca usam este item a não ser para evitar uma catástrofe.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Gnomish Tuning Fork of Matrimony",
+   "magico": true,
+   "im": {
+    "n": 356,
+    "tipo": "Trinkets",
+    "dx": 36,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao",
+    "teste": "charm"
+   }
+  }
+ },
+ "sort": 356,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!1H74UsLrQsH3yRTb"
+}

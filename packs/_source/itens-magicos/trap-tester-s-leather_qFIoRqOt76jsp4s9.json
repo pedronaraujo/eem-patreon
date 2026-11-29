@@ -1,0 +1,45 @@
+{
+ "_id": "qFIoRqOt76jsp4s9",
+ "name": "Trap-Tester’s Leather",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/armadura.svg",
+ "folder": "wojkdbh3UpisdZx8",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armaduras de Peito (Leve)</p><p>Concede +5 de Bloqueio contra Pavor de armadilhas.</p><blockquote class=\"eem-im-historia\"><p><em>Teregrine Toothgrim, um goblin do Hob, foi contratado pelo Rei de Leonin como testador oficial de armadilhas do infame labirinto do rei, embaixo da cidade.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "armorLight",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Trap-Tester’s Leather",
+   "magico": true,
+   "im": {
+    "n": 80,
+    "tipo": "Chest Armor",
+    "dx": 16,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 80,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!qFIoRqOt76jsp4s9"
+}

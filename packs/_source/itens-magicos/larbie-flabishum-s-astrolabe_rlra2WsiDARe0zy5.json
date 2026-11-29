@@ -1,0 +1,48 @@
+{
+ "_id": "rlra2WsiDARe0zy5",
+ "name": "Larbie Flabishum's Astrolabe",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/lua_estrelas.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>Uma vez por sessão, quem usa pode triangular sua posição com precisão sem mapas, marcos ou estrelas.</p><blockquote class=\"eem-im-historia\"><p><em>Feito pelas mãos do famoso inventor gnomo Larbie Flabisham, para viajantes perdidos sem as estrelas.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 3,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Larbie Flabishum's Astrolabe",
+   "magico": true,
+   "im": {
+    "n": 369,
+    "tipo": "Trinkets",
+    "dx": 49,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 369,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!rlra2WsiDARe0zy5"
+}

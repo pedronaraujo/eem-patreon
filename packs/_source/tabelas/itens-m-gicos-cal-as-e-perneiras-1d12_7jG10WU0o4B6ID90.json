@@ -1,0 +1,221 @@
+{
+ "_id": "7jG10WU0o4B6ID90",
+ "name": "Itens Mágicos: Calças e Perneiras (1d12)",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "lkS2dZ59Gr8uTqMh",
+   "type": "document",
+   "name": "Expeditious Pants",
+   "img": "modules/eem-patreon/assets/icones/roupa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.yTuvrhrVYumkmLro",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!7jG10WU0o4B6ID90.lkS2dZ59Gr8uTqMh"
+  },
+  {
+   "_id": "q00C8ZrMplIurD6G",
+   "type": "document",
+   "name": "Tornado Trunks",
+   "img": "modules/eem-patreon/assets/icones/roupa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.lPSZCwt477V0y9eG",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!7jG10WU0o4B6ID90.q00C8ZrMplIurD6G"
+  },
+  {
+   "_id": "QbuBhjKfYb2eLMnC",
+   "type": "document",
+   "name": "Impervious Pants",
+   "img": "modules/eem-patreon/assets/icones/roupa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.hC7yeA7aFwV76hlJ",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!7jG10WU0o4B6ID90.QbuBhjKfYb2eLMnC"
+  },
+  {
+   "_id": "Rz4oHr2hB9iffEzu",
+   "type": "document",
+   "name": "Elsastica’s Leggings",
+   "img": "modules/eem-patreon/assets/icones/roupa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.gcVhrx8UEzejcgRi",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!7jG10WU0o4B6ID90.Rz4oHr2hB9iffEzu"
+  },
+  {
+   "_id": "tHNXhGRa9gOIV2g5",
+   "type": "document",
+   "name": "Jorts of Crooning",
+   "img": "modules/eem-patreon/assets/icones/roupa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.H50OmLJ8VS39AcVi",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!7jG10WU0o4B6ID90.tHNXhGRa9gOIV2g5"
+  },
+  {
+   "_id": "uaznFV0AX2d4vMNQ",
+   "type": "document",
+   "name": "Perigard’s Trappings",
+   "img": "modules/eem-patreon/assets/icones/armadilha.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.qn5PhgFa8v9Oht1Y",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!7jG10WU0o4B6ID90.uaznFV0AX2d4vMNQ"
+  },
+  {
+   "_id": "LoYMYuwb85DdKhil",
+   "type": "document",
+   "name": "Crab Leggings",
+   "img": "modules/eem-patreon/assets/icones/pinca.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.VNHH6HP9ZHCh1lHr",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!7jG10WU0o4B6ID90.LoYMYuwb85DdKhil"
+  },
+  {
+   "_id": "3x17d6HPc2a9YtTM",
+   "type": "document",
+   "name": "Flytrap Trousers",
+   "img": "modules/eem-patreon/assets/icones/roupa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.VHiyOJovEDv2csaq",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!7jG10WU0o4B6ID90.3x17d6HPc2a9YtTM"
+  },
+  {
+   "_id": "K5IdbGcZhSgbxBIJ",
+   "type": "document",
+   "name": "Immovable Long Johns",
+   "img": "modules/eem-patreon/assets/icones/roupa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.UlmJWB1Lwkcvph1S",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!7jG10WU0o4B6ID90.K5IdbGcZhSgbxBIJ"
+  },
+  {
+   "_id": "yey8qOIg459yVT2T",
+   "type": "document",
+   "name": "Gnomish Dingle-Breeches",
+   "img": "modules/eem-patreon/assets/icones/roupa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.KWZSB6OHyQcPTmAR",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!7jG10WU0o4B6ID90.yey8qOIg459yVT2T"
+  },
+  {
+   "_id": "w5ERsJhRKeI6xexD",
+   "type": "document",
+   "name": "Pantaloons of the Wandering Monster",
+   "img": "modules/eem-patreon/assets/icones/varinha.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.YzbxIu5p7CjZbTdj",
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!7jG10WU0o4B6ID90.w5ERsJhRKeI6xexD"
+  },
+  {
+   "_id": "uvNKGzMV5Ho4soC1",
+   "type": "document",
+   "name": "Kilt of Telekinesis",
+   "img": "modules/eem-patreon/assets/icones/roupa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.54RsGswmkkyvPsqE",
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!7jG10WU0o4B6ID90.uvNKGzMV5Ho4soC1"
+  }
+ ],
+ "formula": "1d12",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "NbkiDKvSXwRE3e1J",
+ "sort": 11,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!7jG10WU0o4B6ID90"
+}

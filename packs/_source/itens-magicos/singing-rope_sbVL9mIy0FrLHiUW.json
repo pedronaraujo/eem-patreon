@@ -1,0 +1,45 @@
+{
+ "_id": "sbVL9mIy0FrLHiUW",
+ "name": "Singing Rope",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/nota_musical.svg",
+ "folder": "Ijpt343D0DmoeZT2",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Ferramentas</p><p>Amarre alguém com esta corda e a pessoa vai adormecer ao som de uma canção de ninar doce.</p><blockquote class=\"eem-im-historia\"><p><em>Uma corda mágica usada pelo caçador de recompensas Tannik Broadbeam de Lionen para acalmar prisioneiros arruaceiros. Dizem que a canção da corda era a que a mãe de Broadbeam cantava para ele.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "tool",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Singing Rope",
+   "magico": true,
+   "im": {
+    "n": 314,
+    "tipo": "Tools",
+    "dx": 34,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 314,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!sbVL9mIy0FrLHiUW"
+}

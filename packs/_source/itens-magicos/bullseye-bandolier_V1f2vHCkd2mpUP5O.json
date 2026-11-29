@@ -1,0 +1,49 @@
+{
+ "_id": "V1f2vHCkd2mpUP5O",
+ "name": "Bullseye Bandolier",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/mochila.svg",
+ "folder": "cpjjSJPCwcGKq11t",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Cintos</p><p>Concede +1 em Ataque com dardos de arremesso Mundanos guardados na bandoleira. @SkillCheck[nimbleness]{Teste de Agilidade}: uma vez por sessão, acerte um alvo em cheio para um efeito narrativo.</p><blockquote class=\"eem-im-historia\"><p><em>Dorlo Dullgem nunca foi levado a sério pelos bandidos da região porque seu jogo de dardos era um lixo absoluto. Quando salvou o Mago de Walgiff de um assassinato, a bandoleira foi a primeira coisa que pediu como recompensa.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Bullseye Bandolier",
+   "magico": true,
+   "im": {
+    "n": 22,
+    "tipo": "Belts",
+    "dx": 2,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao",
+    "teste": "nimbleness"
+   }
+  }
+ },
+ "sort": 22,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!V1f2vHCkd2mpUP5O"
+}

@@ -1,0 +1,349 @@
+{
+ "_id": "obOxmfYtJiefRbS3",
+ "name": "Itens Mágicos: Chapéus e Elmos (1d20)",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "gPSksDgG5SpwatP9",
+   "type": "document",
+   "name": "The Rat Hat",
+   "img": "modules/eem-patreon/assets/icones/chapeu.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.FE00LJYYyrmCfhk3",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!obOxmfYtJiefRbS3.gPSksDgG5SpwatP9"
+  },
+  {
+   "_id": "LIDjb8lxqobZ0LX8",
+   "type": "document",
+   "name": "Helm of the Battering Ram",
+   "img": "modules/eem-patreon/assets/icones/elmo.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.uPSZ7IeOC4lvrYeQ",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!obOxmfYtJiefRbS3.LIDjb8lxqobZ0LX8"
+  },
+  {
+   "_id": "jastsnX04ai9HlGp",
+   "type": "document",
+   "name": "The Harmonious Hat of Hetch",
+   "img": "modules/eem-patreon/assets/icones/chapeu.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.nAYOaQ2omoUzryyl",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!obOxmfYtJiefRbS3.jastsnX04ai9HlGp"
+  },
+  {
+   "_id": "Zo4VkHeJr8y9oRex",
+   "type": "document",
+   "name": "Vyn’s Visor",
+   "img": "modules/eem-patreon/assets/icones/chapeu.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.NQtQLIRypa1pMiTr",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!obOxmfYtJiefRbS3.Zo4VkHeJr8y9oRex"
+  },
+  {
+   "_id": "ykptPEacPzUtCEG0",
+   "type": "document",
+   "name": "Pardood’s Parabola",
+   "img": "modules/eem-patreon/assets/icones/chapeu.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.w1kqsOZiBLhcZb8O",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!obOxmfYtJiefRbS3.ykptPEacPzUtCEG0"
+  },
+  {
+   "_id": "VeZpc0fOBcQM4R0X",
+   "type": "document",
+   "name": "Flybber’s Time-traveling Tricorn",
+   "img": "modules/eem-patreon/assets/icones/mapa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.MXeNnrjBsmk6k9XH",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!obOxmfYtJiefRbS3.VeZpc0fOBcQM4R0X"
+  },
+  {
+   "_id": "ewbT8dso4JkFlsEN",
+   "type": "document",
+   "name": "The Librarian’s Cap",
+   "img": "modules/eem-patreon/assets/icones/chapeu.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.xlBA0nV1p32dAgwo",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!obOxmfYtJiefRbS3.ewbT8dso4JkFlsEN"
+  },
+  {
+   "_id": "46yfo6Wny7ckWIsN",
+   "type": "document",
+   "name": "The Fish Head",
+   "img": "modules/eem-patreon/assets/icones/peixe.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.6e1Tta1A0brgMHhD",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!obOxmfYtJiefRbS3.46yfo6Wny7ckWIsN"
+  },
+  {
+   "_id": "vwFzBpm2xhororBT",
+   "type": "document",
+   "name": "Hearthlight Helm",
+   "img": "modules/eem-patreon/assets/icones/coracao.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.r602oxJ3z1W5QpH5",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!obOxmfYtJiefRbS3.vwFzBpm2xhororBT"
+  },
+  {
+   "_id": "if6A0BLbCraOBgLz",
+   "type": "document",
+   "name": "The Wisecracking Headband",
+   "img": "modules/eem-patreon/assets/icones/chapeu.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.pyn2rjpgIaELxs9M",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!obOxmfYtJiefRbS3.if6A0BLbCraOBgLz"
+  },
+  {
+   "_id": "ao65KLWA5fvMQUSD",
+   "type": "document",
+   "name": "Hollow Helm of the Iron Sun",
+   "img": "modules/eem-patreon/assets/icones/elmo.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.d3DFHcn6O2dyp1Hb",
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!obOxmfYtJiefRbS3.ao65KLWA5fvMQUSD"
+  },
+  {
+   "_id": "hADmh2c5tFFurIlp",
+   "type": "document",
+   "name": "The Dragoon's Guile",
+   "img": "modules/eem-patreon/assets/icones/chapeu.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.91MRj3uJ0t9yOJcJ",
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!obOxmfYtJiefRbS3.hADmh2c5tFFurIlp"
+  },
+  {
+   "_id": "zKyRg3Wp2BIZxbKF",
+   "type": "document",
+   "name": "The Taskmaster's Hat",
+   "img": "modules/eem-patreon/assets/icones/chapeu.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.7WGqZDtuKdZiaf4s",
+   "weight": 1,
+   "range": [
+    13,
+    13
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!obOxmfYtJiefRbS3.zKyRg3Wp2BIZxbKF"
+  },
+  {
+   "_id": "khomPQHfSvACBM0K",
+   "type": "document",
+   "name": "The General's Visor",
+   "img": "modules/eem-patreon/assets/icones/chapeu.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.IbgRjEfJlFc5cwgK",
+   "weight": 1,
+   "range": [
+    14,
+    14
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!obOxmfYtJiefRbS3.khomPQHfSvACBM0K"
+  },
+  {
+   "_id": "JxuU9TVu6KhLv5gD",
+   "type": "document",
+   "name": "Volcanic Mustache",
+   "img": "modules/eem-patreon/assets/icones/chapeu.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.sZF3EcpJFfdAL8G5",
+   "weight": 1,
+   "range": [
+    15,
+    15
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!obOxmfYtJiefRbS3.JxuU9TVu6KhLv5gD"
+  },
+  {
+   "_id": "HGgsYp7IEBlbfXRq",
+   "type": "document",
+   "name": "Cloven Cowl of Concealment",
+   "img": "modules/eem-patreon/assets/icones/chapeu.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.uZlzMPSvBqCT6wob",
+   "weight": 1,
+   "range": [
+    16,
+    16
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!obOxmfYtJiefRbS3.HGgsYp7IEBlbfXRq"
+  },
+  {
+   "_id": "xktlPqJryMAFgS3b",
+   "type": "document",
+   "name": "Junkmonger's Goggles",
+   "img": "modules/eem-patreon/assets/icones/oculos.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.wh4jyKilBBJOYsGq",
+   "weight": 1,
+   "range": [
+    17,
+    17
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!obOxmfYtJiefRbS3.xktlPqJryMAFgS3b"
+  },
+  {
+   "_id": "ki3jFjcczCXp7pLX",
+   "type": "document",
+   "name": "The Clay Mask",
+   "img": "modules/eem-patreon/assets/icones/mascara.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.uTOR9nKUUuggQYat",
+   "weight": 1,
+   "range": [
+    18,
+    18
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!obOxmfYtJiefRbS3.ki3jFjcczCXp7pLX"
+  },
+  {
+   "_id": "rsGHnkqLdNseUsUP",
+   "type": "document",
+   "name": "Top Hat of the Pirate King",
+   "img": "modules/eem-patreon/assets/icones/coroa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.8zhPHuO3to5JttQj",
+   "weight": 1,
+   "range": [
+    19,
+    19
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!obOxmfYtJiefRbS3.rsGHnkqLdNseUsUP"
+  },
+  {
+   "_id": "M4SddOlYAneqHmwt",
+   "type": "document",
+   "name": "Ursat's Ersatz Ur Hat",
+   "img": "modules/eem-patreon/assets/icones/chapeu.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.LfTrSzD0oIeSWNOo",
+   "weight": 1,
+   "range": [
+    20,
+    20
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!obOxmfYtJiefRbS3.M4SddOlYAneqHmwt"
+  }
+ ],
+ "formula": "1d20",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "NbkiDKvSXwRE3e1J",
+ "sort": 13,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!obOxmfYtJiefRbS3"
+}

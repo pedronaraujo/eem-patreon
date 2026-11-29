@@ -1,0 +1,45 @@
+{
+ "_id": "PbpjzHopcuOD83qv",
+ "name": "Pen of Might",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/punho.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>Concede +1 em Potência e +1 de Coragem quando empunhada como arma. Usada para escrever, transforma tudo numa carta em termos duros.</p><blockquote class=\"eem-im-historia\"><p><em>Um mago deu esta caneta de presente ao advogado depois que ele o defendeu com sucesso de um feiticeiro rancoroso.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Pen of Might",
+   "magico": true,
+   "im": {
+    "n": 396,
+    "tipo": "Trinkets",
+    "dx": 76,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 396,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!PbpjzHopcuOD83qv"
+}

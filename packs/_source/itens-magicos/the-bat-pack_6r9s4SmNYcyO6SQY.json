@@ -1,0 +1,48 @@
+{
+ "_id": "6r9s4SmNYcyO6SQY",
+ "name": "The Bat Pack",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/asa_morcego.svg",
+ "folder": "0wymJ3NaAuuGbZZB",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Recipientes</p><p>Concede +4 de Inventário. A Bat Pack pode ser solta para buscar itens que caibam dentro dela. Uma vez por sessão, ela pode abrir as asas para planar e evitar o Pavor de uma queda.</p><blockquote class=\"eem-im-historia\"><p><em>Uma coisa negra e coriácea que parece uma bolsa, mas não é. A mochila é na verdade um morcego mágico que gosta de ser carregado pelo dono, quando não está louco para esticar as asas.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "containerMedium",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "The Bat Pack",
+   "magico": true,
+   "im": {
+    "n": 102,
+    "tipo": "Containers",
+    "dx": 6,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 102,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!6r9s4SmNYcyO6SQY"
+}

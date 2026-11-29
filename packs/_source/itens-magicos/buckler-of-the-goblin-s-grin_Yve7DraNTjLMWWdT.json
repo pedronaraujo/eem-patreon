@@ -1,0 +1,48 @@
+{
+ "_id": "Yve7DraNTjLMWWdT",
+ "name": "Buckler of the Goblin's Grin",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/espadas_cruzadas.svg",
+ "folder": "QlRHdxJkM1Szm3nh",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Escudos</p><p>Escudo pequeno. Gargalha alto quando o ataque de um Adversário erra quem empunha, impondo -1 no próximo Ataque dele. Uma vez por Combate, pode Contra-atacar quando um atacante erra.</p><blockquote class=\"eem-im-historia\"><p><em>Era bem perturbador estar do lado dos bugbears na Guerra dos Salgueiros, quando gargalhadas maníacas ecoavam no ar e o Batalhão do Sorriso Goblin chegava do sul numa manobra de pinça, empunhando broquéis berrantes.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "armorSmallShield",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Buckler of the Goblin's Grin",
+   "magico": true,
+   "im": {
+    "n": 279,
+    "tipo": "Shields",
+    "dx": 9,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "combate"
+   }
+  }
+ },
+ "sort": 279,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!Yve7DraNTjLMWWdT"
+}

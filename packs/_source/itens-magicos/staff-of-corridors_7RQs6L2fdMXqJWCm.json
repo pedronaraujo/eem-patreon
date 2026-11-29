@@ -1,0 +1,48 @@
+{
+ "_id": "7RQs6L2fdMXqJWCm",
+ "name": "Staff of Corridors",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/martelo_guerra.svg",
+ "folder": "jYWgqxPOzZZwNduL",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armas de Impacto</p><p>Uma vez por sessão, quem empunha pode bater o cajado no chão para revelar a direção de uma pessoa ou coisa escolhida dentro de uma masmorra.</p><blockquote class=\"eem-im-historia\"><p><em>Andar por masmorras dá trabalho, então a caçadora de tesouros Marloon, a Achadora, encontrou um jeito melhor de pular todos os becos sem saída.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 3,
+  "usage": "",
+  "traitType": "blunt",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Staff of Corridors",
+   "magico": true,
+   "im": {
+    "n": 60,
+    "tipo": "Blunt Weapons",
+    "dx": 8,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 60,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!7RQs6L2fdMXqJWCm"
+}

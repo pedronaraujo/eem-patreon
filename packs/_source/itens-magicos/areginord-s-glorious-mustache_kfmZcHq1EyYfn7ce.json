@@ -1,0 +1,48 @@
+{
+ "_id": "kfmZcHq1EyYfn7ce",
+ "name": "Areginord's Glorious Mustache",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/escudo.svg",
+ "folder": "QlRHdxJkM1Szm3nh",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Escudos</p><p>Escudo pequeno. Este bigode firme e consciente concede +1 em Charme, mas pula para um PJ diferente a cada sessão. O bigode sempre reconhece um bigode falso, peruca ou aplique.</p><blockquote class=\"eem-im-historia\"><p><em>O glorioso e volumoso bigode do mago Areginord Grange, que penteava os pelos do rosto com uma cera tão mágica que o bigode sobreviveu centenas de anos além da vida do mago.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "armorSmallShield",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Areginord's Glorious Mustache",
+   "magico": true,
+   "im": {
+    "n": 271,
+    "tipo": "Shields",
+    "dx": 1,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "cada_sessao"
+   }
+  }
+ },
+ "sort": 271,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!kfmZcHq1EyYfn7ce"
+}

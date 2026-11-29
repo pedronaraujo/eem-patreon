@@ -1,0 +1,48 @@
+{
+ "_id": "nUTLAYLCP5CEU6Jd",
+ "name": "Pricklevine",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/chicote.svg",
+ "folder": "BT01bwUOKCiL4RBo",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armas Flexíveis</p><p>Ataque: num Acerto Crítico, cause <a class=\"eem-cond\" data-eem-condicao=\"bleeding\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> SANGRANDO</a>. Uma vez por sessão, em terreno selvagem, chame do chão um BOGSNAP selvagem.</p><blockquote class=\"eem-im-historia\"><p><em>Starkee Stainwish era uma kobold esperta com dedo verde, que cultivou esta arma orgânica de cipó para pegar rastejantes na Floresta Grimly, até o dia em que a arma pegou ela.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "flexible",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Pricklevine",
+   "magico": true,
+   "im": {
+    "n": 106,
+    "tipo": "Flexible Weapons",
+    "dx": 4,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 106,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!nUTLAYLCP5CEU6Jd"
+}

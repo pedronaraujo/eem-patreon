@@ -1,0 +1,45 @@
+{
+ "_id": "iLjjOMeGxksOmyqZ",
+ "name": "Disc of the Flame and Star",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/lua_estrelas.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>Um Bardo, Gnomo ou Cavaleiro Andante ganha +3 de Coragem com isto em sua posse.</p><blockquote class=\"eem-im-historia\"><p><em>Esta decoração de parede do tamanho de um prato de jantar conta, em imagens, a história da Estrela e da Chama de Epoli.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Disc of the Flame and Star",
+   "magico": true,
+   "im": {
+    "n": 375,
+    "tipo": "Trinkets",
+    "dx": 55,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 375,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!iLjjOMeGxksOmyqZ"
+}

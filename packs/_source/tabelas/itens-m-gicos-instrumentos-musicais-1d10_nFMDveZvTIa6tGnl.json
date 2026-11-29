@@ -1,0 +1,189 @@
+{
+ "_id": "nFMDveZvTIa6tGnl",
+ "name": "Itens Mágicos: Instrumentos Musicais (1d10)",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "IqeTvDRe3yICOaeJ",
+   "type": "document",
+   "name": "Gong of the Dead",
+   "img": "modules/eem-patreon/assets/icones/tambor.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.kmaNfI11SsC1ifkz",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!nFMDveZvTIa6tGnl.IqeTvDRe3yICOaeJ"
+  },
+  {
+   "_id": "rBcCyZBFhPPUOCFE",
+   "type": "document",
+   "name": "The Silver Sax of Maax",
+   "img": "modules/eem-patreon/assets/icones/moedas.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.T0QViKaqrGykEtKj",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!nFMDveZvTIa6tGnl.rBcCyZBFhPPUOCFE"
+  },
+  {
+   "_id": "GBGmjFYrFqHro7UP",
+   "type": "document",
+   "name": "Trumpet of Law",
+   "img": "modules/eem-patreon/assets/icones/trompete.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.B9EAxYF5dS6t9V0Y",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!nFMDveZvTIa6tGnl.GBGmjFYrFqHro7UP"
+  },
+  {
+   "_id": "2zgn54gJEpyEPR5L",
+   "type": "document",
+   "name": "Freeda’s Fiddle",
+   "img": "modules/eem-patreon/assets/icones/alaude.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.bMRnHJoyEmNFHy1R",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!nFMDveZvTIa6tGnl.2zgn54gJEpyEPR5L"
+  },
+  {
+   "_id": "XwN98ag1kedC9Vst",
+   "type": "document",
+   "name": "Bludgeoning Bagpipes",
+   "img": "modules/eem-patreon/assets/icones/flauta.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.UjJKzXGksA4id00R",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!nFMDveZvTIa6tGnl.XwN98ag1kedC9Vst"
+  },
+  {
+   "_id": "MrzmZnvvTiTOknPa",
+   "type": "document",
+   "name": "The Secret Concertina",
+   "img": "modules/eem-patreon/assets/icones/sussurro.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.e90QR2xfGNbx9De8",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!nFMDveZvTIa6tGnl.MrzmZnvvTiTOknPa"
+  },
+  {
+   "_id": "lfGTMyy5DvsAnBfc",
+   "type": "document",
+   "name": "Lute of the Verdant Glade",
+   "img": "modules/eem-patreon/assets/icones/alaude.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.kxDnPouEZpbu85UY",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!nFMDveZvTIa6tGnl.lfGTMyy5DvsAnBfc"
+  },
+  {
+   "_id": "QTECeWGOJDXZB2zH",
+   "type": "document",
+   "name": "Swashbuckler's Cowbell",
+   "img": "modules/eem-patreon/assets/icones/espadas_cruzadas.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.pvW5eGNNk22h2mIh",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!nFMDveZvTIa6tGnl.QTECeWGOJDXZB2zH"
+  },
+  {
+   "_id": "CoEASczShy5oaAvK",
+   "type": "document",
+   "name": "The Muck Plucker",
+   "img": "modules/eem-patreon/assets/icones/brejo.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.pkoSDOAZcBqdhbcz",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!nFMDveZvTIa6tGnl.CoEASczShy5oaAvK"
+  },
+  {
+   "_id": "KaAfu7bAc2noKFLc",
+   "type": "document",
+   "name": "The Grumbling Mouth Organ",
+   "img": "modules/eem-patreon/assets/icones/boca_faminta.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Iu7JGe1fBw1wj57s",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!nFMDveZvTIa6tGnl.KaAfu7bAc2noKFLc"
+  }
+ ],
+ "formula": "1d10",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "NbkiDKvSXwRE3e1J",
+ "sort": 18,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!nFMDveZvTIa6tGnl"
+}

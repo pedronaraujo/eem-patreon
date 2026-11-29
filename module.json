@@ -1,8 +1,8 @@
 {
   "id": "eem-patreon",
   "title": "Land of Eem — Conteúdo do Patreon (PT-BR)",
-  "description": "Uso privado da mesa. Classes Witch, Wizard, Unicorn e Tycoon, 30 povos novos, 56 Profissões, menu de criação de personagem e de subida de nível, automação das habilidades e ferramentas do Mestre para Land of Eem. Requer o sistema Land of Eem (Unofficial).",
-  "version": "0.6.1",
+  "description": "Uso privado da mesa. Classes Witch, Wizard, Unicorn e Tycoon, 30 povos novos, 56 Profissões, 400 Itens Mágicos com sorteio, menu de criação de personagem e de subida de nível, automação das habilidades e ferramentas do Mestre para Land of Eem. Requer o sistema Land of Eem (Unofficial).",
+  "version": "0.7.0",
   "authors": [
     {
       "name": "Kachium"
@@ -46,6 +46,7 @@
         "classes",
         "povos",
         "profissoes",
+        "itens-magicos",
         "tabelas",
         "diarios",
         "macros",
@@ -81,6 +82,17 @@
       "name": "profissoes",
       "label": "Patreon: Profissões",
       "path": "packs/profissoes",
+      "type": "Item",
+      "system": "land-of-eem-rpg",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "itens-magicos",
+      "label": "Patreon: Itens Mágicos",
+      "path": "packs/itens-magicos",
       "type": "Item",
       "system": "land-of-eem-rpg",
       "ownership": {

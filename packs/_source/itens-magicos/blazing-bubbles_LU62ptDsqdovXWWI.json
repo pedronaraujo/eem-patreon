@@ -1,0 +1,55 @@
+{
+ "_id": "LU62ptDsqdovXWWI",
+ "name": "Blazing Bubbles",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/pocao.svg",
+ "folder": "eyB4VNMRcMq2iEe2",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Alquímicos</p><p>@SkillCheck[vitality]{Teste de Vitalidade}: sopre bolhas que pegam fogo e explodem, causando [[/r 1d12]] de Pavor e <a class=\"eem-cond\" data-eem-condicao=\"burning\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> QUEIMANDO</a>. Qualquer vento ou interferência sobre as bolhas impõe Desvantagem no Teste.</p><blockquote class=\"eem-im-historia\"><p><em>Uma antiga arma feérica criada para destruir ameaças de brincadeira. Esta garrafinha de bolhas derretidas vem com uma pequena varinha de soprar bolhas.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "alchemical",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Blazing Bubbles",
+   "magico": true,
+   "im": {
+    "n": 4,
+    "tipo": "Alchemicals",
+    "dx": 4,
+    "amaldicoado": false
+   },
+   "auto": {
+    "teste": "vitality",
+    "rolar": [
+     {
+      "rotulo": "Pavor",
+      "formula": "1d12",
+      "tipo": "pavor"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 4,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!LU62ptDsqdovXWWI"
+}

@@ -1,0 +1,48 @@
+{
+ "_id": "54RsGswmkkyvPsqE",
+ "name": "Kilt of Telekinesis",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/roupa.svg",
+ "folder": "s4lAmFvyGA8CkuGf",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Calças e Perneiras</p><p>Uma vez por sessão, quem usa pode mover um ou mais objetos (até 45 kg) com a mente.</p><blockquote class=\"eem-im-historia\"><p><em>Boruz, o arremessador de troncos, encomendou este saiote-feitiço feito por bruxa para vencer a Competição do Senhor dos Troncos de Bogswain.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Kilt of Telekinesis",
+   "magico": true,
+   "im": {
+    "n": 200,
+    "tipo": "Legwear",
+    "dx": 12,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 200,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!54RsGswmkkyvPsqE"
+}

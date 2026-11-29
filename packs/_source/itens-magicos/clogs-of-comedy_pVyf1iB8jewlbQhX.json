@@ -1,0 +1,45 @@
+{
+ "_id": "pVyf1iB8jewlbQhX",
+ "name": "Clogs of Comedy",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/teatro.svg",
+ "folder": "Bb8EKPjlg7sguj0i",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Calçados</p><p>Bata os calcanhares para fazer todos em distância Curta e Média caírem na gargalhada.</p><blockquote class=\"eem-im-historia\"><p><em>O comediante Hack Shmapplegap sempre tinha um plano B caso fracassasse no palco, o que acontecia com frequência.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Clogs of Comedy",
+   "magico": true,
+   "im": {
+    "n": 131,
+    "tipo": "Footwear",
+    "dx": 7,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 131,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!pVyf1iB8jewlbQhX"
+}

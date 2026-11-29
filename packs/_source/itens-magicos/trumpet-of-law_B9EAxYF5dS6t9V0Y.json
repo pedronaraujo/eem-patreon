@@ -1,0 +1,49 @@
+{
+ "_id": "B9EAxYF5dS6t9V0Y",
+ "name": "Trumpet of Law",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/trompete.svg",
+ "folder": "hmDL2fs7tOj42Pkp",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Instrumentos Musicais</p><p>@SkillCheck[lore]{Teste de Conhecimento}: uma vez por sessão, declare uma regra ou decreto local. Alguns PNJs, claro, podem escolher não obedecer à lei.</p><blockquote class=\"eem-im-historia\"><p><em>Encomendado originalmente por uma Rainha de Bogswain, algumas gerações atrás, este trompete servia para lembrar os moradores das leis mais obscuras do reino.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "tool",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Trumpet of Law",
+   "magico": true,
+   "im": {
+    "n": 209,
+    "tipo": "Musical Instruments",
+    "dx": 3,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao",
+    "teste": "lore"
+   }
+  }
+ },
+ "sort": 209,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!B9EAxYF5dS6t9V0Y"
+}

@@ -1,0 +1,48 @@
+{
+ "_id": "pvW5eGNNk22h2mIh",
+ "name": "Swashbuckler's Cowbell",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/espadas_cruzadas.svg",
+ "folder": "hmDL2fs7tOj42Pkp",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Instrumentos Musicais</p><p>Uma vez por sessão, quem toca pode conceder +1 em todas as rolagens fora de Combate dos aliados durante um Conflito ou até parar de tocar.</p><blockquote class=\"eem-im-historia\"><p><em>O ritmo de metrônomo deste chocalho de vaca, tocado um dia pelo bardo aventureiro Helio Zephyr, traz uma ordem reconfortante ao caos.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "tool",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Swashbuckler's Cowbell",
+   "magico": true,
+   "im": {
+    "n": 214,
+    "tipo": "Musical Instruments",
+    "dx": 8,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 214,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!pvW5eGNNk22h2mIh"
+}

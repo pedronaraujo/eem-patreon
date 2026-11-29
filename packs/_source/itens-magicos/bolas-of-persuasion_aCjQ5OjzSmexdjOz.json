@@ -1,0 +1,48 @@
+{
+ "_id": "aCjQ5OjzSmexdjOz",
+ "name": "Bolas of Persuasion",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/estilingue.svg",
+ "folder": "BT01bwUOKCiL4RBo",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armas Flexíveis</p><p>Uma vez por Combate, num Acerto 9+, o Capanga ou Bruto alvo fica <a class=\"eem-cond\" data-eem-condicao=\"entangled\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> ENREDADO</a> e pode receber a ordem de se render.</p><blockquote class=\"eem-im-historia\"><p><em>Boleadeiras de couro finamente trançadas, encantadas pelas Bruxas da Estepe Bífida. Foram um presente para o primeiro Comandante da Guarda do Rio.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "flexible",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Bolas of Persuasion",
+   "magico": true,
+   "im": {
+    "n": 111,
+    "tipo": "Flexible Weapons",
+    "dx": 9,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "combate"
+   }
+  }
+ },
+ "sort": 111,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!aCjQ5OjzSmexdjOz"
+}

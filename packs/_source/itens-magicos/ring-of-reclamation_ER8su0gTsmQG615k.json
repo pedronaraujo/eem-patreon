@@ -1,0 +1,45 @@
+{
+ "_id": "ER8su0gTsmQG615k",
+ "name": "Ring of Reclamation",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/joia.svg",
+ "folder": "2CYXHKdtEmv3NrQM",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Joias</p><p>Quando quem usa perde itens sem querer (e eles não foram quebrados nem pegos por outra pessoa no mundo), eles reaparecem no inventário na sessão seguinte.</p><blockquote class=\"eem-im-historia\"><p><em>Reego, o Mago Andarilho, tinha o mau hábito de perder suprimentos nas viagens pelo mundo, então fez este anel simples de madeira com um encantamento poderoso para manter os bolsos cheios.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Ring of Reclamation",
+   "magico": true,
+   "im": {
+    "n": 170,
+    "tipo": "Jewelry",
+    "dx": 2,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 170,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!ER8su0gTsmQG615k"
+}

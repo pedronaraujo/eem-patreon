@@ -1,0 +1,48 @@
+{
+ "_id": "JResmw0KM4JB1Hu3",
+ "name": "Chin’chand’rilla’s Egg",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/pao.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>Uma vez por sessão, invoque um diabrete familiar espectral chamado Chin'chand'rilla para ajudar numa tarefa ou dar conselhos de especialista sobre algo mágico.</p><blockquote class=\"eem-im-historia\"><p><em>Não é um ovo comum: esta joia azul translúcida foi encantada para fazer uma cópia exata do familiar favorito da maga tirana Maldanna, a Impiedosa, o diabrete Chin&#x27;chand&#x27;rilla. O diabrete tem conhecimento enciclopédico de magia, mas sempre reclama de trabalho braçal.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Chin’chand’rilla’s Egg",
+   "magico": true,
+   "im": {
+    "n": 347,
+    "tipo": "Trinkets",
+    "dx": 27,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 347,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!JResmw0KM4JB1Hu3"
+}

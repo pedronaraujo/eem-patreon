@@ -1,0 +1,45 @@
+{
+ "_id": "lDdEv77z7uDagHM6",
+ "name": "Irving the Intelligent Shovel",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/pa.svg",
+ "folder": "Ijpt343D0DmoeZT2",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Ferramentas</p><p>Sempre sabe o melhor lugar para começar a cavar. Concede +1 em Caça ao Tesouro, e cavar fica duas vezes mais rápido.</p><blockquote class=\"eem-im-historia\"><p><em>Esta pá consciente recebeu a personalidade convencida de um caçador de tesouros chamado Irving Crumweld. É confiante demais, o que piora com sua taxa de sucesso de 100%.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 3,
+  "usage": "",
+  "traitType": "tool",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Irving the Intelligent Shovel",
+   "magico": true,
+   "im": {
+    "n": 310,
+    "tipo": "Tools",
+    "dx": 30,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 310,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!lDdEv77z7uDagHM6"
+}

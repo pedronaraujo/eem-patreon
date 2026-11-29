@@ -1,0 +1,349 @@
+{
+ "_id": "B5wQn6DQOMJMCZxi",
+ "name": "Itens Mágicos: Armaduras de Peito (1d20)",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "5aoJfc7gMoSNdAng",
+   "type": "document",
+   "name": "Lion’s Roar Breastplate",
+   "img": "modules/eem-patreon/assets/icones/armadura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.iFDepDujPSbQRzwI",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!B5wQn6DQOMJMCZxi.5aoJfc7gMoSNdAng"
+  },
+  {
+   "_id": "mhCSKhUQjiEM37Xt",
+   "type": "document",
+   "name": "Orim’s Battlecoat",
+   "img": "modules/eem-patreon/assets/icones/espadas_cruzadas.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.K8lLZARnkyHivjLL",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!B5wQn6DQOMJMCZxi.mhCSKhUQjiEM37Xt"
+  },
+  {
+   "_id": "LVpp8lHqlKCWsnzC",
+   "type": "document",
+   "name": "Volcanoid Armor",
+   "img": "modules/eem-patreon/assets/icones/armadura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.hLwFx4H4RGtWm9sM",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!B5wQn6DQOMJMCZxi.LVpp8lHqlKCWsnzC"
+  },
+  {
+   "_id": "dZQbuEblJnxe64S0",
+   "type": "document",
+   "name": "Scales of the Progenitor",
+   "img": "modules/eem-patreon/assets/icones/armadura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.H4VgLNEz4pAFqNwa",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!B5wQn6DQOMJMCZxi.dZQbuEblJnxe64S0"
+  },
+  {
+   "_id": "1fvyTKtNQvaGZyY9",
+   "type": "document",
+   "name": "Collar of the Warden",
+   "img": "modules/eem-patreon/assets/icones/armadura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.FaVCy01AM8JfzohA",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!B5wQn6DQOMJMCZxi.1fvyTKtNQvaGZyY9"
+  },
+  {
+   "_id": "u2LOFVyo9YH6nATS",
+   "type": "document",
+   "name": "Raiment of the Violet Knight",
+   "img": "modules/eem-patreon/assets/icones/escudo_brasao.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.IeKEc3IUwS54Qqop",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!B5wQn6DQOMJMCZxi.u2LOFVyo9YH6nATS"
+  },
+  {
+   "_id": "CrajzgFcAMzBXHM7",
+   "type": "document",
+   "name": "Thundering Armor",
+   "img": "modules/eem-patreon/assets/icones/armadura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.9LHMZsH7EEivpkv5",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!B5wQn6DQOMJMCZxi.CrajzgFcAMzBXHM7"
+  },
+  {
+   "_id": "j0hS8LuzZuKJeiXf",
+   "type": "document",
+   "name": "Brigandine of Bones",
+   "img": "modules/eem-patreon/assets/icones/armadura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.dGwbQ9nu9eNeGqiq",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!B5wQn6DQOMJMCZxi.j0hS8LuzZuKJeiXf"
+  },
+  {
+   "_id": "Z4SxloAoSsolNQED",
+   "type": "document",
+   "name": "Arvak’s Brigandine of Bones",
+   "img": "modules/eem-patreon/assets/icones/armadura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.3VNiX13quJWntHey",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!B5wQn6DQOMJMCZxi.Z4SxloAoSsolNQED"
+  },
+  {
+   "_id": "SK2vi1Z2SB0x0HeT",
+   "type": "document",
+   "name": "Mail of Miriam's Magicians",
+   "img": "modules/eem-patreon/assets/icones/armadura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.b9HlQG7pdxf1p01E",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!B5wQn6DQOMJMCZxi.SK2vi1Z2SB0x0HeT"
+  },
+  {
+   "_id": "HBfY1Reu8EnJNn30",
+   "type": "document",
+   "name": "Thunder Hand Harness",
+   "img": "modules/eem-patreon/assets/icones/armadura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.YkMAh3TFs0Q5Sc7n",
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!B5wQn6DQOMJMCZxi.HBfY1Reu8EnJNn30"
+  },
+  {
+   "_id": "L5dknxBmQQ4XOXRc",
+   "type": "document",
+   "name": "Shirt of Shadows",
+   "img": "modules/eem-patreon/assets/icones/armadura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.T5zh21GZ7TkQC5oy",
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!B5wQn6DQOMJMCZxi.L5dknxBmQQ4XOXRc"
+  },
+  {
+   "_id": "3mn2KHXDTDGC8dO2",
+   "type": "document",
+   "name": "Hauberk of Mirth",
+   "img": "modules/eem-patreon/assets/icones/armadura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.J07NKXENS7fqvtCv",
+   "weight": 1,
+   "range": [
+    13,
+    13
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!B5wQn6DQOMJMCZxi.3mn2KHXDTDGC8dO2"
+  },
+  {
+   "_id": "GBeqp9WQuIjEaz3Q",
+   "type": "document",
+   "name": "Ring Mail of the Pirate King",
+   "img": "modules/eem-patreon/assets/icones/armadura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.UYwzW5UUlm2LKYUh",
+   "weight": 1,
+   "range": [
+    14,
+    14
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!B5wQn6DQOMJMCZxi.GBeqp9WQuIjEaz3Q"
+  },
+  {
+   "_id": "2z2qLR1pilVxHaqA",
+   "type": "document",
+   "name": "Brownie’s Armor",
+   "img": "modules/eem-patreon/assets/icones/armadura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.jgW0YsV8WZJ6ea9G",
+   "weight": 1,
+   "range": [
+    15,
+    15
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!B5wQn6DQOMJMCZxi.2z2qLR1pilVxHaqA"
+  },
+  {
+   "_id": "BlpagNKBVe0KLUP2",
+   "type": "document",
+   "name": "Trap-Tester’s Leather",
+   "img": "modules/eem-patreon/assets/icones/armadura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.qFIoRqOt76jsp4s9",
+   "weight": 1,
+   "range": [
+    16,
+    16
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!B5wQn6DQOMJMCZxi.BlpagNKBVe0KLUP2"
+  },
+  {
+   "_id": "FOp2iktsP9sCne7Y",
+   "type": "document",
+   "name": "Furs of the Trickster",
+   "img": "modules/eem-patreon/assets/icones/armadura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Ysma1NuCaP2ZdxDb",
+   "weight": 1,
+   "range": [
+    17,
+    17
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!B5wQn6DQOMJMCZxi.FOp2iktsP9sCne7Y"
+  },
+  {
+   "_id": "DGxDQtGpRB0m6Zxb",
+   "type": "document",
+   "name": "Tunic of the Tor Lords",
+   "img": "modules/eem-patreon/assets/icones/armadura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.TN7OIj5bcbfiK3wk",
+   "weight": 1,
+   "range": [
+    18,
+    18
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!B5wQn6DQOMJMCZxi.DGxDQtGpRB0m6Zxb"
+  },
+  {
+   "_id": "6oUec98wt9rGAvQt",
+   "type": "document",
+   "name": "Hide of Ishryx",
+   "img": "modules/eem-patreon/assets/icones/armadura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.iwDzmhqn3j6uXVft",
+   "weight": 1,
+   "range": [
+    19,
+    19
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!B5wQn6DQOMJMCZxi.6oUec98wt9rGAvQt"
+  },
+  {
+   "_id": "vokWSShIiR0fAwxk",
+   "type": "document",
+   "name": "Scumseer Chains",
+   "img": "modules/eem-patreon/assets/icones/corda.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.aEZPbrewfjSItoev",
+   "weight": 1,
+   "range": [
+    20,
+    20
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!B5wQn6DQOMJMCZxi.vokWSShIiR0fAwxk"
+  }
+ ],
+ "formula": "1d20",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "NbkiDKvSXwRE3e1J",
+ "sort": 3,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!B5wQn6DQOMJMCZxi"
+}

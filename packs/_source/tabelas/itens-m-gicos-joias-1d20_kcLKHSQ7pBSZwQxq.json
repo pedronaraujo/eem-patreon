@@ -1,0 +1,349 @@
+{
+ "_id": "kcLKHSQ7pBSZwQxq",
+ "name": "Itens Mágicos: Joias (1d20)",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "haBVoCj9TcBBGtPD",
+   "type": "document",
+   "name": "Amulet of Amplification",
+   "img": "modules/eem-patreon/assets/icones/amuleto.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.z592NUqvDxRk3JmF",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!kcLKHSQ7pBSZwQxq.haBVoCj9TcBBGtPD"
+  },
+  {
+   "_id": "17hPolmIec6OGbzC",
+   "type": "document",
+   "name": "Ring of Reclamation",
+   "img": "modules/eem-patreon/assets/icones/joia.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.ER8su0gTsmQG615k",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!kcLKHSQ7pBSZwQxq.17hPolmIec6OGbzC"
+  },
+  {
+   "_id": "Jf1OKJre0yVYrdPW",
+   "type": "document",
+   "name": "Pixie Shield",
+   "img": "modules/eem-patreon/assets/icones/escudo.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.VQjcPihTacK4yBsG",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!kcLKHSQ7pBSZwQxq.Jf1OKJre0yVYrdPW"
+  },
+  {
+   "_id": "714vNnlmtrqNSnvz",
+   "type": "document",
+   "name": "Rasheeda’s Rowdy Ring",
+   "img": "modules/eem-patreon/assets/icones/joia.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.jGuEXLWSJl09NZtL",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!kcLKHSQ7pBSZwQxq.714vNnlmtrqNSnvz"
+  },
+  {
+   "_id": "vR2nut2Y4j0cZcMs",
+   "type": "document",
+   "name": "Pendant of Power",
+   "img": "modules/eem-patreon/assets/icones/raios_mecanicos.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.iyDv4zyQrAGq9JKh",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!kcLKHSQ7pBSZwQxq.vR2nut2Y4j0cZcMs"
+  },
+  {
+   "_id": "BoAm7ZcOlPlMjTJI",
+   "type": "document",
+   "name": "Wilderheart",
+   "img": "modules/eem-patreon/assets/icones/pata.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.j3iaHwNVPkCQTwrk",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!kcLKHSQ7pBSZwQxq.BoAm7ZcOlPlMjTJI"
+  },
+  {
+   "_id": "DNh7K6FOXgmzKEeN",
+   "type": "document",
+   "name": "Thumb Prickle",
+   "img": "modules/eem-patreon/assets/icones/joia.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.7oZIXZHm4KAsaeeZ",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!kcLKHSQ7pBSZwQxq.DNh7K6FOXgmzKEeN"
+  },
+  {
+   "_id": "AubpjKn72bNCNCPE",
+   "type": "document",
+   "name": "Warwolf’s Collar",
+   "img": "modules/eem-patreon/assets/icones/joia.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Yj8bQ9xZPTyj4cMp",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!kcLKHSQ7pBSZwQxq.AubpjKn72bNCNCPE"
+  },
+  {
+   "_id": "NRZl2JwTLFiJgb81",
+   "type": "document",
+   "name": "Fireheart",
+   "img": "modules/eem-patreon/assets/icones/fogo.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.GPtYCGMBJKOSmdoa",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!kcLKHSQ7pBSZwQxq.NRZl2JwTLFiJgb81"
+  },
+  {
+   "_id": "2eM3AFfYWLdLKn40",
+   "type": "document",
+   "name": "Bone-Hand Brooch",
+   "img": "modules/eem-patreon/assets/icones/chapeu.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.swLvMVyJyNsL3DIU",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!kcLKHSQ7pBSZwQxq.2eM3AFfYWLdLKn40"
+  },
+  {
+   "_id": "MjcDXROcNj3alWtT",
+   "type": "document",
+   "name": "Landlubber’s Amulet",
+   "img": "modules/eem-patreon/assets/icones/amuleto.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.LflVtAI7AW8ri4sT",
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!kcLKHSQ7pBSZwQxq.MjcDXROcNj3alWtT"
+  },
+  {
+   "_id": "SnTZQgi7un9b1aka",
+   "type": "document",
+   "name": "Jewel of Schlemrick",
+   "img": "modules/eem-patreon/assets/icones/gema.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.t1Rx5SE2uyHHv3ZV",
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!kcLKHSQ7pBSZwQxq.SnTZQgi7un9b1aka"
+  },
+  {
+   "_id": "MtYlfLgneiHHuQ7I",
+   "type": "document",
+   "name": "Korvack's Pinky Ring",
+   "img": "modules/eem-patreon/assets/icones/joia.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.B94bY32wPpeOQ817",
+   "weight": 1,
+   "range": [
+    13,
+    13
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!kcLKHSQ7pBSZwQxq.MtYlfLgneiHHuQ7I"
+  },
+  {
+   "_id": "tPjIgi1VXlcbIMFb",
+   "type": "document",
+   "name": "The Amber Cage",
+   "img": "modules/eem-patreon/assets/icones/joia.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.s03wuhlhTp58uw8x",
+   "weight": 1,
+   "range": [
+    14,
+    14
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!kcLKHSQ7pBSZwQxq.tPjIgi1VXlcbIMFb"
+  },
+  {
+   "_id": "q55zUBvsA4le6CXf",
+   "type": "document",
+   "name": "Ring of Rage",
+   "img": "modules/eem-patreon/assets/icones/joia.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.dR4Kl9GwZ95j6i3Q",
+   "weight": 1,
+   "range": [
+    15,
+    15
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!kcLKHSQ7pBSZwQxq.q55zUBvsA4le6CXf"
+  },
+  {
+   "_id": "4i0reWZzkHrmwA1a",
+   "type": "document",
+   "name": "Cloven Tongue Anklet of the Vulture",
+   "img": "modules/eem-patreon/assets/icones/fala.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.upbE83rWTFRLuh72",
+   "weight": 1,
+   "range": [
+    16,
+    16
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!kcLKHSQ7pBSZwQxq.4i0reWZzkHrmwA1a"
+  },
+  {
+   "_id": "qGSgCfjspdIb0qHV",
+   "type": "document",
+   "name": "Brooch of the Sailing Star",
+   "img": "modules/eem-patreon/assets/icones/lua_estrelas.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.KkYDUyqttoVx9pzg",
+   "weight": 1,
+   "range": [
+    17,
+    17
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!kcLKHSQ7pBSZwQxq.qGSgCfjspdIb0qHV"
+  },
+  {
+   "_id": "lkgVcXXcfoaMkR1Y",
+   "type": "document",
+   "name": "Wandran's Jewel of Treasure Finding",
+   "img": "modules/eem-patreon/assets/icones/varinha.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.5PjaXaGfhBqf4Eiy",
+   "weight": 1,
+   "range": [
+    18,
+    18
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!kcLKHSQ7pBSZwQxq.lkgVcXXcfoaMkR1Y"
+  },
+  {
+   "_id": "YzQdAuGULEfdTEqC",
+   "type": "document",
+   "name": "The Gnome Ring",
+   "img": "modules/eem-patreon/assets/icones/joia.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.2UzSLT0YFbCrHtE0",
+   "weight": 1,
+   "range": [
+    19,
+    19
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!kcLKHSQ7pBSZwQxq.YzQdAuGULEfdTEqC"
+  },
+  {
+   "_id": "vsYQYg04MbgXRbC9",
+   "type": "document",
+   "name": "Finger of Shadow-Walking",
+   "img": "modules/eem-patreon/assets/icones/capuz.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.6teMx0hxs9M3nR05",
+   "weight": 1,
+   "range": [
+    20,
+    20
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!kcLKHSQ7pBSZwQxq.vsYQYg04MbgXRbC9"
+  }
+ ],
+ "formula": "1d20",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "NbkiDKvSXwRE3e1J",
+ "sort": 19,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!kcLKHSQ7pBSZwQxq"
+}

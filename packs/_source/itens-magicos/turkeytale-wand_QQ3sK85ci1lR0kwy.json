@@ -1,0 +1,45 @@
+{
+ "_id": "QQ3sK85ci1lR0kwy",
+ "name": "Turkeytale Wand",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/varinha.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>2 Cargas. Use 1 Carga para transformar um alvo num peru por [[/r 1d4]] + Nível minutos.</p><blockquote class=\"eem-im-historia\"><p><em>Criada sem querer por um kobold que queria transformar um graveto num peru para o jantar, a varinha já pertenceu a dois reis, uma imperatriz navegante, nove chefs, doze cozinheiros de fritura e um caçador de vampiros.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Turkeytale Wand",
+   "magico": true,
+   "im": {
+    "n": 348,
+    "tipo": "Trinkets",
+    "dx": 28,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 348,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!QQ3sK85ci1lR0kwy"
+}

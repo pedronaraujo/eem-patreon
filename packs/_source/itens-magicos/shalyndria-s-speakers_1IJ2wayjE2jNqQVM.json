@@ -1,0 +1,45 @@
+{
+ "_id": "1IJ2wayjE2jNqQVM",
+ "name": "Shalyndria’s Speakers",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/fala.svg",
+ "folder": "FsF9GPN5ydKYjfjW",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Luvas</p><p>Comunique-se com qualquer um usando uma língua de sinais mágica que só quem usa e o alvo escolhido entendem.</p><blockquote class=\"eem-im-historia\"><p><em>Dadas a um capitão do mar selkie chamado Flybber por um mago misterioso que precisava atravessar os Estreitos Assombrados inteiro.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Shalyndria’s Speakers",
+   "magico": true,
+   "im": {
+    "n": 141,
+    "tipo": "Gloves",
+    "dx": 5,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 141,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!1IJ2wayjE2jNqQVM"
+}

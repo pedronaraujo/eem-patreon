@@ -1,0 +1,45 @@
+{
+ "_id": "Feq2STeeRTKDhlNL",
+ "name": "Bucket of Everlasting Chum",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/aperto_mao.svg",
+ "folder": "Ijpt343D0DmoeZT2",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Ferramentas</p><p>Este balde está sempre cheio de isca fresca.</p><blockquote class=\"eem-im-historia\"><p><em>Os oráculos selkie acreditam que um balde de isca vazio é mau presságio.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "tool",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Bucket of Everlasting Chum",
+   "magico": true,
+   "im": {
+    "n": 281,
+    "tipo": "Tools",
+    "dx": 1,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 281,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!Feq2STeeRTKDhlNL"
+}

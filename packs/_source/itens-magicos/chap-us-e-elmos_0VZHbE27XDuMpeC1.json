@@ -1,0 +1,23 @@
+{
+ "_id": "0VZHbE27XDuMpeC1",
+ "name": "Chapéus e Elmos",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 12,
+ "color": null,
+ "description": "",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!folders!0VZHbE27XDuMpeC1"
+}

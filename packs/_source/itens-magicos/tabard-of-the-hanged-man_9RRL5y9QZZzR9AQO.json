@@ -1,0 +1,45 @@
+{
+ "_id": "9RRL5y9QZZzR9AQO",
+ "name": "Tabard of the Hanged Man",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/armadura.svg",
+ "folder": "9lpRNXR0fz7ixHT0",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Túnicas e Camisas · <strong>Amaldiçoado</strong></p><p>Concede +1 em Intimidação, mas atrai a fúria de todos os Cavaleiros Felmog.</p><blockquote class=\"eem-im-historia\"><p><em>A Ordem do Enforcado já foi uma ordem nobre de Felmog, à altura da Vela Negra, do Sol de Ferro e da Língua Bífida. Mas alguma transgressão esquecida tornou o nome dela quase impronunciável na sociedade Felmog, a ponto de provocar repulsa sangrenta e violenta.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Tabard of the Hanged Man",
+   "magico": true,
+   "im": {
+    "n": 270,
+    "tipo": "Robes & Shirts",
+    "dx": 12,
+    "amaldicoado": true
+   }
+  }
+ },
+ "sort": 270,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!9RRL5y9QZZzR9AQO"
+}

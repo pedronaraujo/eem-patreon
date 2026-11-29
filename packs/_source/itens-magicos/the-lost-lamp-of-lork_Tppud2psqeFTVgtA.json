@@ -1,0 +1,45 @@
+{
+ "_id": "Tppud2psqeFTVgtA",
+ "name": "The Lost Lamp of Lork",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/bussola.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>Concede +3 de Coragem. Esta lamparina impede os efeitos Pavor Opressivo e Esperança Perdida da MELANCOLIA; assusta Rastejantes e Capangas sombrios e ilumina qualquer lugar, por mais escuro ou amaldiçoado que seja.</p><blockquote class=\"eem-im-historia\"><p><em>Uma lamparina gravada com motivos prateados de luas e sóis. Lork era um acendedor de lampiões de uma época antiga, quando até os humildes acendedores conheciam o poder dos feitiços.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "The Lost Lamp of Lork",
+   "magico": true,
+   "im": {
+    "n": 333,
+    "tipo": "Trinkets",
+    "dx": 13,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 333,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!Tppud2psqeFTVgtA"
+}

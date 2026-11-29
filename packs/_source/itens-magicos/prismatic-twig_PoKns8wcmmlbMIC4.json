@@ -1,0 +1,48 @@
+{
+ "_id": "PoKns8wcmmlbMIC4",
+ "name": "Prismatic Twig",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/objeto_estranho.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>Uma vez por sessão, agite este graveto para um show de luzes deslumbrantes que hipnotiza [[/r 1d4]] Capangas e/ou Brutos.</p><blockquote class=\"eem-im-historia\"><p><em>Quebrado dos galhos de um Pinheiro Prismático, este graveto deslumbra e brilha com uma intensidade cegante.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Prismatic Twig",
+   "magico": true,
+   "im": {
+    "n": 391,
+    "tipo": "Trinkets",
+    "dx": 71,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 391,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!PoKns8wcmmlbMIC4"
+}

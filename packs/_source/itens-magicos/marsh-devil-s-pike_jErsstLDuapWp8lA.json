@@ -1,0 +1,45 @@
+{
+ "_id": "jErsstLDuapWp8lA",
+ "name": "Marsh Devil's Pike",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/lanca.svg",
+ "folder": "sx6zeppyLZIM16fP",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armas de Haste</p><p>Concede +1 de Pavor. Quando mergulhada em água ou lama, invoca um diabrete familiar sorridente por [Nível] horas.</p><blockquote class=\"eem-im-historia\"><p><em>Dada originalmente ao Rei de Quagmash para fazê-lo rir.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 3,
+  "usage": "",
+  "traitType": "polearm",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Marsh Devil's Pike",
+   "magico": true,
+   "im": {
+    "n": 244,
+    "tipo": "Polearms",
+    "dx": 8,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 244,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!jErsstLDuapWp8lA"
+}

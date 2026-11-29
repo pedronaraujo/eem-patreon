@@ -1,0 +1,45 @@
+{
+ "_id": "jGuEXLWSJl09NZtL",
+ "name": "Rasheeda’s Rowdy Ring",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/joia.svg",
+ "folder": "2CYXHKdtEmv3NrQM",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Joias</p><p>10 Cargas. Use 1 Carga para começar uma briga de bar. Use 2 Cargas para fazer um subordinado desrespeitar, interromper ou desobedecer o chefe. Use 5 Cargas para fazer um Capanga trair o chefe.</p><blockquote class=\"eem-im-historia\"><p><em>Rasheeda, a Arruaceira, era conhecida por armar confusão, mas não fazia ideia de que o mau humor e a indignação dela vinham do anel de noivado mágico. Ela usou esse poder para começar mais de cem brigas de bar e até convenceu os subchefes da hoje extinta Gangue Coldcut a derrubar o chefe, o notório Coldcut Chuck, o que fez todo o império criminoso dele desabar.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Rasheeda’s Rowdy Ring",
+   "magico": true,
+   "im": {
+    "n": 172,
+    "tipo": "Jewelry",
+    "dx": 4,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 172,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!jGuEXLWSJl09NZtL"
+}

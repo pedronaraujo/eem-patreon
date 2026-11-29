@@ -1,0 +1,45 @@
+{
+ "_id": "y3apehyQ3u0Yln7J",
+ "name": "Canned Skrokwing",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/objeto_estranho.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>Abra a lata para soltar um SKROKWING. Perigo garantido.</p><blockquote class=\"eem-im-historia\"><p><em>Como coubemos uma ave-trovão gigante numa latinha? Bom, esse é o nosso segredinho.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Canned Skrokwing",
+   "magico": true,
+   "im": {
+    "n": 361,
+    "tipo": "Trinkets",
+    "dx": 41,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 361,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!y3apehyQ3u0Yln7J"
+}
