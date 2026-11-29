@@ -2,7 +2,7 @@
  "_id": "DIHNvgYPtKmvcSkw",
  "name": "Friend to Many",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/aperto_mao.svg",
  "folder": "chtIeKLAsfI5UOGu",
  "system": {
   "description": "<p>@SkillCheck[wilderness]{Teste de Sobrevivência}: Uma vez por sessão, crie um contato amigável nos ermos, seja do povo ou um animal, para ajuda ou conselho.</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> A pessoa que o grupo devia encontrar na floresta sumiu, e não há sinal do que aconteceu.</p><p><strong>Solução do PJ.</strong> “Vou perguntar ao esquilo que mora nesta árvore aqui perto se ele viu ou ouviu algo estranho.”</p></blockquote>",

@@ -2,7 +2,7 @@
  "_id": "7HRZAjasb34P1wPk",
  "name": "Souvenirs",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/mapa.svg",
  "folder": "y5p3wUtZzLPjIc09",
  "system": {
   "description": "<p>@SkillCheck[search]{Teste de Busca}: Uma vez por sessão, pegue um suvenir de um local. Pode ser usado para “roubar” um item já definido no ambiente ou para conseguir um Item Mundano aleatório.</p>",

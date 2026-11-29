@@ -1,0 +1,43 @@
+{
+ "_id": "XuIloWZEzDX1zVcj",
+ "name": "Fábula Gnômica",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/cogumelo.svg",
+ "folder": "moImMVw87m1wH0Os",
+ "system": {
+  "description": "<p>Há um velho ditado gnômico: — A fábula revela a falha. @SkillCheck[lore]{Teste de Conhecimento}: Uma vez por sessão, crie uma fábula moral ou história para convencer alguém.</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> Um prefeito pantaneiro teimoso se recusa a ajudar a cidade vizinha após um ataque de bandidos.</p><p><strong>Solução do PJ.</strong> — Vou contar ao prefeito uma velha fábula gnômica sobre o pato que não ajudou a minhoca. A moral da história é que o pato acaba virando comida de minhoca no final.</p></blockquote>",
+  "collapsed": true,
+  "level": 3,
+  "source": "Gnomo",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "gnome",
+   "nivel": 3,
+   "nome_pt": null,
+   "auto": {
+    "uso": "sessao",
+    "teste": "lore"
+   }
+  }
+ },
+ "sort": 131,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!XuIloWZEzDX1zVcj"
+}

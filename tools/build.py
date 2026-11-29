@@ -12,6 +12,9 @@ import re
 import shutil
 
 import yaml
+import sys
+sys.path.insert(0, str(pathlib.Path(__file__).parent / 'icones'))
+from mapa import motivo as motivo_icone  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DADOS = ROOT / 'dados'
@@ -68,8 +71,36 @@ def slug(s):
     return re.sub(r'[^a-z0-9]+', '-', str(s).lower()).strip('-')
 
 
+def pt_basico(o):
+    """Livro Básico: o nome oficial em português vira o nome; o original fica em nome_en."""
+    if isinstance(o, dict):
+        if o.get('nome_pt') and 'nome' in o:
+            if o['nome_pt'] != o['nome']:
+                o['nome_en'] = o['nome']
+            o['nome'] = o.pop('nome_pt')
+        for v in o.values():
+            pt_basico(v)
+    elif isinstance(o, list):
+        for v in o:
+            pt_basico(v)
+    return o
+
+
+TERRA_PT = {}
+
+
 def load(p):
-    return yaml.safe_load(open(p, encoding='utf-8'))
+    d = yaml.safe_load(open(p, encoding='utf-8'))
+    if pathlib.Path(p).name.startswith(('basico', 'terras-natais-basico')):
+        pt_basico(d)
+        for t in (d.get('terras_natais') if isinstance(d, dict) else None) or []:
+            if t.get('nome_en'):
+                TERRA_PT[t['nome_en']] = t['nome']
+    if isinstance(d, (list, dict)):
+        for x in (d if isinstance(d, list) else d.get('povos', [])):
+            if isinstance(x, dict) and x.get('terras_natais'):
+                x['terras_natais'] = [TERRA_PT.get(n, n) for n in x['terras_natais']]
+    return d
 
 
 def enrich(txt):
@@ -214,6 +245,9 @@ def make_item(pack, key, typ, name, desc, system, folder, flags, auto, img=None,
             effects.append(effect(iid, f'{name}: Deficiência', [
                 {'key': 'system.deficiencies', 'type': 'add', 'value': p} for p in defs], key='def'))
     fl = {MOD: {**flags, **({'auto': auto} if auto else {})}}
+    if not img:
+        m, _ = motivo_icone([name, flags.get('nome_en'), flags.get('nome_pt')], desc)
+        img = f'modules/{MOD}/assets/icones/{m}.svg' if m else None
     doc = {
         '_id': iid, 'name': name, 'type': typ, 'img': img or IMG[typ], 'folder': folder,
         'system': {'description': desc, 'collapsed': True, **system},
@@ -275,7 +309,7 @@ def build_classes(P_cls, P_tab, P_jr, criacao):
         core = c.get('fonte') == 'Livro Básico'
         fold = P_cls.add(folder('classes', cid, c['nome'], 'Item', parent=fbase['_id'] if core else fpat['_id'], sort=ci))
         art = (f'systems/{SYS}/assets/art/{CORE_CLASS_ART[cid]}' if core else f'modules/{MOD}/assets/art/classe-{cid}.webp')
-        entry = {'id': cid, 'nome': c['nome'], 'nome_pt': c.get('nome_pt', c['nome']), 'fonte': c.get('fonte'),
+        entry = {'id': cid, 'nome': c['nome'], 'nome_en': c.get('nome_en'), 'nome_pt': c.get('nome_pt', c['nome']), 'fonte': c.get('fonte'),
                  'arte': art, 'descricao': c.get('descricao', ''), 'jogue': c.get('jogue', ''),
                  'coragem': c['coragem'], 'pavor': c['pavor'], 'beneficios': [], 'habilidades': {}, 'tabelas': {},
                  'classe_e_povo': c.get('classe_e_povo') or ('gnomes' if cid == 'gnome' else None)}
@@ -451,7 +485,7 @@ def povo_entry(P_pov, p, parent, sort, grupo):
     else:
         f = ROOT / 'assets' / 'art' / f'povo-{pid}.webp'
         art = f'modules/{MOD}/assets/art/povo-{pid}.webp' if f.exists() else f'systems/{SYS}/assets/art/folk/boggle.webp'
-    e = {'id': pid, 'nome': p['nome'], 'nome_pt': p.get('nome_pt', p['nome']), 'grupo': grupo, 'arte': art,
+    e = {'id': pid, 'nome': p['nome'], 'nome_en': p.get('nome_en'), 'nome_pt': p.get('nome_pt', p['nome']), 'grupo': grupo, 'arte': art,
          'descricao': p.get('descricao', ''), 'nomes': p.get('nomes', ''), 'tamanho': p.get('tamanho', []),
          'pericias': p.get('pericias', {}), 'terras_natais': p.get('terras_natais', []), 'beneficios': [],
          'peculiaridades': [], 'extra': p.get('extra'), 'equipamento_extra': p.get('equipamento_extra'),
@@ -535,7 +569,7 @@ def build_terras(P_jr, criacao):
             h += '<h3>Equipamento</h3><ul>' + ''.join(
                 f'<li>{"@UUID[" + e["uuid"] + "]{" + e["nome"] + "}" if e.get("uuid") else html.escape(e["nome"])}'
                 f'{" (" + str(e["espacos"]) + ")" if e.get("espacos") is not None else ""}</li>' for e in t['equipamento']) + '</ul>'
-        pages.append(jpage(jid, t['id'], f'{t["nome"]} ({t["nome_pt"]})' if t['nome_pt'] != t['nome'] else t['nome'], h, i))
+        pages.append(jpage(jid, t['id'], t['nome'], h, i))
     return journal(jid, 'Terras Natais', pages, jfold, 9)
 
 
@@ -916,6 +950,7 @@ def dev_bundle(packs):
 def main():
     criacao = {'classes': [], 'povos': [], 'terras': [], 'profissoes': [], 'tabelas': {}}
     P = {n: Pack(n) for n in ('classes', 'povos', 'profissoes', 'tabelas', 'diarios', 'macros', 'adversarios', 'cenas')}
+    load(DADOS / 'terras-natais-basico.yaml')  # preenche TERRA_PT antes dos povos
     build_macros(P['macros'])
     build_tabelas(P['tabelas'], criacao)
     build_classes(P['classes'], P['tabelas'], P['diarios'], criacao)

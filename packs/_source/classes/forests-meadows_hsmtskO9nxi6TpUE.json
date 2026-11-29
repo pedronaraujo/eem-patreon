@@ -2,10 +2,10 @@
  "_id": "hsmtskO9nxi6TpUE",
  "name": "Forests & Meadows",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/flor_jardim.svg",
  "folder": "chtIeKLAsfI5UOGu",
  "system": {
-  "description": "<p><em>Choose a Favored Terrain</em></p><p>Ganhe +3 de Coragem Temporária em florestas e campinas. O grupo do Unicorn viaja normalmente em florestas.</p>",
+  "description": "<p><em>Escolha um Terreno Favorito</em></p><p>Ganhe +3 de Coragem Temporária em florestas e campinas. O grupo do Unicorn viaja normalmente em florestas.</p>",
   "collapsed": true,
   "source": "Unicorn"
  },
@@ -14,7 +14,7 @@
   "eem-patreon": {
    "tipo": "beneficio",
    "classe": "unicorn",
-   "grupo": "Choose a Favored Terrain",
+   "grupo": "Escolha um Terreno Favorito",
    "auto": {
     "coragem_temporaria": 3
    }

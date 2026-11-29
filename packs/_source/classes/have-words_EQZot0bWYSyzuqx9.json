@@ -2,7 +2,7 @@
  "_id": "EQZot0bWYSyzuqx9",
  "name": "Have Words!",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/fala.svg",
  "folder": "WJTgqMRPiHzl1QVG",
  "system": {
   "description": "<p>O Tycoon sabe ser bem intimidador quando precisa. @SkillCheck[intimidate]{Teste de Intimidação}: Uma vez por sessão ou uma vez por Combate, tenha uma conversinha com PNJ(s) ou um Adversário:</p>",

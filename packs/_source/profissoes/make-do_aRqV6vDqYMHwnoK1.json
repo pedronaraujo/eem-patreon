@@ -2,7 +2,7 @@
  "_id": "aRqV6vDqYMHwnoK1",
  "name": "Make Do",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/engrenagem.svg",
  "folder": "MGDwPeUVuId8emDZ",
  "system": {
   "description": "<p>Uma vez por sessão, substitua um Componente exigido numa receita de Culinária por qualquer outro Componente não Elemental.</p>",

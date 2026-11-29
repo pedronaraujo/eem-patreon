@@ -2,7 +2,7 @@
  "_id": "i2DvZLTj7YnwoVTi",
  "name": "Artisanal Goods",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/martelo.svg",
  "folder": "SrpmNNonKrG50Tdy",
  "system": {
   "description": "<p>O Artisan vende por fora produtos de pequena produção, um pouco caros, mas de qualidade, gerando uma boa renda. No início de cada sessão, ganhe uma bolsa de Moedas de Prata.</p>",

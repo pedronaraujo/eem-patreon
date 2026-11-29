@@ -2,7 +2,7 @@
  "_id": "LRxyQoqhXvE1XHI3",
  "name": "Crunch the Numbers",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/calculo.svg",
  "folder": "3xAKWKf9Zc5UXrl6",
  "system": {
   "description": "<p>Uma vez por sessão, o Mathemagician ou um aliado pode fazer um Teste ou Ataque sem o limite de bônus de +3.</p>",

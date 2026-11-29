@@ -2,7 +2,7 @@
  "_id": "KK4rXmvMyVBfwHP8",
  "name": "Flight",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/asas.svg",
  "folder": "ThPTuahMUQwRm3VR",
  "system": {
   "description": "<p>Uma vez por sessão, o Wizard ou um alvo escolhido pode voar por [Nível] minutos. Ação Instantânea.</p>",

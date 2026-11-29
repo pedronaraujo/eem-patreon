@@ -2,7 +2,7 @@
  "_id": "L93St09yAxIDQkx1",
  "name": "Gatherer",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/folha.svg",
  "folder": "UiSY3BkxK3WrRdyk",
  "system": {
   "description": "<p>O PJ ganha Vantagem ao Colher Ervas.</p>",

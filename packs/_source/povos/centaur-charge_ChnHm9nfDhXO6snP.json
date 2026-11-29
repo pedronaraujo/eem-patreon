@@ -2,7 +2,7 @@
  "_id": "ChnHm9nfDhXO6snP",
  "name": "Centaur Charge",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/cavalo.svg",
  "folder": "NwMHJpuxCKYas87C",
  "system": {
   "description": "<p>Uma vez por Combate, o PJ pode investir e atacar um alvo em Longa distância, ganhando +1 de Ataque e Vantagem no Pavor.</p>",

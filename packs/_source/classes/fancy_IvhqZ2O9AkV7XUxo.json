@@ -2,10 +2,10 @@
  "_id": "IvhqZ2O9AkV7XUxo",
  "name": "Fancy",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/pincel.svg",
  "folder": "WJTgqMRPiHzl1QVG",
  "system": {
-  "description": "<p><em>Choose a Wardrobe</em></p><p>Uma vez por sessão, rerrole um @SkillCheck[charm]{Teste de Charme} ou Inspirar.</p>",
+  "description": "<p><em>Escolha um Guarda-roupa</em></p><p>Uma vez por sessão, rerrole um @SkillCheck[charm]{Teste de Charme} ou Inspirar.</p>",
   "collapsed": true,
   "source": "Tycoon"
  },
@@ -14,7 +14,7 @@
   "eem-patreon": {
    "tipo": "beneficio",
    "classe": "tycoon",
-   "grupo": "Choose a Wardrobe",
+   "grupo": "Escolha um Guarda-roupa",
    "auto": {
     "uso": "sessao",
     "rerrolar": true

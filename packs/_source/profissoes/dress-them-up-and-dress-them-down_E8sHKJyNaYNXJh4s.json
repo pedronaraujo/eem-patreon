@@ -2,7 +2,7 @@
  "_id": "E8sHKJyNaYNXJh4s",
  "name": "Dress Them Up and Dress Them Down",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/tesoura.svg",
  "folder": "kpqCHfUW5U6lOMEC",
  "system": {
   "description": "<p>Um bom alfaiate sabe lidar com personalidades difíceis usando tanto elogio quanto desdém. @SkillCheck[charm]{Teste de Charme}: Uma vez por sessão, conquiste ou enfureça um PNJ.</p>",

@@ -2,7 +2,7 @@
  "_id": "BnbGVbob6SKLnT6d",
  "name": "Engulf",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/mandibula.svg",
  "folder": "WHGG1EsTuAqNDSRG",
  "system": {
   "description": "<p>Uma vez por Combate, num Acerto 9+, deixe Enredado um alvo (tamanho Pequeno, Médio ou de Povo).</p>",

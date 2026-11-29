@@ -2,10 +2,10 @@
  "_id": "jvK18XqQOXBQSeiB",
  "name": "Herder",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/laco.svg",
  "folder": "XwzEztnXc8O8f9kX",
  "system": {
-  "description": "<p>O Farmer tem galinhas, ovelhas, cabras, uma mula de carga (+10 de Inventário) e um doggart pastor. Nenhum pode entrar em construções ou masmorras, mas ficam seguros do lado de fora. Todos os animais do grupo são bem alimentados pelo Farmer. @SkillCheck[wilderness]{Teste de Sobrevivência}: Uma vez por sessão, solte o rebanho para causar caos numa área, até dentro de uma construção.</p>",
+  "description": "<p>O Farmer tem galinhas, ovelhas, cabras, uma mula de carga (+10 de Inventário) e um pantachorro pastor. Nenhum pode entrar em construções ou masmorras, mas ficam seguros do lado de fora. Todos os animais do grupo são bem alimentados pelo Farmer. @SkillCheck[wilderness]{Teste de Sobrevivência}: Uma vez por sessão, solte o rebanho para causar caos numa área, até dentro de uma construção.</p>",
   "collapsed": true,
   "level": null,
   "source": "Farmer (Profissão 3)",

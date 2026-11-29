@@ -9,7 +9,7 @@ adversarios:
   ataque: 0
   pavor: 1d6
   descricao: |
-    Esses morcegos-enguia anfíbios são feras curiosas que vivem nos oceanos e cursos d'água subterrâneos das Underlands. Seus corpos lisos e viscosos e as asas ondulantes, como barbatanas, tornam nadar e voar igualmente fácil. Usando ecolocalização e um olfato sensível, esses predadores quase cegos caçam em bandos chamados mantos. Às vezes chamados de "salgadinhos" pelos habitantes das Underlands, os brine bats são conhecidos por atacar de forma errática.
+    Esses morcegos-enguia anfíbios são feras curiosas que vivem nos oceanos e cursos d'água subterrâneos das Subterras. Seus corpos lisos e viscosos e as asas ondulantes, como barbatanas, tornam nadar e voar igualmente fácil. Usando ecolocalização e um olfato sensível, esses predadores quase cegos caçam em bandos chamados mantos. Às vezes chamados de "salgadinhos" pelos habitantes das Subterras, os brine bats são conhecidos por atacar de forma errática.
   habilidades:
   - nome: Erratic Dive
     texto: |
@@ -33,7 +33,7 @@ adversarios:
   pavor: 1d10
   acoes: 1
   descricao: |
-    Essas serpentes venenosas vivem na escuridão total e costumam ser encontradas em criptas antigas. Têm desenhos de ossos ao longo de todo o corpo, o que as faz parecer uma pilha de ossos no escuro. Os habitantes das Underlands que lembram as velhas histórias acreditam que essas marcas são obra de um mal antigo, feitas como presente ao Gloom King. O povo comum conta histórias de fantasmas em que as catacobras absorvem os espíritos dos mortos, enquanto os sarpathi consideram as serpentes guias dos que passam para o outro mundo.
+    Essas serpentes venenosas vivem na escuridão total e costumam ser encontradas em criptas antigas. Têm desenhos de ossos ao longo de todo o corpo, o que as faz parecer uma pilha de ossos no escuro. Os habitantes das Subterras que lembram as velhas histórias acreditam que essas marcas são obra de um mal antigo, feitas como presente ao Gloom King. O povo comum conta histórias de fantasmas em que as catacobras absorvem os espíritos dos mortos, enquanto os sarpathi consideram as serpentes guias dos que passam para o outro mundo.
   nomes: Bonewhisper, Rattlefang, Dreadhood, Skullwish
   habilidades:
   - nome: Ambush
@@ -59,7 +59,7 @@ adversarios:
   pavor: 1d10
   acoes: 1
   descricao: |
-    Também conhecido como wompwalker, o catterwompus é um tardígrado gigante capaz de sobreviver e prosperar em qualquer temperatura ou ambiente do mundo. Eles se reúnem em manadas tanto em climas gelados quanto escaldantes, até na lava e no Underdeep, comendo musgos e presas minúsculas. Comem a qualquer hora do dia para manter o tamanhão bamboleante, mas têm enorme resistência. Por isso os dweorgs usam catterwompuses como bestas de carga há eras, e cada vez mais habitantes das Underlands seguem o exemplo. O único problema é que esses bichos são bem raros e ariscos, e não se reproduzem bem em cativeiro.
+    Também conhecido como wompwalker, o catterwompus é um tardígrado gigante capaz de sobreviver e prosperar em qualquer temperatura ou ambiente do mundo. Eles se reúnem em manadas tanto em climas gelados quanto escaldantes, até na lava e no Underdeep, comendo musgos e presas minúsculas. Comem a qualquer hora do dia para manter o tamanhão bamboleante, mas têm enorme resistência. Por isso os dweorgs usam catterwompuses como bestas de carga há eras, e cada vez mais habitantes das Subterras seguem o exemplo. O único problema é que esses bichos são bem raros e ariscos, e não se reproduzem bem em cativeiro.
   nomes: Waddles, Rollo, Big Budda, Weird Womp
   habilidades:
   - nome: Hardiest of Hardy
@@ -97,7 +97,7 @@ adversarios:
   pavor: 1d8
   acoes: 2
   descricao: |
-    Muitas vezes perturbadoras de olhar, as crag oysters são feixes de olhos curiosos que vivem dentro de conchas. Embora consigam se arrastar de qualquer jeito para caçar, algumas não se movem por décadas se estiverem num bom lugar. As ostras de caverna têm um fedor pútrido, um ótimo jeito de afastar predadores. Mesmo assim, os habitantes das Underlands costumam procurar esses bichos por causa das histórias de que, em raras ocasiões, elas criam pérolas mágicas que os magos usavam como pedras de vidência nos velhos tempos.
+    Muitas vezes perturbadoras de olhar, as crag oysters são feixes de olhos curiosos que vivem dentro de conchas. Embora consigam se arrastar de qualquer jeito para caçar, algumas não se movem por décadas se estiverem num bom lugar. As ostras de caverna têm um fedor pútrido, um ótimo jeito de afastar predadores. Mesmo assim, os habitantes das Subterras costumam procurar esses bichos por causa das histórias de que, em raras ocasiões, elas criam pérolas mágicas que os magos usavam como pedras de vidência nos velhos tempos.
   nomes: Blinking Pete, Lookout Lou, Spying Sam, Runkle Snap
   habilidades:
   - nome: Snap Trap
@@ -126,7 +126,7 @@ adversarios:
   pavor: 1d6
   acoes: 2
   descricao: |
-    Crustáceos grandes e robustos, esses caranguejos poderosos são famosos pela garra esquerda gigante. Os dungeonous crabs, fiéis ao nome, vivem em masmorras e cavernas, mas não são nativos delas. Há muito tempo, durante a Guerra dos Magos, tiranos trouxeram essas criaturas da Glittering Coast e as encantaram para servir de "caranguejos de guarda" em suas fortalezas. Desde então a população se espalhou e hoje vive como uma nova espécie nas Underlands de Eem.
+    Crustáceos grandes e robustos, esses caranguejos poderosos são famosos pela garra esquerda gigante. Os dungeonous crabs, fiéis ao nome, vivem em masmorras e cavernas, mas não são nativos delas. Há muito tempo, durante a Guerra dos Magos, tiranos trouxeram essas criaturas da Glittering Coast e as encantaram para servir de "caranguejos de guarda" em suas fortalezas. Desde então a população se espalhou e hoje vive como uma nova espécie nas Subterras de Eem.
   nomes: Tunnel Clacker, Rankleclaw, Cave Pincher, Pit Cruncher
   habilidades:
   - nome: Mega Pincer
@@ -149,7 +149,7 @@ adversarios:
   pavor: 1d8
   acoes: 1
   descricao: |
-    Gorduchos e desajeitados, esses estranhos morcegos de um olho só aterrorizam as Underlands com o olhar perturbador. Eles se alimentam de sangue, e um eyebat drena uma vítima num instante com os dentes finos como agulhas. Histórias exageradas dizem que os eyebats não são naturais, e sim fruto dos experimentos de um mago desequilibrado. Ninguém sabe se é verdade, mas os moledwerps em especial têm medo deles, e feiticeiros às vezes os usam como familiares.
+    Gorduchos e desajeitados, esses estranhos morcegos de um olho só aterrorizam as Subterras com o olhar perturbador. Eles se alimentam de sangue, e um eyebat drena uma vítima num instante com os dentes finos como agulhas. Histórias exageradas dizem que os eyebats não são naturais, e sim fruto dos experimentos de um mago desequilibrado. Ninguém sabe se é verdade, mas os moledwerps em especial têm medo deles, e feiticeiros às vezes os usam como familiares.
   nomes: Winky, Brain Drain, Gazerbite, Blinky
   habilidades:
   - nome: Death Stare
@@ -326,7 +326,7 @@ adversarios:
   pavor: 1d10
   acoes: 2
   descricao: |
-    Temidos pelos habitantes das Underlands, os morglogs são povos bestiais de duas cabeças que vivem em cavernas e colecionam ossos. Com os ossos, erguem construções enormes e efígies estranhas de propósito misterioso. Embora tenham duas cabeças, cada uma tem um olho só, no lado de fora do rosto, e muitas vezes falam em uníssono. Estudiosos discutem se as duas cabeças são resultado de uma maldição sarpathi, de uma mutação tóxica ou de algum feitiço de mago que deu errado. Seja como for, apesar das duas cabeças, os morglogs são conhecidos por terem uma ideia fixa: conseguir os ossos de pobres coitados.
+    Temidos pelos habitantes das Subterras, os morglogs são povos bestiais de duas cabeças que vivem em cavernas e colecionam ossos. Com os ossos, erguem construções enormes e efígies estranhas de propósito misterioso. Embora tenham duas cabeças, cada uma tem um olho só, no lado de fora do rosto, e muitas vezes falam em uníssono. Estudiosos discutem se as duas cabeças são resultado de uma maldição sarpathi, de uma mutação tóxica ou de algum feitiço de mago que deu errado. Seja como for, apesar das duas cabeças, os morglogs são conhecidos por terem uma ideia fixa: conseguir os ossos de pobres coitados.
   nomes: Gorgadan, Thragkar, Yoorog, Krakmug
   habilidades:
   - nome: Bone Chuck
@@ -356,7 +356,7 @@ adversarios:
   pavor: 1d10
   acoes: 2
   descricao: |
-    Enormes morcegos-dragão guinchadores de pescoço longo, os nether bhargs vivem em cavernas profundas e sem luz por toda a Land of Eem. Suas escamas escuras brilham sob a pelagem áspera enquanto planam pelo labirinto de cavernas e túneis que formam as Underlands. Apesar do tamanho e da ferocidade, aventureiros corajosos e ousados já domaram nether bhargs como montarias voadoras. Mas isso não é pouca coisa.
+    Enormes morcegos-dragão guinchadores de pescoço longo, os nether bhargs vivem em cavernas profundas e sem luz por toda a Land of Eem. Suas escamas escuras brilham sob a pelagem áspera enquanto planam pelo labirinto de cavernas e túneis que formam as Subterras. Apesar do tamanho e da ferocidade, aventureiros corajosos e ousados já domaram nether bhargs como montarias voadoras. Mas isso não é pouca coisa.
   nomes: Shadowing, Screecher, Leathersnout, Hookwing
   habilidades:
   - nome: Nether Shriek
@@ -368,7 +368,7 @@ adversarios:
   vulnerabilidades: |
     Nether bhargs odeiam fogo e chegam a recuar de tochas agitadas na cara deles. Mas isso não é infalível: o fogo também os enfurece, ainda mais se forem queimados.
   combate: |
-    Nether bhargs não lutam sozinhos se puderem evitar. O famoso guincho não só é poderoso como atrai outros nether bhargs para ajudar. Embora o espaço seja apertado nas Underlands, eles costumam fazer ninhos onde há mais espaço aberto, o que permite fazer Swoop Attacks.
+    Nether bhargs não lutam sozinhos se puderem evitar. O famoso guincho não só é poderoso como atrai outros nether bhargs para ajudar. Embora o espaço seja apertado nas Subterras, eles costumam fazer ninhos onde há mais espaço aberto, o que permite fazer Swoop Attacks.
 
 - nome: Pale Folk
   tipo: creature
@@ -382,7 +382,7 @@ adversarios:
   pavor: 1d4
   acoes: 1
   descricao: |
-    De pele pálida, mirrados e sem olhos, os pale folk das Underlands podem ter uma aparência assustadora para quem vem da superfície. Com sorrisos cheios de dentes e uma risadinha esganiçada no lugar de idioma, o povo costuma se assustar com essas criaturas feéricas subterrâneas, quando na verdade elas são bem amigáveis. Vivem em pequenas tocas por toda a Underlands, mas adoram morar perto de cidades que atraem muitos bichos daninhos, sua principal comida.
+    De pele pálida, mirrados e sem olhos, os pale folk das Subterras podem ter uma aparência assustadora para quem vem da superfície. Com sorrisos cheios de dentes e uma risadinha esganiçada no lugar de idioma, o povo costuma se assustar com essas criaturas feéricas subterrâneas, quando na verdade elas são bem amigáveis. Vivem em pequenas tocas por toda as Subterras, mas adoram morar perto de cidades que atraem muitos bichos daninhos, sua principal comida.
   nomes: Hkak, Ha-ha, Skut, Hee
   habilidades:
   - nome: Swarmers
@@ -390,7 +390,7 @@ adversarios:
   - nome: Little Grabby Hands
     texto: Num Acerto Crítico, o pale folk agarra a arma do alvo e a arremessa longe.
   social: |
-    O idioma dos pale folk (o nome deles é impronunciável nas línguas comuns) soa como um conciliábulo das bruxas mais malvadas gargalhando, mas para eles é música. Muitas vezes tentam se aproximar de viajantes e moradores das cidades para trocar histórias e boatos, mas a aparência estranha costuma afugentar as pessoas. Já foram vistos mastigando ratos mortos como petisco e oferecendo saquinhos de insetos se contorcendo, sempre assentindo e sorrindo, esperançosos por novos amigos. Muita apreensão e mal-entendido acontece quando habitantes assustados das Underlands cruzam com pale folk entusiasmados demais.
+    O idioma dos pale folk (o nome deles é impronunciável nas línguas comuns) soa como um conciliábulo das bruxas mais malvadas gargalhando, mas para eles é música. Muitas vezes tentam se aproximar de viajantes e moradores das cidades para trocar histórias e boatos, mas a aparência estranha costuma afugentar as pessoas. Já foram vistos mastigando ratos mortos como petisco e oferecendo saquinhos de insetos se contorcendo, sempre assentindo e sorrindo, esperançosos por novos amigos. Muita apreensão e mal-entendido acontece quando habitantes assustados das Subterras cruzam com pale folk entusiasmados demais.
   combate: |
     Pale folk são amigáveis, mas lutam com a tenacidade de gremlins se forem recebidos com hostilidade. Cercam os oponentes e roem o equipamento, porque consideram as armas, e não quem as empunha, a maior ameaça ao seu bem-estar. Uma dupla de pale folk pode arrancar uma lança da mão de um inimigo e roer o cabo de madeira ao meio.
   derrota: |
@@ -438,7 +438,7 @@ adversarios:
   pavor: 1d6
   acoes: 1
   descricao: |
-    Não confunda com morcegos: esses bichos-toupeira rechonchudos de asas de couro são conhecidos pelos sorrisos largos e pelas redes intrincadas de túneis. Os habitantes das Underlands chamam os reegaldeeks de construtores de labirintos porque, cavando com os dentes afiadíssimos e as asas com garras, eles constroem ninhos subterrâneos enormes que abrigam centenas deles, todos amontoados para se aquecer e se proteger. Muitos viajantes já se perderam nesses ninhos labirínticos e nunca mais foram vistos.
+    Não confunda com morcegos: esses bichos-toupeira rechonchudos de asas de couro são conhecidos pelos sorrisos largos e pelas redes intrincadas de túneis. Os habitantes das Subterras chamam os reegaldeeks de construtores de labirintos porque, cavando com os dentes afiadíssimos e as asas com garras, eles constroem ninhos subterrâneos enormes que abrigam centenas deles, todos amontoados para se aquecer e se proteger. Muitos viajantes já se perderam nesses ninhos labirínticos e nunca mais foram vistos.
   nomes: Snarky, Digwing, Smiley Gene, Jagtooth
   habilidades:
   - nome: Sawteeth
@@ -463,7 +463,7 @@ adversarios:
   pavor: 1d8
   acoes: 1
   descricao: |
-    O sharwhale é um escavador raramente visto que rasga as Underlands sem nenhum cuidado. Armado com um par de chifres de cristal no nariz, ele avança como um touro em disparada, sacudindo a cabeça para cima e para baixo para perfurar a terra. Por isso seus túneis são muito instáveis e desabam logo depois que o bicho passa.
+    O sharwhale é um escavador raramente visto que rasga as Subterras sem nenhum cuidado. Armado com um par de chifres de cristal no nariz, ele avança como um touro em disparada, sacudindo a cabeça para cima e para baixo para perfurar a terra. Por isso seus túneis são muito instáveis e desabam logo depois que o bicho passa.
   habilidades:
   - nome: Bucking Charge
     texto: Pode investir e atacar um alvo em Média ou Longa distância e todos os outros em Curta distância desse alvo.
@@ -506,12 +506,12 @@ adversarios:
   ataque: 2
   pavor: 1d8
   descricao: |
-    Um rastejante cruel da Fungal Jungle e de qualquer lugar onde cogumelos prosperem. A cabeça da spore cobra parece mesmo um cogumelo. As cobras não são peçonhentas, mas cospem um jato de esporos verdes fluorescentes bem venenosos, especialmente para mushrums e outras criaturas fúngicas.
+    Um rastejante cruel da Fungal Jungle e de qualquer lugar onde cogumelos prosperem. A cabeça da spore cobra parece mesmo um cogumelo. As cobras não são peçonhentas, mas cospem um jato de esporos verdes fluorescentes bem venenosos, especialmente para gogomelos e outras criaturas fúngicas.
   habilidades:
   - nome: Spore Spray
     texto: |
       Pode atacar todos os alvos em Curta ou Média distância. Em um Acerto 9+, role 1d4:
-      - 1: o alvo fica ENVENENADO. Mushrums também precisam Desafiar a Morte.
+      - 1: o alvo fica ENVENENADO. Gogomelos também precisam Desafiar a Morte.
       - 2: o alvo fica ENFRAQUECIDO.
       - 3: o alvo fica CEGO.
       - 4: o alvo sofre +3 de Pavor.
@@ -526,7 +526,7 @@ adversarios:
   ataque: 1
   pavor: 1d10
   descricao: |
-    Peixes de caverna anfíbios que existem em duas variedades: uma alada, com boca dentuça de ventosa, e outra escaladora de quatro patas, com dentes finos como agulhas. O que têm em comum é um raio luminoso na barbatana dorsal, como o do peixe-diabo, cuja luz atrai presas. Aventureiros às vezes os confundem com lanternas vivas no breu das Underlands. Curiosamente, os stygobiters dormem e põem ovos na água, mas caçam fora dela. São conhecidos pelos enxames enormes e implacáveis, capazes de devorar criaturas muito maiores que eles.
+    Peixes de caverna anfíbios que existem em duas variedades: uma alada, com boca dentuça de ventosa, e outra escaladora de quatro patas, com dentes finos como agulhas. O que têm em comum é um raio luminoso na barbatana dorsal, como o do peixe-diabo, cuja luz atrai presas. Aventureiros às vezes os confundem com lanternas vivas no breu das Subterras. Curiosamente, os stygobiters dormem e põem ovos na água, mas caçam fora dela. São conhecidos pelos enxames enormes e implacáveis, capazes de devorar criaturas muito maiores que eles.
   habilidades:
   - nome: Suction-Mouthed Flyers
     texto: Voador. Em um Acerto 9+, os stygobiters se grudam no alvo e causam PAVOR CONTÍNUO (Teste de Potência para soltar).
@@ -550,7 +550,7 @@ adversarios:
   pavor: 1d8
   acoes: 1
   descricao: |
-    Os tarkin vivem naturalmente em reservatórios profundos de óleo na terra e foram encontrados por acaso pelos goblins há muito tempo, o que os apresentou ao resto das Underlands. Alguns acreditam que os tarkin são resultado de goblins cavando fundo demais e libertando espíritos de mortos inquietos cujos ossos derreteram em piche borbulhante. Seja qual for a verdade, os tarkin estão evoluindo. No começo, sua aparência e comportamento eram como os dos muckmen, cambaleando e pingando por aí, mas sempre perto dos poços e reservatórios. Com o tempo, porém, adotaram trajes feitos de equipamento de mineração descartado ou armaduras recuperadas, que moldam seus corpos viscosos e fumegantes em formas humanoides e permitem que viajem para onde quiserem. Infelizmente para o resto das Underlands, parece que os tarkin só querem se espalhar e saquear, e fazer os goblins pagarem por tê-los perturbado.
+    Os tarkin vivem naturalmente em reservatórios profundos de óleo na terra e foram encontrados por acaso pelos goblins há muito tempo, o que os apresentou ao resto das Subterras. Alguns acreditam que os tarkin são resultado de goblins cavando fundo demais e libertando espíritos de mortos inquietos cujos ossos derreteram em piche borbulhante. Seja qual for a verdade, os tarkin estão evoluindo. No começo, sua aparência e comportamento eram como os dos muckmen, cambaleando e pingando por aí, mas sempre perto dos poços e reservatórios. Com o tempo, porém, adotaram trajes feitos de equipamento de mineração descartado ou armaduras recuperadas, que moldam seus corpos viscosos e fumegantes em formas humanoides e permitem que viajem para onde quiserem. Infelizmente para o resto das Subterras, parece que os tarkin só querem se espalhar e saquear, e fazer os goblins pagarem por tê-los perturbado.
   habilidades:
   - nome: Tarred
     texto: Em um Acerto corpo a corpo ou à distância 9+, o alvo fica ENREDADO e, se escapar, fica LENTO até se limpar por completo.
@@ -641,7 +641,7 @@ adversarios:
   pavor: 1d8
   acoes: 1
   descricao: |
-    Os espíritos de mineiros e exploradores perdidos que não estão mortos, mas se tornaram incorpóreos por causa de um gás roxo raro chamado Woe-Shadow. O woe-shadow é na verdade Gloom amaldiçoado, transformado por um feiticeiro que queria controlar mentes. Uma enorme faixa de Gloom nas Underlands foi alterada, mas o plano do feiticeiro saiu pela culatra e ele mesmo virou um wailing woe.
+    Os espíritos de mineiros e exploradores perdidos que não estão mortos, mas se tornaram incorpóreos por causa de um gás roxo raro chamado Woe-Shadow. O woe-shadow é na verdade Gloom amaldiçoado, transformado por um feiticeiro que queria controlar mentes. Uma enorme faixa de Gloom nas Subterras foi alterada, mas o plano do feiticeiro saiu pela culatra e ele mesmo virou um wailing woe.
   nomes: Purple Man, Gas Groaner, Deathrattler, Wailing Moe
   habilidades:
   - nome: Woe-Shadow
@@ -699,7 +699,7 @@ adversarios:
   pavor: 1d12
   acoes: 2
   descricao: |
-    Primo do ettin, o yeti é um brutamontes de pelo branco que vive em climas frios, seja nas Underlands ou no alto dos picos mais altos de Eem. Os yetis têm fama de monstros temíveis que devoram viajantes perdidos, mas esses são só os yetis de que se ouve falar. Escondidas em cavernas aconchegantes vivem famílias de yetis que caçam a fauna local e fazem de tudo para evitar confrontos com o povo.
+    Primo do ettin, o yeti é um brutamontes de pelo branco que vive em climas frios, seja nas Subterras ou no alto dos picos mais altos de Eem. Os yetis têm fama de monstros temíveis que devoram viajantes perdidos, mas esses são só os yetis de que se ouve falar. Escondidas em cavernas aconchegantes vivem famílias de yetis que caçam a fauna local e fazem de tudo para evitar confrontos com o povo.
   nomes: Zeg, Geddi, Porca, Vash
   habilidades:
   - nome: Snowball

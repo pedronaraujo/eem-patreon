@@ -2,7 +2,7 @@
  "_id": "QtWQ5GzgRr76pFHu",
  "name": "Fast",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/bota.svg",
  "folder": "2EUxUgVeCTNO6WBi",
  "system": {
   "description": "<p>O PJ tem Velocidade 2 (pode se mover 2 faixas de distância por vez).</p>",

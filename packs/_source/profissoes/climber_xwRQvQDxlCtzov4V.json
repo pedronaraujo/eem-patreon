@@ -2,7 +2,7 @@
  "_id": "xwRQvQDxlCtzov4V",
  "name": "Climber",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/montanha.svg",
  "folder": "GEmrg75f6NLaBjkE",
  "system": {
   "description": "<p>O Mountaineer escala qualquer coisa sem fazer Teste. Aliados ganham Vantagem ao escalar se o Mountaineer tiver tempo suficiente para montar o equipamento.</p>",

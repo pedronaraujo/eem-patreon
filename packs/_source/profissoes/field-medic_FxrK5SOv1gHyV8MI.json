@@ -2,7 +2,7 @@
  "_id": "FxrK5SOv1gHyV8MI",
  "name": "Field Medic",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/bandagem.svg",
  "folder": "m7zL23Pgzc6eyFQX",
  "system": {
   "description": "<p>Uma vez por Combate, cure [[/r 2d6]] de Coragem de um aliado. @SkillCheck[tinker]{Teste de Gambiarra}: A cada sessão, em um 6+, trate o Ferimento ou a Lesão Permanente de um aliado se ele acabou de sofrê-la nesta rodada ou na anterior. O Ferimento cura após uma noite de descanso, ou a Lesão Permanente não é permanente — cura em [[/r 1d6]] dias.</p>",

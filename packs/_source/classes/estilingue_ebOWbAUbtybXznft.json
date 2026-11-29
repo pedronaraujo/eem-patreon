@@ -1,0 +1,43 @@
+{
+ "_id": "ebOWbAUbtybXznft",
+ "name": "Estilingue",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/estilingue.svg",
+ "folder": "vanX67BxaHSzU3Sh",
+ "system": {
+  "description": "<p>O estilingue é o melhor amigo do Malandro, e está sempre à mão. @SkillCheck[nimbleness]{Teste de Agilidade}: Uma vez por sessão, use o estilingue para acertar algo com precisão cirúrgica para criar um efeito útil ou narrativo.</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> Chegando tarde demais, o Malandro vê o carrasco levantar o machado acima da cabeça de seu amigo capturado, enquanto a multidão assiste horrorizada.</p><p><strong>Solução do PJ.</strong> — Vou atirar no gatilho de um alçapão embaixo do meu amigo para fazê-lo cair bem na hora que o machado descer!</p></blockquote>",
+  "collapsed": true,
+  "level": 2,
+  "source": "Malandro",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "rascal",
+   "nivel": 2,
+   "nome_pt": null,
+   "auto": {
+    "uso": "sessao",
+    "teste": "nimbleness"
+   }
+  }
+ },
+ "sort": 120,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!ebOWbAUbtybXznft"
+}

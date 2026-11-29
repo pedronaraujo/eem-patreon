@@ -2,7 +2,7 @@
  "_id": "L1MZjNGFrIVDGZgV",
  "name": "Forgery",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/contrato.svg",
  "folder": "Y33D32nSMq6cG0US",
  "system": {
   "description": "<p>@SkillCheck[trickery]{Teste de Trapaça}: Uma vez por sessão, crie uma cópia falsa de qualquer documento ou de um item de 0 Espaços, mesmo sem as ferramentas adequadas à mão.</p>",

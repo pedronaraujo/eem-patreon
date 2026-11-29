@@ -2,7 +2,7 @@
 
 ## Goldglitter Falls
 
-A essa altura, muitos acreditam que as Goldglitter Falls são um lugar de mito. Por gerações, boatos da mina de ouro perdida circularam não só entre os dweorgs, goblins e moledwerps das Underlands, mas entre todos os povos que se aventuram nas profundezas atrás de maravilhas. Diz a lenda que, da boca de uma vasta caverna subterrânea, uma cachoeira literal de ouro puro derretido despenca num lago dourado. As histórias sobre o que mantém o ouro tão quente vão de vulcões escondidos e dragões duelando até uma cidade perdida de volcanoids, mas ninguém sabe ao certo. O que se sabe é que quem encontrar e conquistar as cachoeiras para si seria a pessoa mais rica de toda a Land of Eem.
+A essa altura, muitos acreditam que as Goldglitter Falls são um lugar de mito. Por gerações, boatos da mina de ouro perdida circularam não só entre os dweorgs, goblins e moledwerps das Subterras, mas entre todos os povos que se aventuram nas profundezas atrás de maravilhas. Diz a lenda que, da boca de uma vasta caverna subterrânea, uma cachoeira literal de ouro puro derretido despenca num lago dourado. As histórias sobre o que mantém o ouro tão quente vão de vulcões escondidos e dragões duelando até uma cidade perdida de volcanoids, mas ninguém sabe ao certo. O que se sabe é que quem encontrar e conquistar as cachoeiras para si seria a pessoa mais rica de toda a Land of Eem.
 
 ### Roubando Ouro
 
@@ -16,7 +16,7 @@ O encantamento é triplo, e se qualquer um dos feitiços for desfeito há conseq
   - Se o feitiço for dissipado, as cachoeiras congelam sólidas, o que torna o ouro menos perigoso de recolher.
   - Esse feitiço, porém, é protegido por phantasms.
 - **Spell of Barred Passage**, que impede os intrusos de sair com ouro.
-  - Se o feitiço for dissipado, o povo pode entrar e sair à vontade, o que atrai multidões de ladrões, bandidos, {{Rival Dungeoneer|rival dungeoneers}}, gângsteres, cavaleiros felmog e uma dragoa chamada Yula'than the Great Divider, que quer transformar as Goldglitter Falls em seu covil e manter Aurumo como troféu.
+  - Se o feitiço for dissipado, o povo pode entrar e sair à vontade, o que atrai multidões de ladrões, bandidos, {{Masmorreiro Rival|masmorreiros rivais}}, gângsteres, cavaleiros felmog e uma dragoa chamada Yula'than the Great Divider, que quer transformar as Goldglitter Falls em seu covil e manter Aurumo como troféu.
 - **Spell of Immortal Defender**, que ordena a Aurumo destruir os intrusos.
   - Se o feitiço for dissipado, Aurumo fica livre para vagar por Eem e buscar o que deseja.
 
@@ -25,7 +25,7 @@ O encantamento é triplo, e se qualquer um dos feitiços for desfeito há conseq
 - **Aurumo the Impervious:** um golem gigante de ouro puro que vive nas Goldglitter Falls. Aurumo foi criado por um mago milhares de anos atrás para guardar as cachoeiras maravilhosas. É totalmente imune a dano e tem quase quatro metros de altura, mas é atormentado por um estranho travesso, chamado só de "o batedor de carteiras", que desafia a vontade do mestre de Aurumo.
   - *Traços:* estoico, inabalável, saudoso do passado.
   - *Motivação:* defender as Goldglitter Falls de todos os intrusos. Nem um grama pode ser tirado do seu mestre, o mago. Mas ele perdeu um pouco do apetite por destruição.
-- **Pyx the Picker:** um ladrão imp preso nas Goldglitter Falls. No isolamento, ele e Aurumo desenvolveram uma estranha relação de antagonismo e respeito. Pyx já foi familiar de uma bruxa chamada Red Reeba, mas felizmente escapou de um futuro em que seria transmutado num rubi.
+- **Pyx the Picker:** um ladrão diabrete preso nas Goldglitter Falls. No isolamento, ele e Aurumo desenvolveram uma estranha relação de antagonismo e respeito. Pyx já foi familiar de uma bruxa chamada Red Reeba, mas felizmente escapou de um futuro em que seria transmutado num rubi.
   - *Traços:* travesso, rói as unhas, gosta de provocar.
   - *Motivação:* convencer Aurumo a sair das Goldglitter Falls com ele e viver uma vida de aventuras.
 
@@ -34,7 +34,7 @@ O encantamento é triplo, e se qualquer um dos feitiços for desfeito há conseq
 - **The Cutpurse and the Colossus (Derring-Do):** Aurumo the Impervious está irritado. Normalmente ele simplesmente pulverizaria qualquer um que ousasse entrar no tesouro místico e abundante do seu mestre nas Goldglitter Falls, mas um intruso em particular escapa dele há semanas. Um ladrão conhecido como Pyx the Picker provoca e evita o golem, mas ainda não achou um jeito de escapar das Falls com o butim roubado. Encontrem Pyx the Picker e tragam-no diante de Aurumo, e o golem deixa vocês saírem com vida.
   - Pyx the Picker e o golem estão presos num duelo quase cômico, em que trocam insultos por breves momentos antes de Pyx escapulir.
   - No fundo do coração, porém, Aurumo gosta da companhia de Pyx. E embora o feitiço o mande destruir o ladrão, ele persegue esse objetivo sem nenhuma alegria.
-  - Pyx the Picker quer fugir, no fim das contas, mas também adora o jogo de gato e rato, mais até que o tesouro. E sendo um imp malandro que escapou das garras de uma bruxa, não confia em ninguém e não tem amigos de verdade.
+  - Pyx the Picker quer fugir, no fim das contas, mas também adora o jogo de gato e rato, mais até que o tesouro. E sendo um diabrete malandro que escapou das garras de uma bruxa, não confia em ninguém e não tem amigos de verdade.
   - Se Pyx for pego e entregue a Aurumo, o golem não tem coragem de matá-lo e só o mantém preso.
   - Incentivar uma amizade entre Pyx e Aurumo faz os dois perceberem que têm histórias parecidas e quererem uma vida de aventuras juntos (veja a missão A Spell to Dispel the Spell).
 - **A Spell to Dispel the Spell (Derring-Do):** depois de todos esses anos incontáveis, Aurumo enfim quer sair daqui e ver o que há além das Goldglitter Falls. Talvez seja um erro ou a degradação da velha magia do mestre, mas um anseio inabalável queima dentro do golem. Ele precisa partir. Mas para isso o feitiço sobre ele precisa ser quebrado. Pyx the Picker conhece um lugar onde mora magia antiga: a Hollow Mountain. Talvez lá vocês achem um feitiço para dissipar o feitiço.
@@ -58,7 +58,7 @@ A imagem gravada e dourada nas portas mostra um cavaleiro montado num grifo, mer
 
 **RESPOSTA:** Zelo (no original, *Zeal*).
 
-Dizer a resposta abre um pequeno compartimento na porta. Dentro há um mapa escrito na forma arcaica da língua do Povo, que fala de uma chave secreta no pico da Great Undermountain. Atrás do mapa há uma fechadura, que abre o Lost Reliquary. Só com a chave da Undermountain o relicário pode ser aberto. Nenhum Rascal, e nem a magia, abre as portas sem a chave.
+Dizer a resposta abre um pequeno compartimento na porta. Dentro há um mapa escrito na forma arcaica da língua do Povo, que fala de uma chave secreta no pico da Great Undermountain. Atrás do mapa há uma fechadura, que abre o Lost Reliquary. Só com a chave da Undermountain o relicário pode ser aberto. Nenhum Malandro, e nem a magia, abre as portas sem a chave.
 
 ### O Tesouro
 
@@ -84,7 +84,7 @@ Uma mina cavernosa abandonada, com placas de aviso e correntes cruzadas bloquean
 
 ### Personagens
 
-- **Hurk Raddlebee:** um dungeoneer wug parrudo e recém-formado na Dungeoneer Academy, Hurk está decidido a descobrir os segredos da Nulcrak Mine.
+- **Hurk Raddlebee:** um masmorreiro pantalão parrudo e recém-formado na Dungeoneer Academy, Hurk está decidido a descobrir os segredos da Nulcrak Mine.
   - *Traços:* curioso, corajoso, imprudente.
   - *Motivação:* espera pôr o nome na Dungeoneer Magazine, como o famoso Shane Shandar, com uma descoberta enorme e importante.
 
@@ -163,6 +163,6 @@ Um magnífico castelo perolado se ergue de uma fundação de pedra negra, ilumin
 - Os pale folk têm medo de Volg e seus mineradores, que vieram roubar a gema mais preciosa do castelo, a Tear of the Hollow Mountain. A gema é lendária: acredita-se que foi a alma da Hollow Mountain, um marco próximo que é o antigo lar de uma civilização perdida, mas que hoje está vazio, a não ser pelas ruínas de um povo esquecido.
 - Hurk Raddlebee tende a tentar se comunicar e fazer as pazes com os dois lados, mas Volg tenta convencer os PJs de que os pale folk são amaldiçoados e devem ser destruídos. Ele sugere que os PJs fiquem com o que houver no castelo, menos a gema, que é dele.
 - Se os PJs derrotarem Volg, os pale folk se esforçam mais para mostrar sua verdadeira natureza amigável. Eles levam os PJs para conhecer o Pale Castle, uma estrutura magnífica de pedra branca pura que abriga uma cidade inteira de pale folk felizes.
-- Se os PJs derrotarem os pale folk nos portões, a cidade se levanta para desencadear sua vingança sobre as Underlands, na forma de maldições. No futuro, eles vão aparecer muitas vezes quando os PJs menos esperarem para amaldiçoá-los.
+- Se os PJs derrotarem os pale folk nos portões, a cidade se levanta para desencadear sua vingança sobre as Subterras, na forma de maldições. No futuro, eles vão aparecer muitas vezes quando os PJs menos esperarem para amaldiçoá-los.
 - **Conquista de Título Heroico:** derrotar Volg e descobrir a verdade sobre os pale folk.
   - **Título Heroico: Minor Celebrity.** Os PJs saem na próxima edição da Dungeoneer Magazine, cortesia de Hurk, e ganham fama por suas explorações em Nulcrak.

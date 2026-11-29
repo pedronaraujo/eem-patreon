@@ -9,7 +9,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Um mushrum jovem devora um bolo de cogumelo todo retorcido e enrolado com um sorriso guloso.",
+   "description": "Um gogomelo jovem devora um bolo de cogumelo todo retorcido e enrolado com um sorriso guloso.",
    "weight": 1,
    "range": [
     1,
@@ -24,7 +24,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Acompanhantes escoltam um mushrum antiquíssimo do Eldcap Council pelas ruas, enquanto ele sorri e acena.",
+   "description": "Acompanhantes escoltam um gogomelo antiquíssimo do Eldcap Council pelas ruas, enquanto ele sorri e acena.",
    "weight": 1,
    "range": [
     2,
@@ -54,7 +54,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Dois guardas mushrum riem de um mímico goblin fingindo estar preso numa caixa invisível.",
+   "description": "Dois guardas gogomelo riem de um mímico goblin fingindo estar preso numa caixa invisível.",
    "weight": 1,
    "range": [
     4,

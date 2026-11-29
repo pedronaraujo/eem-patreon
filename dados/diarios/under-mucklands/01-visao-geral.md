@@ -1,23 +1,23 @@
 # The Under Mucklands
 
-*The Underlands, por Ben Costa & James Parks.*
+*As Subterras, por Ben Costa & James Parks.*
 
-A terra ancestral dos goblins, as Under Mucklands, fica logo abaixo da superfície do reino das Mucklands. Esse mundo subterrâneo é marcado por cavernas escavadas enormes e sistemas de túneis intrincados, que formam uma rede subterrânea gigantesca. No coração desse labirinto fica New Delve City, a maior cidade subterrânea do mundo. A metrópole agitada é prova da engenhosidade e da resiliência dos goblins, escavada ao longo de milhares de anos, desde que os primeiros boggarts migraram da superfície para as Underlands.
+A terra ancestral dos goblins, as Under Mucklands, fica logo abaixo da superfície do reino das Terras Cacas. Esse mundo subterrâneo é marcado por cavernas escavadas enormes e sistemas de túneis intrincados, que formam uma rede subterrânea gigantesca. No coração desse labirinto fica New Delve City, a maior cidade subterrânea do mundo. A metrópole agitada é prova da engenhosidade e da resiliência dos goblins, escavada ao longo de milhares de anos, desde que os primeiros pantaneiros migraram da superfície para as Subterras.
 
 Embora seja verdade que os goblins chamam as Under Mucklands de lar há eras, sempre expandindo e refinando seu domínio subterrâneo, os esforços de escavação se multiplicaram por cem durante a Era das Masmorras, transformando as Under Mucklands num mundo ainda mais complexo e navegável. Essa era de escavação intensa trouxe avanços importantes e fez das Under Mucklands a região subterrânea mais desenvolvida de toda Eem.
 
-Hoje, as Under Mucklands têm vários sistemas de transporte: redes oficiais de túneis, hidrovias e linhas de sputter-train cruzam a região, facilitando viagens e comércio. Esse desenvolvimento torna ainda mais gritante a diferença entre as Under Mucklands e as outras regiões, mais traiçoeiras, das Underlands. E nas últimas décadas floresceu uma comunidade próspera e interligada, que mistura as culturas ricas de muitos povos diferentes com a sociedade subterrânea vibrante dos goblins.
+Hoje, as Under Mucklands têm vários sistemas de transporte: redes oficiais de túneis, hidrovias e linhas de sputter-train cruzam a região, facilitando viagens e comércio. Esse desenvolvimento torna ainda mais gritante a diferença entre as Under Mucklands e as outras regiões, mais traiçoeiras, das Subterras. E nas últimas décadas floresceu uma comunidade próspera e interligada, que mistura as culturas ricas de muitos povos diferentes com a sociedade subterrânea vibrante dos goblins.
 
 ## Conflitos Centrais
 
-- Com tantas novas espécies de povos migrando para as Under Mucklands, vindas da superfície e das Underlands mais profundas, os goblins enfrentam um choque cultural.
-- Corporações, magnatas e dungeoneers brigam por recursos limitados, e o Free Delver's Union luta para regular qualquer coisa.
+- Com tantas novas espécies de povos migrando para as Under Mucklands, vindas da superfície e das Subterras mais profundas, os goblins enfrentam um choque cultural.
+- Corporações, magnatas e masmorreiros brigam por recursos limitados, e o Free Delver's Union luta para regular qualquer coisa.
 - Os projetos de expansão acelerada da Era das Masmorras deixaram muita gente comum desalojada e obrigada a viver nas cidades grandes.
 - Muitas autoridades de New Delve City são corruptas até o osso, o que tem um efeito cascata em toda a região e convida banditismo e roubo.
 
-## Viajando das Mucklands para as Under Mucklands
+## Viajando das Terras Cacas para as Under Mucklands
 
-Há vários pontos de entrada conhecidos das Overlands para as Underlands.
+Há vários pontos de entrada conhecidos das Sobreterras para as Subterras.
 
 - Embaixo de Thurf fica a Thurf Station.
 - The Drain, em Thurf, leva ao Under River no Hexágono 32.3.
@@ -27,9 +27,9 @@ Há vários pontos de entrada conhecidos das Overlands para as Underlands.
 - Uma passagem secreta dweorg perto de Yrr'ghgrg leva ao Hexágono 7.3.
 - A Starfell Mine leva a um Hexágono do Abyss (não informado no original).
 
-## Viajando nas Underlands
+## Viajando nas Subterras
 
-O terreno das Underlands é terreno difícil, e os PJs só viajam 1 Hexágono por Turno de Viagem.
+O terreno das Subterras é terreno difícil, e os PJs só viajam 1 Hexágono por Turno de Viagem.
 
 ### Viagem Mais Rápida
 

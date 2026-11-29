@@ -1,0 +1,40 @@
+{
+ "_id": "BvyyoIrmritsy4kS",
+ "name": "Punga",
+ "type": "perk",
+ "img": "modules/eem-patreon/assets/icones/mao_leve.svg",
+ "folder": "vanX67BxaHSzU3Sh",
+ "system": {
+  "description": "<p><em>Escolha um Corre</em></p><p>Uma vez por sessão, roube um item de um alvo desprevenido. Role na tabela de Itens Mundanos (pág. 88) e pegue o item mais próximo que ocupe (0) ou (1) Espaço de Item.</p>",
+  "collapsed": true,
+  "source": "Malandro"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio",
+   "classe": "rascal",
+   "grupo": "Escolha um Corre",
+   "auto": {
+    "uso": "sessao",
+    "tabela": "mundano"
+   }
+  }
+ },
+ "sort": 5,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!BvyyoIrmritsy4kS"
+}

@@ -1,0 +1,42 @@
+{
+ "_id": "UHmBm0LRVgRKA7vp",
+ "name": "Briga Com Quem É De Briga",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/punho.svg",
+ "folder": "4hxR48KFcJu0LIUA",
+ "system": {
+  "description": "<p>O que falta ao Parça Leal em perícia marcial, sobra em coragem. Uma vez por Combate, provoque um Adversário para que ele ataque o Parça Leal em vez de qualquer aliado por 2 rodadas (e ganhe –2 de Defesa durante o período).</p>",
+  "collapsed": true,
+  "level": 7,
+  "source": "Parça Leal",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "loyal-chum",
+   "nivel": 7,
+   "nome_pt": null,
+   "auto": {
+    "uso": "combate"
+   }
+  }
+ },
+ "sort": 170,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!UHmBm0LRVgRKA7vp"
+}

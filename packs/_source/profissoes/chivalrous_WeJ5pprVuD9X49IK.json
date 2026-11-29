@@ -2,7 +2,7 @@
  "_id": "WeJ5pprVuD9X49IK",
  "name": "Chivalrous",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/escudo_brasao.svg",
  "folder": "lRD6fdDvmoo7Gi30",
  "system": {
   "description": "<p>@SkillCheck[charm]{Teste de Charme} ou Inspirar: Uma vez por sessão, o Cavalier pode impressionar profundamente alguém com sua destreza, honra ou palavras românticas, comovendo o PNJ (mais do que um Teste comum faria).</p>",

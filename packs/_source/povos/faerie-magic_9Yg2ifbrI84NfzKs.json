@@ -2,7 +2,7 @@
  "_id": "9Yg2ifbrI84NfzKs",
  "name": "Faerie Magic",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/espiral.svg",
  "folder": "KKgQIbk4mrVMjRyV",
  "system": {
   "description": "<p>Uma vez por sessão, faça uma planta crescer. Uma vez por Combate, atordoe um alvo Capanga ou Bruto.</p>",

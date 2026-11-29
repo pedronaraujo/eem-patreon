@@ -2,7 +2,7 @@
  "_id": "2XEWRvBfDQ1e47t5",
  "name": "Protector",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/protecao.svg",
  "folder": "sinQsnBNH5YOepoZ",
  "system": {
   "description": "<p>Uma vez por sessão, escolha um aliado para ser protegido. Se ele estiver em Curta ou Média distância em combate, o Bodyguard pode sofrer o Pavor no lugar dele.</p>",

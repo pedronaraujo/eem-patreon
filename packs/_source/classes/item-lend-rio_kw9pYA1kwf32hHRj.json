@@ -1,0 +1,39 @@
+{
+ "_id": "kw9pYA1kwf32hHRj",
+ "name": "Item Lendário",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/gema.svg",
+ "folder": "1TJ5tyNVkf7yDrS1",
+ "system": {
+  "description": "<p>Um item lendário dos ancestrais do Cavaleiro Errante chega às suas mãos. Role três vezes na tabela de Relíquias (pág. 225) e escolha uma para ficar.</p>",
+  "collapsed": true,
+  "level": 10,
+  "source": "Cavaleiro Errante",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "knight-errant",
+   "nivel": 10,
+   "nome_pt": null
+  }
+ },
+ "sort": 200,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!kw9pYA1kwf32hHRj"
+}

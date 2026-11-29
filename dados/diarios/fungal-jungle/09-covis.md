@@ -2,11 +2,11 @@
 
 ## Boon Witch Grotto
 
-Iluminada fracamente por runas antigas e velas de cera que se consumiram até virar poças. Ervas secas e pós mushrum velhos e mofados cobrem o chão, enquanto um caldeirão borbulha sob um verdadeiro lustre de penduricalhos e panelas. Lá dentro mora a Boon Witch, Weedy Maboo, a moledwerp antiquíssima que, dizem, fala a língua das pedras e concede Bênçãos a quem vem com o pagamento adequado.
+Iluminada fracamente por runas antigas e velas de cera que se consumiram até virar poças. Ervas secas e pós gogomelo velhos e mofados cobrem o chão, enquanto um caldeirão borbulha sob um verdadeiro lustre de penduricalhos e panelas. Lá dentro mora a Boon Witch, Weedy Maboo, a moledwerp antiquíssima que, dizem, fala a língua das pedras e concede Bênçãos a quem vem com o pagamento adequado.
 
 ### Personagens
 
-- **Weedy Maboo:** a Boon Witch, cuja lenda se espalha pelas Underlands como uma fábula. Uma moledwerp enrugada, com uma mão aleijada e um olho de vidro que não olha para lugar nenhum e para todos ao mesmo tempo. Ela é uma guardiã firme de segredos e uma padeira maravilhosa.
+- **Weedy Maboo:** a Boon Witch, cuja lenda se espalha pelas Subterras como uma fábula. Uma moledwerp enrugada, com uma mão aleijada e um olho de vidro que não olha para lugar nenhum e para todos ao mesmo tempo. Ela é uma guardiã firme de segredos e uma padeira maravilhosa.
   - *Traços:* gargalhada (mas de boa índole), um detector de mentiras ambulante, se ofende se recusam comida ou bebida.
 
 ### Missões
@@ -21,13 +21,13 @@ Iluminada fracamente por runas antigas e velas de cera que se consumiram até vi
 
 ## Darkshroom Lair
 
-A fortaleza dos Darkshrooms, um culto canibal notório que nasceu na Fungal Jungle mas se espalhou para outros reinos, incluindo os Mucklands. Na verdade, a entidade que é o Darkshroom Hivemind, um ser misterioso de origem antiga, espalhou seu micélio por centenas de quilômetros. O próprio Darkshroom Tangle é hoje uma extensão do Hivemind, com suas strangle vines estranhas alimentando a fome insaciável do ser todo dia.
+A fortaleza dos Darkshrooms, um culto canibal notório que nasceu na Fungal Jungle mas se espalhou para outros reinos, incluindo as Terras Cacas. Na verdade, a entidade que é o Darkshroom Hivemind, um ser misterioso de origem antiga, espalhou seu micélio por centenas de quilômetros. O próprio Darkshroom Tangle é hoje uma extensão do Hivemind, com suas strangle vines estranhas alimentando a fome insaciável do ser todo dia.
 
 O Covil em si parece um castelo em forma de aglomerado de cogumelos bulbosos vermelho-escuros, mais altos que a copa da floresta. Os chapéus e caules brilham e choram um fluido vermelho-escuro.
 
 ### O Que Está Acontecendo
 
-O Darkshroom Clan está se expandindo e ganhando poder. O que antes era uma ameaça restrita ao Darkshroom Tangle agora é uma ameaça a todo o povo da Fungal Jungle. Mushrums são sequestrados todo dia, para serem assimilados pelo culto ou comidos para alimentar o Hivemind.
+O Darkshroom Clan está se expandindo e ganhando poder. O que antes era uma ameaça restrita ao Darkshroom Tangle agora é uma ameaça a todo o povo da Fungal Jungle. Gogomelos são sequestrados todo dia, para serem assimilados pelo culto ou comidos para alimentar o Hivemind.
 
 ### Área 1: Strangle Vine Moat
 
@@ -50,7 +50,7 @@ Uma porta com um grande olho amarelo no meio, a pupila correndo de um lado para 
 
 No meio da grande câmara circular há um estrado de dez degraus.
 
-- Há 3 chances em 6 de a câmara estar lotada com uma horda de cultistas mushrum no meio de um ritual maligno para sacrificar prisioneiros. Senão, a sala tem 1d10 cultistas cuidando da vida, indo em direções diferentes.
+- Há 3 chances em 6 de a câmara estar lotada com uma horda de cultistas gogomelo no meio de um ritual maligno para sacrificar prisioneiros. Senão, a sala tem 1d10 cultistas cuidando da vida, indo em direções diferentes.
 - Se o Covil estiver em alerta máximo, um grupo de cultistas está lá para dominar os intrusos. Senão, eles não percebem a presença dos PJs de imediato.
 - A leste há uma porta e uma escada que sobe para a Área 4. A oeste, uma escada escura que desce para a Área 5. Há uma saída ao norte, para a Área 6, por onde vários cultistas vêm e vão.
 
@@ -71,9 +71,9 @@ Paredes pulsantes exalam uma sensação de pavor e desespero. No alto da escada 
 
 Abaixo do chão, um labirinto escuro de cem jaulas fúngicas.
 
-- Prisioneiros, a maioria mushrums, definham nas jaulas. A maioria está desnutrida e confusa, à beira de desistir.
-- Dois guardas mushrum (N5-B) patrulham de tempos em tempos de uma ponta à outra do bloco de celas, a não ser que sejam necessários na Blood Court para um ritual.
-- Teste de Busca: uma mushrum jovem chamada Alga'walla'jee ainda está forte de espírito e capaz de fugir. Ela é da Far Village, e o pai dela escapou para buscar ajuda (veja a missão Darkshroom Marauders, na Dwrg'zag Road).
+- Prisioneiros, a maioria gogomelos, definham nas jaulas. A maioria está desnutrida e confusa, à beira de desistir.
+- Dois guardas gogomelo (N5-B) patrulham de tempos em tempos de uma ponta à outra do bloco de celas, a não ser que sejam necessários na Blood Court para um ritual.
+- Teste de Busca: uma gogomela jovem chamada Alga'walla'jee ainda está forte de espírito e capaz de fugir. Ela é da Far Village, e o pai dela escapou para buscar ajuda (veja a missão Darkshroom Marauders, na Dwrg'zag Road).
   - Com 12+ no Teste de Busca, há 1d6 PNJs aleatórios capazes de organizar uma fuga.
 - Teste de Potência para libertar um prisioneiro de uma jaula.
 
@@ -89,7 +89,7 @@ No centro do Covil há um pátio a céu aberto cheio de {{Funghoul|funghouls}}.
 Uma câmara de torre quente e carnuda. As paredes vibram com um batimento cardíaco audível.
 
 - O ar quente e o batimento martelando são opressivos. Testes de Brio têm Desvantagem aqui.
-- Tentáculos fúngicos parecidos com strangle vines pendem do teto. Eles procuram e se prendem à cabeça dos novos súditos. Quando os PJs entram, já há três mushrums presos pelos tentáculos.
+- Tentáculos fúngicos parecidos com strangle vines pendem do teto. Eles procuram e se prendem à cabeça dos novos súditos. Quando os PJs entram, já há três gogomelos presos pelos tentáculos.
 - Uma voz grave e retumbante ecoa na mente de quem é agarrado pelos tentáculos. O Darkshroom Hivemind tenta fazer lavagem cerebral e controlar os novos súditos.
   - As vítimas recebem imagens do passado antigo e incompreensível, testemunhando fenômenos de dar nó na cabeça durante o nascimento do mundo.
   - Elas veem e ouvem a verdadeira forma do Hivemind, uma massa fúngica desconcertante de proporções gigantescas, se espalhando pelo reino.
@@ -124,17 +124,17 @@ Uma câmara enorme e carnuda, quente e pulsando de vida, com um batimento cardí
   - O teto é como um cérebro, só um saco de Coragem. Pode ser danificado repetidas vezes com armas, mas uma solução criativa pode destruí-lo mais rápido.
 - Se o Hivemind for derrotado, o Darkshroom Lair começa a murchar em minutos. Os efeitos de controle mental passam em todos os cultistas. Mas a entidade fúngica conhecida como Annulus the Evergod continua existindo. Seus esforços na Fungal Jungle só foram frustrados.
   - **Conquista de Título Heroico:** derrotar o Darkshroom Hivemind.
-    - **Título Heroico: Destroyer of the Darkshroom Clan.** Mushrums hostis têm Desvantagem nas rolagens de Ataque e de Pavor contra o PJ.
+    - **Título Heroico: Destroyer of the Darkshroom Clan.** Gogomelos hostis têm Desvantagem nas rolagens de Ataque e de Pavor contra o PJ.
 
 ## The Gwarglebeast Den
 
-Lar de uma das criaturas mais temidas de toda a Land of Eem. Crescimentos fúngicos úmidos e pulsantes forram as paredes cavernosas, estendidos entre pilares de pedra como tecido conjuntivo. Um ar quente, abafado e molhado de umidade envolve quem entra. Pegadas com garras de tamanho tremendo estão marcadas na terra. São tão grandes que dá para confundi-las com valas raspadas no chão por uma máquina perfuradora shrym. O ambiente opressivo, o calor e o fungo desenfreado são sinais claros de um gwarglebeast, e quem entra neste covil deve tomar cuidado.
+Lar de uma das criaturas mais temidas de toda a Land of Eem. Crescimentos fúngicos úmidos e pulsantes forram as paredes cavernosas, estendidos entre pilares de pedra como tecido conjuntivo. Um ar quente, abafado e molhado de umidade envolve quem entra. Pegadas com garras de tamanho tremendo estão marcadas na terra. São tão grandes que dá para confundi-las com valas raspadas no chão por uma máquina perfuradora muçara. O ambiente opressivo, o calor e o fungo desenfreado são sinais claros de um gwarglebeast, e quem entra neste covil deve tomar cuidado.
 
 ### Personagens
 
-- **Dr. Weendle Sproutfoot:** o eminente zoólogo e palestrante acadêmico welkin de Cloudcap. O Dr. Weendle é o maior especialista em gwarglebeasts da Land of Eem, apesar de nunca ter visto um. O bom doutor está escondido num esconderijo fúngico elaborado e bem abastecido, esperando para ver a criatura em carne e osso.
+- **Dr. Weendle Sproutfoot:** o eminente zoólogo e palestrante acadêmico alígero de Cloudcap. O Dr. Weendle é o maior especialista em gwarglebeasts da Land of Eem, apesar de nunca ter visto um. O bom doutor está escondido num esconderijo fúngico elaborado e bem abastecido, esperando para ver a criatura em carne e osso.
   - *Traços:* afobado, otimismo sem limites, totalmente fora da sua alçada.
-  - *Motivação:* todo o conhecimento do Dr. Weendle vem dos livros, sem nenhuma experiência de campo, incluindo viagens às Underlands. Esta expedição é exatamente o que ele procurava!
+  - *Motivação:* todo o conhecimento do Dr. Weendle vem dos livros, sem nenhuma experiência de campo, incluindo viagens às Subterras. Esta expedição é exatamente o que ele procurava!
 
 ### Missões
 

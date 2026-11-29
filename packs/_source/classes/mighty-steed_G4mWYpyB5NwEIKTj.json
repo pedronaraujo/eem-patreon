@@ -2,7 +2,7 @@
  "_id": "G4mWYpyB5NwEIKTj",
  "name": "Mighty Steed",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/cavalo.svg",
  "folder": "chtIeKLAsfI5UOGu",
  "system": {
   "description": "<p>Ganhe +6 de Inventário. O Unicorn nunca fica Cansado por viajar e pode carregar confortavelmente +1 passageiro. Quando um aliado monta o Unicorn, o Unicorn pode escolher sofrer o Pavor físico do aliado.</p>",

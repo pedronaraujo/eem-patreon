@@ -2,7 +2,7 @@
  "_id": "Bqm3fo9uLpz7tGV8",
  "name": "Hale and Hearty",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/coracao.svg",
  "folder": "chtIeKLAsfI5UOGu",
  "system": {
   "description": "<p>Ganhe +1 de Bloqueio e imunidade a doenças, mutações e maldições. Uma vez por Combate, recupere [[/r 1d6]] de Coragem.</p>",

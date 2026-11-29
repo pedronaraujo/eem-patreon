@@ -1,0 +1,39 @@
+{
+ "_id": "0R44YyNmgy5SiX57",
+ "name": "Jogo de Azar",
+ "type": "perk",
+ "img": "modules/eem-patreon/assets/icones/dados.svg",
+ "folder": "vanX67BxaHSzU3Sh",
+ "system": {
+  "description": "<p><em>Escolha um Corre</em></p><p>Uma vez por sessão, rerrole um Teste, mas se o resultado for igual ou menor, as consequências ruins são piores que o normal</p>",
+  "collapsed": true,
+  "source": "Malandro"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio",
+   "classe": "rascal",
+   "grupo": "Escolha um Corre",
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 4,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!0R44YyNmgy5SiX57"
+}

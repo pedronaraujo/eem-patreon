@@ -2,7 +2,7 @@
  "_id": "0jwIKZ0PrEc1JGQy",
  "name": "Healing Salve",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/bandagem.svg",
  "folder": "8ussHLGMnw4lJvk6",
  "system": {
   "description": "<p>@SkillCheck[tinker]{Teste de Gambiarra}: Uma vez por sessão, fora de Conflito, cure um aliado numa quantidade de Coragem igual ao resultado. Num 12+, também cure uma Condição.</p>",

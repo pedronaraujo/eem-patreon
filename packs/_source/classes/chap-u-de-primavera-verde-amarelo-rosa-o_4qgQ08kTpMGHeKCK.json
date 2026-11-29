@@ -1,0 +1,39 @@
+{
+ "_id": "4qgQ08kTpMGHeKCK",
+ "name": "Chapéu de Primavera (Verde, Amarelo, Rosa ou Azul-claro)",
+ "type": "perk",
+ "img": "modules/eem-patreon/assets/icones/chapeu.svg",
+ "folder": "moImMVw87m1wH0Os",
+ "system": {
+  "description": "<p><em>Escolha um Chapéu</em></p><p>Uma vez por sessão, conserte um item Mundano.</p>",
+  "collapsed": true,
+  "source": "Gnomo"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio",
+   "classe": "gnome",
+   "grupo": "Escolha um Chapéu",
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!4qgQ08kTpMGHeKCK"
+}

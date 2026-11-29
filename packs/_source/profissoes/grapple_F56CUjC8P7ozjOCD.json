@@ -2,7 +2,7 @@
  "_id": "F56CUjC8P7ozjOCD",
  "name": "Grapple",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/punho.svg",
  "folder": "qSfhZyBNAN4SMoJT",
  "system": {
   "description": "<p>@SkillCheck[might]{Teste de Potência}: Uma vez por sessão, deixe Enredado um alvo em Curta distância (Desvantagem contra adversários Enormes).</p>",

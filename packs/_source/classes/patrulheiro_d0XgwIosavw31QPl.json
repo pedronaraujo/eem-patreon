@@ -1,0 +1,44 @@
+{
+ "_id": "d0XgwIosavw31QPl",
+ "name": "Patrulheiro",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/distintivo.svg",
+ "folder": "moImMVw87m1wH0Os",
+ "system": {
+  "description": "<p>Gnomos conhecem os ermos de Eem como a palma de seus chapéus. @SkillCheck[wilderness]{Teste de Sobrevivência}: Uma vez por sessão, invente uma propriedade especial de uma planta, criatura, bicho ou rastejante em Eem. Ação Instantânea</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> Um Parça Leal foi mordido por uma víbora chamuscante.</p><p><strong>Solução do PJ.</strong> — Esta raiz-tremedora é um ótimo antídoto para o veneno de víbora chamuscante!</p></blockquote>",
+  "collapsed": true,
+  "level": 2,
+  "source": "Gnomo",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "gnome",
+   "nivel": 2,
+   "nome_pt": null,
+   "auto": {
+    "uso": "sessao",
+    "teste": "wilderness",
+    "instantanea": true
+   }
+  }
+ },
+ "sort": 121,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!d0XgwIosavw31QPl"
+}

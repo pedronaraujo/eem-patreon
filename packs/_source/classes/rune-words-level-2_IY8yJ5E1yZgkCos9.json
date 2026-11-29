@@ -2,7 +2,7 @@
  "_id": "IY8yJ5E1yZgkCos9",
  "name": "Rune Words (Level 2)",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/runa.svg",
  "folder": "ThPTuahMUQwRm3VR",
  "system": {
   "description": "<p>Role 4, escolha 2, ou escolha 1 e role 2 palavras rúnicas da lista de Nível 2.</p>",

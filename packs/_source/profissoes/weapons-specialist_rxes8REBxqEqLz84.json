@@ -2,7 +2,7 @@
  "_id": "rxes8REBxqEqLz84",
  "name": "Weapons Specialist",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/escudo_espada.svg",
  "folder": "i55NazcXDeET9y3p",
  "system": {
   "description": "<p>Aumente o Pavor em um passo de dado. Se o Pavor do Soldier já era [[/r 1d12]], cause +2 de Pavor. Além disso, até 5 armas em posse do Soldier não contam no Inventário.</p>",

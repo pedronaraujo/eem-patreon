@@ -2,7 +2,7 @@
  "_id": "ABMiFUo7y6fiYRhb",
  "name": "Flag Bearer",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/bandeira.svg",
  "folder": "ziXkQYLcjS1nqEha",
  "system": {
   "description": "<p>O Squire é uma figura inspiradora em qualquer grupo. A cada sessão, cada outro membro do grupo pode rerrolar um Teste de Perícia de Tino ou de Vigor na presença do Squire.</p>",

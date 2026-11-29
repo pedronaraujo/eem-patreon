@@ -2,7 +2,7 @@
  "_id": "H63lOEKsvb2biyrJ",
  "name": "Objection!",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/martelo_juiz.svg",
  "folder": "kNwW04ClrUgXVXxv",
  "system": {
   "description": "<p>A cada sessão, declare “protesto!” para reduzir um resultado de dado do Mestre em um nível: um Sucesso vira Sucesso com uma Reviravolta, uma Falha com um A Mais vira Falha Total etc.</p>",

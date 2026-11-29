@@ -1,0 +1,42 @@
+{
+ "_id": "4brPrQd1mcKUXfJF",
+ "name": "Itens Mágicos",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/varinha.svg",
+ "folder": "0yxRtP7naZDELFu6",
+ "system": {
+  "description": "<p>O Masmorreiro costuma ficar ocupado entre aventuras adquirindo brinquedos novos. A cada sessão, role um item Mágico aleatório (pág. 210) utilizável apenas nesta sessão.</p>",
+  "collapsed": true,
+  "level": 9,
+  "source": "Masmorreiro",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "dungeoneer",
+   "nivel": 9,
+   "nome_pt": null,
+   "auto": {
+    "uso": "cada_sessao"
+   }
+  }
+ },
+ "sort": 190,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!4brPrQd1mcKUXfJF"
+}

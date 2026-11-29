@@ -1,0 +1,40 @@
+{
+ "_id": "BNXIROulckrfX4X8",
+ "name": "Bruto",
+ "type": "perk",
+ "img": "modules/eem-patreon/assets/icones/punho.svg",
+ "folder": "vanX67BxaHSzU3Sh",
+ "system": {
+  "description": "<p><em>Escolha um Estilo</em></p><p>@SkillCheck[might]{Teste de Potência}: Uma vez por sessão, deixe um Capanga ou Bruto desacordado se ele estiver desprevenido.</p>",
+  "collapsed": true,
+  "source": "Malandro"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio",
+   "classe": "rascal",
+   "grupo": "Escolha um Estilo",
+   "auto": {
+    "uso": "sessao",
+    "teste": "might"
+   }
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!BNXIROulckrfX4X8"
+}

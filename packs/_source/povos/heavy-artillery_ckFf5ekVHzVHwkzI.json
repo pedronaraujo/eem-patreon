@@ -2,7 +2,7 @@
  "_id": "ckFf5ekVHzVHwkzI",
  "name": "Heavy Artillery",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/pedra.svg",
  "folder": "GWuEy7Te1f76A4aR",
  "system": {
   "description": "<p>Ganhe +1 de Ataque com armas de artilharia.</p>",

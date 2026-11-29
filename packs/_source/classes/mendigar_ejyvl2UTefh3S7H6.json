@@ -1,0 +1,43 @@
+{
+ "_id": "ejyvl2UTefh3S7H6",
+ "name": "Mendigar",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/moedas.svg",
+ "folder": "vanX67BxaHSzU3Sh",
+ "system": {
+  "description": "<p>O Malandro desce aos mais baixos níveis. @SkillCheck[trickery]{Teste de Trapaça}: Uma vez por sessão, mendigue descaradamente para conseguir algo. Ou, uma vez por sessão, faça um esforço de última hora, humilhante, para evitar um Combate antes que ele comece, mas com um grande custo.</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> O Gnomo não cede — de jeito nenhum ele vai permitir que o grupo use seu poderoso artefato para ajudar na missão. É perigoso demais!</p><p><strong>Solução do PJ.</strong> — Por favorzinhooooo?! Só dessa vez? Vai ajudar tanto a gente! Por favor, Sr. Gnomo? Por favorzinhooooo?!</p></blockquote>",
+  "collapsed": true,
+  "level": 4,
+  "source": "Malandro",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "rascal",
+   "nivel": 4,
+   "nome_pt": null,
+   "auto": {
+    "uso": "sessao",
+    "teste": "trickery"
+   }
+  }
+ },
+ "sort": 140,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!ejyvl2UTefh3S7H6"
+}

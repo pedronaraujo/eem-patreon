@@ -2,7 +2,7 @@
  "_id": "izo4K41OZ9uT821h",
  "name": "Trapper",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/armadilha.svg",
  "folder": "P3FNg8LcFQ9XJQOo",
  "system": {
   "description": "<p>Ganhe +1 em Gambiarra para armar armadilhas e +1 em Testes de Caça.</p>",

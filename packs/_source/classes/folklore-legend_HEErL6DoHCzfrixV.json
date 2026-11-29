@@ -2,7 +2,7 @@
  "_id": "HEErL6DoHCzfrixV",
  "name": "Folklore Legend",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/livro.svg",
  "folder": "5D6XSIPSxLKX3NZ0",
  "system": {
   "description": "<p>Escolha um Título Heroico da lista e insira a Terra Natal da Witch ou outra área à sua escolha.</p><ul><li>The Faerie Witch of ___. A Witch é uma curandeira popular amada e conhecida como aliada de todos. • Uma vez por sessão, fora de Conflito, cure um aliado em [[/r 1d8]] de Coragem ou cure FERIDO. • @SkillCheck[charm]{Teste de Charme}: Uma vez por sessão, conceda uma Bênção a um aliado ou PNJ. Em 6–8, role uma Bênção aleatória; em 9–11, role 2 Bênçãos e escolha uma; em 12+, escolha qualquer Bênção.</li><li>The Wise Witch of ___. A Witch é procurada por heróis e vilões de Eem por sua grande sabedoria e expertise. • @SkillCheck[lore]{Teste de Conhecimento}: Uma vez por sessão, crie uma lenda ou saber sobre o oculto, a história desconhecida ou a alquimia. • @SkillCheck[realms]{Teste de Terras}: Uma vez por sessão, invente um PNJ herói ou vilão que procura a ajuda da Witch numa missão. Em troca, o PNJ ajudará a Witch.</li><li>The Whispered Witch of ___. A Witch é temida entre o povo, tornando-se até tema de histórias assustadoras de ninar e cantigas de roda. • @SkillCheck[lore]{Teste de Conhecimento}: Uma vez por sessão, crie um conto infame sobre a Witch que outros já ouviram, para impressioná-los ou assustá-los (+1 de bônus se rimar). • @SkillCheck[realms]{Teste de Terras}: Consiga uma audiência com um PNJ vilanesco (exceto criminosos e gângsteres).</li></ul>",

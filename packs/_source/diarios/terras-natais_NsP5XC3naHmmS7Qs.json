@@ -4,7 +4,7 @@
  "pages": [
   {
    "_id": "witwklToVeUXp1tp",
-   "name": "The Drippy Downs (As Colinas Pingantes)",
+   "name": "As Colinas Pingantes",
    "type": "text",
    "title": {
     "show": true,
@@ -42,7 +42,7 @@
   },
   {
    "_id": "3itfmH5WVsM2CQiH",
-   "name": "Fleabag County (Condado Pulguento)",
+   "name": "Condado Pulguento",
    "type": "text",
    "title": {
     "show": true,
@@ -80,7 +80,7 @@
   },
   {
    "_id": "Xxh09FZ9jZnluXec",
-   "name": "The Quagmash (O Lamaçal)",
+   "name": "O Lamaçal",
    "type": "text",
    "title": {
     "show": true,
@@ -118,7 +118,7 @@
   },
   {
    "_id": "9c0itYbZDc63K8cC",
-   "name": "River Country (Terras Fluviais)",
+   "name": "Terras Fluviais",
    "type": "text",
    "title": {
     "show": true,
@@ -156,7 +156,7 @@
   },
   {
    "_id": "kByrreDSLbRPeIm2",
-   "name": "Scalawag Strand (Costa Dos Velhacos)",
+   "name": "Costa Dos Velhacos",
    "type": "text",
    "title": {
     "show": true,
@@ -194,7 +194,7 @@
   },
   {
    "_id": "sCe2CthqKufwWG50",
-   "name": "The Used T'Be Forest (Já Foiresta)",
+   "name": "Já Foiresta",
    "type": "text",
    "title": {
     "show": true,
@@ -232,7 +232,7 @@
   },
   {
    "_id": "Ipw06GRICyEXHaEj",
-   "name": "The Dingledell (O Tilin-Vale)",
+   "name": "O Tilin-Vale",
    "type": "text",
    "title": {
     "show": true,
@@ -270,7 +270,7 @@
   },
   {
    "_id": "pV0SmutWeNxfxxAQ",
-   "name": "The Underlands (As Subterras)",
+   "name": "As Subterras",
    "type": "text",
    "title": {
     "show": true,

@@ -18,7 +18,7 @@ Um obelisco de pedra, frio ao toque. Motivos de serpentes estão gravados na sup
 Uma cabeça de serpente de pedra negra jaz desabada, com duas presas enormes cravadas no chão. Ameias esfareladas desabam sobre a entrada.
 
 - As ameias esfareladas formam uma rampa. No alto da estrutura, no canto de trás, há uma bolsa de couro com Moedas de Prata e um diário de alguém chamado Dorian Ryder.
-  - O diário conta a vida de Dorian como Exile sob o infame Lazlar Rake. Dorian acredita que os Exiles vão dominar as Underlands.
+  - O diário conta a vida de Dorian como Exile sob o infame Lazlar Rake. Dorian acredita que os Exiles vão dominar as Subterras.
   - Há um desenho de quatro serpentinos idênticos, cada um com o braço esquerdo dobrado para o lado (uma dica de como abrir a porta secreta para a Área 8).
 - Teste de Agilidade para se espremer entre as presas e entrar sem abalar a estrutura. Numa Falha, sofre 1d6 de Pavor dos pedaços de pedra que caem. Se vários PJs falharem, perturbam um ninho de moonrats.
 - Depois de uma passagem começa uma rampa de pedra que desce para a Área 3.
@@ -63,7 +63,7 @@ Pedaços de pedra esfarelada, caídos dos andares de cima, cobrem o chão desta 
 Três estátuas sarpathi de pedra ladeiam os lados esquerdo e direito da sala; algumas seguram armas de verdade nas mãos de pedra, vestem armaduras de verdade, ou as duas coisas, como manequins.
 
 - Seis sarpathi reavers (5×N4-Cp, 1×N4-Cm) começaram a tirar as armas e armaduras dos manequins de pedra. Se os PJs foram silenciosos até aqui, os sarpathi se assustam com sua presença. Senão, as cobras estão escondidas atrás das estátuas para uma emboscada.
-  - Os sarpathi são lacaios de Lord Zorath, que tomou o Castle Exile nos Under Mucklands (veja o diário Under Mucklands). Eles têm a missão de retomar os postos e locais sarpathi perdidos pelas Underlands.
+  - Os sarpathi são lacaios de Lord Zorath, que tomou o Castle Exile nos Under Mucklands (veja o diário Under Mucklands). Eles têm a missão de retomar os postos e locais sarpathi perdidos pelas Subterras.
 - No total, há 1d6 armas Mundanas, 1d4 armas Magníficas, 1d4 armaduras Mundanas e 1d4 armaduras Magníficas.
 - Quando a sala fica em silêncio, dá para ouvir um alarme fraco, que parece vir de trás da parede. Se cada braço esquerdo das estátuas perto da parede esquerda for girado para o lado, uma passagem secreta se abre na alvenaria, levando à Área 8.
 

@@ -10,7 +10,7 @@ coragem: {base: 11, atributo: vim}
 pavor: d4
 
 beneficios:
-  - grupo: Choose a Career Path
+  - grupo: 'Escolha uma Carreira'
     escolha: 1
     itens:
       - id: career-noble
@@ -25,7 +25,7 @@ beneficios:
         nome: Magnate
         texto: Duas vezes por sessão, pague em Moedas de Cobre sem de fato usar as Moedas que tem em mãos.
         auto: {uso: sessao2}
-  - grupo: Choose a Wardrobe
+  - grupo: 'Escolha um Guarda-roupa'
     escolha: 1
     itens:
       - id: wardrobe-fancy
@@ -93,7 +93,7 @@ habilidades:
         O Tycoon não precisa pagar, mas adoçar o acordo ajuda. OU Teste de Intimidação ou Trapaça: Uma vez por sessão,
         demita PNJ(s) de seu trabalho ou posto.
       exemplo:
-        cenario: "(Contratar) Explorando cavernas escuras, o Dungeoneer dá de cara com uma inkpot spider desconfiada espreitando nas sombras, faminta. (Demitir) Os PJs precisam passar pelo portão de uma torre, mas dois guardas bloqueiam o caminho."
+        cenario: "(Contratar) Explorando cavernas escuras, o Masmorreiro dá de cara com uma inkpot spider desconfiada espreitando nas sombras, faminta. (Demitir) Os PJs precisam passar pelo portão de uma torre, mas dois guardas bloqueiam o caminho."
         solucao: "(Contratar) “Ei, que tal nos guiar por essas cavernas? Tudo que a gente encontrar é carne grátis pra você!” (Demitir) “Chega! Vocês dois estão demitidos. Cansei desses almoços longos! Me deem as lanças e podem ir andando. O pagamento vai pelo correio!”"
       auto: {uso: sessao, teste: [intimidate, trickery]}
   4:
@@ -162,7 +162,7 @@ habilidades:
         aliados. Ao executar esse plano, o Tycoon e cada aliado podem rerrolar um Teste.
       exemplo:
         cenario: O grupo precisa passar escondido pelos guardas, desativar o sistema de segurança, arrombar o cofre e fugir sem deixar rastro.
-        solucao: "“É simples! O Loyal Chum distrai os guardas enquanto passamos, o Dungeoneer desativa as armadilhas, o Rascal abre as fechaduras e o Bard nos leva para casa sãos e salvos!”"
+        solucao: "“É simples! O Parça Leal distrai os guardas enquanto passamos, o Masmorreiro desativa as armadilhas, o Malandro abre as fechaduras e o Bardo nos leva para casa sãos e salvos!”"
       auto: {uso: sessao, rerrolar: true}
   8:
     - id: black-market-deal

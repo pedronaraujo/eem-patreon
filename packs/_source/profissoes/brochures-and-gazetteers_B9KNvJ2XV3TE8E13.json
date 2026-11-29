@@ -2,7 +2,7 @@
  "_id": "B9KNvJ2XV3TE8E13",
  "name": "Brochures and Gazetteers",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/livro.svg",
  "folder": "y5p3wUtZzLPjIc09",
  "system": {
   "description": "<p>@SkillCheck[realms]{Teste de Terras}: Uma vez por sessão, invente uma característica de um Povoado ou Local.</p>",

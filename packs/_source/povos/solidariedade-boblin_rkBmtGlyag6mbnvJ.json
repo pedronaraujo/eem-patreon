@@ -1,0 +1,36 @@
+{
+ "_id": "rkBmtGlyag6mbnvJ",
+ "name": "Solidariedade Boblin",
+ "type": "perk",
+ "img": "modules/eem-patreon/assets/icones/aperto_mao.svg",
+ "folder": "yJkE9qPxG8gmadDj",
+ "system": {
+  "description": "<p>Como os “pequeninos” do mundo goblin, os boblins compartilham um vínculo especial e tendem a andar juntos. Ao Negociar com um boblin, o PJ ganha Vantagem.</p>",
+  "collapsed": true,
+  "source": "Cultural"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "boggles",
+   "nome_pt": null
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!rkBmtGlyag6mbnvJ"
+}

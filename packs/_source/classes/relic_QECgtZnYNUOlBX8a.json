@@ -2,10 +2,10 @@
  "_id": "QECgtZnYNUOlBX8a",
  "name": "Relic",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/gema.svg",
  "folder": "ThPTuahMUQwRm3VR",
  "system": {
-  "description": "<p><em>Choose an Origin</em></p><p>O Wizard tem uma Relíquia que despertou seu poder mágico. Escolha uma palavra rúnica Inicial e torne-a Duas vezes por sessão. Ganhe +1 de Pavor.</p>",
+  "description": "<p><em>Escolha uma Origem</em></p><p>O Wizard tem uma Relíquia que despertou seu poder mágico. Escolha uma palavra rúnica Inicial e torne-a Duas vezes por sessão. Ganhe +1 de Pavor.</p>",
   "collapsed": true,
   "source": "Wizard"
  },
@@ -60,7 +60,7 @@
   "eem-patreon": {
    "tipo": "beneficio",
    "classe": "wizard",
-   "grupo": "Choose an Origin",
+   "grupo": "Escolha uma Origem",
    "auto": {
     "efeitos": [
      {

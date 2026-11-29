@@ -2,7 +2,7 @@
  "_id": "MksAOpnxoAHqAQfr",
  "name": "Barter",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/balanca.svg",
  "folder": "3FyBe4g6J2ot1irO",
  "system": {
   "description": "<p>@SkillCheck[charm]{Teste de Charme}: Uma vez por sessão, o Merchant pode fechar um acordo trocando seu(s) item(ns) por algo não material (um serviço, ajuda, clemência etc.). Quanto mais importante o acordo, maior o preço pedido.</p>",

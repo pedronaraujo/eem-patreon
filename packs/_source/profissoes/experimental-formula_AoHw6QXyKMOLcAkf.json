@@ -2,7 +2,7 @@
  "_id": "AoHw6QXyKMOLcAkf",
  "name": "Experimental Formula",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/pocao.svg",
  "folder": "kVBvXadNWeTygrsN",
  "system": {
   "description": "<p>@SkillCheck[tinker]{Teste de Gambiarra}: Uma vez por sessão, crie uma poção personalizada de uso único com um efeito desejado. Poções mais poderosas são difíceis de fazer — sofra Desvantagem no Teste.</p>",

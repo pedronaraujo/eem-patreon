@@ -2,7 +2,7 @@
  "_id": "3NOHWsKyDBrpEWHJ",
  "name": "Gnome Companion",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/aperto_mao.svg",
  "folder": "chtIeKLAsfI5UOGu",
  "system": {
   "description": "<p>O Unicorn tem um gnomo companheiro corajoso que ainda não conquistou seu título gnomesco. Pode ser jovem ou velho, mas é um aventureiro inexperiente aprendendo o ofício. Escolha uma Habilidade de Gnomo dos Níveis 1 a 4. O gnomo é especialmente útil para usar itens e interagir com o ambiente pelo Unicorn. O gnomo pode atacar no lugar do Unicorn em Combate ([[/r 1d8]] de Pavor). Todo Pavor do gnomo vai para o Unicorn, e ambos são Derrotados ao mesmo tempo.</p>",

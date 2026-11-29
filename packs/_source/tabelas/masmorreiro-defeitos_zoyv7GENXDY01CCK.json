@@ -1,0 +1,119 @@
+{
+ "_id": "zoyv7GENXDY01CCK",
+ "name": "Masmorreiro: Defeitos",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "Yw8svKv3CkwVDOC4",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Agir sem cautela nenhuma.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zoyv7GENXDY01CCK.Yw8svKv3CkwVDOC4"
+  },
+  {
+   "_id": "dImIyLr9j8Wy8nP4",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Deixar a ganância me vencer.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zoyv7GENXDY01CCK.dImIyLr9j8Wy8nP4"
+  },
+  {
+   "_id": "CBNspTVzP92nXV1M",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Seguir a curiosidade a qualquer custo.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zoyv7GENXDY01CCK.CBNspTVzP92nXV1M"
+  },
+  {
+   "_id": "w29BRjGWh1vDY2eW",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Arranjar um novo rival.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zoyv7GENXDY01CCK.w29BRjGWh1vDY2eW"
+  },
+  {
+   "_id": "fIoK51COWrhSSn8Q",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Superestimar drasticamente minhas habilidades.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zoyv7GENXDY01CCK.fIoK51COWrhSSn8Q"
+  },
+  {
+   "_id": "q13iOUtw3FlVV9UH",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Recusar-se a seguir ordens.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!zoyv7GENXDY01CCK.q13iOUtw3FlVV9UH"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "EyssgPyUxxUt7dI1",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!zoyv7GENXDY01CCK"
+}

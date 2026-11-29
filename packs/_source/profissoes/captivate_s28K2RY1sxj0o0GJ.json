@@ -2,7 +2,7 @@
  "_id": "s28K2RY1sxj0o0GJ",
  "name": "Captivate",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/espiral.svg",
  "folder": "8EfZ3EKVkFDL9UL1",
  "system": {
   "description": "<p>@SkillCheck[charm]{Teste de Charme}: Uma vez por sessão, ganhe a atenção total de alguém, até de uma multidão enorme. Em Conflito, num 9+, isso funciona contra Capangas por [[/r 1d4]] rodadas.</p>",

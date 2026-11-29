@@ -1,0 +1,36 @@
+{
+ "_id": "0U05a5Qn7WHKHPBA",
+ "name": "Luta Corporal",
+ "type": "perk",
+ "img": "modules/eem-patreon/assets/icones/punho.svg",
+ "folder": "zlPBAg4Vz309nHdx",
+ "system": {
+  "description": "<p>Esporte favorito entre os bugbears. O PJ tem Proficiência em todas as formas de Luta Corporal.</p>",
+  "collapsed": true,
+  "source": "Cultural"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "bugbears",
+   "nome_pt": null
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!0U05a5Qn7WHKHPBA"
+}

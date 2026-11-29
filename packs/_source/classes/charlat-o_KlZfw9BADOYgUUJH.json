@@ -1,0 +1,39 @@
+{
+ "_id": "KlZfw9BADOYgUUJH",
+ "name": "Charlatão",
+ "type": "perk",
+ "img": "modules/eem-patreon/assets/icones/disfarce.svg",
+ "folder": "vanX67BxaHSzU3Sh",
+ "system": {
+  "description": "<p><em>Escolha um Estilo</em></p><p>No início de uma sessão, o Malandro pode criar uma identidade falsa elaborada com um kit de disfarce que pode até fazê-lo parecer de outro Povo.</p>",
+  "collapsed": true,
+  "source": "Malandro"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio",
+   "classe": "rascal",
+   "grupo": "Escolha um Estilo",
+   "auto": {
+    "inicio_sessao": true
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!KlZfw9BADOYgUUJH"
+}

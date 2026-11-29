@@ -2,7 +2,7 @@
  "_id": "Hvt8osr5lWQc7wmk",
  "name": "Warden of the Wilderness",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/protecao.svg",
  "folder": "chtIeKLAsfI5UOGu",
  "system": {
   "description": "<p>Unicorns são rastreadores e desbravadores experientes. @SkillCheck[wilderness]{Teste de Sobrevivência}: Uma vez por sessão, crie uma pista para ajudar a rastrear um alvo, OU crie um marco ou característica num local selvagem. Ação Instantânea.</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> A herbalista do vilarejo desapareceu sem deixar rastro, e os outros aldeões acham que ela foi levada por fantasmas.</p><p><strong>Solução do PJ.</strong> “Olhem! Ali está a cesta da herbalista caída no chão, e pegadas indo para lá!”</p></blockquote>",

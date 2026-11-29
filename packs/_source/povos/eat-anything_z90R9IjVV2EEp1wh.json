@@ -2,7 +2,7 @@
  "_id": "z90R9IjVV2EEp1wh",
  "name": "Eat Anything",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/boca_faminta.svg",
  "folder": "P3FNg8LcFQ9XJQOo",
  "system": {
   "description": "<p>O PJ pode comer qualquer comida caçada, ou qualquer Componente de Fera, Erva ou Peixe, sem cozinhar.</p>",

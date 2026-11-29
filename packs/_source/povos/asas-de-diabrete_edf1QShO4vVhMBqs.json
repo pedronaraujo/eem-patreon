@@ -1,0 +1,36 @@
+{
+ "_id": "edf1QShO4vVhMBqs",
+ "name": "Asas de Diabrete",
+ "type": "perk",
+ "img": "modules/eem-patreon/assets/icones/asa_morcego.svg",
+ "folder": "fETUusWhUZhMA3Sf",
+ "system": {
+  "description": "<p>Alguns diabretes são voadores mais fortes que outros. O PJ pode carregar metade do seu Inventário máximo enquanto voa.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "imps",
+   "nome_pt": null
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!edf1QShO4vVhMBqs"
+}

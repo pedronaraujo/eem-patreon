@@ -1,0 +1,39 @@
+{
+ "_id": "Jka3dWrrM9Jwxi5H",
+ "name": "Contador de Histórias",
+ "type": "perk",
+ "img": "modules/eem-patreon/assets/icones/livro.svg",
+ "folder": "6XkEx91gF3is2uMX",
+ "system": {
+  "description": "<p><em>Escolha um Talento</em></p><p>Uma vez por sessão, após o Bardo contar uma história, todos os aliados que ouvirem recuperam um Ponto de Missão.</p>",
+  "collapsed": true,
+  "source": "Bardo"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio",
+   "classe": "bard",
+   "grupo": "Escolha um Talento",
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 6,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!Jka3dWrrM9Jwxi5H"
+}

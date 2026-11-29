@@ -4,8 +4,8 @@ Módulo de Foundry VTT (v14) para o sistema **Land of Eem (Unofficial)** 2.2+. U
 
 ## O que tem
 
-- **Classes**: Witch, Wizard, Unicorn e Tycoon (Patreon) e as 6 do Livro Básico (Bard, Knight-Errant, Gnome, Rascal, Dungeoneer, Loyal Chum), com todos os Benefícios e as Habilidades dos Níveis 1 a 10.
-- **Povos**: 30 povos novos do Patreon e os 16 do Livro Básico, com Benefícios e Peculiaridades. Unicorn e Gnome são Classe e Povo ao mesmo tempo.
+- **Classes**: Witch, Wizard, Unicorn e Tycoon (Patreon) e as 6 do Livro Básico (Bardo, Cavaleiro Errante, Gnomo, Malandro, Masmorreiro, Parça Leal), com todos os Benefícios e as Habilidades dos Níveis 1 a 10.
+- **Povos**: 30 povos novos do Patreon e os 16 do Livro Básico, com Benefícios e Peculiaridades. Unicorn e Gnomo são Classe e Povo ao mesmo tempo.
 - **Terras Natais**: as 8 do Livro Básico, Grimly Wood, Shrym e Thalatos.
 - **Profissões**: as 56 Profissões (168 Habilidades), com as regras.
 - **Tabelas**: Bênçãos, Receitas Alquímicas, palavras rúnicas do Wizard e as tabelas de História (Biografia, Ideais, Defeitos, Missão Pessoal, Relacionamentos) de cada Classe.
@@ -18,11 +18,17 @@ Módulo de Foundry VTT (v14) para o sistema **Land of Eem (Unofficial)** 2.2+. U
   - **Gerador de Covis**: nomes, motivos, salas, armadilhas e chefes.
 - **Mapas e Cenas**: o mapa hexagonal do Underlands (com e sem a Fungal Jungle) e os mapas em branco dos 3 Pontos de Interesse, prontos para importar como Cenas.
 
-Os nomes (classes, povos, habilidades, lugares, criaturas) ficam no original em inglês. As regras usam os termos do Livro Básico em português.
+O que vem do Livro Básico usa a tradução oficial em português (classes, povos, habilidades, terras natais, lugares e adversários). Os nomes que só existem no Patreon ficam no original em inglês, porque ainda não têm tradução oficial.
+
+## Ficha ilustrada
+
+Ficha de personagem opcional em pergaminho, no estilo do livro: retrato, barra de Coragem com Perder e Curar, Dado de Pavor, Bloqueio, Defesa e Ataque desenhados, Pontos de Missão em moedas, condições com os ícones do sistema e as Habilidades, Benefícios e Peculiaridades em cartas com o botão **Usar** e os marcadores de uso. Para ativar, abra a ficha do personagem, clique no ícone de configuração da ficha no topo da janela e escolha **Ficha ilustrada (Eem)**. A chave de edição do sistema continua no canto das abas. Cada Habilidade, Benefício, Peculiaridade, Profissão e equipamento (deste módulo e do sistema) tem um ícone desenhado em vetor no mesmo estilo, em `assets/icones` (221 desenhos, ligados pelo nome em `data/icones.json`; gerados por `tools/icones/gerar.py` e `tools/icones/aplicar.py`). A faixa do acampamento no rodapé é arte original feita para esta mesa. Fontes Alegreya (SIL Open Font License, `assets/fontes/OFL.txt`).
+
+**Adversários** também têm uma ficha ilustrada opcional (mesmo caminho: configuração da ficha → **Ficha ilustrada (Eem)**). Ela mostra o retrato, a faixa do tipo (Criatura, Bicho, Rastejante, Herói, Demônio), a Classe em losangos, Nível, Negociar ou Domar, palavras-chave clicáveis, Coragem com Perder, Curar e Rolar, e Ataque, Dado de Pavor e Brio com botão de rolagem. A descrição no formato do Bestiário (`eem-bestiario-ptbr`) é separada em abas: **Combate** (Habilidades em cartas com ícone, frequência, botões **Atacar** e **Ao chat**, mais Vulnerabilidades e Combate), **Social** (Social, Vitória, Derrota) e **Sobre** (história e Manufatura). Nos textos de Habilidade, os dados (ex.: 1d4+1) viram botões de rolagem e as condições em MAIÚSCULAS aplicam a condição nos alvos marcados (sem alvo, mostram a regra no chat). Habilidades marcadas para outra Classe (ex.: "(B, Cm)" num Capanga) aparecem apagadas. A aba **Texto** é o editor da descrição do sistema.
 
 ## Ferramentas
 
-- **Criação de Personagem**: botão com a varinha no cabeçalho da ficha. Passo a passo: Classe, Povo (bônus, penalidade, Benefícios e Peculiaridade), Atributos (+2/+1/0/–1 e os ajustes de Perícia), Terra Natal (2 Proficiências, equipamento e 2 itens Mundanos aleatórios), Benefícios da Classe (com a troca por Profissão), História (rolar ou escolher) e Resumo.
+- **Criação de Personagem**: um personagem novo, sem classe, está no nível 0; o botão **Subir de Nível** da ficha ("Subir para o Nível 1") abre a criação. Passo a passo: Classe, Povo (bônus, penalidade, Benefícios e Peculiaridade), Atributos (+2/+1/0/–1 e os ajustes de Perícia), Terra Natal (2 Proficiências, equipamento e 2 itens Mundanos aleatórios), Benefícios da Classe (com a troca por Profissão), História (rolar ou escolher) e Resumo.
 - **Subir de Nível**: botão com a seta no cabeçalho da ficha. Desconta o XP, traz as duas Habilidades do novo Nível (uma pode virar Profissão) e pede qual Habilidade Aprimorar. As que não estão Aprimoradas saem da ficha. No Nível 10, compra Habilidades extras por 40 XP.
 - **Usar**: cada Habilidade, Benefício e Profissão com automação ganha o botão **Usar** e marcadores de uso na ficha. O cartão no chat rola o Teste (com Vantagem, Desvantagem ou Perícia Superior), mostra o resultado e traz botões para rolar cura e Pavor, aplicar nos alvos, pôr ou curar Condições, aplicar efeitos temporários e rolar nas tabelas. Usos "Uma vez por sessão" esgotados podem ser repetidos gastando 1 Ponto de Missão.
 - **Ferramentas do Mestre**: botão do chapéu de mago na barra de tokens (ou a macro). Inicia uma nova sessão (zera os usos e lista as habilidades de início de sessão) e rola Bênçãos, Receitas Alquímicas, Feitiços, Maldições, Mutações, itens Mundanos, PNJs e o Intruso Errante. Feitiços, Maldições e Mutações vêm do Bestiário PT-BR, se estiver no mundo.

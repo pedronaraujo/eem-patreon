@@ -2,10 +2,10 @@
  "_id": "6ljdlbvvuGS0Afxa",
  "name": "Dark",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/olhos_escuro.svg",
  "folder": "chtIeKLAsfI5UOGu",
  "system": {
-  "description": "<p><em>Choose a Hair Color</em></p><p>O Unicorn pode perder a quantidade desejada de Coragem para somar a mesma quantidade a uma rolagem de Pavor.</p>",
+  "description": "<p><em>Escolha uma Cor de Crina</em></p><p>O Unicorn pode perder a quantidade desejada de Coragem para somar a mesma quantidade a uma rolagem de Pavor.</p>",
   "collapsed": true,
   "source": "Unicorn"
  },
@@ -14,7 +14,7 @@
   "eem-patreon": {
    "tipo": "beneficio",
    "classe": "unicorn",
-   "grupo": "Choose a Hair Color",
+   "grupo": "Escolha uma Cor de Crina",
    "auto": {
     "transferir_coragem": "pavor"
    }

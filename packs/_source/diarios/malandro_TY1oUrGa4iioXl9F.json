@@ -1,0 +1,177 @@
+{
+ "_id": "TY1oUrGa4iioXl9F",
+ "name": "Malandro",
+ "pages": [
+  {
+   "_id": "K1eZdpPkzzOTWdio",
+   "name": "Visão geral",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<img src=\"systems/land-of-eem-rpg/assets/art/rascal.png\" style=\"float:right;max-width:40%;border:none\"><p>Um Malandro é um patife trapaceiro, do tipo que você pode encontrar entre bandoleiros ou se matando nos piores trabalhos de qualquer masmorra. Eles fazem o que precisam para sobreviver num mundo governado pelos vilões, aprendendo alguns truques do ofício pelo caminho.</p><p>Jogue com um Malandro se você quer ser um trapaceiro furtivo que se mete (e sai) de encrencas com facilidade.</p><p><strong>Coragem:</strong> 12+Tino &nbsp; <strong>Pavor:</strong> 1d6</p><p><em>Fonte: Livro Básico</em></p>"
+   },
+   "sort": 0,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!TY1oUrGa4iioXl9F.K1eZdpPkzzOTWdio",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "UQCkhYpuZ2qabBrq",
+   "name": "Benefícios",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Escolha um Estilo</h2><p>Forasteiros muitas vezes colocam todos os patifes num mesmo saco, mas Malandros entendem as verdadeiras nuances da profissão.</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.QWkvzhJtWsIhwjqn]{Arrombador}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.KlZfw9BADOYgUUJH]{Charlatão}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.BNXIROulckrfX4X8]{Bruto}</p><h2>Escolha um Corre</h2><p>O mundo é duro, e todo Malandro aperfeiçoa um jeito específico de se virar.</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.QD3yFJHfmoZXK1C8]{Engambelar}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.0R44YyNmgy5SiX57]{Jogo de Azar}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.BvyyoIrmritsy4kS]{Punga}</p>"
+   },
+   "sort": 100000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!TY1oUrGa4iioXl9F.UQCkhYpuZ2qabBrq",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "BbSU22Bhww4Trrqq",
+   "name": "Habilidades",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Nível 1</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.0YzLmdT1VPtcnT5p]{Ato De Desaparecer}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.fIC5WjIq4ungDnzJ]{Mão Leve}</p><h2>Nível 2</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.ebOWbAUbtybXznft]{Estilingue}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.wmZSVsArev5NXM2y]{Mistressa Não}</p><h2>Nível 3</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.U6kPVnz2u9DF4ESm]{Freguês De Bar}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.D85DoBzME4ihH4wg]{Recrutar}</p><h2>Nível 4</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.ejyvl2UTefh3S7H6]{Mendigar}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.ulTQSwJZ5BMp9RYC]{Escorregadio}</p><h2>Nível 5</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.qXKyPUqXLujw2XYN]{Quadrilha}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.TzuFNsdj7hPr64YH]{Punhalada Nas Costas}</p><h2>Nível 6</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.4iOuZPs7W4gXSddL]{Contato Escuso}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.02kCuW8jzymtvie2]{Golpista}</p><h2>Nível 7</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.NYgWsneFfSRueLQC]{Espalhar Boatos}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.Zxpgh9H7rpL7HGwK]{Suborno}</p><h2>Nível 8</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.fbbCwdeb1yURGKbO]{Insulto Contundente}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.ZxdivDR9FxSQjaAB]{Jogo Da Culpa}</p><h2>Nível 9</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.wQtVtLlR5wHRq5Wp]{Saltimbanco}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.gGrEfbTXPzQh6lVj]{Esconderijo Secreto}</p><h2>Nível 10</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.CbDnrv4k3cnyz9r5]{Aposta De Alto Risco}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.0HwbaxMnB6L5zItc]{Infame}</p>"
+   },
+   "sort": 200000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!TY1oUrGa4iioXl9F.BbSU22Bhww4Trrqq",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "aThsUNI4yOfANVqw",
+   "name": "História",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Biografia</h2><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.Ux4Pz5UnODzfhJOk]</p><h2>Ideais</h2><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.snNT25LZBTLc1sfj]</p><h2>Defeitos</h2><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.xbqZovikPDCkC0ER]</p><h2>Missão Pessoal</h2><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.Sh4cDzDdfyWebTke]</p><h2>Relacionamentos</h2><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.SLZj1rp5MhMyYWZ0]</p><p><strong>Aliado:</strong> Talvez um ladrão de pequenos furtos, um espião secreto ou um mendigo da cidade.</p><p><strong>Rival:</strong> Talvez um líder de gangue, um assassino ou um guarda corrupto.</p>"
+   },
+   "sort": 400000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!TY1oUrGa4iioXl9F.aThsUNI4yOfANVqw",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  }
+ ],
+ "folder": "H2ByY0k3WKsQJKep",
+ "sort": 5,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!journal!TY1oUrGa4iioXl9F",
+ "categories": []
+}

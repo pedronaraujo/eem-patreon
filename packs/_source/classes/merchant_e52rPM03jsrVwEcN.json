@@ -2,10 +2,10 @@
  "_id": "e52rPM03jsrVwEcN",
  "name": "Merchant",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/balanca.svg",
  "folder": "WJTgqMRPiHzl1QVG",
  "system": {
-  "description": "<p><em>Choose a Career Path</em></p><p>Ganhe +10 de Inventário.</p>",
+  "description": "<p><em>Escolha uma Carreira</em></p><p>Ganhe +10 de Inventário.</p>",
   "collapsed": true,
   "source": "Tycoon"
  },
@@ -60,7 +60,7 @@
   "eem-patreon": {
    "tipo": "beneficio",
    "classe": "tycoon",
-   "grupo": "Choose a Career Path",
+   "grupo": "Escolha uma Carreira",
    "auto": {
     "efeitos": [
      {

@@ -2,7 +2,7 @@
  "_id": "zDzk8psTEaBVQ5pn",
  "name": "Sellsword",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/espadas_cruzadas.svg",
  "folder": "WJTgqMRPiHzl1QVG",
  "system": {
   "description": "<p>Um mercenário contratado que acompanha a comitiva do Tycoon. O Ataque e o Pavor do Tycoon são substituídos pelo Ataque (+1) e Pavor ([[/r 1d6]]) do mercenário. O mercenário é Derrotado quando o Tycoon é Derrotado.</p>",

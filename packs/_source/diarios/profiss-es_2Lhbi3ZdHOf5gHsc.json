@@ -1380,7 +1380,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.I8VlCgk2AYVCxWB3]{Major Miner}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.JPeNLgloHI0KbSTq]{Tunneler}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.dQkLJmnnK0VDm3sK]{Underlands Knowledge}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.I8VlCgk2AYVCxWB3]{Major Miner}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.JPeNLgloHI0KbSTq]{Tunneler}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.dQkLJmnnK0VDm3sK]{Subterras Knowledge}</p>"
    },
    "sort": 3600000,
    "ownership": {

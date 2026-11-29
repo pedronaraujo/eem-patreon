@@ -2,7 +2,7 @@
  "_id": "ag36fjTyyH10PhaU",
  "name": "Cog-nition",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/engrenagem.svg",
  "folder": "BJbit7oeg1xhksiQ",
  "system": {
   "description": "<p>@SkillCheck[search]{Teste de Busca}: Uma vez por sessão, fareje uma peça ou dispositivo mecânico — uma armadilha, fechadura ou qualquer pequena engenhoca.</p>",

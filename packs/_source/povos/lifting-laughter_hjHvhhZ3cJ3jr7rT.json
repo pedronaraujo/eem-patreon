@@ -2,7 +2,7 @@
  "_id": "hjHvhhZ3cJ3jr7rT",
  "name": "Lifting Laughter",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/gargalhada.svg",
  "folder": "CY7cADmXtsR1OxIP",
  "system": {
   "description": "<p>A cada sessão, fora de Conflito, cure um aliado em [[/r 1d8]] de Coragem.</p>",

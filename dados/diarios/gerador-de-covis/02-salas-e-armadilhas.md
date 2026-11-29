@@ -43,11 +43,11 @@
 - [75-76] Um poço de mina instável, sustentado por vigas de madeira. O ar empoeirado é abafado. Tochas ou lampiões revelam veios reluzentes de prata.
 - [77-78] Uma câmara larga cheia de galinheiros. Um raio de sol ilumina o centro da sala. Um alimentador mecânico cospe sementes de vez em quando. Uma galinha enorme e superalimentada bica as sementes.
 - [79-80] Uma grande roda d'água gira devagar. A água respingada molhou o chão. Salamandras pálidas sobem as paredes, lânguidas.
-- [81-82] Montes de brinquedos e jogos de tabuleiro descartados. Um cattypillar dorme sobre um wungalope de pelúcia enorme.
-- [83-84] Sala de jogos abandonada com personagens sputter-bot de bronze enferrujado: um goblin almofadinha, um welkin atleta, um shrym simpático e um bugbear caipira.
+- [81-82] Montes de brinquedos e jogos de tabuleiro descartados. Uma gaturana dorme sobre um wungalope de pelúcia enorme.
+- [83-84] Sala de jogos abandonada com personagens sputter-bot de bronze enferrujado: um goblin almofadinha, um alígero atleta, um muçaro simpático e um bugbear caipira.
 - [85-86] Uma câmara de pedra com eco. Tochas nas paredes. Uma bolsa largada cheia de cobras não venenosas se contorcendo.
 - [87-88] Centopeias correm sobre pedras molhadas. O chão é mole com o que parecem cascas de ovos apodrecendo. Uma lança quebrada está meio afundada na lama.
-- [89-90] Um lampião do tamanho de troll ilumina uma câmara de teto alto. Correntes pendem e chacoalham do teto. Um owligator encara vocês, pendurado de lado numa das correntes.
+- [89-90] Um lampião do tamanho de troll ilumina uma câmara de teto alto. Correntes pendem e chacoalham do teto. Uma jacaruja encara vocês, pendurado de lado numa das correntes.
 - [91-92] Fria e ventosa, uma sala de pedra com estátuas sarpathi de obsidiana espreitando dos cantos escuros. Uma pilha de tijolos. Um lampião a óleo espatifado.
 - [93-94] Tapetes de cores vivas com padrões geométricos cobrem as paredes. Todo som é abafado. Uma cesta de frutas repousa numa mesinha.
 - [95-96] Trepadeiras brotam das rachaduras e das tábuas soltas. O ar tem cheiro doce. Uma pá jaz ao lado de terra solta. Há um baú vazio enterrado ali.

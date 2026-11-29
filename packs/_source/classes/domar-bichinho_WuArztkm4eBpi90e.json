@@ -1,0 +1,43 @@
+{
+ "_id": "WuArztkm4eBpi90e",
+ "name": "Domar Bichinho",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/pata.svg",
+ "folder": "moImMVw87m1wH0Os",
+ "system": {
+  "description": "<p>Até os bichos mais rabugentos podem simpatizar com um Gnomo. @SkillCheck[wilderness]{Teste de Sobrevivência} (Desvantagem em Conflito): Uma vez por sessão, o Gnomo pode domar um bicho que encontrar para acompanhá-lo pelo resto da sessão: 1–2 O bicho ataca! 3–5 O bicho fica arisco e defensivo. 6–8 Dome um Capanga. 9–11 Dome um Bruto ou Capanga. 12+ Dome um Campeão, Bruto ou Capanga.</p>",
+  "collapsed": true,
+  "level": 9,
+  "source": "Gnomo",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "gnome",
+   "nivel": 9,
+   "nome_pt": null,
+   "auto": {
+    "uso": "sessao",
+    "teste": "wilderness"
+   }
+  }
+ },
+ "sort": 190,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!WuArztkm4eBpi90e"
+}

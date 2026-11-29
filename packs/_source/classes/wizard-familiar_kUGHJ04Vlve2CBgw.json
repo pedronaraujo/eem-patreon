@@ -2,7 +2,7 @@
  "_id": "kUGHJ04Vlve2CBgw",
  "name": "Wizard Familiar",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/cajado.svg",
  "folder": "ThPTuahMUQwRm3VR",
  "system": {
   "description": "<p>Um companheiro e ajudante leal que acompanha o Wizard. Uma vez por Combate, como Ação bônus, o familiar pode Atacar um alvo em Curta ou Média distância, causando [[/r 1d8]] de Pavor (Contra-ataques ferem o Wizard). Escolha um familiar:</p><ul><li>Dorgon: Meio cão, meio dragão, famoso pelo faro poderoso. @SkillCheck[perception]{Teste de Percepção}: Uma vez por sessão, sinta o cheiro de uma criatura, bicho ou rastejante dentro de um Aglomerado de Hexágonos.</li><li>Golem: Um constructo mágico feito de pedra, bronze ou starfell. Uma vez por sessão, ganhe Vantagem em um @SkillCheck[might]{Teste de Potência}. Uma vez por Combate, bloqueie [[/r 1d8]] de Pavor.</li><li>Animated Object: Uma ferramenta Mundana como uma vassoura, uma panela ou um pedaço de corda. O objeto animado ganha Vantagem ao fazer tarefas simples adequadas ao seu propósito. @SkillCheck[inspire]{Teste de Inspirar}: Uma vez por sessão, anime outros objetos numa área para ajudar a completar uma tarefa.</li></ul>",

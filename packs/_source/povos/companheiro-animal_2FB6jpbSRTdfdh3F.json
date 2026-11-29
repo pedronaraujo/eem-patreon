@@ -1,0 +1,36 @@
+{
+ "_id": "2FB6jpbSRTdfdh3F",
+ "name": "Companheiro Animal",
+ "type": "perk",
+ "img": "modules/eem-patreon/assets/icones/aperto_mao.svg",
+ "folder": "pN5EPpvnUWnlYk3S",
+ "system": {
+  "description": "<p>Gnomos mantêm muitos companheiros animais ao longo de suas vidas. O PJ tem um amigo animal minúsculo, como um pássaro canoro, esquilo ou coelho. O animal é comum, mas pode seguir comandos simples.</p>",
+  "collapsed": true,
+  "source": "Cultural"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "gnomes",
+   "nome_pt": null
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!2FB6jpbSRTdfdh3F"
+}

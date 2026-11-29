@@ -2,7 +2,7 @@
  "_id": "76pmHsQmtnWQLQEH",
  "name": "Bushwack",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/armadilha.svg",
  "folder": "R8DyKcOyV8oWZH8f",
  "system": {
   "description": "<p>O PJ pode agir primeiro na primeira rodada de Combate sem rolar iniciativa.</p>",

@@ -2,7 +2,7 @@
  "_id": "bnDg1LoUYwmDmUEB",
  "name": "Servo Power",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/raios_mecanicos.svg",
  "folder": "hlHIqADZgS5j9ZbZ",
  "system": {
   "description": "<p>Ganhe a Proficiência Resistência. O PJ não fica Cansado ao viajar um 3º Turno de Viagem no dia.</p>",

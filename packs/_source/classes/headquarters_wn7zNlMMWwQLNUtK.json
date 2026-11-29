@@ -2,7 +2,7 @@
  "_id": "wn7zNlMMWwQLNUtK",
  "name": "Headquarters",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/castelo.svg",
  "folder": "WJTgqMRPiHzl1QVG",
  "system": {
   "description": "<p>O Tycoon possui uma instalação em algum lugar do mapa que serve como sua sede regional. A sede pode empregar 5 PNJs que o Tycoon fez amizade ao longo da carreira. Escolha 3 benefícios da lista:</p><ul><li>Accounting Department: Ganhe uma bolsa de Moedas de Prata a cada sessão.</li><li>Business Forecasting Department: Role [[/r 2d12]] e anote os dois resultados. Antes de um Teste ou Ataque ser rolado pelo Tycoon ou pelo Mestre, use um dos resultados da Previsão no lugar.</li><li>Corporate Retreats: A cada sessão, o grupo pode fazer um Recesso enquanto viaja (mas não numa masmorra ou lugar do tipo).</li><li>Factory: Produza em massa um item Mundano de 0 ou 1 Espaço, mas não para ganho financeiro.</li><li>Research and Development: Os membros do grupo ganham +1 XP a cada sessão.</li><li>Shipping and Receiving: Uma vez por sessão, o Tycoon pode receber um item Mundano entregue em sua localização, ou enviar algo em segurança para a sede.</li></ul>",

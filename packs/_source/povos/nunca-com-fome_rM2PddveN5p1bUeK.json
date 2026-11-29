@@ -1,0 +1,36 @@
+{
+ "_id": "rM2PddveN5p1bUeK",
+ "name": "Nunca com Fome",
+ "type": "perk",
+ "img": "modules/eem-patreon/assets/icones/comida.svg",
+ "folder": "F00mPsyghcV1gVxQ",
+ "system": {
+  "description": "<p>Sem tripas, sem necessidade biológica de comer (embora alguns esqueletos sejam conhecidos por apreciar e insistir no ritual). O PJ não sofre efeitos negativos por não comer.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "skeletons",
+   "nome_pt": null
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!rM2PddveN5p1bUeK"
+}

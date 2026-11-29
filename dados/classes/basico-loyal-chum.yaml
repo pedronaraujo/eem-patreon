@@ -10,32 +10,38 @@ coragem:
   atributo: vim
 pavor: d6
 beneficios:
-- grupo: Choose a Best Chum
+- grupo: 'Escolha um Parça de Verdade'
   escolha: 1
   intro: Escolha alguém no grupo (PJ ou PNJ) para ser seu Parça de Verdade e selecione um Benefício de Parça de Verdade especial, utilizável uma
     vez por sessão. Se, por qualquer motivo, o Parça de Verdade deixar o grupo de aventureiros permanentemente, escolha um novo Parça de Verdade.
   itens:
   - id: lighten-the-mood
     nome: Lighten the Mood
+    nome_pt: 'Alegrar o Clima'
     texto: Diga algo engraçado ou gentil para curar o Parça de Verdade em 1d12.
   - id: take-the-hit
     nome: Take the Hit
+    nome_pt: 'Levar o Golpe'
     texto: Sofra o Pavor que seria direcionado ao Parça de Verdade.
   - id: share-the-load
     nome: Share the Load
+    nome_pt: 'Dividir o Peso'
     texto: Sofra as consequências de um Teste fracassado do Parça de Verdade.
-- grupo: Choose a Handicraft
+- grupo: 'Escolha um Ofício'
   escolha: 1
   intro: Parças Leais são hábeis em um ofício manual específico, aperfeiçoado ao longo da vida.
   itens:
   - id: cooking
     nome: Cooking
+    nome_pt: 'Culinária'
     texto: Quando o Parça Leal cozinha uma refeição, todos que comerem recuperam 1d10 em vez de 1d6 após uma noite de descanso.
   - id: building
     nome: Building
+    nome_pt: 'Construção'
     texto: Rerrole um Teste ao Criar algo (exceto Alquimia e Culinária).
   - id: alchemy
     nome: Alchemy
+    nome_pt: 'Alquimia'
     texto: Tudo o que o Parça Leal criar com Alquimia tem seu Dado de Uso aumentado em um passo.
 habilidades:
   1:

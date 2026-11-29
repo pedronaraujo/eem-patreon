@@ -1,0 +1,43 @@
+{
+ "_id": "KubiZjh282lU564q",
+ "name": "Animar",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/estrela_magica.svg",
+ "folder": "moImMVw87m1wH0Os",
+ "system": {
+  "description": "<p>Com uma pitada de magia, o Gnomo pode fazer objetos ganharem vida. @SkillCheck[mettle]{Teste de Brio}: Uma vez por sessão, anime um objeto inanimado, que ganha membros cartunescos para se locomover e segurar coisas. Ele não pode falar nem lutar em Combate, mas segue os comandos do Gnomo pelo resto da sessão.</p>",
+  "collapsed": true,
+  "level": 8,
+  "source": "Gnomo",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "gnome",
+   "nivel": 8,
+   "nome_pt": null,
+   "auto": {
+    "uso": "sessao",
+    "teste": "mettle"
+   }
+  }
+ },
+ "sort": 180,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!KubiZjh282lU564q"
+}

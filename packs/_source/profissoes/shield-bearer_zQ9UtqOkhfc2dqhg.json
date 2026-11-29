@@ -2,7 +2,7 @@
  "_id": "zQ9UtqOkhfc2dqhg",
  "name": "Shield Bearer",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/escudo.svg",
  "folder": "ziXkQYLcjS1nqEha",
  "system": {
   "description": "<p>O Squire pode usar o escudo para Bloquear Pavor contra aliados em Curta distância (regras normais de escudo). Uma vez por Combate, dê um golpe de escudo num alvo; num 9+, ele fica Atordoado.</p>",

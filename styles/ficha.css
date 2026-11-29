@@ -1,0 +1,299 @@
+/* Land of Eem — Patreon: ficha ilustrada do personagem (pergaminho com molduras douradas). */
+@font-face { font-family: 'Alegreya SC'; font-weight: 700; font-display: swap; src: url('../assets/fontes/alegreya-sc-latin-700-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Alegreya SC'; font-weight: 900; font-display: swap; src: url('../assets/fontes/alegreya-sc-latin-900-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Alegreya Sans'; font-weight: 400; font-display: swap; src: url('../assets/fontes/alegreya-sans-latin-400-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Alegreya Sans'; font-weight: 400; font-style: italic; font-display: swap; src: url('../assets/fontes/alegreya-sans-latin-400-italic.woff2') format('woff2'); }
+@font-face { font-family: 'Alegreya Sans'; font-weight: 500; font-display: swap; src: url('../assets/fontes/alegreya-sans-latin-500-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Alegreya Sans'; font-weight: 700; font-display: swap; src: url('../assets/fontes/alegreya-sans-latin-700-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Alegreya Sans'; font-weight: 800; font-display: swap; src: url('../assets/fontes/alegreya-sans-latin-800-normal.woff2') format('woff2'); }
+
+.eem-ilustrada {
+  --ei-tinta: #3B2412; --ei-tinta2: #6B4A26; --ei-ouro: #C9962E; --ei-ouro-claro: #E6C98A; --ei-ouro-escuro: #8A6424;
+  --ei-carta: #FFF8E8; --ei-carta2: #FBF1DA; --ei-amarelo: #F2C14E; --ei-verde: #2F5D4A; --ei-marrom: #B0701E;
+  --ei-menta: #D8EEDD; --ei-bege: #F1E3C2; --ei-titulo: 'Alegreya SC', 'Calistoga', serif; --ei-texto: 'Alegreya Sans', 'Jost', system-ui, sans-serif;
+  --class-color: #8A6424;
+}
+.land-of-eem.sheet.eem-ilustrada .window-content {
+  display: grid; grid-template-columns: 270px minmax(0, 1fr); grid-template-rows: auto auto minmax(0, 1fr) auto;
+  column-gap: 14px; padding: 14px; position: relative; overflow: hidden; border: none;
+  font-family: var(--ei-texto); font-size: 15px; color: var(--ei-tinta) !important;
+  background: #FEF1D7 !important;
+}
+/* Moldura dupla da coluna principal */
+.eem-ilustrada .window-content::before {
+  content: ''; position: absolute; top: 14px; bottom: 14px; left: calc(14px + 270px + 14px); right: 14px; pointer-events: none;
+  border: 2px solid var(--ei-ouro); border-radius: 16px; box-shadow: inset 0 0 0 4px #F8ECD0, inset 0 0 0 5px #D9B66A;
+}
+.eem-ilustrada .eem-titulo { font-family: var(--ei-titulo); font-weight: 900; font-size: 19px; line-height: 1.05; color: var(--ei-tinta); }
+.eem-ilustrada .eem-titulo.pequeno { font-size: 14px; }
+.eem-ilustrada .eem-apagado { color: var(--ei-tinta2); font-size: 13px; }
+.eem-ilustrada .eem-espaco { flex: 1; }
+.eem-ilustrada .eem-svg-num { font-family: var(--ei-titulo); font-weight: 900; fill: var(--ei-tinta); }
+.eem-ilustrada .eem-caixa { border: 2px solid var(--ei-ouro); border-radius: 12px; background: var(--ei-carta); padding: 6px 10px 8px; }
+.eem-ilustrada .eem-grade2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.eem-ilustrada .eem-grade2.larga { gap: 14px; margin-top: 14px; }
+.eem-ilustrada .eem-linha-botoes { display: flex; gap: 8px; align-items: center; justify-content: center; }
+.eem-ilustrada .eem-mini { font-family: var(--ei-texto); font-size: 13px; font-weight: 700; color: var(--ei-tinta2); margin-left: 4px; cursor: pointer; }
+.eem-ilustrada .eem-mini:hover { color: var(--ei-tinta); text-shadow: none; }
+
+/* Botões */
+.eem-ilustrada .eem-btn {
+  width: auto; flex: 0 0 auto; min-height: 32px; line-height: 1.1; padding: 0 12px; border-radius: 8px; border: 2px solid var(--ei-ouro);
+  background: var(--ei-carta); color: var(--ei-tinta); font-family: var(--ei-texto); font-size: 14px; font-weight: 800; cursor: pointer; box-shadow: none;
+}
+.eem-ilustrada .eem-btn:hover { filter: brightness(1.05); box-shadow: 0 0 0 2px rgba(201,150,46,.35); }
+.eem-ilustrada .eem-btn.grande { min-height: 40px; font-size: 15px; padding: 0 14px; }
+.eem-ilustrada .eem-btn.ouro { background: var(--ei-amarelo); width: 100%; }
+.eem-ilustrada .eem-btn.marrom { background: var(--ei-marrom); border-color: #7A4A12; color: var(--ei-carta); }
+.eem-ilustrada .eem-btn.verde { background: var(--ei-verde); border-color: var(--ei-verde); color: var(--ei-carta); }
+.eem-ilustrada .eem-btn.esgotado { background: #E9DFC8; border-color: #BFAE8A; color: #8C7A5B; }
+.eem-ilustrada .eem-btn.claro { flex: 1; }
+.eem-ilustrada .eem-btn i { margin-right: 3px; }
+
+/* Campos (modo de edição) */
+.land-of-eem.sheet.eem-ilustrada input, .land-of-eem.sheet.eem-ilustrada select {
+  background: #FFFDF6; border: 1.5px solid var(--ei-ouro-claro); border-radius: 6px; color: var(--ei-tinta); font-family: var(--ei-texto);
+}
+.eem-ilustrada input.eem-num { width: 3.2em; text-align: center; font-family: var(--ei-titulo); font-weight: 900; font-size: 18px; height: 30px; }
+.eem-ilustrada input.eem-num.pequeno { width: 3em; font-size: 15px; height: 26px; }
+
+/* ---------------------------------------------------------------- Lateral */
+.eem-ilustrada .eem-lateral {
+  grid-column: 1; grid-row: 1 / -1; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; gap: 10px;
+  border: 2px solid var(--ei-ouro); border-radius: 16px; box-shadow: inset 0 0 0 4px #F8ECD0, inset 0 0 0 5px #D9B66A; padding: 14px 12px;
+  scrollbar-width: thin;
+}
+.eem-ilustrada .eem-retrato { display: flex; justify-content: center; }
+.eem-ilustrada .eem-retrato img { width: 210px; height: 190px; object-fit: contain; border: none; cursor: pointer; filter: drop-shadow(0 2px 3px rgba(59,36,18,.25)); }
+.eem-ilustrada .eem-coragem { display: flex; flex-direction: column; gap: 7px; }
+.eem-ilustrada .eem-coragem-topo { display: flex; justify-content: space-between; align-items: center; }
+.eem-ilustrada .eem-coragem-topo .eem-titulo { font-size: 22px; }
+.eem-ilustrada .eem-coragem-valor { display: flex; align-items: center; gap: 6px; font-family: var(--ei-titulo); font-weight: 900; font-size: 26px; }
+.eem-ilustrada .eem-max { font-size: 16px; }
+.eem-ilustrada .eem-barra { height: 14px; border: 2px solid var(--ei-ouro-escuro); border-radius: 8px; background: #6E7B72; overflow: hidden; }
+.eem-ilustrada .eem-barra > div { height: 100%; background: var(--ei-amarelo); transition: width .25s; }
+.eem-ilustrada .eem-stat { display: flex; flex-direction: column; align-items: center; justify-content: space-between; gap: 3px; padding: 6px; min-height: 118px; }
+.eem-ilustrada .eem-stat select { width: 3.6em; height: 26px; }
+.eem-ilustrada .eem-pm { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.eem-ilustrada .eem-moedas { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
+.eem-ilustrada .eem-moeda { width: 42px; height: 42px; padding: 0; border: 0; background: transparent; cursor: pointer; flex: 0 0 auto; }
+.eem-ilustrada .eem-moeda circle { fill: #EFE3C6; }
+.eem-ilustrada .eem-moeda path { fill: none; stroke: #BFA57A; }
+.eem-ilustrada .eem-moeda.cheia circle { fill: var(--ei-amarelo); }
+.eem-ilustrada .eem-moeda.cheia path { stroke: #8A6424; fill: #FBE29A; }
+.eem-ilustrada .eem-moeda:hover { transform: scale(1.06); box-shadow: none; }
+.eem-ilustrada .eem-condicoes { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.eem-ilustrada .eem-cond-grade { display: grid; grid-template-columns: repeat(6, 34px); gap: 5px; justify-content: center; }
+.eem-ilustrada .eem-cond { width: 34px; height: 34px; padding: 5px; border-radius: 50%; border: 1.5px solid #8A6424; background: #C7B08A; cursor: pointer; flex: 0 0 auto; }
+.eem-ilustrada .eem-cond img { width: 100%; height: 100%; border: none; opacity: .75; }
+.eem-ilustrada .eem-cond:hover { background: #A88E62; box-shadow: none; }
+.eem-ilustrada .eem-cond.ativa { border: 2px solid #5E1A0E; background: #B3452C; box-shadow: 0 0 0 2px #F8ECD0, 0 0 7px rgba(179,69,44,.8); }
+.eem-ilustrada .eem-cond.ativa img { opacity: 1; }
+
+/* ---------------------------------------------------------------- Cabeçalho e abas */
+.eem-ilustrada .eem-cabecalho { grid-column: 2; grid-row: 1; display: flex; flex-wrap: wrap; align-items: flex-start; gap: 10px 14px; padding: 18px 24px 10px; }
+.eem-ilustrada .eem-nome { font-family: var(--ei-titulo); font-weight: 900; font-size: 40px; line-height: 1; }
+.eem-ilustrada .eem-linha { font-size: 17px; font-style: italic; font-weight: 500; padding-left: 4px; margin-top: 3px; }
+.eem-ilustrada .eem-nome-bloco { min-width: 0; flex: 0 1 auto; }
+.eem-ilustrada .eem-nome-input { font-family: var(--ei-titulo) !important; font-weight: 900; font-size: 28px; height: 40px; width: 100%; }
+.eem-ilustrada .eem-linha-form { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px; }
+.eem-ilustrada .eem-linha-form input { width: 9em; height: 26px; }
+.eem-ilustrada .eem-linha-form select { width: auto; height: 26px; }
+.eem-ilustrada .eem-nivel { margin-top: 6px; padding: 4px 14px; border: 2px solid var(--ei-ouro); border-radius: 10px; background: var(--ei-carta); font-family: var(--ei-titulo); font-weight: 900; font-size: 19px; white-space: nowrap; display: flex; align-items: center; gap: 5px; }
+.eem-ilustrada .eem-nivel .grande { font-size: 25px; }
+
+.land-of-eem.sheet.eem-ilustrada .eem-abas {
+  grid-column: 2; grid-row: 2; display: flex; gap: 6px; align-items: center; padding: 0 24px 10px; height: auto; min-height: 0; margin: 0 6px; border: none; border-bottom: 2px solid var(--ei-ouro);
+  justify-content: flex-start; background: none;
+}
+.eem-ilustrada .eem-aba { padding: 2px; background: #A97A2A; clip-path: polygon(12px 0, calc(100% - 12px) 0, 100% 50%, calc(100% - 12px) 100%, 12px 100%, 0 50%); border: none; text-shadow: none; }
+.eem-ilustrada .eem-aba span {
+  display: flex; align-items: center; min-height: 36px; padding: 0 24px; background: var(--ei-bege); color: var(--ei-tinta);
+  clip-path: polygon(11px 0, calc(100% - 11px) 0, 100% 50%, calc(100% - 11px) 100%, 11px 100%, 0 50%);
+  font-family: var(--ei-titulo); font-weight: 900; font-size: 18px; letter-spacing: .04em;
+}
+.eem-ilustrada .eem-aba.active span { background: var(--ei-amarelo); }
+.land-of-eem.sheet.eem-ilustrada .eem-abas .eem-aba, .land-of-eem.sheet.eem-ilustrada .eem-abas .eem-aba.active { background: #A97A2A; margin: 0; height: auto; }
+.eem-ilustrada .eem-aba:hover span { background: #F7D98A; }
+.land-of-eem.sheet.eem-ilustrada .sheet-tabs.tabs .mode-switch { right: 30px; top: calc(50% - 5px); }
+
+/* Abas de conteúdo e fogueira */
+.eem-ilustrada .window-content > .tab { grid-column: 2; grid-row: 3; min-height: 0; overflow-y: auto; padding: 14px 24px 24px; -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 22px), transparent); mask-image: linear-gradient(to bottom, #000 calc(100% - 22px), transparent); margin: 0 6px; scrollbar-width: thin; }
+.eem-ilustrada .window-content > .tab:not(.active) { display: none; }
+.eem-ilustrada .eem-rodape-fogueira { grid-column: 2; grid-row: 4; margin: 10px 10px 6px; pointer-events: none; aspect-ratio: 1724 / 166; max-height: 92px; background: url('../assets/ficha/acampamento.webp') center / contain no-repeat; }
+
+/* ---------------------------------------------------------------- Cartas de Habilidade */
+.eem-ilustrada .eem-filtros-linha { display: flex; gap: 8px; margin-bottom: 14px; flex-wrap: wrap; align-items: center; }
+.eem-ilustrada .eem-filtros-linha .eem-mini { white-space: nowrap; }
+.eem-ilustrada .eem-filtro {
+  width: auto; flex: 0 0 auto; min-height: 32px; padding: 0 16px; border-radius: 18px; border: 2px solid var(--ei-ouro-escuro);
+  background: var(--ei-carta); color: var(--ei-tinta); font-family: var(--ei-texto); font-size: 15px; font-weight: 700; cursor: pointer;
+}
+.eem-ilustrada .eem-filtro small { opacity: .65; font-weight: 500; }
+.eem-ilustrada .eem-filtro.sel { background: var(--ei-verde); border-color: var(--ei-verde); color: var(--ei-carta); }
+.eem-ilustrada .eem-cartas { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 14px; }
+.eem-ilustrada .eem-cartas[data-filtro="hab"] > :not([data-filtro="hab"]),
+.eem-ilustrada .eem-cartas[data-filtro="ben"] > :not([data-filtro="ben"]),
+.eem-ilustrada .eem-cartas[data-filtro="pec"] > :not([data-filtro="pec"]),
+.eem-ilustrada .eem-cartas[data-filtro="prof"] > :not([data-filtro="prof"]) { display: none; }
+.eem-ilustrada .eem-carta-hab {
+  background: var(--ei-carta); border: 2px solid var(--ei-ouro); border-radius: 14px; box-shadow: inset 0 0 0 3px var(--ei-carta), inset 0 0 0 4px var(--ei-ouro-claro);
+  padding: 12px 14px; display: flex; gap: 12px; min-height: 150px;
+}
+.eem-ilustrada .eem-carta-arte { flex: 0 0 82px; display: flex; align-items: center; justify-content: center; }
+.eem-ilustrada .eem-carta-arte img { width: 82px; height: 104px; object-fit: contain; border: none; }
+.eem-ilustrada .eem-carta-corpo { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+.eem-ilustrada .eem-carta-topo { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+.eem-ilustrada .eem-carta-nome { font-family: var(--ei-titulo); font-weight: 900; font-size: 21px; line-height: 1.05; color: var(--ei-tinta); cursor: pointer; }
+.eem-ilustrada .eem-carta-nome:hover { text-shadow: none; color: #7A4A12; }
+.eem-ilustrada .eem-carta-sub { font-size: 12px; font-weight: 500; letter-spacing: .06em; text-transform: uppercase; color: var(--ei-tinta2); }
+.eem-ilustrada .eem-tag { flex-shrink: 0; display: inline-block; font-size: 12px; font-weight: 700; padding: 2px 9px; border-radius: 12px; background: var(--ei-bege); color: var(--ei-tinta); white-space: nowrap; }
+.eem-ilustrada .eem-tag.verde { background: var(--ei-menta); color: #2B4A3B; }
+.eem-ilustrada .eem-tags { display: flex; flex-wrap: wrap; gap: 5px; justify-content: center; margin-top: 4px; }
+.eem-ilustrada .eem-carta-txt { font-size: 14.5px; line-height: 1.35; max-height: 5.6em; overflow: hidden; position: relative; cursor: pointer; }
+.eem-ilustrada .eem-carta-txt::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 1.4em; background: linear-gradient(transparent, var(--ei-carta)); }
+.eem-ilustrada .eem-carta-txt.aberta { max-height: none; }
+.eem-ilustrada .eem-carta-txt.aberta::after { display: none; }
+.eem-ilustrada .eem-carta-txt p { margin: 0 0 .35em; }
+.eem-ilustrada .eem-carta-acoes { display: flex; align-items: center; gap: 8px; margin-top: auto; padding-top: 6px; }
+.eem-ilustrada .eem-pips { display: flex; align-items: center; gap: 5px; margin-right: auto; flex-wrap: wrap; }
+.eem-ilustrada .eem-pip { width: 15px; height: 15px; border-radius: 50%; border: 2px solid var(--ei-verde); background: var(--ei-carta); }
+.eem-ilustrada .eem-pip.cheio { background: var(--ei-verde); }
+.eem-ilustrada .eem-vazio-ficha { text-align: center; padding: 40px 0; font-size: 17px; }
+
+/* ---------------------------------------------------------------- Perícias */
+.eem-ilustrada .eem-atributos { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 14px; }
+.eem-ilustrada .eem-atributo { padding: 12px; display: flex; flex-direction: column; gap: 8px; border-radius: 14px; box-shadow: inset 0 0 0 3px var(--ei-carta), inset 0 0 0 4px var(--ei-ouro-claro); }
+.eem-ilustrada .eem-atributo-topo { display: flex; justify-content: space-between; align-items: center; }
+.eem-ilustrada .eem-atributo-topo .eem-titulo { font-size: 23px; }
+.eem-ilustrada .eem-bola { width: 44px; height: 44px; border-radius: 50%; border: 2.5px solid var(--ei-ouro-escuro); background: var(--ei-amarelo); display: flex; align-items: center; justify-content: center; font-family: var(--ei-titulo); font-weight: 900; font-size: 18px; }
+.eem-ilustrada input.eem-bola { padding: 0; height: 44px; width: 44px; background: var(--ei-amarelo); }
+.eem-ilustrada .eem-pericia {
+  width: 100%; min-height: 40px; display: flex; justify-content: space-between; align-items: center; padding: 0 12px; border-radius: 8px;
+  border: 2px solid var(--ei-ouro-claro); background: var(--ei-carta2); color: var(--ei-tinta); font-family: var(--ei-texto); font-size: 16px; font-weight: 600; cursor: pointer;
+}
+.eem-ilustrada button.eem-pericia:hover { border-color: var(--ei-ouro); background: #FFF3D2; box-shadow: none; }
+.eem-ilustrada .eem-valor { font-family: var(--ei-titulo); font-weight: 900; font-size: 18px; }
+.eem-ilustrada .eem-dica { margin: 12px 0 0; font-size: 14px; color: var(--ei-tinta2); }
+.eem-ilustrada .eem-bloco { padding: 10px 14px; }
+.eem-ilustrada .eem-bloco .eem-tags { justify-content: flex-start; }
+
+/* ---------------------------------------------------------------- Abas do sistema (Inventário, História, Efeitos) no pergaminho */
+.land-of-eem.sheet.eem-ilustrada .window-content .bordered { background: var(--ei-carta); border: 2px solid var(--ei-ouro); border-radius: 12px; padding: 8px 10px; }
+.land-of-eem.sheet.eem-ilustrada .window-content .bordered .label { background: var(--ei-carta); color: var(--ei-tinta); }
+.eem-ilustrada .window-content > .tab h3, .eem-ilustrada .window-content > .tab h4 { font-family: var(--ei-titulo); font-weight: 900; color: var(--ei-tinta) !important; border: none; }
+.eem-ilustrada .window-content > .tab .color-class { color: var(--ei-tinta2) !important; }
+.eem-ilustrada .window-content > .tab .item { background: var(--ei-carta); border: 1.5px solid var(--ei-ouro-claro); border-radius: 10px; padding: 4px 10px; margin-bottom: 6px; }
+.eem-ilustrada .window-content > .tab .eem-carta-hab.item { padding: 12px 14px; margin: 0; border: 2px solid var(--ei-ouro); }
+
+/* Ícones desenhados nos itens do Inventário */
+.eem-ilustrada .window-content > .tab .item h4 { display: flex; align-items: center; gap: 8px; }
+.eem-ilustrada .eem-icone-item { width: 34px; height: 34px; flex: 0 0 34px; border: none; }
+
+/* ================================================================ Ficha ilustrada do adversário */
+.eem-adversario { --ei-tipo: #2F5D4A; }
+.eem-adversario .eem-stat.baixo { min-height: 100px; }
+.eem-adversario .eem-retrato img { width: 236px; height: 230px; }
+.eem-adversario .eem-cab-adv { align-items: center; }
+.eem-adversario .eem-faixa-tipo { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-top: 6px; }
+.eem-adversario .eem-fita {
+  display: inline-flex; align-items: center; min-height: 28px; padding: 0 18px 0 14px; background: var(--ei-tipo); color: var(--ei-carta);
+  font-family: var(--ei-titulo); font-weight: 900; font-size: 17px; letter-spacing: .05em;
+  clip-path: polygon(0 0, 100% 0, calc(100% - 10px) 50%, 100% 100%, 0 100%);
+}
+.eem-adversario .eem-classe-adv { display: inline-flex; align-items: center; gap: 3px; font-weight: 700; font-size: 16px; }
+.eem-adversario .eem-garra { display: inline-block; width: 13px; height: 13px; transform: rotate(45deg); border: 2px solid var(--ei-ouro-escuro); background: var(--ei-carta); border-radius: 2px; margin-right: 2px; }
+.eem-adversario .eem-garra.cheia { background: #B3452C; border-color: #5E1A0E; }
+.eem-adversario .eem-selo {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; min-width: 92px; padding: 4px 10px; border: 2px solid var(--ei-ouro);
+  border-radius: 12px; background: var(--ei-carta);
+}
+.eem-adversario .eem-selo-valor { font-family: var(--ei-titulo); font-weight: 900; font-size: 24px; line-height: 1.1; }
+.eem-adversario .eem-palavras { flex: 1 1 100%; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.eem-adversario .eem-tag.palavra { font-size: 13px; padding: 3px 11px; border: 1.5px solid var(--ei-ouro-claro); cursor: pointer; }
+.eem-adversario .eem-tag.palavra:hover { background: #F7D98A; text-shadow: none; }
+.eem-adversario .eem-rotulo-campo { display: inline-flex; align-items: center; gap: 4px; font-weight: 700; font-size: 14px; }
+.eem-adversario .eem-linha-form input.curto { width: 5em; }
+
+.eem-adversario .eem-secao-titulo { margin: 0 0 10px; font-size: 22px; }
+.eem-adversario .eem-cartas { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+.eem-adversario .eem-carta-adv { min-height: 120px; }
+.eem-adversario .eem-carta-adv .eem-carta-arte { flex-basis: 64px; align-items: flex-start; }
+.eem-adversario .eem-carta-adv .eem-carta-arte img { width: 64px; height: 64px; }
+.eem-adversario .eem-carta-adv .eem-carta-nome { cursor: default; }
+.eem-adversario .eem-carta-adv.inativa { opacity: .55; }
+.eem-adversario .eem-btn.ouro-p { background: var(--ei-amarelo); }
+.eem-adversario a.eem-dado-link, .eem-adversario a.eem-cond-link {
+  display: inline-flex; align-items: center; gap: 3px; padding: 0 6px; border-radius: 6px; font-weight: 800; white-space: nowrap; cursor: pointer;
+}
+.eem-adversario a.eem-dado-link { background: #EFE0F8; border: 1px solid #A98BC7; color: #4A2C6E; }
+.eem-adversario a.eem-cond-link { background: #F6DCD3; border: 1px solid #C9826E; color: #6E2414; font-size: .92em; letter-spacing: .02em; }
+.eem-adversario a.eem-dado-link:hover, .eem-adversario a.eem-cond-link:hover { filter: brightness(.95); text-shadow: none; }
+.eem-adversario .eem-dado-link i { font-size: .85em; }
+
+.eem-adversario .eem-blocos-adv { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 14px; margin-top: 16px; }
+.eem-adversario .eem-tab > .eem-blocos-adv:first-child { margin-top: 0; }
+.eem-adversario .eem-bloco-adv {
+  background: var(--ei-carta); border: 2px solid var(--ei-ouro); border-radius: 14px; box-shadow: inset 0 0 0 3px var(--ei-carta), inset 0 0 0 4px var(--ei-ouro-claro);
+  padding: 10px 16px 12px; font-size: 14.5px; line-height: 1.4;
+}
+.eem-adversario .eem-bloco-adv h3 { margin: 0 0 6px; font-size: 20px; display: flex; align-items: center; gap: 8px; }
+.eem-adversario .eem-bloco-adv h3::before { content: ''; width: 10px; height: 10px; transform: rotate(45deg); background: var(--ei-ouro); flex: 0 0 auto; }
+.eem-adversario .eem-bloco-adv p { margin: 0 0 .45em; }
+.eem-adversario .eem-bloco-adv.perigo { border-color: #B3452C; background: #FFF1EA; box-shadow: inset 0 0 0 3px #FFF1EA, inset 0 0 0 4px #E7B3A3; }
+.eem-adversario .eem-bloco-adv.perigo h3::before { background: #B3452C; }
+.eem-adversario .eem-bloco-adv.bom h3::before { background: var(--ei-verde); }
+.eem-adversario .eem-bloco-adv.mau h3::before { background: #6B4A26; }
+.eem-adversario .eem-bloco-adv.lore { grid-column: 1 / -1; font-size: 15.5px; }
+.eem-adversario .eem-bloco-adv strong.ability { font-family: var(--ei-titulo); }
+
+/* Cartão de habilidade de adversário no chat */
+.eem-chat-adv header { display: flex; align-items: center; gap: 8px; margin-bottom: 4px; }
+.eem-chat-adv header img { width: 40px; height: 40px; border: none; }
+.eem-chat-adv h3 { margin: 0; border: none; font-family: 'Alegreya SC', serif; font-weight: 900; }
+.eem-chat-adv small { opacity: .7; }
+.eem-adversario .eem-coragem .eem-btn.claro { font-size: 13px; padding: 0 6px; white-space: nowrap; }
+.eem-adversario .eem-coragem .eem-btn.dado { flex: 0 0 36px; padding: 0; }
+.eem-adversario .eem-retrato img { height: 196px; }
+.eem-adversario .eem-stat { min-height: 104px; }
+.eem-adversario .eem-stat.baixo { min-height: 86px; }
+.eem-adversario .eem-stat svg { max-height: 54px; }
+.land-of-eem.sheet.eem-adversario input.eem-num.pequeno { width: 3em; flex: 0 0 auto; }
+.eem-adversario .eem-coragem-valor { white-space: nowrap; }
+.eem-adversario .eem-carta-adv .eem-carta-txt { max-height: 8.4em; }
+.eem-adversario .eem-carta-adv .eem-carta-txt ol, .eem-adversario .eem-carta-adv .eem-carta-txt ul { margin: .2em 0 .4em; padding-left: 1.3em; }
+.land-of-eem.sheet.eem-adversario .eem-coragem input.eem-num.pequeno { width: 2.6em; }
+
+/* ---------------------------------------------------------------- Paletas de adversário por categoria (diferente do pergaminho dourado dos personagens) */
+.land-of-eem.sheet.eem-adversario { --ei-fundo: #FEF1D7; --ei-anel: #F8ECD0; --ei-anel2: #D9B66A; --ei-aba: #A97A2A; --ei-aba-ativa: var(--ei-amarelo); }
+.land-of-eem.sheet.eem-adversario[data-eem-tipo="creature"] {
+  --ei-fundo: #E6EEDB; --ei-carta: #F6FAEF; --ei-carta2: #EDF4E2; --ei-bege: #D7E5C3; --ei-ouro: #557D4C; --ei-ouro-claro: #A8C597; --ei-ouro-escuro: #2F5233;
+  --ei-anel: #EEF5E5; --ei-anel2: #8FB27F; --ei-aba: #3F6A3E; --ei-aba-ativa: #B9DA8F; --ei-amarelo: #C9E39A; --ei-tipo: #2F5D3A;
+}
+.land-of-eem.sheet.eem-adversario[data-eem-tipo="critter"] {
+  --ei-fundo: #F6DFCB; --ei-carta: #FFF4EA; --ei-carta2: #FBEADB; --ei-bege: #F0D0B4; --ei-ouro: #B0612C; --ei-ouro-claro: #E2AE86; --ei-ouro-escuro: #73391A;
+  --ei-anel: #FCEBDD; --ei-anel2: #D28E5E; --ei-aba: #96501F; --ei-aba-ativa: #F3B27A; --ei-amarelo: #F5BE88; --ei-tipo: #9A4A1C;
+}
+.land-of-eem.sheet.eem-adversario[data-eem-tipo="creeper"] {
+  --ei-fundo: #E9E0F1; --ei-carta: #FAF6FD; --ei-carta2: #F1EAF8; --ei-bege: #DDD0EA; --ei-ouro: #76569A; --ei-ouro-claro: #C2ACD8; --ei-ouro-escuro: #45286A;
+  --ei-anel: #F3EDF9; --ei-anel2: #A98BC7; --ei-aba: #5E3F84; --ei-aba-ativa: #CDB3EA; --ei-amarelo: #D6C0EE; --ei-tipo: #5B3F7A;
+}
+.land-of-eem.sheet.eem-adversario[data-eem-tipo="hero"] {
+  --ei-fundo: #E0E9F2; --ei-carta: #F5F9FD; --ei-carta2: #EAF1F8; --ei-bege: #D0DEEC; --ei-ouro: #4A6F98; --ei-ouro-claro: #A5BDD8; --ei-ouro-escuro: #2A4566;
+  --ei-anel: #EEF3F9; --ei-anel2: #8AA6C6; --ei-aba: #3C5D84; --ei-aba-ativa: #B5CDEA; --ei-amarelo: #C1D6EE; --ei-tipo: #2E5A8A;
+}
+.land-of-eem.sheet.eem-adversario[data-eem-tipo="fiend"] {
+  --ei-fundo: #F3DCD8; --ei-carta: #FDF3F1; --ei-carta2: #F8E6E2; --ei-bege: #EDCBC4; --ei-ouro: #9A3A2C; --ei-ouro-claro: #DB9C90; --ei-ouro-escuro: #5E1A0E;
+  --ei-anel: #FAEBE8; --ei-anel2: #C47668; --ei-aba: #7E2A1E; --ei-aba-ativa: #EFA394; --ei-amarelo: #F2B3A6; --ei-tipo: #8E2A1E;
+}
+.land-of-eem.sheet.eem-adversario .window-content { background: var(--ei-fundo) !important; }
+.land-of-eem.sheet.eem-adversario .window-content::before,
+.land-of-eem.sheet.eem-adversario .eem-lateral { box-shadow: inset 0 0 0 4px var(--ei-anel), inset 0 0 0 5px var(--ei-anel2); }
+.land-of-eem.sheet.eem-adversario .eem-abas .eem-aba, .land-of-eem.sheet.eem-adversario .eem-abas .eem-aba.active { background: var(--ei-aba); }
+.land-of-eem.sheet.eem-adversario .eem-aba.active span { background: var(--ei-aba-ativa); }
+.land-of-eem.sheet.eem-adversario .eem-aba:hover span { background: var(--ei-ouro-claro); }
+.land-of-eem.sheet.eem-adversario .eem-barra { background: #6E7B72; }
+.land-of-eem.sheet.eem-adversario .eem-barra > div { background: #F2C14E; }
+.land-of-eem.sheet.eem-adversario .eem-cond { background: color-mix(in srgb, var(--ei-ouro) 55%, #fff); border-color: var(--ei-ouro-escuro); }
+.land-of-eem.sheet.eem-adversario .eem-cond.ativa { background: #B3452C; border-color: #5E1A0E; }
+.land-of-eem.sheet.eem-adversario .eem-tag.verde { background: var(--ei-bege); color: var(--ei-ouro-escuro); }

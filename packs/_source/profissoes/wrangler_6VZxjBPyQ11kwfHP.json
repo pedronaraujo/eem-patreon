@@ -2,7 +2,7 @@
  "_id": "6VZxjBPyQ11kwfHP",
  "name": "Wrangler",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/laco.svg",
  "folder": "XwzEztnXc8O8f9kX",
  "system": {
   "description": "<p>O Farmer pode tentar Amansar um bicho com Amansar 0. Uma vez por sessão, ganhe Vantagem para Amansar um bicho, OU tente laçar um alvo e deixá-lo Enredado.</p>",

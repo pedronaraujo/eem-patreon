@@ -2,10 +2,10 @@
  "_id": "FQDaXdbQ8SFyaGBm",
  "name": "Echolocation",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/olhos_escuro.svg",
  "folder": "CY7cADmXtsR1OxIP",
  "system": {
-  "description": "<p>Flitterfolk são navegadores experientes nos Underlands e à noite. Uma vez por sessão, ganhe Vantagem num Teste de Viagem em qualquer dessas circunstâncias.</p>",
+  "description": "<p>Flitterfolk são navegadores experientes nas Subterras e à noite. Uma vez por sessão, ganhe Vantagem num Teste de Viagem em qualquer dessas circunstâncias.</p>",
   "collapsed": true,
   "source": "Ancestral"
  },

@@ -2,7 +2,7 @@
  "_id": "TbJ7Ktw5CgtZHSKi",
  "name": "Jaws",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/mandibula.svg",
  "folder": "BlbDNIgAZPAY6JuL",
  "system": {
   "description": "<p>Uma vez por sessão, faça um Ataque de Jaws. Num 9+, quebre uma arma ou objeto (que caiba numa boca de tubarão).</p>",

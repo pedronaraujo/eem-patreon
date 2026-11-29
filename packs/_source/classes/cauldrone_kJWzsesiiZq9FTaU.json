@@ -2,7 +2,7 @@
  "_id": "kJWzsesiiZq9FTaU",
  "name": "Cauldrone",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/caldeirao.svg",
  "folder": "5D6XSIPSxLKX3NZ0",
  "system": {
   "description": "<p>A Witch tem um cauldrone, um caldeirão ambulante e semiconsciente com braços que conseguem manipular objetos. O cauldrone tem +10 de Inventário para Componentes, concede +1 em Testes de Alquimia e Culinária e reduz pela metade o tempo de fabricação de Alquimia.</p>",

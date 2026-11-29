@@ -1,0 +1,44 @@
+{
+ "_id": "j1PAEvJ91sFjx1sz",
+ "name": "Coração Valente",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/coracao_bravo.svg",
+ "folder": "moImMVw87m1wH0Os",
+ "system": {
+  "description": "<p>Os corações mais valentes mantêm-se firmes diante do perigo. @SkillCheck[mettle]{Teste de Brio}: Uma vez por Combate, em um 6+, sofra metade do Pavor de um ataque ou Habilidade.</p>",
+  "collapsed": true,
+  "level": 3,
+  "source": "Gnomo",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "gnome",
+   "nivel": 3,
+   "nome_pt": null,
+   "auto": {
+    "uso": "combate",
+    "teste": "mettle",
+    "alvo_min": 6
+   }
+  }
+ },
+ "sort": 130,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!j1PAEvJ91sFjx1sz"
+}

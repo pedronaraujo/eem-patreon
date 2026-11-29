@@ -2,7 +2,7 @@
  "_id": "VesVsIXr8EkiWAih",
  "name": "Item Restrictions",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/mochila.svg",
  "folder": "chtIeKLAsfI5UOGu",
  "system": {
   "description": "<p><em>Equine Body</em></p><p>Unicorns não usam armas e não podem vestir equipamentos que não poderiam ser usados por um cavalo. Eles não sofrem Desvantagem em rolagens de Pavor por estarem desarmados.</p>",

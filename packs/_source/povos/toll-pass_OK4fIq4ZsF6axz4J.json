@@ -2,7 +2,7 @@
  "_id": "OK4fIq4ZsF6axz4J",
  "name": "Toll Pass",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/moedas.svg",
  "folder": "E01KwYxQ2luMDOwt",
  "system": {
   "description": "<p>O PJ e seu grupo nunca precisam pagar pedágios.</p>",

@@ -2,7 +2,7 @@
  "_id": "mqcOMVwgdKHLs1hf",
  "name": "Dupe",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/disfarce.svg",
  "folder": "Y33D32nSMq6cG0US",
  "system": {
   "description": "<p>Uma vez por sessão, quando o Charlatan engana um PNJ, esse PNJ passa a considerar o Charlatan um amigo de confiança.</p>",

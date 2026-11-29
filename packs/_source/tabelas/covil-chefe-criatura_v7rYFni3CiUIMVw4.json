@@ -219,7 +219,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Giant Inkpot Spider",
+   "description": "Aranha Tinteira",
    "weight": 1,
    "range": [
     29,
@@ -324,7 +324,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Manticore",
+   "description": "Mantícora",
    "weight": 1,
    "range": [
     43,
@@ -369,7 +369,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Orch",
+   "description": "Orque",
    "weight": 1,
    "range": [
     49,
@@ -444,7 +444,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Rival Dungeoneer",
+   "description": "Masmorreiro Rival",
    "weight": 1,
    "range": [
     59,

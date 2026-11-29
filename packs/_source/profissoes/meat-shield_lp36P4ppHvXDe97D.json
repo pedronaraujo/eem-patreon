@@ -2,7 +2,7 @@
  "_id": "lp36P4ppHvXDe97D",
  "name": "Meat Shield",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/escudo.svg",
  "folder": "sinQsnBNH5YOepoZ",
  "system": {
   "description": "<p>Uma vez por sessão, Bloqueie [[/r 1d8]] de Pavor contra um aliado em Curta ou Média distância.</p>",

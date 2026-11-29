@@ -2,7 +2,7 @@
  "_id": "A2JgdjHj3dy42F4L",
  "name": "Great Focus",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/olho.svg",
  "folder": "cYZGXj88QMpEUTac",
  "system": {
   "description": "<p>Uma vez por sessão, ganhe Vantagem num Teste de Perícia ou Ataque.</p>",

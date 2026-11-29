@@ -1,0 +1,43 @@
+<section class="tab eem-tab {{tab.id}} {{tab.cssClass}}" data-tab="{{tab.id}}" data-group="{{tab.group}}">
+  {{#if aba.habilidades.length}}
+  <h3 class="eem-secao-titulo">Habilidades</h3>
+  <div class="eem-cartas">
+    {{#each aba.habilidades as |h|}}
+      <article class="eem-carta-hab eem-carta-adv {{#if h.inativa}}inativa{{/if}}" data-hab="{{h.i}}">
+        <div class="eem-carta-arte"><img src="{{h.img}}" alt=""></div>
+        <div class="eem-carta-corpo">
+          <div class="eem-carta-topo">
+            <div>
+              <span class="eem-carta-nome">{{h.nome}}</span>
+              {{#if h.so}}<div class="eem-carta-sub">{{h.so}}{{#if h.inativa}} · não vale para esta classe{{/if}}</div>{{/if}}
+            </div>
+            {{#if h.freq}}<span class="eem-tag verde">{{h.freq}}</span>{{/if}}
+          </div>
+          <div class="eem-carta-txt" data-action="eemTexto">{{{h.texto}}}</div>
+          {{#if @root.isOwner}}
+          <div class="eem-carta-acoes">
+            <span class="eem-espaco"></span>
+            {{#if h.ataque}}<button type="button" class="eem-btn ouro-p" data-action="attackRoll" data-tooltip="Rolar Ataque (1d12 + Ataque)"><i class="fas fa-dice-d12"></i> Atacar</button>{{/if}}
+            <button type="button" class="eem-btn verde" data-action="eemChat" data-tooltip="Mostrar a habilidade no chat"><i class="fas fa-comment"></i> Ao chat</button>
+          </div>
+          {{/if}}
+        </div>
+      </article>
+    {{/each}}
+  </div>
+  {{/if}}
+  {{#if aba.blocos.length}}
+  <div class="eem-blocos-adv">
+    {{#each aba.blocos as |b|}}
+      <article class="eem-bloco-adv {{b.classe}}">
+        <h3>{{b.titulo}}</h3>
+        <div class="eem-bloco-txt">{{{b.html}}}</div>
+      </article>
+    {{/each}}
+  </div>
+  {{/if}}
+  {{#unless aba.cheia}}
+    <div class="eem-vazio-ficha"><p>Nada aqui ainda. Escreva a descrição na aba Texto (use títulos como Habilidades, Combate, Social).</p></div>
+  {{/unless}}
+  {{#if (and (eq tab.id "sobre") eem.fonte)}}<p class="eem-dica">{{eem.fonte}}</p>{{/if}}
+</section>

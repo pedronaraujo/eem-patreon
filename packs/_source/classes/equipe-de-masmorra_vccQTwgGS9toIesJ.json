@@ -1,0 +1,43 @@
+{
+ "_id": "vccQTwgGS9toIesJ",
+ "name": "Equipe De Masmorra",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/porta_masmorra.svg",
+ "folder": "0yxRtP7naZDELFu6",
+ "system": {
+  "description": "<p>Uma equipe de boblins intrépidos (ou gosmas gelatinosas minúsculas ou gogomelos) acompanha o Masmorreiro em suas expedições. Mesmo quando lançados ao perigo, eles nunca perecem — de forma cômica. @SkillCheck[inspire]{Teste de Inspirar} ou Intimidação: Uma vez por sessão, faça a equipe fazer algo útil. Eles são especialmente bons para distrações, trabalho braçal e ativar armadilhas.</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> O corredor à frente está claramente cheio de armadilhas, mas desarmá-las será perigoso.</p><p><strong>Solução do PJ.</strong> — Ei, time! Hora de serem úteis. Corram por aquele corredor para mim, ok?</p></blockquote>",
+  "collapsed": true,
+  "level": 1,
+  "source": "Masmorreiro",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "dungeoneer",
+   "nivel": 1,
+   "nome_pt": null,
+   "auto": {
+    "uso": "sessao",
+    "teste": "inspire"
+   }
+  }
+ },
+ "sort": 110,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!vccQTwgGS9toIesJ"
+}

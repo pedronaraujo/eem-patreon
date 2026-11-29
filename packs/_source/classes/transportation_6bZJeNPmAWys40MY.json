@@ -2,7 +2,7 @@
  "_id": "6bZJeNPmAWys40MY",
  "name": "Transportation",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/barco.svg",
  "folder": "WJTgqMRPiHzl1QVG",
  "system": {
   "description": "<p>O Tycoon tem planos de contingência para viagens e fugas. @SkillCheck[realms]{Teste de Terras}: Uma vez por sessão, chame um transporte: cavaleiros em pôneis, uma carroça de caravana ou uma máquina voadora de três lugares. O transporte, que sempre tem um motorista, pode ser usado por um dia.</p>",

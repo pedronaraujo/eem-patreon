@@ -1,0 +1,51 @@
+{
+ "_id": "HEDSOjEVLWN3q9lm",
+ "name": "Lar E Lareira",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/fogueira.svg",
+ "folder": "4hxR48KFcJu0LIUA",
+ "system": {
+  "description": "<p>O Parça Leal consegue fazer qualquer acampamento parecer um lar aconchegante, não importa onde esteja. @SkillCheck[charm]{Teste de Charme}: Uma vez por sessão, em um 6 a 8, escolha 1 opção abaixo. Em um 9 a 11, escolha duas. Em um 12+, receba todas as três. Além disso, o Parça Leal ganha acesso a um lar em um assentamento à sua escolha, onde mora um PNJ amigável (talvez um familiar ou um amor).  Quando o grupo comer e descansar aqui, recupere [[/r 2d6]] de Coragem (ou [[/r 2d10]] se o Parça Leal usar o Benefício de Culinária)  O local fica escondido de Intrusos Errantes e PNJs hostis.  Testes de Gambiarra ganham Vantagem aqui.</p>",
+  "collapsed": true,
+  "level": 8,
+  "source": "Parça Leal",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "loyal-chum",
+   "nivel": 8,
+   "nome_pt": null,
+   "auto": {
+    "uso": "sessao",
+    "teste": "charm",
+    "alvo_min": 12,
+    "rolar": [
+     {
+      "rotulo": "Cura",
+      "formula": "2d6",
+      "tipo": "cura"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 180,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!HEDSOjEVLWN3q9lm"
+}

@@ -2,7 +2,7 @@
  "_id": "Vy4A7MBDV52g78RV",
  "name": "Crushing Pincers",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/pinca.svg",
  "folder": "99Is2mVTU1yVeCPm",
  "system": {
   "description": "<p>@SkillCheck[might]{Teste de Potência}: Uma vez por sessão, destrua um item Mundano (3 Espaços ou menos).</p>",

@@ -2,7 +2,7 @@
  "_id": "QfhxiW2GaMgIBY9i",
  "name": "Battle Tactics",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/espadas_cruzadas.svg",
  "folder": "i55NazcXDeET9y3p",
  "system": {
   "description": "<p>Uma vez por Combate, escolha um Adversário. Se o Soldier e um aliado estiverem flanqueando esse Adversário, ambos ganham +2 de Pavor e o Soldier não pode ser Contra-atacado.</p>",

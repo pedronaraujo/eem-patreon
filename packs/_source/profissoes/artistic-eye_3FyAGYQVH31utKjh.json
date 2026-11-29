@@ -2,7 +2,7 @@
  "_id": "3FyAGYQVH31utKjh",
  "name": "Artistic Eye",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/olho.svg",
  "folder": "ZIBX2gqLgyi0ISEL",
  "system": {
   "description": "<p>Ganhe Proficiência em Arte, que abrange fazer e conhecer qualquer arte criativa. O Artist sempre tem ferramentas à mão para pintar, desenhar e escrever. @SkillCheck[tinker]{Teste de Gambiarra}: Uma vez por sessão, embeleze um objeto ou espaço (sem os itens necessários à mão).</p>",

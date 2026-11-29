@@ -2,7 +2,7 @@
  "_id": "2OxjS70022AJJv2E",
  "name": "Slippery",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/gosma.svg",
  "folder": "UiSY3BkxK3WrRdyk",
  "system": {
   "description": "<p>Uma vez por Combate, ganhe –1 de Defesa por uma rodada.</p>",

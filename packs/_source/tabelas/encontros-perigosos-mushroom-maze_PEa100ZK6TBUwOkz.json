@@ -9,7 +9,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Uma longa trilha de terra feita por mushrums serpenteia por uma montanha de cogumelos. O perigo maior são os esporos de zagnoth, que ardem se tocados, causando [[/r 1d8]] de Pavor. @SkillCheck[mettle]{Teste de Brio}: com 5 ou menos, o alvo fica <a class=\"eem-cond\" data-eem-condicao=\"paralyzed\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> PARALISADO</a>. Moscas-roedoras infestam a área e se alimentam das presas paralisadas.",
+   "description": "Uma longa trilha de terra feita por gogomelos serpenteia por uma montanha de cogumelos. O perigo maior são os esporos de zagnoth, que ardem se tocados, causando [[/r 1d8]] de Pavor. @SkillCheck[mettle]{Teste de Brio}: com 5 ou menos, o alvo fica <a class=\"eem-cond\" data-eem-condicao=\"paralyzed\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> PARALISADO</a>. Moscas-roedoras infestam a área e se alimentam das presas paralisadas.",
    "weight": 1,
    "range": [
     1,
@@ -24,7 +24,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Um túnel em saca-rolhas, cheio de subidas, ladeado de chapéus-de-sapo coloridos. Um coletor de chapéus-de-sapo <strong>mushrum</strong> perdido, chamado Keelo, está assustado e precisa de ajuda para sair do Mushroom Maze.",
+   "description": "Um túnel em saca-rolhas, cheio de subidas, ladeado de chapéus-de-sapo coloridos. Um coletor de chapéus-de-sapo <strong>gogomelo</strong> perdido, chamado Keelo, está assustado e precisa de ajuda para sair do Mushroom Maze.",
    "weight": 1,
    "range": [
     2,
@@ -129,7 +129,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "@SkillCheck[nimbleness]{Teste de Agilidade} para evitar um fosso-armadilha coberto de folhas. Se alguém cair, aparece uma patrulha de caçadores mushrum, prontos para pegar a presa.",
+   "description": "@SkillCheck[nimbleness]{Teste de Agilidade} para evitar um fosso-armadilha coberto de folhas. Se alguém cair, aparece uma patrulha de caçadores gogomelo, prontos para pegar a presa.",
    "weight": 1,
    "range": [
     9,

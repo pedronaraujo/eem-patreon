@@ -2,7 +2,7 @@
  "_id": "mLvWI1qdF2jlnkAK",
  "name": "One Liner",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/teatro.svg",
  "folder": "Bft3lLtSPyA30ZTO",
  "system": {
   "description": "<p>@SkillCheck[charm]{Teste de Charme}: Uma vez por sessão, pontue um momento narrativo com uma frase de efeito “hilária”. Em um 6+, a frase adiciona um benefício extra ao último Teste, Ataque ou à situação em geral. Numa Falha, adicione uma Reviravolta extra.</p>",

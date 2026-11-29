@@ -2,7 +2,7 @@
  "_id": "flmIuUAI9l5Xgo9Q",
  "name": "Wing Cloak",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/asas.svg",
  "folder": "DcoSa30BMPCzB8L1",
  "system": {
   "description": "<p>Uma vez por sessão, ganhe +1 num @SkillCheck[sneak]{Teste de Furtividade}, ou –1 de Defesa por uma rodada.</p>",

@@ -2,7 +2,7 @@
  "_id": "vQSLy5GZDxe26B1R",
  "name": "Serenade",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/nota_musical.svg",
  "folder": "CYAXnmYc7OaV4kIK",
  "system": {
   "description": "<p>@SkillCheck[inspire]{Teste de Inspirar} ou Trapaça: Uma vez por sessão, fora de Conflito, conquiste um alvo com letras musicais românticas (Desvantagem contra PNJs hostis).</p>",

@@ -1,0 +1,36 @@
+{
+ "_id": "fY2qq3YqF6frmhCc",
+ "name": "Comilão",
+ "type": "quirk",
+ "img": "modules/eem-patreon/assets/icones/comida.svg",
+ "folder": "Hd6WNNKNlKD40NJT",
+ "system": {
+  "description": "<p>É preciso muita comida para alimentar um pantalão. O PJ gasta uma Ração inteira numa rolagem de Dado de Uso de 1 a 4, em vez de 1 a 2.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "peculiaridade",
+   "povo": "wugs",
+   "nome_pt": null
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!fY2qq3YqF6frmhCc"
+}

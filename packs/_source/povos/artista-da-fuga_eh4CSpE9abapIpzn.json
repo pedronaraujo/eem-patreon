@@ -1,0 +1,85 @@
+{
+ "_id": "eh4CSpE9abapIpzn",
+ "name": "Artista da Fuga",
+ "type": "perk",
+ "img": "modules/eem-patreon/assets/icones/corrente_quebrada.svg",
+ "folder": "yJkE9qPxG8gmadDj",
+ "system": {
+  "description": "<p>Boblins costumam ser rápidos e escorregadios. O PJ tem Proficiência em Fugir e Escapar de Amarras.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [
+  {
+   "_id": "LNpAm4KO0RLMSw0N",
+   "name": "Artista da Fuga: Proficiência",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.proficiencies",
+      "type": "add",
+      "value": "Fugir",
+      "priority": null,
+      "phase": "initial"
+     }
+    ]
+   },
+   "disabled": false,
+   "start": null,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "transfer": true,
+   "statuses": [],
+   "showIcon": 1,
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!items.effects!eh4CSpE9abapIpzn.LNpAm4KO0RLMSw0N"
+  }
+ ],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "boggles",
+   "nome_pt": null,
+   "auto": {
+    "proficiencia": "Fugir"
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!eh4CSpE9abapIpzn"
+}

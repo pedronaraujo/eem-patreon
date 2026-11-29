@@ -2,7 +2,7 @@
  "_id": "hvee2q57rjzATIV3",
  "name": "Allure of Flame",
  "type": "quirk",
- "img": "systems/land-of-eem-rpg/assets/tokens/quirk.webp",
+ "img": "modules/eem-patreon/assets/icones/fogo.svg",
  "folder": "DcoSa30BMPCzB8L1",
  "system": {
   "description": "<p>Sempre que o PJ encontra fogo inesperado, precisa fazer um @SkillCheck[mettle]{Teste de Brio} para resistir a ficar Paralisado.</p>",

@@ -1,0 +1,39 @@
+{
+ "_id": "j2Y7b2bkdlW4E8fN",
+ "name": "Andarilho",
+ "type": "perk",
+ "img": "modules/eem-patreon/assets/icones/mapa.svg",
+ "folder": "oMW0qyEy7WqmFlPk",
+ "system": {
+  "description": "<p>Cidades são apertadas demais para muitos bogrílios. Uma vez por sessão, se o PJ rolar um Encontro Arriscado, ele pode rerrolar o Teste de Viagem.</p>",
+  "collapsed": true,
+  "source": "Cultural"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "bogrils",
+   "nome_pt": null,
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!j2Y7b2bkdlW4E8fN"
+}

@@ -1,0 +1,36 @@
+{
+ "_id": "osfSdfIk9zgTMSAR",
+ "name": "Velhas Rixas",
+ "type": "quirk",
+ "img": "modules/eem-patreon/assets/icones/raiva.svg",
+ "folder": "M0TFActNg2aIu7ze",
+ "system": {
+  "description": "<p>O caminho para uma boa escola e um bom trabalho é implacável na Era das Masmorras. O PJ tem dois Rivais em sua Biografia e nenhum Aliado.</p>",
+  "collapsed": true,
+  "source": "Cultural"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "peculiaridade",
+   "povo": "goblins",
+   "nome_pt": null
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!osfSdfIk9zgTMSAR"
+}

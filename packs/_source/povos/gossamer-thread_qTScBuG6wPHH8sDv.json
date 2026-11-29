@@ -2,7 +2,7 @@
  "_id": "qTScBuG6wPHH8sDv",
  "name": "Gossamer Thread",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/agulha_linha.svg",
  "folder": "qBckJwOylBPrOstQ",
  "system": {
   "description": "<p>O PJ produz teia adesiva pegajosa. Uma vez por Combate, deixe Enredado um alvo em Média distância.</p>",

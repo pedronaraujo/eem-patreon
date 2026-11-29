@@ -2,7 +2,7 @@
  "_id": "JBHTPYxVFLJFi0Qd",
  "name": "Playwright",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/teatro.svg",
  "folder": "8EfZ3EKVkFDL9UL1",
  "system": {
   "description": "<p>O Actor é um ator talentoso com conhecimento enciclopédico de peças e literatura. @SkillCheck[lore]{Teste de Conhecimento}: Uma vez por sessão, invente uma citação marcante de uma peça para influenciar a situação.</p>",

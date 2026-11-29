@@ -2,10 +2,10 @@
  "_id": "jbF73ZsoIG7unym3",
  "name": "Mentor",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/livro.svg",
  "folder": "ThPTuahMUQwRm3VR",
  "system": {
-  "description": "<p><em>Choose an Origin</em></p><p>O Wizard tem um Aliado mentor adicional que vive num lugar remoto. Escolha uma palavra rúnica Inicial. @SkillCheck[lore]{Teste de Conhecimento}: Uma vez por sessão, o Wizard pode se lembrar de um ensinamento do mentor para ajudá-lo no presente.</p>",
+  "description": "<p><em>Escolha uma Origem</em></p><p>O Wizard tem um Aliado mentor adicional que vive num lugar remoto. Escolha uma palavra rúnica Inicial. @SkillCheck[lore]{Teste de Conhecimento}: Uma vez por sessão, o Wizard pode se lembrar de um ensinamento do mentor para ajudá-lo no presente.</p>",
   "collapsed": true,
   "source": "Wizard"
  },
@@ -14,7 +14,7 @@
   "eem-patreon": {
    "tipo": "beneficio",
    "classe": "wizard",
-   "grupo": "Choose an Origin",
+   "grupo": "Escolha uma Origem",
    "auto": {
     "uso": "sessao",
     "teste": "lore"

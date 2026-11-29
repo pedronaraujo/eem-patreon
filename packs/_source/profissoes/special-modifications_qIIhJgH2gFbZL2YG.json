@@ -2,7 +2,7 @@
  "_id": "qIIhJgH2gFbZL2YG",
  "name": "Special Modifications",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/engrenagem.svg",
  "folder": "mZ8LDgLdgrYPi0V9",
  "system": {
   "description": "<p>Todo veículo que o Pilot controla funciona melhor que o normal. Escolha dois benefícios por veículo (podem ser trocados num Recesso): +10 de Casco; +5 de Casco; viajar um Hexágono extra por dia; adicionar um canhão giratório; +1 em Testes de Pilotagem.</p>",

@@ -1,0 +1,39 @@
+{
+ "_id": "oqX06nKMVT89iz09",
+ "name": "Versátil",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/chave_inglesa.svg",
+ "folder": "4hxR48KFcJu0LIUA",
+ "system": {
+  "description": "<p>Experiência duramente conquistada levou a horizontes ampliados. Escolha uma Habilidade de Classe de Nível 3 de outra classe.</p>",
+  "collapsed": true,
+  "level": 3,
+  "source": "Parça Leal",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "loyal-chum",
+   "nivel": 3,
+   "nome_pt": null
+  }
+ },
+ "sort": 130,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!oqX06nKMVT89iz09"
+}

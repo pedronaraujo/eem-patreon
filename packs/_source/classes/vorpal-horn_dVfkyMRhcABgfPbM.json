@@ -2,7 +2,7 @@
  "_id": "dVfkyMRhcABgfPbM",
  "name": "Vorpal Horn",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/chifre.svg",
  "folder": "chtIeKLAsfI5UOGu",
  "system": {
   "description": "<p>Aumente o Pavor para [[/r 1d12]]. Num Acerto Crítico, o Unicorn pode causar uma Lesão Permanente. @SkillCheck[might]{Teste de Potência}: Uma vez por sessão, corte qualquer material.</p>",

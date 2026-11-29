@@ -2,7 +2,7 @@
  "_id": "U4AdbIL1giUMAcjl",
  "name": "Probability Control",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/trevo.svg",
  "folder": "3xAKWKf9Zc5UXrl6",
  "system": {
   "description": "<p>O Mathemagician rola [[/r 2d6]] em vez de [[/r 1d12]] em qualquer Perícia com modificador +0 ou pior. Uma vez por sessão, um aliado pode rolar [[/r 2d6]] em qualquer Perícia com modificador +0 ou pior.</p>",

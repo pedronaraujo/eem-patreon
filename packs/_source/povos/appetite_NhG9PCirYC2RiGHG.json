@@ -2,7 +2,7 @@
  "_id": "NhG9PCirYC2RiGHG",
  "name": "Appetite",
  "type": "quirk",
- "img": "systems/land-of-eem-rpg/assets/tokens/quirk.webp",
+ "img": "modules/eem-patreon/assets/icones/boca_faminta.svg",
  "folder": "qBckJwOylBPrOstQ",
  "system": {
   "description": "<p>O PJ precisa comer comida Caçada, ou não consegue curar após descansar.</p>",

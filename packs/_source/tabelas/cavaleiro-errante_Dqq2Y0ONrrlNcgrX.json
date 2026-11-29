@@ -1,0 +1,23 @@
+{
+ "_id": "Dqq2Y0ONrrlNcgrX",
+ "name": "Cavaleiro Errante",
+ "type": "RollTable",
+ "folder": "jVATQDCCpJCuclFl",
+ "sorting": "m",
+ "sort": 3,
+ "color": null,
+ "description": "",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!folders!Dqq2Y0ONrrlNcgrX"
+}

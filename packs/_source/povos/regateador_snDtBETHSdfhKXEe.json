@@ -1,0 +1,39 @@
+{
+ "_id": "snDtBETHSdfhKXEe",
+ "name": "Regateador",
+ "type": "perk",
+ "img": "modules/eem-patreon/assets/icones/balanca.svg",
+ "folder": "Wz9UsHrH08B5hhw6",
+ "system": {
+  "description": "<p>É fácil ser enganado nas ruas da cidade, a menos que você saiba pechinchar. Uma vez por sessão, numa rolagem de Dado de Uso de 1 ou 2, o PJ não gasta uma bolsa inteira de Moedas.</p>",
+  "collapsed": true,
+  "source": "Cultural"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "boggarts",
+   "nome_pt": null,
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!snDtBETHSdfhKXEe"
+}

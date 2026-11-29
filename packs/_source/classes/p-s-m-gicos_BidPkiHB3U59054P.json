@@ -1,0 +1,43 @@
+{
+ "_id": "BidPkiHB3U59054P",
+ "name": "Pés Mágicos",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/estrela_magica.svg",
+ "folder": "moImMVw87m1wH0Os",
+ "system": {
+  "description": "<p>Gnomos são ágeis, sempre um passo à frente de seus inimigos. @SkillCheck[nimbleness]{Teste de Agilidade}: Uma vez por sessão, execute um feito acrobático espetacular além das capacidades de uma criatura normal. Ou, uma vez por sessão, rerrole um @SkillCheck[nimbleness]{Teste de Agilidade}.</p>",
+  "collapsed": true,
+  "level": 1,
+  "source": "Gnomo",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "gnome",
+   "nivel": 1,
+   "nome_pt": null,
+   "auto": {
+    "uso": "sessao",
+    "teste": "nimbleness"
+   }
+  }
+ },
+ "sort": 111,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!BidPkiHB3U59054P"
+}

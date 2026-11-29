@@ -2,7 +2,7 @@
  "_id": "EVZ8YnieSh9zv6sy",
  "name": "Hard Crystal",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/cristal.svg",
  "folder": "xpVRB79YN6pXU7EM",
  "system": {
   "description": "<p>Ganhe +1 de Bloqueio. O PJ tem Proficiência em Esconder-se entre Cristais.</p>",

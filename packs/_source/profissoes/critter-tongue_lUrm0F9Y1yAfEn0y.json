@@ -2,10 +2,10 @@
  "_id": "lUrm0F9Y1yAfEn0y",
  "name": "Critter Tongue",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/fala.svg",
  "folder": "mGlODm4okX6lWZg1",
  "system": {
-  "description": "<p>O Beastmaster pode falar e Negociar com animais e bichos. Se também for um Gnome, uma vez por sessão, ganhe Vantagem nessa Negociação.</p>",
+  "description": "<p>O Beastmaster pode falar e Negociar com animais e bichos. Se também for um Gnomo, uma vez por sessão, ganhe Vantagem nessa Negociação.</p>",
   "collapsed": true,
   "level": null,
   "source": "Beastmaster (Profissão 2)",

@@ -1,0 +1,36 @@
+{
+ "_id": "VkuUti0OSwrg52Bv",
+ "name": "Barreira do Idioma",
+ "type": "quirk",
+ "img": "modules/eem-patreon/assets/icones/fala.svg",
+ "folder": "j6LjVawMTrHnrXgR",
+ "system": {
+  "description": "<p>Algumas gosmas gelatinosas acham especialmente difícil se virar sem amigos. Quando o PJ está sozinho, sofre Desvantagem ao se comunicar com PNJs.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "peculiaridade",
+   "povo": "gelatinous-goos",
+   "nome_pt": null
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!VkuUti0OSwrg52Bv"
+}

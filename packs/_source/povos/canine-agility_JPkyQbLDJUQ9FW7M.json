@@ -2,7 +2,7 @@
  "_id": "JPkyQbLDJUQ9FW7M",
  "name": "Canine Agility",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/cachorro.svg",
  "folder": "R8DyKcOyV8oWZH8f",
  "system": {
   "description": "<p>Uma vez por sessão, o PJ pode ganhar Vantagem num @SkillCheck[athletics]{Teste de Atletismo} ou Agilidade ao se esquivar ou perseguir um alvo.</p>",

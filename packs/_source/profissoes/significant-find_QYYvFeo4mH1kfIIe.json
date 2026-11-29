@@ -2,7 +2,7 @@
  "_id": "QYYvFeo4mH1kfIIe",
  "name": "Significant Find",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/lupa.svg",
  "folder": "P4HGtlGOVFkM4aXL",
  "system": {
   "description": "<p>@SkillCheck[lore]{Teste de Conhecimento}: Uma vez por sessão, invente a história, o significado ou o uso esotérico de um item ou objeto encontrado.</p>",

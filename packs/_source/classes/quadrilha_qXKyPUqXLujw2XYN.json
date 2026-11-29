@@ -1,0 +1,43 @@
+{
+ "_id": "qXKyPUqXLujw2XYN",
+ "name": "Quadrilha",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/capuz.svg",
+ "folder": "vanX67BxaHSzU3Sh",
+ "system": {
+  "description": "<p>O Malandro pode reunir uma gangue de outros malandros. @SkillCheck[realms]{Teste de Terras}: Uma vez por sessão, convoque um grupo de outros malandros para ajudar com uma tarefa. Eles são especialmente adeptos de roubos, intimidações e tramoias em geral.</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> Os PJs precisam se infiltrar em um cassino clandestino, mas chegar com um Gnomo e um Parça Leal não vai funcionar.</p><p><strong>Solução do PJ.</strong> — Olha, aqui é o território do Dragão Roxo, e eles me devem um favor. Com eles do nosso lado, ninguém vai estranhar.</p></blockquote>",
+  "collapsed": true,
+  "level": 5,
+  "source": "Malandro",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "rascal",
+   "nivel": 5,
+   "nome_pt": null,
+   "auto": {
+    "uso": "sessao",
+    "teste": "realms"
+   }
+  }
+ },
+ "sort": 150,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!qXKyPUqXLujw2XYN"
+}

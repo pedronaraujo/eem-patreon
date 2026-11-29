@@ -1,0 +1,36 @@
+{
+ "_id": "3gdyuI5hGa6c3vrf",
+ "name": "Pássaro Zozo",
+ "type": "perk",
+ "img": "modules/eem-patreon/assets/icones/passaro.svg",
+ "folder": "1TJ5tyNVkf7yDrS1",
+ "system": {
+  "description": "<p><em>Escolha uma Montaria</em></p><p>Ave ágil e esbelta com plumagem rosa ou branca. Incapaz de voar, mas pode saltar até 6 metros em qualquer direção com um cavaleiro e planar com segurança de lugares altos. 4 Espaços de Inventário.</p>",
+  "collapsed": true,
+  "source": "Cavaleiro Errante"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio",
+   "classe": "knight-errant",
+   "grupo": "Escolha uma Montaria"
+  }
+ },
+ "sort": 5,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!3gdyuI5hGa6c3vrf"
+}

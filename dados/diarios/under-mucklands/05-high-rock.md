@@ -6,7 +6,7 @@ Um enorme pilar de pedra que vai do chão da caverna até o teto lá no alto. Hi
 - Goblins em trajes de gala e perucas empoadas rodopiam na rua exibindo a última moda.
 - Monges do Boggernackle murmuram hinos para si mesmos enquanto andam devotos pelo passeio.
 - Guardas do OCG lustram as alabardas com trapos oleosos e apertam os olhos para vocês quando passam.
-- Uma nobre dama goblin desce de uma carruagem num tapete verde que atendentes boggles de terninho minúsculo vão desenrolando.
+- Uma nobre dama goblin desce de uma carruagem num tapete verde que atendentes boblins de terninho minúsculo vão desenrolando.
 - Um mensageiro agarrado a uma longa fita de cotações corre para a Scratch Street gritando: "Vendam SPL, comprem Unassailable Co.!"
 - Um arauto sopra um trompete e proclama: "Ouçam, ouçam! Por decreto real de Sua Majestade, os impostos venceram!"
 :::
@@ -17,10 +17,10 @@ Bem no pé de High Rock, o sputter-tram termina e uma fortaleza alta de pedra e 
 
 ### Personagens
 
-- **High Officer Kormac Lurenzo:** líder do OCG, o velho goblin serve na guarda da cidade há cinquenta e oito anos e é responsável pela segurança da cidade e pelos laços operacionais e diplomáticos entre New Delve City e a organização dos Copper Hats nas Mucklands. Filho de nobres goblins, Kormac é amigo pessoal próximo da família Gargoon.
+- **High Officer Kormac Lurenzo:** líder do OCG, o velho goblin serve na guarda da cidade há cinquenta e oito anos e é responsável pela segurança da cidade e pelos laços operacionais e diplomáticos entre New Delve City e a organização dos Copper Hats nas Terras Cacas. Filho de nobres goblins, Kormac é amigo pessoal próximo da família Gargoon.
   - *Traços:* dever em primeiro lugar, tradicionalista, leal aos Gargoons.
   - *Motivação:* manter a prosperidade e a paz de New Delve City, apesar dos tempos difíceis e das novas ameaças.
-- **Detective Leelock Studdleblarny:** o boggart de bigode cerrado do OCG é responsável por investigar os casos de maior repercussão de New Delve City. Studdleblarny se mudou de Bogtown para New Delve City, transferido dos Copper Hats para fugir da corrupção desenfreada.
+- **Detective Leelock Studdleblarny:** o pantaneiro de bigode cerrado do OCG é responsável por investigar os casos de maior repercussão de New Delve City. Studdleblarny se mudou de Bogtown para New Delve City, transferido dos Copper Hats para fugir da corrupção desenfreada.
   - *Traços:* atento aos detalhes, não gosta de malandros, voz trovejante.
   - *Motivação:* encontrar e capturar o novo assassino em série da Swagoo Street.
 - **Captain Helsa Troodan:** uma respeitada oficial goblin da lei, a Captain Troodan é a próxima na fila para ser High Officer da City Guard, e todo mundo está animado com isso. Troodan é dedicada à preservação das tradições de New Delve City, mas topa tentar táticas novas e renovar a imagem pública do departamento.
@@ -41,18 +41,18 @@ Bem no pé de High Rock, o sputter-tram termina e uma fortaleza alta de pedra e 
     - Braag Gargoon é inocente e fez a compra para renovar o guarda-roupa. Na noite do crime, ele foi a um evento beneficente da Bottom Station. A irmã pode confirmar, embora Braag tenha saído do evento por só alguns minutos para encontrar umas pessoas lá fora.
     - Meelosh Warshim também é inocente, mas está ansioso de um jeito desagradável para falar do caso, porque acha tudo muito divertido. "Imagine alguém amar tanto a moda a ponto de matar para tirar a breguice das ruas!" Meelosh era quem estava mais perto da cena do crime naquela noite, mas diz ter um álibi: estava tomando drinques com amigos, mas o OCG precisa confirmar. Os amigos eram: Tiny Diva e Darling Starla.
     - Nadria Nahoo é inocente, mas reclama com frieza dos camponeses e mendigos que enlameiam a Swagoo Street. Ela acha que o OCG está deixando a ralé tomar conta da cidade: Court Jesters e coisa pior! Estava em casa com quinze testemunhas na noite do crime.
-  - Tiny Diva é uma modelo boggle com um sorriso famoso. E Darling Starla virou meio que motivo de piada, uma estrela apagada. As duas podem ser encontradas no Club Highlife.
+  - Tiny Diva é uma modelo boblin com um sorriso famoso. E Darling Starla virou meio que motivo de piada, uma estrela apagada. As duas podem ser encontradas no Club Highlife.
   - Tiny Diva fica chocada com o crime e com medo de que as coisas em New Delve City estejam piorando, enquanto Darling Starla não demonstra muita emoção. Diva confirma o álibi de Meelosh e fala por Darling Starla, dizendo que ela estava com os dois… mas, distraída, revela que Starla foi se retocar antes de a dança começar.
   - Darling Starla mantém a história de que foi se retocar, mas quanto mais é interrogada, mais agitada fica. Um Teste de Percepção pode notar que falta um canino. Se os PJs insistirem em assuntos de moda, roupas bregas ou mostrarem empatia demais pela vítima, ela escorrega e revela todo o seu desprezo pela moda horrível e patética de Guz Duzwald. Então tenta fugir.
     - Starla acredita que mendigos, pobres e camponeses não têm estilo nenhum (que ninguém mais tem estilo), e que é por isso que ela foi expulsa da alta sociedade da moda e suas contribuições para a arte das roupas e do estilo foram esquecidas. Starla mataria de novo, e pretende!
-  - Darling Starla tenta fugir para a City Guard Station e sumir nas Underlands. Se não for pega, muda de identidade e volta para matar Nadria Nahoo. Se for impedida, não se entrega fácil, mas acaba se rendendo e é levada pelo Detective Studdleblarny.
+  - Darling Starla tenta fugir para a City Guard Station e sumir nas Subterras. Se não for pega, muda de identidade e volta para matar Nadria Nahoo. Se for impedida, não se entrega fácil, mas acaba se rendendo e é levada pelo Detective Studdleblarny.
   - **Conquista de Título Heroico:** ajudar a resolver o caso e prender Darling Starla.
     - **Título Heroico: Private Detective.** A cada sessão, o PJ pode pedir ao MC uma pista sobre um mistério.
-- **The Black Nail Clan (Derring-Do):** até pouco tempo, o Black Nail Clan só existia como boato. Mas o High Officer Kormac Lurenzo está preocupado que o que começou como um grupo de ladrõezinhos de rua tenha virado um império criminoso completo, espalhado pelas Underlands. Lurenzo acredita que, se o líder for identificado e preso, o resto da organização desmorona. Mas ele precisa de ajuda na investigação, sem falar de aventureiros fortes que saibam se defender. Lurenzo sabe de fonte segura que o Black Nail Clan quer silenciar um carteiro azarado chamado Pak Makawaka. Mas Pak sumiu da cidade. Então encontrem-no! Deve haver um motivo para ele ter virado persona non grata.
+- **The Black Nail Clan (Derring-Do):** até pouco tempo, o Black Nail Clan só existia como boato. Mas o High Officer Kormac Lurenzo está preocupado que o que começou como um grupo de ladrõezinhos de rua tenha virado um império criminoso completo, espalhado pelas Subterras. Lurenzo acredita que, se o líder for identificado e preso, o resto da organização desmorona. Mas ele precisa de ajuda na investigação, sem falar de aventureiros fortes que saibam se defender. Lurenzo sabe de fonte segura que o Black Nail Clan quer silenciar um carteiro azarado chamado Pak Makawaka. Mas Pak sumiu da cidade. Então encontrem-no! Deve haver um motivo para ele ter virado persona non grata.
   - O Black Nail Clan é comandado em segredo pela Captain Troodan, conhecida só como The Black Nail. Troodan é uma guarda condecorada que achou fácil quebrar a lei enquanto fazia o papel de oficial exemplar. Ninguém jamais desconfiaria dela.
     - A organização passou de ladrõezinhos a império criminoso quando Troodan começou a usar sua influência para coagir criminosos pela cidade, cobrando dízimo de gangues menores e eliminando as que não pagavam.
     - Protegida por uma guarda pessoal leal de Black Nails chamada os Oppressors, esses brutamontes espremem as gangues locais.
-    - Recentemente, Troodan vem aliciando membros descontentes da Tricky Toe Gang nas Mucklands, mandando mensagens secretas para Copperhats corruptos.
+    - Recentemente, Troodan vem aliciando membros descontentes da Tricky Toe Gang nas Terras Cacas, mandando mensagens secretas para Copperhats corruptos.
   - Pak Makawaka está escondido, vivendo em Port Lagoonie como um palhaço que faz bichinhos de balão. Mas ele se recusa a cooperar com os PJs por medo da Black Nail, a não ser que lhe ofereçam algum tipo de proteção.
     - Pak leu sem querer umas cartas que não devia (o que ele gostava de fazer com frequência). Mas, dessa vez, eram mensagens da Black Nail para Copperhats em Bogtown, falando em fechar algum tipo de acordo. Ele foi denunciar ao OCG, mas de algum jeito o Black Nail Clan descobriu e tentou matá-lo.
   - Gângsteres da Black Nail atacam Pak logo depois que os PJs arrancam informações dele. Os gângsteres só revelam que vieram dar cabo do dedo-duro, Pak.
@@ -67,19 +67,19 @@ Bem no pé de High Rock, o sputter-tram termina e uma fortaleza alta de pedra e 
 
 ## The Boggernackle
 
-O campanário sagrado dos Unificators, uma seita de boggarts e goblins que celebra o parentesco e a história em comum de um povo que já foi um só, antes da grande migração do Bogswain para as Underlands. Os Unificators guardam sua história em grandes volumes, participam de cânticos e passam o tempo lembrando ao povo das Underlands que boggarts e goblins já foram um só povo, vindo do mundo lá em cima. O Boggernackle é cercado por um pátio de cristal de tirar o fôlego, onde boggarts e goblins famosos têm suas imagens esculpidas em pedras preciosas sobre piscinas de borda infinita, que refletem as estátuas enquanto os cânticos dos monges se harmonizam em procissão pela praça. Enormes vitrais com afrescos do Bogswain, o antigo nome das Mucklands, lançam luz colorida sobre todo o terreno sereno.
+O campanário sagrado dos Unificators, uma seita de pantaneiros e goblins que celebra o parentesco e a história em comum de um povo que já foi um só, antes da grande migração do Bogswain para as Subterras. Os Unificators guardam sua história em grandes volumes, participam de cânticos e passam o tempo lembrando ao povo das Subterras que pantaneiros e goblins já foram um só povo, vindo do mundo lá em cima. O Boggernackle é cercado por um pátio de cristal de tirar o fôlego, onde pantaneiros e goblins famosos têm suas imagens esculpidas em pedras preciosas sobre piscinas de borda infinita, que refletem as estátuas enquanto os cânticos dos monges se harmonizam em procissão pela praça. Enormes vitrais com afrescos do Bogswain, o antigo nome das Terras Cacas, lançam luz colorida sobre todo o terreno sereno.
 
 ### Personagens
 
-- **Abbot Kozintine Delo:** o venerável líder dos Unificators do Boggernackle, o Abbot Delo é historiador e líder espiritual e celebra o vínculo especial entre goblins e boggarts. O Abbot Delo está secretamente possuído por uma força maligna chamada Neverwas, o resquício mágico da recém-destruída Wishing Stone. O Neverwas corrompeu o grande desejo do Abbot de unir goblins e boggarts e o levou a tramar um plano maligno para inundar New Delve City com a água do pântano das Mucklands lá em cima.
+- **Abbot Kozintine Delo:** o venerável líder dos Unificators do Boggernackle, o Abbot Delo é historiador e líder espiritual e celebra o vínculo especial entre goblins e pantaneiros. O Abbot Delo está secretamente possuído por uma força maligna chamada Neverwas, o resquício mágico da recém-destruída Wishing Stone. O Neverwas corrompeu o grande desejo do Abbot de unir goblins e pantaneiros e o levou a tramar um plano maligno para inundar New Delve City com a água do pântano das Terras Cacas lá em cima.
   - *Traços:* teimoso, obcecado, acha que os fins justificam os meios.
-  - *Motivação:* unir goblins e boggarts na morte.
+  - *Motivação:* unir goblins e pantaneiros na morte.
 - **Prior Sharloon:** o braço direito do Abbot Delo, o Prior Sharloon é leal até demais, mas só enquanto isso servir ao seu desejo de um dia ser Abbot. O prior é um tradicionalista ferrenho e representa o Abbot nos tratos do Boggernackle com a família real do Castle Gargoon e com dignitários estrangeiros, como os Felmog Outriders e outros Overlanders.
   - *Traços:* cheio de frescura, bajulador, desdenhoso.
   - *Motivação:* chegar a Abbot sendo o prior perfeito.
-- **Sister Frondchessca:** o membro mais velho da ordem dos Unificators, a Sister Frondchessca é confidente próxima do Abbot Delo e respeitada por todos os irmãos e irmãs do Boggernackle como se fosse a prior em exercício. Diferente dos outros Unificators, a Sister Frondchessca não acredita que as culturas goblin e boggart devam se fundir numa só, mas que devem viver em harmonia na diversidade, celebrando as conquistas e os costumes únicos de cada uma.
+- **Sister Frondchessca:** o membro mais velho da ordem dos Unificators, a Sister Frondchessca é confidente próxima do Abbot Delo e respeitada por todos os irmãos e irmãs do Boggernackle como se fosse a prior em exercício. Diferente dos outros Unificators, a Sister Frondchessca não acredita que as culturas goblin e pantaneiro devam se fundir numa só, mas que devem viver em harmonia na diversidade, celebrando as conquistas e os costumes únicos de cada uma.
   - *Traços:* sábia, progressista, sotaque de classe alta.
-  - *Motivação:* valorizar e celebrar as culturas goblin e boggart.
+  - *Motivação:* valorizar e celebrar as culturas goblin e pantaneiro.
 
 ### Boatos
 
@@ -88,23 +88,23 @@ O campanário sagrado dos Unificators, uma seita de boggarts e goblins que celeb
 
 ### Missões
 
-- **Who Nose Who? (Hijinks):** uma relíquia de valor inestimável foi roubada e o Abbot Delo precisa encontrá-la! Afinal, peregrinos das Mucklands fazem viagens perigosas até o Boggernackle só para pôr os olhos nessa peça sagrada da história. A relíquia é meio macabra: um pote ornamentado chamado Face of the Ancestor, que contém um nariz de goblin comprido e pontudo conservado em formol. Embora tecnicamente seja um nariz de boggart, acredita-se que ele foi o primeiro boggart a ter o nariz pontudo de goblin. Ninguém sabe o nome da pessoa, mas acredita-se que foi o primeiro goblin físico da história. O Abbot está disposto a dar cinco bolsas de Moedas de Ouro a quem trouxer a relíquia de volta.
+- **Who Nose Who? (Hijinks):** uma relíquia de valor inestimável foi roubada e o Abbot Delo precisa encontrá-la! Afinal, peregrinos das Terras Cacas fazem viagens perigosas até o Boggernackle só para pôr os olhos nessa peça sagrada da história. A relíquia é meio macabra: um pote ornamentado chamado Face of the Ancestor, que contém um nariz de goblin comprido e pontudo conservado em formol. Embora tecnicamente seja um nariz de pantaneiro, acredita-se que ele foi o primeiro pantaneiro a ter o nariz pontudo de goblin. Ninguém sabe o nome da pessoa, mas acredita-se que foi o primeiro goblin físico da história. O Abbot está disposto a dar cinco bolsas de Moedas de Ouro a quem trouxer a relíquia de volta.
   - A relíquia foi roubada por moppet spiders controladas pelo Dr. Fowlar (veja a missão The Great Moppet Caper). Ele mira o Boggernackle porque sabe que está cheio de riquezas que ele vai vender no mercado negro dweorg.
-  - O Prior Sharloon é responsável pela segurança do nariz, mas depois de beber rascal cider demais, dormiu no posto e agora carrega a culpa pelo sumiço. Ele não lembra de nada daquela noite, só sabe que rascal cider nunca o faz dormir! A Sister Frondchessca prepara a sidra para ele toda noite.
-  - A Sister Frondchessca diz que não havia nada de diferente na sidra. Mas, se pressionada, lembra que ouviu algo arranhando a parede de fora. Quando foi ver, não havia nada. Ela só saiu da sala rapidinho, então não acredita que alguém tenha posto algo na rascal cider.
-  - Um Teste de Busca na cena do crime revela teias de aranha. Teste de Sobrevivência: identificá-las como seda de moppet spider; moppet spiders são comuns nas Underlands, e sua seda é até colhida no Gossamer Mill.
+  - O Prior Sharloon é responsável pela segurança do nariz, mas depois de beber sidra de malandro demais, dormiu no posto e agora carrega a culpa pelo sumiço. Ele não lembra de nada daquela noite, só sabe que sidra de malandro nunca o faz dormir! A Sister Frondchessca prepara a sidra para ele toda noite.
+  - A Sister Frondchessca diz que não havia nada de diferente na sidra. Mas, se pressionada, lembra que ouviu algo arranhando a parede de fora. Quando foi ver, não havia nada. Ela só saiu da sala rapidinho, então não acredita que alguém tenha posto algo na sidra de malandro.
+  - Um Teste de Busca na cena do crime revela teias de aranha. Teste de Sobrevivência: identificá-las como seda de moppet spider; moppet spiders são comuns nas Subterras, e sua seda é até colhida no Gossamer Mill.
   - Investigar o Gossamer Mill pode revelar a atividade suspeita do Dr. Fowlar, o ladrão por trás do golpe.
-- **The Groundbreaking (Doom & Gloom):** é véspera do Bogflower, o festival do Bogswain, quando o povo se reúne para celebrar a história de goblins e boggarts. Por gerações o Boggernackle foi o centro dessas festas, mas, para a decepção de todos, está fechado ao público. Em vez disso, todas as irmãs e irmãos Unificators receberam ordem de ir à superfície, ao Quagmash, onde será construído um New Boggernackle (um projeto que o Abbot Delo planeja há meses). A Sister Frondchessca, porém, está preocupada. O Abbot Delo sumiu e o Boggernackle está fechado como uma fortaleza. Ela implora que vocês invadam o Boggernackle (sabendo muito bem que isso é malandragem!) e encontrem o Abbot.
-  - O Abbot não é ele mesmo e o Boggernackle foi transformado numa fortaleza. Na verdade, o Abbot está possuído por um ser misterioso e malévolo chamado Neverwas, que o convenceu de que o único jeito de reunir de verdade goblins e boggarts é inundar New Delve City com o pântano lá de cima. Um ato que resultaria em destruição total.
-  - Antes de os PJs invadirem, a Sister Frondchessca se despede do Prior Sharloon, que segura uma pá preta. Ele está indo ao Quagmash para a cerimônia de início das obras. Sharloon está empolgado porque o Abbot confiou especificamente a ele essa tarefa.
+- **The Groundbreaking (Doom & Gloom):** é véspera do Bogflower, o festival do Bogswain, quando o povo se reúne para celebrar a história de goblins e pantaneiros. Por gerações o Boggernackle foi o centro dessas festas, mas, para a decepção de todos, está fechado ao público. Em vez disso, todas as irmãs e irmãos Unificators receberam ordem de ir à superfície, ao Lamaçal, onde será construído um New Boggernackle (um projeto que o Abbot Delo planeja há meses). A Sister Frondchessca, porém, está preocupada. O Abbot Delo sumiu e o Boggernackle está fechado como uma fortaleza. Ela implora que vocês invadam o Boggernackle (sabendo muito bem que isso é malandragem!) e encontrem o Abbot.
+  - O Abbot não é ele mesmo e o Boggernackle foi transformado numa fortaleza. Na verdade, o Abbot está possuído por um ser misterioso e malévolo chamado Neverwas, que o convenceu de que o único jeito de reunir de verdade goblins e pantaneiros é inundar New Delve City com o pântano lá de cima. Um ato que resultaria em destruição total.
+  - Antes de os PJs invadirem, a Sister Frondchessca se despede do Prior Sharloon, que segura uma pá preta. Ele está indo ao Lamaçal para a cerimônia de início das obras. Sharloon está empolgado porque o Abbot confiou especificamente a ele essa tarefa.
   - Lá dentro, o Boggernackle está totalmente vazio de monges. Agora só capangas mercenários rondam os corredores; se os PJs não conseguirem passar escondidos, são atacados.
   - Em seus grandes aposentos, o Abbot parece estar em transe. Quando fala, é a voz sinistra do Neverwas. Se descoberto, o Neverwas admite que seu único propósito é realizar grandes desejos e que os PJs chegaram tarde demais.
   - O Abbot Delo, como Neverwas, tenta matar os PJs. Antes de ser derrotado, o Neverwas aparece por um instante como um redemoinho de sombra negra e some pelo teto.
     - O Abbot volta a si e explica que o Neverwas é uma entidade poderosa. Ele não sabe dizer o que é, mas sabe com certeza que veio do Abyss. Desesperado, implora aos PJs que impeçam o Prior Sharloon na cerimônia de início das obras do New Boggernackle. A pá que ele carrega foi criada pelo Neverwas e, quando for cravada na terra, vai provocar um terremoto poderoso que abre uma cratera e inunda New Delve City no auge do Bogflower.
   - A essa altura, o Neverwas já possuiu o Prior Sharloon. A não ser que os PJs enrolem, Sharloon está acabando de chegar à cerimônia do New Boggernackle. Há centenas de monges Unificators, além de outras centenas de pessoas comemorando o feriado do Bogflower. O Prior Sharloon não para, a não ser à força. Se conseguir golpear o chão com a pá, há um terremoto e o chão fica instável. Se golpear duas vezes, é um desastre, como se um grande furacão atingisse New Delve City.
   - Se salvarem o dia, o Abbot Delo dá aos PJs acesso ao tesouro do Boggernackle e oferece a cada um um item Mágico aleatório.
-  - **Conquista de Título Heroico:** salvar New Delve City da inundação (só PJ goblin ou boggart).
-    - **Título Heroico: The Blessed Unificator.** Ganhe +1 para Negociar com goblins ou boggarts.
+  - **Conquista de Título Heroico:** salvar New Delve City da inundação (só PJ goblin ou pantaneiro).
+    - **Título Heroico: The Blessed Unificator.** Ganhe +1 para Negociar com goblins ou pantaneiros.
 
 ## Swagoo Street
 
@@ -127,7 +127,7 @@ A moda em exibição é realmente maluca, nada a ver com os estilos e cores muit
 - **Nadria Nahoo:** a ilustre e infame crítica de tudo que é moda, Nadria Nahoo é amada e temida pela alta sociedade de New Delve City. Suas críticas saem na publicação local da moda: The High Rocker.
   - *Traços:* bem relacionada, perspicaz, despreza a breguice.
   - *Motivação:* descobrir e experimentar a vanguarda da alta-costura, do design e da gastronomia.
-- **Badamaude:** conhecida por todos como a Sovereign of Silk, Badamaude é uma comerciante goblin de tecidos que virou estilista, de olho em destronar a Warshim como a estilista mais vanguardista, deslumbrante e luxuosa das Underlands.
+- **Badamaude:** conhecida por todos como a Sovereign of Silk, Badamaude é uma comerciante goblin de tecidos que virou estilista, de olho em destronar a Warshim como a estilista mais vanguardista, deslumbrante e luxuosa das Subterras.
   - *Traços:* batalhadora, implacável, chama todo mundo de querido.
 
 ### Boatos
@@ -155,7 +155,7 @@ Se você não é visto no Club Highlife, você não está na cena. Esse é o lug
 ### Cardápio (Moedas de Ouro)
 
 - **Gargoon Vintage Wine:** ganhe +1 em Charme por um dia.
-- **Underlands Troll Whiskey:** ganhe +5 de Coragem Temporária.
+- **Subterras Troll Whiskey:** ganhe +5 de Coragem Temporária.
 - **Greyglitter Glog:** ganhe +1 em Trapaça por um dia.
 - **Cave Shrimp Cocktail:** recupere 1 Ponto de Missão.
 
@@ -164,7 +164,7 @@ Se você não é visto no Club Highlife, você não está na cena. Esse é o lug
 - **Darling Starla:** famosa na juventude, mas sua estrela se apagou nos últimos anos. Mesmo assim, aparece com frequência no Club Highlife, querendo atrair olhares e fama, e talvez o interesse de Badamaude, a Sovereign of Silk. Seu segredo sombrio é que está numa terrível onda de assassinatos, descontando o ódio de si mesma no "submundo fora de moda" da Swagoo Street.
   - *Traços:* insegura, rancorosa, fútil.
   - *Motivação:* voltar a ser famosa.
-- **Tiny Diva:** uma modelo boggle com um sorriso famoso. Todos os estilistas querem que ela desfile suas roupas de tamanho pequeno, o que deixa a amiga Darling Starla louca de inveja. Tiny Diva sente mais é pena de Starla, que às vezes é um baita baixo-astral. Tiny só quer se divertir e viver a boa vida.
+- **Tiny Diva:** uma modelo boblin com um sorriso famoso. Todos os estilistas querem que ela desfile suas roupas de tamanho pequeno, o que deixa a amiga Darling Starla louca de inveja. Tiny Diva sente mais é pena de Starla, que às vezes é um baita baixo-astral. Tiny só quer se divertir e viver a boa vida.
   - *Traços:* divertida, efervescente, fala o óbvio.
   - *Motivação:* envelhecer com elegância vivendo no luxo.
 
@@ -181,7 +181,7 @@ No pico de High Rock fica o antigo e grandioso Castle Gargoon, com suas fortes m
 
 ### História da Família
 
-Há muito tempo, Graag Gargoon, o grande e ardiloso Goblin King, expandiu seu império até as Mucklands num glorioso retorno ao mundo da superfície. Mas, infelizmente, sua ambição extraordinária acabaria sendo sua ruína, porque em apenas uma década o povo que ele tentou trapacear… bem, conseguiu trapaceá-lo melhor. As táticas implacáveis e os ideais capitalistas visionários que fizeram de Gargoon um rei se espalharam pelas Mucklands, criando sem querer uma nova onda de magnatas rivais, cada um mais esperto que o outro. E assim nasceu a Era das Masmorras. Falido e arruinado pela concorrência, Gargoon voltou às Underlands sem ter expandido o império nem um pouco. Aliás, agora havia mais impérios com que lidar.
+Há muito tempo, Graag Gargoon, o grande e ardiloso Goblin King, expandiu seu império até as Terras Cacas num glorioso retorno ao mundo da superfície. Mas, infelizmente, sua ambição extraordinária acabaria sendo sua ruína, porque em apenas uma década o povo que ele tentou trapacear… bem, conseguiu trapaceá-lo melhor. As táticas implacáveis e os ideais capitalistas visionários que fizeram de Gargoon um rei se espalharam pelas Terras Cacas, criando sem querer uma nova onda de magnatas rivais, cada um mais esperto que o outro. E assim nasceu a Era das Masmorras. Falido e arruinado pela concorrência, Gargoon voltou às Subterras sem ter expandido o império nem um pouco. Aliás, agora havia mais impérios com que lidar.
 
 Então o grande Graag Gargoon viveu seus últimos dias no Castle Gargoon governando New Delve City, mas nunca mais foi o mesmo. E o nome da família nunca mais teve o mesmo poder nem a mesma influência dos velhos tempos.
 
@@ -208,7 +208,7 @@ Então o grande Graag Gargoon viveu seus últimos dias no Castle Gargoon governa
 
 ### Missões
 
-- **The Culture Clash (Hijinks):** nos últimos anos houve uma chegada em massa de vários povos, tanto da superfície quanto das regiões mais profundas das Underlands, que agora se instalam nas Under Mucklands e em New Delve City. Moledwerps, spithra, flitterfolk, centipeople e até skash, para citar alguns. A Royal House of Complaint Management anda inundada de reclamações de todo tipo de povo da cidade, até de goblins que não estão acostumados a viver em cidades diversas como Bogtown e afins. Com o Rei doente e Lord Tymids sempre no seu pé, Beatrix precisa de ajuda para mediar todas essas reclamações. Vocês têm permissão dela para trabalhar com a Royal Municipality, responsável por apresentar aos Gargoons as políticas a ratificar. Ela paga Moedas de Prata por reclamação resolvida.
+- **The Culture Clash (Hijinks):** nos últimos anos houve uma chegada em massa de vários povos, tanto da superfície quanto das regiões mais profundas das Subterras, que agora se instalam nas Under Mucklands e em New Delve City. Moledwerps, spithra, flitterfolk, centipeople e até skash, para citar alguns. A Royal House of Complaint Management anda inundada de reclamações de todo tipo de povo da cidade, até de goblins que não estão acostumados a viver em cidades diversas como Bogtown e afins. Com o Rei doente e Lord Tymids sempre no seu pé, Beatrix precisa de ajuda para mediar todas essas reclamações. Vocês têm permissão dela para trabalhar com a Royal Municipality, responsável por apresentar aos Gargoons as políticas a ratificar. Ela paga Moedas de Prata por reclamação resolvida.
   - A Royal Municipality é um conselho chefiado por Lord Tymids, cheio de legisladores arrogantes e funcionários públicos leais aos Gargoons. Eles enrolam para decidir qualquer coisa.
   - Cada um dos povos abaixo tem uma associação de cidadãos preocupados que enviou a reclamação.
     - **Moledwerps:** as luzes da cidade são fortes demais e ficam acesas a noite toda, o que faz mal aos olhos sensíveis dos moledwerps. Deveria haver regras sobre o brilho e a duração.
@@ -216,8 +216,8 @@ Então o grande Graag Gargoon viveu seus últimos dias no Castle Gargoon governa
     - **Spithras:** os cidadãos parecem confundir os spithras com monstros e tratá-los como se fossem a peste.
     - **Centipeople:** a moradia é cara demais, e o centipessoa médio não consegue pagar um apartamento grande o bastante nem para caber dois centipessoas.
     - **Skash:** os goblins são muito grosseiros com os skash, e vice-versa: um conflito que vem de cem anos atrás, quando os goblins invadiram o lar ancestral secreto dos skash. Houve muitas brigas e disputas públicas recentes entre os dois lados.
-    - **Welkins:** voar é proibido em New Delve City por causa de uma guerra de espionagem corporativa com sputter-drones shrym, mas às vezes os welkins precisam esticar as asas.
-    - **Whalens:** pedem que mais aquedutos sejam construídos na cidade, ou pelo menos uma piscina pública.
+    - **Alígeros:** voar é proibido em New Delve City por causa de uma guerra de espionagem corporativa com sputter-drones muçaro, mas às vezes os alígeros precisam esticar as asas.
+    - **Balenos:** pedem que mais aquedutos sejam construídos na cidade, ou pelo menos uma piscina pública.
     - **Pale folk:** eles nem são considerados cidadãos, embora um monte deles viva na cidade.
     - **Goblins:** há reclamações demais de outros povos que simplesmente não entendem a cultura goblin!
 - **The Heir Transparent (Derring-Do):** Lord Tymids está preocupado com a família real. Principalmente porque, desde que o King Graam nomeou a filha Beatrix como a nova Rainha, a cidade viu uma onda de violência e catástrofes, e não só por causa daqueles Court Jesters malditos! Na verdade (e ele não ousa dizer isso em público), ele acredita que pode haver algo muito errado com Beatrix Gargoon. Lord Tymids não tem certeza, mas quer manter as mãos limpas, então procura investigadores de fora para descobrir se seus piores medos são verdade: se Beatrix está amaldiçoada. Descubram a verdade e vocês serão generosamente recompensados com Moedas Antigas.
@@ -229,4 +229,4 @@ Então o grande Graag Gargoon viveu seus últimos dias no Castle Gargoon governa
   - **King Graam:** falar com ele é difícil, porque ele é esquecido e precisa ser lembrado de quem são a filha e o filho, algo que parte o coração do resto do povo do Castle Gargoon.
   - **Braag Gargoon:** ele admite que não tem certeza se Beatrix está à altura do cargo. Odeia dizer isso também, porque ele não quer o cargo. Teste de Percepção: ele não está dizendo a verdade.
   - Seguir Braag pela cidade revela que ele tem negócios com os Court Jesters: vai de estação em estação de bonde, todo amiguinho de vários deles, até que tenta despistar os PJs. Se for seguido com sucesso até a Gunk Hold Grotto, Braag disfarça: ele está tentando conseguir informações de dentro, e os PJs estão estragando o disfarce dele.
-  - Quando os PJs ficam sozinhos de novo, um boggle chamado Pee Wee the Scamp se aproxima deles (veja a missão The Big Secret, em Rag Bottom).
+  - Quando os PJs ficam sozinhos de novo, um boblin chamado Pee Wee the Scamp se aproxima deles (veja a missão The Big Secret, em Rag Bottom).

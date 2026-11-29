@@ -1,0 +1,149 @@
+{
+ "_id": "UFiNUjgePqyyDTeT",
+ "name": "Cavaleiro Errante: Relacionamentos",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "ysXXLKTjuegMrV85",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Conheci ________ quando o salvei de uma matilha de weorgs famintos, e agora ele se sente em dívida.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!UFiNUjgePqyyDTeT.ysXXLKTjuegMrV85"
+  },
+  {
+   "_id": "63DgXNnyTlfHJplo",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "________ quer ser meu escudeiro, mas não tenho tempo para cuidar de ninguém.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!UFiNUjgePqyyDTeT.63DgXNnyTlfHJplo"
+  },
+  {
+   "_id": "SCVws1SqenTnmJby",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Confio minha vida a ________, e não há nada que eu não faria por ele.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!UFiNUjgePqyyDTeT.SCVws1SqenTnmJby"
+  },
+  {
+   "_id": "LspGAIraIpAtdF5z",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Respeito ________, mas sempre batemos de frente por causa das menores coisas.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!UFiNUjgePqyyDTeT.LspGAIraIpAtdF5z"
+  },
+  {
+   "_id": "NUcMZVGyVqSQMOnP",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Tenho a sensação de que ________ tem intenções escusas e não sei se devo confiar nele.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!UFiNUjgePqyyDTeT.NUcMZVGyVqSQMOnP"
+  },
+  {
+   "_id": "g2k3cyGIzb7yEn39",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "________ é um pouco sabichão, mas nunca me decepcionou.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!UFiNUjgePqyyDTeT.g2k3cyGIzb7yEn39"
+  },
+  {
+   "_id": "a7Q6MIWKonqnpeSG",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "________ e eu já fomos inimigos, mas agora viajamos como companheiros.",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!UFiNUjgePqyyDTeT.a7Q6MIWKonqnpeSG"
+  },
+  {
+   "_id": "blykpzvvts70716X",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Temo que ________ tenha se desviado do caminho correto, então farei o possível para mantê-lo na linha.",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!UFiNUjgePqyyDTeT.blykpzvvts70716X"
+  }
+ ],
+ "formula": "1d8",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "Dqq2Y0ONrrlNcgrX",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!UFiNUjgePqyyDTeT"
+}

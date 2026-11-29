@@ -2,7 +2,7 @@
  "_id": "t6FWgh8qI0KmSm4d",
  "name": "Jury-Rig",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/engrenagem.svg",
  "folder": "Ga7gQwAbVXbwwfv7",
  "system": {
   "description": "<p>Ganhe Proficiência em Mecânica. @SkillCheck[tinker]{Teste de Gambiarra}: Uma vez por sessão, conserte temporariamente um item, máquina ou veículo quebrado sem os Materiais ou o tempo necessários. Dura pelo resto do encontro ou da sessão (a critério do Mestre) e não pode ser remendado de novo até ser consertado direito.</p>",

@@ -30,8 +30,8 @@ adversarios:
       - Irza se junta aos PJs se os objetivos deles combinarem com as motivações dela e eles se mostrarem francos e confiáveis.
       - Irza respeita aliados que têm orgulho de si: que refinam as habilidades de combate, mantêm a aparência limpa e arrumada e, em geral, agem com respeito.
       - Embora não seja careta, ela se leva bem a sério e é difícil arrancar uma risada dela.
-      - Irza tem um fraco por animais e cria laços fácil com Knight-Errants ou qualquer um que tenha um corcel ou bicho de estimação.
-      - Irza tem uma paixão secreta por poesia e se interessa pelas palavras floreadas de um Bard, apesar do bom senso.
+      - Irza tem um fraco por animais e cria laços fácil com Cavaleiros Errantes ou qualquer um que tenha um corcel ou bicho de estimação.
+      - Irza tem uma paixão secreta por poesia e se interessa pelas palavras floreadas de um Bardo, apesar do bom senso.
   - titulo: Habilidades de Aliada
     texto: |
       Se for aliada dos PJs, eles podem usar:
@@ -43,22 +43,22 @@ adversarios:
     texto: |
       Use um destes ganchos para apresentar Irza e suas missões aos PJs.
 
-      - Viajando pelas Mucklands, um imponente cavaleiro felmog a cavalo, de armadura dourada e preta, se aproxima dos PJs na estrada. O cavaleiro tira o elmo de máscara carrancuda e revela uma mulher de olhar determinado e desesperado. Ela viu a habilidade dos PJs e precisa de seus serviços.
+      - Viajando pelas Terras Cacas, um imponente cavaleiro felmog a cavalo, de armadura dourada e preta, se aproxima dos PJs na estrada. O cavaleiro tira o elmo de máscara carrancuda e revela uma mulher de olhar determinado e desesperado. Ela viu a habilidade dos PJs e precisa de seus serviços.
       - Em The Stone, na Used T'be Forest, Irza Kastus se aproxima dos PJs em segredo. Ela explica que não tem nenhum apreço pela Black Candle, que trabalha abertamente com forças malignas, e percebe que o sentimento é mútuo.
   - titulo: "Missão: The Black Lance"
     texto: |
-      O nobre pai de Irza, Lord Orzan Kastus da Iron Sun, foi assassinado na distante Felmog. A busca pelo assassino, e pelo objeto amaldiçoado que aprisiona a alma do pai, a trouxe às Mucklands. Ela tem motivos para acreditar que o culpado pode estar em The Stone, um importante castelo avançado dos Felmog Outriders. Irza quer justiça e destruir o objeto amaldiçoado, mas precisa da ajuda dos PJs para colher informações em The Stone. Teme chamar atenção demais, e seria loucura ir sozinha.
+      O nobre pai de Irza, Lord Orzan Kastus da Iron Sun, foi assassinado na distante Felmog. A busca pelo assassino, e pelo objeto amaldiçoado que aprisiona a alma do pai, a trouxe às Terras Cacas. Ela tem motivos para acreditar que o culpado pode estar em The Stone, um importante castelo avançado dos Felmog Outriders. Irza quer justiça e destruir o objeto amaldiçoado, mas precisa da ajuda dos PJs para colher informações em The Stone. Teme chamar atenção demais, e seria loucura ir sozinha.
 
       - Há muitos boatos sobre a "queda" da House Kastus. Mas, considerando os envolvidos, no começo ninguém admite saber nada. Os PJs precisam de um jeito criativo de fazer os Felmog Outriders falarem: suborno, coação, desafio etc.
       - Os cavaleiros contam, aos sussurros, histórias de fantasma sobre um lich e o "tolo Verro": um tenente da Black Candle chamado Verro matou Lord Orzan Kastus para impressionar o Count Khasadar; Verro tinha uma lança que dava calafrios; Verro vivia olhando por cima do ombro antes de morrer; Verro ouvia vozes nas sombras… claramente havia feitiçaria; Zhal'dir com certeza sabe mais que todo mundo.
-      - A verdade completa é que Orzan Kastus foi assassinado por Verro, que esperava cair nas graças do líder da ordem, Count Khasadar. A jogada poderia ter dado certo, até Khasadar descobrir que a arma de Verro, The Black Lance, tinha sido roubada dos cofres de um lich. Como aliado do Gloom King e seus agentes, Khasadar ordenou a execução de Verro por um ato tão descarado. Então Verro fugiu para as Mucklands.
+      - A verdade completa é que Orzan Kastus foi assassinado por Verro, que esperava cair nas graças do líder da ordem, Count Khasadar. A jogada poderia ter dado certo, até Khasadar descobrir que a arma de Verro, The Black Lance, tinha sido roubada dos cofres de um lich. Como aliado do Gloom King e seus agentes, Khasadar ordenou a execução de Verro por um ato tão descarado. Então Verro fugiu para as Terras Cacas.
       - Exatamente 99 dias depois da morte de Orzan, o lich desprezado se materializou no quarto de Verro em The Stone e o levou num vórtice de escuridão, para nunca mais ser visto. The Black Lance, porém, ficou com Zhal'dir the Sorcerer, que vive em The Stone.
       - Irza fica desanimada ao saber que não pode se vingar de Verro, mas está determinada a falar com Zhal'dir the Sorcerer (é verdade que ele sabe de tudo).
       - Zhal'dir não entrega The Black Lance fácil. Ele a considera um bem precioso e ameaça capturar as almas de Irza e dos PJs se o ameaçarem.
       - **The Black Lance.** Quem a empunha sofre –1 de Tino. Quando um Acerto 9+ derrota um Povo, sua alma fica presa. Cada alma presa concede +1 de Pavor (atualmente +10 de Pavor). Destruir a lança liberta as almas e concede a quem a destruir +1d6 de Coragem permanente.
   - titulo: "Missão: A More Honorable Heritage"
     texto: |
-      Lady Irza espalha a verdade sobre a traição da Black Candle e sua aliança maligna com o Gloom King pelos quatro cantos das Mucklands. Esse discurso irrita a liderança de The Stone, que não tem interesse em cutucar o vespeiro dos cavaleiros rivais da região. Irza não liga: jurou arriscar a vida e a herança honrada para derrotar todos que se aliem ao Gloom King. Ela busca ajuda para tirar a Countess Feoria do poder nas Mucklands e colocar no lugar uma líder felmog mais honrada e justa.
+      Lady Irza espalha a verdade sobre a traição da Black Candle e sua aliança maligna com o Gloom King pelos quatro cantos das Terras Cacas. Esse discurso irrita a liderança de The Stone, que não tem interesse em cutucar o vespeiro dos cavaleiros rivais da região. Irza não liga: jurou arriscar a vida e a herança honrada para derrotar todos que se aliem ao Gloom King. Ela busca ajuda para tirar a Countess Feoria do poder nas Terras Cacas e colocar no lugar uma líder felmog mais honrada e justa.
 
       - Ao espalhar que a Black Candle são demônios que lambem as botas de liches, Irza colocou um alvo nas próprias costas.
       - A Countess Feoria envia FELMOG KNIGHTS (N6-B) para atacar e silenciar Irza e os PJs. No começo de cada sessão, um FELMOG KNIGHT está sempre 1 Hexágono atrás do grupo.
@@ -70,7 +70,7 @@ adversarios:
       - **The Outrider.** Ganhe +1 em Caça ao Tesouro. Os Felmog Outriders tratam o PJ com respeito mesmo quando se enfrentam em Combate.
 
 - nome: Renauld Vurnur-Hooversmoog
-  subtitulo: Rival Dungeoneer (Vilão)
+  subtitulo: Masmorreiro Rival (Vilão)
   tipo: creature
   nivel: "6"
   classes: [C]
@@ -83,7 +83,7 @@ adversarios:
   pavor: 1d8
   acoes: 2
   descricao: |
-    O dungeoneer Renauld Vurnur-Hooversmoog é tão infame quanto elegante. Caçador de tesouros, arqueólogo, ladrão de túmulos e bajulador ao extremo, com escrúpulos tortos como saca-rolhas, Renauld é contratado com frequência pela elite da Era das Masmorras para conseguir riquezas e maravilhas. Conhecido por roubar relíquias como o Feathered Tuft of the Welkin King e a Griffon Saddle of Lionen, Renauld foi adotado pela alta sociedade das Underlands e das Mucklands como uma espécie de herói, apesar dos métodos muitas vezes duvidosos e da mania de trair parceiros e embolsar uma parte por fora.
+    O masmorreiro Renauld Vurnur-Hooversmoog é tão infame quanto elegante. Caçador de tesouros, arqueólogo, ladrão de túmulos e bajulador ao extremo, com escrúpulos tortos como saca-rolhas, Renauld é contratado com frequência pela elite da Era das Masmorras para conseguir riquezas e maravilhas. Conhecido por roubar relíquias como o Feathered Tuft of the Welkin King e a Griffon Saddle of Lionen, Renauld foi adotado pela alta sociedade das Subterras e das Terras Cacas como uma espécie de herói, apesar dos métodos muitas vezes duvidosos e da mania de trair parceiros e embolsar uma parte por fora.
   secoes:
   - titulo: Traços
     texto: Grã-fino, implacável, grosseiro com os capangas, odeia sujeira, sorriso presunçoso, desdenhoso generoso.
@@ -91,9 +91,9 @@ adversarios:
     texto: Conseguir contratos lucrativos com os grandes nomes da Era das Masmorras e usar os recursos deles para bancar suas próprias expedições e aventuras.
   - titulo: Habilidades Únicas
     texto: |
-      Renauld também tem as Habilidades de RIVAL DUNGEONEER.
+      Renauld também tem as Habilidades do Masmorreiro Rival.
 
-      **Dungeon Crew.** Renauld está acompanhado de três RIVAL DUNGEONEERS (N5-Cp), dois WARRIORS (N3-B) e um THIEF (N2-B).
+      **Dungeon Crew.** Renauld está acompanhado de três RIVAL Masmorreiros (N5-Cp), dois WARRIORS (N3-B) e um THIEF (N2-B).
 
       **Spick and Span.** Renauld sempre parece se manter impecável no meio do caos. Ele não pode ser sujo, melecado, coberto de gosma ou ficar ENGOLFADO por nada.
 
@@ -107,7 +107,7 @@ adversarios:
       - **Leilão.** Dizem que um leilão de um River Baron terá uma Relíquia lendária à venda. Seria perigoso se caísse nas mãos erradas. Renauld Vurnur-Hooversmoog vai dar o maior lance se os PJs não encontrarem um jeito de impedi-lo.
   - titulo: "Missão: Delvers in the Dwark"
     texto: |
-      Renauld sabe muito bem que o povo nem sempre aprecia seus métodos, mas foi contratado para uma oportunidade tão espetacular e perigosa que não pretende ir sozinho. A Unassailable Co. descobriu indícios de que uma civilização mítica de escavadores e construtores hiperativos, conhecidos nos contos das Underlands como Little Delvers, pode ser real. Renauld foi contratado para fazer o primeiro contato e quer dividir o pagamento e a fama da descoberta com uma equipe de dungeoneers de primeira para cumprir a missão.
+      Renauld sabe muito bem que o povo nem sempre aprecia seus métodos, mas foi contratado para uma oportunidade tão espetacular e perigosa que não pretende ir sozinho. A Unassailable Co. descobriu indícios de que uma civilização mítica de escavadores e construtores hiperativos, conhecidos nos contos das Subterras como Little Delvers, pode ser real. Renauld foi contratado para fazer o primeiro contato e quer dividir o pagamento e a fama da descoberta com uma equipe de masmorreiros de primeira para cumprir a missão.
 
       - Os Little Delvers são reais. São construtos mágicos de pedra criados por anões antigos para cavar túneis gigantescos e ajudar a construir enormes estruturas subterrâneas.
       - A Unassailable Co. contratou Renauld para enganar os Little Delvers e colocá-los a seu serviço, o que sem dúvida jogaria a empresa acima da Subterranean Pits and Lairs, LLC como principal empreiteira de túneis de Eem.
@@ -119,15 +119,15 @@ adversarios:
       - A City of Gold fica no Dwark, no Hexágono 50.33, mas só é acessível pelos Little Delvers. Mas, se os Little Delvers pararem de trabalhar no túnel, os terremotos aumentam aos poucos, com risco de uma erupção catastrófica (chance de 1 em 12, que aumenta em 1 a cada Turno de Viagem).
       - A City of Gold é realmente de tirar o fôlego, e os PJs podem levar quantas bolsas de Moedas de Ouro couberem no Inventário.
       - Renauld está mais preparado para extrair o ouro, com equipamento da Unassailable Co. para transportá-lo. Se for deixado à vontade, sai rico como um rei, desde que não haja uma erupção enorme.
-      - Se houver uma erupção, tudo no Dwark fica coberto de chumbo derretido (menos a mágica Abyssium Fortress), e uma explosão destrutiva atravessa as Underlands.
+      - Se houver uma erupção, tudo no Dwark fica coberto de chumbo derretido (menos a mágica Abyssium Fortress), e uma explosão destrutiva atravessa as Subterras.
   - titulo: "Missão: The Magic Quill"
     texto: |
-      Enquanto vocês acampam, um boggart aflito chamado Garnold tropeça até a luz da fogueira, desesperado para que vocês escondam um pacote com uma pena de escrever relativamente comum. Ele explica que bandidos estão atrás dela (muitos bandidos) e que ele é um homem morto sem ajuda.
+      Enquanto vocês acampam, um pantaneiro aflito chamado Garnold tropeça até a luz da fogueira, desesperado para que vocês escondam um pacote com uma pena de escrever relativamente comum. Ele explica que bandidos estão atrás dela (muitos bandidos) e que ele é um homem morto sem ajuda.
 
       - Os "bandidos" são na verdade mercenários contratados por Renauld Vurnur-Hooversmoog para pegar a pena. Uma horda de MERCENARIES (12×N6-Cp) confronta os PJs; se os PJs Negociarem com sucesso, os mercenários voltam e acabam perseguindo o grupo até umas ruínas próximas, um LABIRINTO ALEATÓRIO, com os seguintes perigos:
-        1: os MERCENARIES. 2: um FELMOG KNIGHT (N4-B) intrigado com a confusão. 3: uma WITCH (N5-Cm) e seu bobo IMP FAMILIAR (N2-Cp), que também querem a pena. 4: Renauld Vurnur-Hooversmoog.
-      - O boggart sabe que a pena é Mágica, mas esconde isso pelo máximo de tempo possível. Ele precisa levá-la a Todar the Wise, em Bubbletop, o único lugar onde ela estará segura.
-      - Querton's Quill é a companheira senciente do Querton's Spellbook, um diário de mago encantado que pertenceu ao primeiro mago quortle. Fazer perguntas à pena revela conselhos, opiniões e verdades ocultas, e concede +3 em Testes de Conhecimento.
-      - Querton's Quill sabe onde está o Spellbook e tenta convencer os PJs a buscá-lo (numa MASMORRA ALEATÓRIA no Hexágono 37.2 das Mucklands).
+        1: os MERCENARIES. 2: um FELMOG KNIGHT (N4-B) intrigado com a confusão. 3: uma WITCH (N5-Cm) e seu bobo Diabrete FAMILIAR (N2-Cp), que também querem a pena. 4: Renauld Vurnur-Hooversmoog.
+      - O pantaneiro sabe que a pena é Mágica, mas esconde isso pelo máximo de tempo possível. Ele precisa levá-la a Todar the Wise, em Bubbletop, o único lugar onde ela estará segura.
+      - Querton's Quill é a companheira senciente do Querton's Spellbook, um diário de mago encantado que pertenceu ao primeiro mago toruga. Fazer perguntas à pena revela conselhos, opiniões e verdades ocultas, e concede +3 em Testes de Conhecimento.
+      - Querton's Quill sabe onde está o Spellbook e tenta convencer os PJs a buscá-lo (numa MASMORRA ALEATÓRIA no Hexágono 37.2 das Terras Cacas).
       - O Querton's Spellbook tem 20 feitiços aleatórios. Um PJ Wizard pode aprender um dos feitiços como uma Habilidade de Uma vez por sessão.
       - Renauld também quer o Querton's Spellbook e segue os PJs pela terra, chegando a confrontá-los em Bubbletop.

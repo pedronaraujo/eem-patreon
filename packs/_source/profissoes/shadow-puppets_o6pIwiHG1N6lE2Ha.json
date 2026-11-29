@@ -2,7 +2,7 @@
  "_id": "o6pIwiHG1N6lE2Ha",
  "name": "Shadow Puppets",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/fantoche.svg",
  "folder": "4uN6Ipa41IznWWpQ",
  "system": {
   "description": "<p>@SkillCheck[nimbleness]{Teste de Agilidade}: Uma vez por sessão, crie sombras chinesas para enganar quem vê, fazendo-o pensar que são sombras de algo real.</p>",

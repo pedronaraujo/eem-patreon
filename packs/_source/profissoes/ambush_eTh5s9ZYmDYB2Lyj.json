@@ -2,7 +2,7 @@
  "_id": "eTh5s9ZYmDYB2Lyj",
  "name": "Ambush",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/capuz.svg",
  "folder": "1mNxrIhADfWp6Duq",
  "system": {
   "description": "<p>O Bandit sempre ataca primeiro na primeira rodada de Combate. @SkillCheck[sneak]{Teste de Furtividade}: Uma vez por sessão, arme uma emboscada contra alvo(s) desavisado(s). Num Conflito, em um 6+, todo o grupo do Bandit também pode atacar primeiro na primeira rodada de Combate.</p>",

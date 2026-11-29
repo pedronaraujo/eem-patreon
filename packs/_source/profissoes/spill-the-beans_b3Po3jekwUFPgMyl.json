@@ -2,7 +2,7 @@
  "_id": "b3Po3jekwUFPgMyl",
  "name": "Spill the Beans",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/sussurro.svg",
  "folder": "nfMqjfuDGPHmRh5I",
  "system": {
   "description": "<p>Ganhe Vantagem ao tentar fazer um PNJ revelar informações. Teste Social: Uma vez por sessão, num 9+, crie uma informação adicional que o PNJ revela.</p>",

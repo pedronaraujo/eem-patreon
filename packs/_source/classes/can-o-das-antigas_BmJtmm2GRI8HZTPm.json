@@ -1,0 +1,42 @@
+{
+ "_id": "BmJtmm2GRI8HZTPm",
+ "name": "Canção Das Antigas",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/nota_musical.svg",
+ "folder": "6XkEx91gF3is2uMX",
+ "system": {
+  "description": "<p>O cérebro do Bardo é um catálogo de velhas canções e baladas. @SkillCheck[lore]{Teste de Conhecimento}: Invente uma canção antiga e seu assunto, então relacione-a à situação atual para ajudar a resolver um problema ou convencer um PNJ.</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> O Bardo encontra um labirinto sem saber para onde ir.</p><p><strong>Solução do PJ.</strong> — Isso me lembra aquele velho sucesso, Randor e o Labirinto, no qual Dandor Randor navega por um labirinto impossível seguindo os cogumelos!</p></blockquote>",
+  "collapsed": true,
+  "level": 9,
+  "source": "Bardo",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "bard",
+   "nivel": 9,
+   "nome_pt": null,
+   "auto": {
+    "teste": "lore"
+   }
+  }
+ },
+ "sort": 191,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!BmJtmm2GRI8HZTPm"
+}

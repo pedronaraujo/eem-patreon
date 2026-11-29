@@ -37,7 +37,7 @@ Em combate, ela é feroz com a mordida e dois ataques de garra de lagosta, que p
 
 *Fungoose* junta *fun* (diversão) e *goose* (ganso), e soa como *fungus* (fungo).
 
-> *Vocês chegam a uma taverna lotada de fregueses brutos. Uma gansa coberta de cogumelos se aproxima com um engradado de rascal cider. Ela se apresenta como fungoose e só quer festejar.*
+> *Vocês chegam a uma taverna lotada de fregueses brutos. Uma gansa coberta de cogumelos se aproxima com um engradado de sidra de malandro. Ela se apresenta como fungoose e só quer festejar.*
 
 Depois de um tempo juntos, ela se oferece para levar os PJs à próxima área da Pungeon se cada um lamber um cogumelo mágico. Se alguém hesitar, a fungoose faz pressão, e os outros fregueses ficam olhando de cenho franzido. Quem lamber um cogumelo rola na tabela abaixo.
 
@@ -159,7 +159,7 @@ Engraçada ou não, toda piada dirigida a um PJ precisa ser resistida com Brio o
 
 ## 13. Anticores
 
-*Anticore* junta *ant* (formiga) e *manticore* (mantícora). E a toca delas é uma *ant farm* (formigueiro).
+*Anticore* junta *ant* (formiga) e *mantícora* (mantícora). E a toca delas é uma *ant farm* (formigueiro).
 
 > *Vocês entram numa pequena câmara de terra com uma escada de corda pendurada num buraco no teto. Subir é o único caminho, até chegarem a uma antecâmara que leva a um labirinto de túneis. De repente, vocês ouvem um som de coisas correndo e farfalhando e descobrem cinco criaturas se aproximando: anticores! Com cabeça de formiga, corpo de leão e asas translúcidas batendo, as mandíbulas babando estalam de animação. Vocês ouvem um chiado vago de palavras que soam assustadoramente como: "Lanchinho gostoso! Lanchinho delicioso!"*
 

@@ -2,10 +2,10 @@
  "_id": "AFrLRCIcDPkWfJGC",
  "name": "Dung Architect",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/lama.svg",
  "folder": "XaN50MHaO4c5BA97",
  "system": {
-  "description": "<p>Boggles são mestres arquitetos de esterco. Ao acampar numa floresta ou área arborizada, o PJ pode curar [[/r 2d6]] de Coragem após uma noite de descanso.</p>",
+  "description": "<p>Boblins são mestres arquitetos de esterco. Ao acampar numa floresta ou área arborizada, o PJ pode curar [[/r 2d6]] de Coragem após uma noite de descanso.</p>",
   "collapsed": true,
   "source": "Ancestral"
  },

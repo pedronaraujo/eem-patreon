@@ -9,7 +9,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Um dungeoneer cansado da estrada amarra seu rootersnoop na frente da Free Delver's Union Headquarters.",
+   "description": "Um masmorreiro cansado da estrada amarra seu rootersnoop na frente da Free Delver's Union Headquarters.",
    "weight": 1,
    "range": [
     1,
@@ -84,7 +84,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Um grupo de dungeoneers em protesto agita cartazes que dizem: \"Chega de Licenças para o FDU!\"",
+   "description": "Um grupo de masmorreiros em protesto agita cartazes que dizem: \"Chega de Licenças para o FDU!\"",
    "weight": 1,
    "range": [
     6,

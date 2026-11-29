@@ -1,0 +1,42 @@
+{
+ "_id": "y9Z2zvsE7RoFNFOb",
+ "name": "Combate Tático",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/espadas_cruzadas.svg",
+ "folder": "1TJ5tyNVkf7yDrS1",
+ "system": {
+  "description": "<p>Boas táticas de batalha podem elevar um bando desorganizado a um esquadrão bem sincronizado. Uma vez por Combate, escolha um Adversário. Se o Cavaleiro Errante e um aliado estiverem flanqueando aquele Adversário, ambos ganham +1 de Ataque e o alvo não pode Contra-atacar o aliado.</p>",
+  "collapsed": true,
+  "level": 2,
+  "source": "Cavaleiro Errante",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "knight-errant",
+   "nivel": 2,
+   "nome_pt": null,
+   "auto": {
+    "uso": "combate"
+   }
+  }
+ },
+ "sort": 120,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!y9Z2zvsE7RoFNFOb"
+}

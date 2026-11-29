@@ -2,7 +2,7 @@
  "_id": "22nDgoZJXh0TFpxX",
  "name": "Compulsive Eater",
  "type": "quirk",
- "img": "systems/land-of-eem-rpg/assets/tokens/quirk.webp",
+ "img": "modules/eem-patreon/assets/icones/comida.svg",
  "folder": "BJbit7oeg1xhksiQ",
  "system": {
   "description": "<p>Todo dia, o PJ precisa fazer um @SkillCheck[mettle]{Teste de Brio}. Num 5–, precisa comer um item próximo, de preferência uma peça de tecnologia.</p>",

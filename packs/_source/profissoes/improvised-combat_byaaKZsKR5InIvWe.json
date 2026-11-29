@@ -2,7 +2,7 @@
  "_id": "byaaKZsKR5InIvWe",
  "name": "Improvised Combat",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/espadas_cruzadas.svg",
  "folder": "agqTkixz91ubDKrG",
  "system": {
   "description": "<p>O Brawler nunca rola Desvantagem no Pavor ao atacar desarmado ou com objetos que não são armas. @SkillCheck[perception]{Teste de Percepção}: Uma vez por Conflito, invente um objeto ou característica do campo de batalha.</p>",

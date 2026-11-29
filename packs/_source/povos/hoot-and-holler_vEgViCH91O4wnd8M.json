@@ -2,7 +2,7 @@
  "_id": "vEgViCH91O4wnd8M",
  "name": "Hoot and Holler",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/coruja.svg",
  "folder": "csRhr8bC4GZclmt9",
  "system": {
   "description": "<p>A cada sessão, ganhe Vantagem para Amansar um bicho.</p>",

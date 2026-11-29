@@ -2,7 +2,7 @@
  "_id": "GrPhey4HiGQtXHZc",
  "name": "Digger",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/pa.svg",
  "folder": "uKoC0tOMmBGKPzSt",
  "system": {
   "description": "<p>@SkillCheck[athletics]{Teste de Atletismo}: Cave rapidamente um buraco ou túnel na terra.</p>",

@@ -2,7 +2,7 @@
  "_id": "ViKa62Zhjm2CrQmH",
  "name": "Beacon of Hope",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/sol.svg",
  "folder": "chtIeKLAsfI5UOGu",
  "system": {
   "description": "<p>@SkillCheck[inspire]{Teste de Inspirar}: Uma vez por sessão, em um 6+, cure um aliado em [[/r 1d10]] de Coragem ou cure APAVORADO, ENFRAQUECIDO ou ENFEITIÇADO de um aliado. Além disso, o Unicorn não pode ficar Enfeitiçado. Mortos-vivos e Adversários malignos sofrem –1 de Pavor em Longa distância do Unicorn, e o Unicorn causa +1 de Pavor contra esses inimigos.</p>",

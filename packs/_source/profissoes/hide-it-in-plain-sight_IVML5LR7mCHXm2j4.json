@@ -2,7 +2,7 @@
  "_id": "IVML5LR7mCHXm2j4",
  "name": "Hide It in Plain Sight",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/olho.svg",
  "folder": "76vwijGQjlfiAVtS",
  "system": {
   "description": "<p>@SkillCheck[sneak]{Teste de Furtividade}: Uma vez por sessão, esconda algo da vista, mesmo que pareça impossível: uma pessoa, um grupo de pessoas (exceto o Smuggler), um objeto grande, muitos objetos etc.</p>",

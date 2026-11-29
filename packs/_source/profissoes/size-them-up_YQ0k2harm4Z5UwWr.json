@@ -2,7 +2,7 @@
  "_id": "YQ0k2harm4Z5UwWr",
  "name": "Size Them Up",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/olho.svg",
  "folder": "kpqCHfUW5U6lOMEC",
  "system": {
   "description": "<p>Com base no tamanho, forma e senso de moda de um Adversário, o Tailor sempre sabe se ele é Capanga, Bruto ou Campeão e quanta Coragem tem. Uma vez por Combate, cause [[/r 1d6]] de Pavor a um alvo que foi “medido”.</p>",

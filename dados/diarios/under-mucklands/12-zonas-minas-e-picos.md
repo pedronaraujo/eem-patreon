@@ -2,7 +2,7 @@
 
 ## Coalvein
 
-A maior mina de carvão das Underlands. Essa extensão de cavernas ocas foi quase toda escavada pela Subterranean Pits and Lairs LLC e pela Krog and Sons, Inc. Mas desde que as empresas de dungeoneering abandonaram o lugar, novos moradores se mudaram para lá. Acredita-se que uma sociedade de {{Morglog|morglogs}} se instalou ali, construindo enormes edifícios de ossos. O povo teme esse lugar e faz o possível para não se demorar.
+A maior mina de carvão das Subterras. Essa extensão de cavernas ocas foi quase toda escavada pela Subterranean Pits and Lairs LLC e pela Krog and Sons, Inc. Mas desde que as empresas de dungeoneering abandonaram o lugar, novos moradores se mudaram para lá. Acredita-se que uma sociedade de {{Morglog|morglogs}} se instalou ali, construindo enormes edifícios de ossos. O povo teme esse lugar e faz o possível para não se demorar.
 
 **Modificadores:** –1 nos Testes de Viagem; +1 no Intruso Errante.
 
@@ -26,20 +26,20 @@ A maior mina de carvão das Underlands. Essa extensão de cavernas ocas foi quas
 - Viajantes costumam sumir sem deixar rastro em Coalvein.
 - Há uma fortuna em maquinário abandonado espalhado por Coalvein.
 - Estruturas enormes feitas de ossos foram vistas nos cantos mais escuros de Coalvein.
-- Ettins dos Mucklands estão migrando para Coalvein e arrumando confusão com a população de morglogs.
+- Ettins das Terras Cacas estão migrando para Coalvein e arrumando confusão com a população de morglogs.
 
 ### Personagens
 
-- **Molly Muldooch:** uma paleontóloga boggart de New Delve City. Molly acredita que os morglogs podem ser a chave para estudar os esqueletos das criaturas mais raras e inacessíveis das Underlands. Ela anda com um par de guardas dweorgs chamados Myka e Doon.
+- **Molly Muldooch:** uma paleontóloga pantaneira de New Delve City. Molly acredita que os morglogs podem ser a chave para estudar os esqueletos das criaturas mais raras e inacessíveis das Subterras. Ela anda com um par de guardas dweorgs chamados Myka e Doon.
   - *Traços:* muito acadêmica, quase sem senso de humor, se encanta com músculos.
-  - *Motivação:* achar espécimes raros de ossos e descobrir mais sobre as Underlands antigas.
-- **Rorak:** um ettin recém-chegado. Rorak e seus comparsas vieram de Ettin Horn, nos Mucklands, mas foram expulsos depois de uma tentativa fracassada de derrubar o rei do morro. Rorak acha que, se expulsar os morglogs, o chefe dele, Thrakka, com certeza o fará seu ettin de confiança.
+  - *Motivação:* achar espécimes raros de ossos e descobrir mais sobre as Subterras antigas.
+- **Rorak:** um ettin recém-chegado. Rorak e seus comparsas vieram de Ettin Horn, nas Terras Cacas, mas foram expulsos depois de uma tentativa fracassada de derrubar o rei do morro. Rorak acha que, se expulsar os morglogs, o chefe dele, Thrakka, com certeza o fará seu ettin de confiança.
   - *Traços:* ignóbil, ambicioso, ri de piada grosseira.
   - *Motivação:* virar o braço direito do chefe e, um dia, tomar o clã.
 
 ### Missões
 
-- **The Bone Warren (Doom & Gloom):** Molly Muldooch procura um espécime perfeito de osso para a pesquisa. Como os morglogs constroem seus covis com ossos coletados de toda parte das Underlands, ela acha que pode haver achados incríveis lá dentro. Mas isso exigiria entrar de fato nos covis de ossos dos morglogs de Coalvein. Mesmo com os guardas dweorgs, seria muito perigoso. Conduzam a expedição de Molly ao covil de ossos e com certeza haverá tesouros lá dentro, todos de vocês!
+- **The Bone Warren (Doom & Gloom):** Molly Muldooch procura um espécime perfeito de osso para a pesquisa. Como os morglogs constroem seus covis com ossos coletados de toda parte das Subterras, ela acha que pode haver achados incríveis lá dentro. Mas isso exigiria entrar de fato nos covis de ossos dos morglogs de Coalvein. Mesmo com os guardas dweorgs, seria muito perigoso. Conduzam a expedição de Molly ao covil de ossos e com certeza haverá tesouros lá dentro, todos de vocês!
   - Molly quer o máximo possível de espécimes raros. Se os PJs revistarem uma área do Bone Warren, rolam na Tabela de Ossos o número de vezes que a masmorra indicar.
 - **Ettins Vs. Morglogs (Derring-Do):** Rorak, o ettin, procura ajuda para fazer o reconhecimento do Bone Warren. Ettins, em geral, odeiam morglogs, como odeiam quase todas as outras criaturas. Na verdade, Rorak normalmente odiaria vocês e ia querer devorá-los, mas parece que vocês podem ser úteis. Rorak está numa missão inventada por ele mesmo: matar o chefe dos morglogs e expulsar todos de Coalvein. Ele tem quase certeza de que isso o deixaria bem com o próprio chefe, Thrakka, que é dificílimo de agradar. Vocês ajudam?
   - Thrakka só se impressiona se o King Draglag for morto ou se o Bone Warren inteiro for destruído. Qualquer coisa menos que isso, e Thrakka trata Rorak muito mal e o humilha na frente dos PJs. Isso faz Rorak querer se juntar aos PJs.
@@ -145,7 +145,7 @@ Um buraco escuro e úmido cheio de tesouros cintilantes e ossos estranhos.
 
 ## Copperdust Mines
 
-Um veio de cobre sob as Dustwall Mountains, descoberto só no último ano e agora muito disputado. A Subterranean Pits and Lairs, a Krog and Sons, a Unassailable Co. e, para surpresa de todos, uma empresa iniciante de dungeoneering chamada Hammer and Claw Company estão numa corrida para tomar o máximo de concessões. Hoje em dia, cobre puro vale muito por causa do seu uso na tecnologia shrym (as Moedas de Cobre são só revestidas de cobre).
+Um veio de cobre sob as Dustwall Mountains, descoberto só no último ano e agora muito disputado. A Subterranean Pits and Lairs, a Krog and Sons, a Unassailable Co. e, para surpresa de todos, uma empresa iniciante de dungeoneering chamada Hammer and Claw Company estão numa corrida para tomar o máximo de concessões. Hoje em dia, cobre puro vale muito por causa do seu uso na tecnologia muçara (as Moedas de Cobre são só revestidas de cobre).
 
 **Modificadores:** –1 nos Testes de Viagem; +2 no Intruso Errante.
 
@@ -153,18 +153,18 @@ Um veio de cobre sob as Dustwall Mountains, descoberto só no último ano e agor
 - Ladrões
 - Tommyknacker
 - Dweorgs
-- {{Rival Dungeoneer|Dungeoneers rivais}}
+- {{Masmorreiro Rival|Masmorreiros rivais}}
 - Gângsteres
 - Bandidos
 :::
 
 ### O Que Há Lá
 
-- **Contested Claims:** conflitos e escaramuças entre empresas por concessões de mineração estouram quase todo dia. Tentar Coletar Materiais é arriscado: Reviravoltas e Falhas fazem {{Rival Dungeoneer|dungeoneers rivais}} atacarem. Um Sucesso acha Minério de Cobre, que tem as propriedades da Liga Goblin e da Folha de Bronze Bogril (veja o Livro Básico).
+- **Contested Claims:** conflitos e escaramuças entre empresas por concessões de mineração estouram quase todo dia. Tentar Coletar Materiais é arriscado: Reviravoltas e Falhas fazem {{Masmorreiro Rival|masmorreiros rivais}} atacarem. Um Sucesso acha Minério de Cobre, que tem as propriedades da Liga Goblin e da Folha de Bronze de Bogrílio (veja o Livro Básico).
 
 ### Boatos
 
-- A Hammer and Claw Company está contratando dungeoneers.
+- A Hammer and Claw Company está contratando masmorreiros.
 - A Hammer and Claw quer se firmar no mundo do dungeoneering e está começando por tomar as Copperdust Mines.
 - É guerra total nas Copperdust Mines.
 
@@ -173,7 +173,7 @@ Um veio de cobre sob as Dustwall Mountains, descoberto só no último ano e agor
 - **Golchuck Groundhouse:** cofundador da Hammer and Claw, Golchuck é um moledwerp espalhafatoso que odeia ser intimidado e ouvir o que não pode fazer. Ele e Ertha saíram das profundezas do Abyss cavando com umas ferramentas simples e um sonho, e agora estão decididos a fazer nome.
   - *Traços:* ambicioso, expansivo, torce os bigodes.
   - *Motivação:* Golchuck tem um grande plano de cinco anos que vai obrigar todo mundo a rebatizar os Três Grandes de "Os Quatro Grandes".
-- **Eartha Mudvein:** a outra cofundadora da Hammer and Claw. Eartha é maior e mais forte que a maioria dos moledwerps. Com as garras, ela cava mais rápido que qualquer dungeoneer com picareta e pá. Eartha liga menos para a política do dungeoneering e mais para o trabalho pesado.
+- **Eartha Mudvein:** a outra cofundadora da Hammer and Claw. Eartha é maior e mais forte que a maioria dos moledwerps. Com as garras, ela cava mais rápido que qualquer masmorreiro com picareta e pá. Eartha liga menos para a política do dungeoneering e mais para o trabalho pesado.
   - *Traços:* enorme, sarcástica, ri dos fracotes.
   - *Motivação:* fazer as coisas acontecerem.
 
@@ -185,7 +185,7 @@ Um veio de cobre sob as Dustwall Mountains, descoberto só no último ano e agor
     - A Krog & Sons tem menos gente e menos minas, mas revida com mais força, com sabotagem sem trégua.
     - A Unassailable Co. tem segurança altíssima, mas no fim quase tudo é automatizado: sputter-guards e drones-torreta. Até a maior parte da força de trabalho são sputter-miners, então ela pode não revidar se a mina for derrotada e tomada.
   - Se os PJs tomarem 3 minas de qualquer combinação de empresas, a Hammer and Claw fica satisfeita e ganha a vantagem nas Copperdust Mines.
-- **Copper Robbers (Hijinks):** uma multidão de ladrões se infiltrou nas Copperdust Mines, querendo roubar minério para vender aos fabricantes shrym e lucrar alto. Até uma guilda de ladrões shrym chamada Wily Tilers entrou na jogada. Mas também estão lá os de sempre, como os Tricky Toes, os Sootfingers e os Black Nails. Golchuck Groundhouse quer que vocês blindem as minas da Hammer and Claw contra ladrões: armem armadilhas, defesas, guardas, o que funcionar. E depois espantem os ladrões de uma vez por todas!
+- **Copper Robbers (Hijinks):** uma multidão de ladrões se infiltrou nas Copperdust Mines, querendo roubar minério para vender aos fabricantes muçaro e lucrar alto. Até uma guilda de ladrões muçaro chamada Wily Tilers entrou na jogada. Mas também estão lá os de sempre, como os Tricky Toes, os Sootfingers e os Black Nails. Golchuck Groundhouse quer que vocês blindem as minas da Hammer and Claw contra ladrões: armem armadilhas, defesas, guardas, o que funcionar. E depois espantem os ladrões de uma vez por todas!
   - Os ladrões atacam todos na primeira noite depois que os PJs são contratados. Há quatro pontos de entrada nas minas da Hammer and Claw, grandes o bastante para que os PJs não consigam cobrir tudo juntos. Eles vão ter que se separar ou bolar outro plano.
   - As gangues entram por entradas diferentes, e cada uma tem seus pontos fortes. Faça Testes de cada gangue contra os obstáculos dos PJs, isto é, se os PJs não estiverem lá para impedi-las diretamente.
     - **The Wily Tilers** (+1 nos Testes de Perícia). Têm Vantagem para desarmar armadilhas.
@@ -247,7 +247,7 @@ Um dos túneis mais antigos e longos dos Under Mucklands, a Great Goblin Turnpik
 - Ladrões
 - Bandidos
 - Dweorgs
-- {{Rival Dungeoneer|Dungeoneers rivais}}
+- {{Masmorreiro Rival|Masmorreiros rivais}}
 - Gângsteres
 - Troll
 :::
@@ -275,15 +275,15 @@ As minas conhecidas como Greyglitter Valley foram construídas por dweorgs sécu
 - Tommyknacker
 - {{Wailing Woe|Wailing Woes}}
 - Dweorgs
-- {{Rival Dungeoneer|Dungeoneers rivais}}
+- {{Masmorreiro Rival|Masmorreiros rivais}}
 - {{Winky Spoiler|Winky spoilers}}
 :::
 
 ### O Que Há Lá
 
-- **The Greyglitter Mines:** espalhadas por todo o Greyglitter Valley há minas, muitas construídas originalmente por dweorgs, mas a maioria hoje construída pela Subterranean Pits and Lairs LLC. A maioria dos dungeoneers considera as minas dweorgs assombradas, e não está de todo errada: há bolsões de gás woe-shadow por todas as minas. E não por coincidência, mineradores da SPL têm desaparecido.
-  - Ao Coletar Materiais, um Sucesso também rende Minério Greyglitter, mas Falhas e Reviravoltas trazem {{Wailing Woe|wailing woes}} ou {{Rival Dungeoneer|dungeoneers rivais}}.
-- **Gravelhide the Gwarglebeast:** apesar de muitas tentativas, nenhuma equipe de dungeoneers jamais matou Gravelhide (N10-Cm), que, pelo que todos dizem, deve ter centenas e centenas de anos. O monstro está num ciclo de vigília e está com muita fome e mau humor.
+- **The Greyglitter Mines:** espalhadas por todo o Greyglitter Valley há minas, muitas construídas originalmente por dweorgs, mas a maioria hoje construída pela Subterranean Pits and Lairs LLC. A maioria dos masmorreiros considera as minas dweorgs assombradas, e não está de todo errada: há bolsões de gás woe-shadow por todas as minas. E não por coincidência, mineradores da SPL têm desaparecido.
+  - Ao Coletar Materiais, um Sucesso também rende Minério Greyglitter, mas Falhas e Reviravoltas trazem {{Wailing Woe|wailing woes}} ou {{Masmorreiro Rival|masmorreiros rivais}}.
+- **Gravelhide the Gwarglebeast:** apesar de muitas tentativas, nenhuma equipe de masmorreiros jamais matou Gravelhide (N10-Cm), que, pelo que todos dizem, deve ter centenas e centenas de anos. O monstro está num ciclo de vigília e está com muita fome e mau humor.
 
 ### Boatos
 
@@ -293,7 +293,7 @@ As minas conhecidas como Greyglitter Valley foram construídas por dweorgs sécu
 
 ### Personagens
 
-- **Taskmaster Rugg Chalnee:** um capataz centiperson que nunca imaginou ser mandado para as Underlands. Chalnee herdou o cargo depois que o antigo desapareceu. Essa devia ter sido a primeira pista para não aceitar a promoção. Agora ele fica na barraca mastigando palitos furiosamente e olhando os números do orçamento, que dispararam.
+- **Taskmaster Rugg Chalnee:** um capataz centiperson que nunca imaginou ser mandado para as Subterras. Chalnee herdou o cargo depois que o antigo desapareceu. Essa devia ter sido a primeira pista para não aceitar a promoção. Agora ele fica na barraca mastigando palitos furiosamente e olhando os números do orçamento, que dispararam.
   - *Traços:* assustado, no limite, mastiga um palito.
   - *Motivação:* impedir que a operação desmorone sob o comando dele.
 
@@ -309,4 +309,4 @@ As minas conhecidas como Greyglitter Valley foram construídas por dweorgs sécu
   - Como são Rastejantes, os PJs vão precisar de um jeito criativo de exterminá-los ou tirá-los das minas. Há três grupos de winky spoilers nas minas, e os PJs vão ter que adivinhar o que tentar salvar primeiro.
     - O primeiro grupo está roendo um veio de greyglitter. É a opção mais valiosa: duas bolsas de Moedas de Ouro se salvo primeiro, Moedas de Cobre se não.
     - O segundo grupo está devorando equipamento de mineração: Moedas de Prata se salvo primeiro, e o equipamento é destruído se não.
-    - O terceiro está devorando um veículo perfurador shrym cave-eater: Moedas de Ouro se salvo primeiro, Moedas de Prata se não.
+    - O terceiro está devorando um veículo perfurador muçaro cave-eater: Moedas de Ouro se salvo primeiro, Moedas de Prata se não.

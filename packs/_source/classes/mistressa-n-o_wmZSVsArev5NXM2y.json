@@ -1,0 +1,43 @@
+{
+ "_id": "wmZSVsArev5NXM2y",
+ "name": "Mistressa Não",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/grito.svg",
+ "folder": "vanX67BxaHSzU3Sh",
+ "system": {
+  "description": "<p>O Malandro sabe como irritar profundamente as pessoas. @SkillCheck[intimidate]{Teste de Intimidação}: Uma vez por sessão, fora de Conflito, faça uma careta feia ou algo nojento para espantar ou irritar múltiplos Capangas, um Bruto ou um Campeão.</p>",
+  "collapsed": true,
+  "level": 2,
+  "source": "Malandro",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "rascal",
+   "nivel": 2,
+   "nome_pt": null,
+   "auto": {
+    "uso": "sessao",
+    "teste": "intimidate"
+   }
+  }
+ },
+ "sort": 121,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!wmZSVsArev5NXM2y"
+}

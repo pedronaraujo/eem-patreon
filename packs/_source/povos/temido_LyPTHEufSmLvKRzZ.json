@@ -1,0 +1,36 @@
+{
+ "_id": "LyPTHEufSmLvKRzZ",
+ "name": "Temido",
+ "type": "quirk",
+ "img": "modules/eem-patreon/assets/icones/medo.svg",
+ "folder": "F00mPsyghcV1gVxQ",
+ "system": {
+  "description": "<p>O povo simples frequentemente teme e não gosta de esqueletos. Esqueletos têm Deficiência em Causar Boas Impressões.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "peculiaridade",
+   "povo": "skeletons",
+   "nome_pt": null
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!LyPTHEufSmLvKRzZ"
+}

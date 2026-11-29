@@ -2,7 +2,7 @@
  "_id": "MAaA2LcoSL5z6ZOP",
  "name": "Drowsy Dust",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/sono.svg",
  "folder": "DcoSa30BMPCzB8L1",
  "system": {
   "description": "<p>@SkillCheck[vitality]{Teste de Vitalidade}: Uma vez por sessão, fora de Conflito, faça um Capanga dormir Inconsciente.</p>",

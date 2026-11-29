@@ -2,7 +2,7 @@
  "_id": "CwKgzppYVdQRruqL",
  "name": "We're the Exterminators",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/vassoura_limpeza.svg",
  "folder": "0eegSlyo4i9XdN8H",
  "system": {
   "description": "<p>@SkillCheck[charm]{Teste de Charme}: Uma vez por sessão, convença um PNJ a permitir acesso a uma área.</p>",

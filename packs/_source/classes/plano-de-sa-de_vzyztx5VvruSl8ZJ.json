@@ -1,0 +1,43 @@
+{
+ "_id": "vzyztx5VvruSl8ZJ",
+ "name": "Plano De Saúde",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/bandagem.svg",
+ "folder": "0yxRtP7naZDELFu6",
+ "system": {
+  "description": "<p>Parabéns! O Masmorreiro agora pode pagar um plano de saúde! @SkillCheck[vitality]{Teste de Vitalidade}: A cada sessão, se o Masmorreiro for Derrotado: 1–2 Derrotado normalmente. 3–5 Derrotado, mas não Ferido. 6–8 Não é Derrotado e mantém 1 de Coragem. 9+ Não é Derrotado e recupera [[/r 1d12]] + Nível de Coragem.</p>",
+  "collapsed": true,
+  "level": 9,
+  "source": "Masmorreiro",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "dungeoneer",
+   "nivel": 9,
+   "nome_pt": null,
+   "auto": {
+    "uso": "cada_sessao",
+    "teste": "vitality"
+   }
+  }
+ },
+ "sort": 191,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!vzyztx5VvruSl8ZJ"
+}

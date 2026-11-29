@@ -1,0 +1,42 @@
+{
+ "_id": "hIyTydgVxp2bKqOd",
+ "name": "Golpe Varredor",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/espada.svg",
+ "folder": "1TJ5tyNVkf7yDrS1",
+ "system": {
+  "description": "<p>Ataque com um redemoinho de golpes. Uma vez por Combate, ataque [[/r 1d4+1]] alvos em Curta e Média distância (uma rolagem de Ataque contra múltiplas Defesas). Em um 6 a 8, os alvos ainda podem Contra-atacar.</p>",
+  "collapsed": true,
+  "level": 5,
+  "source": "Cavaleiro Errante",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "knight-errant",
+   "nivel": 5,
+   "nome_pt": null,
+   "auto": {
+    "uso": "combate"
+   }
+  }
+ },
+ "sort": 151,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!hIyTydgVxp2bKqOd"
+}

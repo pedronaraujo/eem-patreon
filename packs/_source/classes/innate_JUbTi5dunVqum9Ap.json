@@ -2,10 +2,10 @@
  "_id": "JUbTi5dunVqum9Ap",
  "name": "Innate",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/casa.svg",
  "folder": "ThPTuahMUQwRm3VR",
  "system": {
-  "description": "<p><em>Choose an Origin</em></p><p>O Wizard descobriu sua habilidade mágica inteiramente por conta própria. Role 2 palavras rúnicas Iniciais. Você pode rerrolar uma palavra rúnica a cada Nível.</p>",
+  "description": "<p><em>Escolha uma Origem</em></p><p>O Wizard descobriu sua habilidade mágica inteiramente por conta própria. Role 2 palavras rúnicas Iniciais. Você pode rerrolar uma palavra rúnica a cada Nível.</p>",
   "collapsed": true,
   "source": "Wizard"
  },
@@ -14,7 +14,7 @@
   "eem-patreon": {
    "tipo": "beneficio",
    "classe": "wizard",
-   "grupo": "Choose an Origin",
+   "grupo": "Escolha uma Origem",
    "auto": {
     "runas": "inicial_extra2"
    }

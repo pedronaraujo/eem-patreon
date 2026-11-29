@@ -2,7 +2,7 @@
  "_id": "gpQGhylK0mSc5g1c",
  "name": "Tracking",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/mapa.svg",
  "folder": "5rWXwYKedb1UpuXb",
  "system": {
   "description": "<p>@SkillCheck[search]{Teste de Busca}: O Hunter pode tentar rastrear um alvo não importa quanto tempo tenha passado. Vários Testes podem ser necessários em longas distâncias.</p>",

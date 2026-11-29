@@ -2,7 +2,7 @@
  "_id": "eu5sYDc1tksiN3eD",
  "name": "Buckle Some Swash",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/espadas_cruzadas.svg",
  "folder": "BQkUpVd6Zg0RwAa9",
  "system": {
   "description": "<p>@SkillCheck[athletics]{Teste de Atletismo}: Uma vez por sessão, faça uma acrobacia atlética, como se balançar numa corda convenientemente posicionada ou saltar de um ponto alto etc. Isso dá ao Pirate Velocidade 2, liberta-o de estar Enredado ou Engolfado e concede Vantagem numa ação ou Ataque seguinte.</p>",

@@ -2,7 +2,7 @@
  "_id": "2dpnZkzwPfs9d4FD",
  "name": "Scroll Collection",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/pergaminho.svg",
  "folder": "PnvTccfVhJX5q26w",
  "system": {
   "description": "<p>Role um pergaminho de Feitiço aleatório no início de cada sessão. Se não for usado durante a sessão, ele se perde.</p>",

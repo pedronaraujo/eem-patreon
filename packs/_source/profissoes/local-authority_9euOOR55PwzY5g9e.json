@@ -2,7 +2,7 @@
  "_id": "9euOOR55PwzY5g9e",
  "name": "Local Authority",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/distintivo.svg",
  "folder": "HTNzZ7RFAZF8siAj",
  "system": {
   "description": "<p>O povo comum e os criminosos reconhecem a autoridade do Bulwark, para o bem ou para o mal. @SkillCheck[inspire]{Teste de Inspirar} ou Intimidação: Uma vez por sessão, o Bulwark pode usar sua autoridade para dar ordens às pessoas (Desvantagem contra Campeões).</p>",

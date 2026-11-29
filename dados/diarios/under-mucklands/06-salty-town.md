@@ -3,12 +3,12 @@
 Construída dentro dos túneis e pedreiras da antiga mina de sal, Salty Town tem a maior população de New Delve City. Os prédios são feitos de troncos serrados de árvores-cogumelo e pintados de várias cores, como vermelho, verde e azul.
 
 ::: tabela Sons e Visões: Salty Town | 1d6
-- Um dungeoneer cansado da estrada amarra seu rootersnoop na frente da Free Delver's Union Headquarters.
+- Um masmorreiro cansado da estrada amarra seu rootersnoop na frente da Free Delver's Union Headquarters.
 - Um minerador dweorg lustra com cuspe uma gema verde enorme, com olhar desconfiado.
 - Trabalhadores goblins do moinho de seda tiram teias de aranha das roupas uns dos outros.
 - Um flitterfolk pechincha com um bugbear o preço de um carrinho de mina.
 - Dois guardas do castelo mastigam talos de cogumelo e cospem catarro amarelo na rua.
-- Um grupo de dungeoneers em protesto agita cartazes que dizem: "Chega de Licenças para o FDU!"
+- Um grupo de masmorreiros em protesto agita cartazes que dizem: "Chega de Licenças para o FDU!"
 :::
 
 ## Free Delver's Union Headquarters
@@ -23,10 +23,10 @@ O prédio mais alto de Salty Town, a sede do FDU foi construída por pedreiros d
 
 ### Personagens
 
-- **Council Master Reegnus Prag II:** depois do sumiço da exploradora e membro do conselho Madria Madwiff, o Vice Council Master Reegnus Prag II assumiu o controle do Free Delver's Union. Prag tem muitas responsabilidades, mas principalmente representa o órgão que rege a profissão de dungeoneer. Distribuindo licenças e privilégios a dungeoneers das Underlands e das Mucklands, Reegnus vive em contato com as grandes empresas, como a Subterranean Pits and Lairs LLC, a Unassailable Co. e a Krog & Sons, Inc., para garantir que cada organização siga as regras e pague as taxas do sindicato.
+- **Council Master Reegnus Prag II:** depois do sumiço da exploradora e membro do conselho Madria Madwiff, o Vice Council Master Reegnus Prag II assumiu o controle do Free Delver's Union. Prag tem muitas responsabilidades, mas principalmente representa o órgão que rege a profissão de masmorreiro. Distribuindo licenças e privilégios a masmorreiros das Subterras e das Terras Cacas, Reegnus vive em contato com as grandes empresas, como a Subterranean Pits and Lairs LLC, a Unassailable Co. e a Krog & Sons, Inc., para garantir que cada organização siga as regras e pague as taxas do sindicato.
   - *Traços:* cheio de frescura, privilegiado, sempre atrás de uma recompensa.
   - *Motivação:* fugir da responsabilidade sempre que possível e garantir que o Free Delver's Union continue prosperando com taxas e subornos.
-- **Og'log:** um mung de três metros das profundezas do Shimmering Shar, Og'log é o bibliotecário e contador do Free Delver's Union. Og'log é responsável pelos registros do FDU e por aprovar grandes pedidos de exploração, como mineração a céu aberto e desmatamento. Og'log sonha em largar a contabilidade para virar um explorador dungeoneer e vive batendo de frente com Reegnus Prag, embora defenda a tradição com unhas e dentes.
+- **Og'log:** um mung de três metros das profundezas do Shimmering Shar, Og'log é o bibliotecário e contador do Free Delver's Union. Og'log é responsável pelos registros do FDU e por aprovar grandes pedidos de exploração, como mineração a céu aberto e desmatamento. Og'log sonha em largar a contabilidade para virar um explorador masmorreiro e vive batendo de frente com Reegnus Prag, embora defenda a tradição com unhas e dentes.
   - *Traços:* não resiste a histórias de exploração, tradicionalista, infeliz com o trabalho.
   - *Motivação:* explorador de coração, Og'log está cansado de papelada e gostaria de partir em suas próprias aventuras.
 - **Professor Naudia Kroople:** uma administradora apaixonada da Dungeoneer Academy, Naudia representa a escola como captadora de recursos. Vive por aí se encontrando com doadores para que invistam nos programas acadêmicos da Dungeoneer Academy.
@@ -38,30 +38,30 @@ O prédio mais alto de Salty Town, a sede do FDU foi construída por pedreiros d
 
 ### Missões
 
-- **Down with Delving Permits (Hijinks):** protestos explodem na frente da sede do Free Delver's Union. Dezenas de dungeoneers com cartazes gritam palavras de ordem como "Abaixo as licenças de escavação!" e "Minério não! Exploração sim!". No meio da multidão há uma goblin de ar estudioso chamada Professor Naudia Kroople. Ela parece preocupada com a confusão, enquanto o Office of the City Guard (OCG) tenta prendê-la. Dá para ver que ela nem fazia parte do protesto, e ela implora por ajuda enquanto os manifestantes se espalham!
+- **Down with Delving Permits (Hijinks):** protestos explodem na frente da sede do Free Delver's Union. Dezenas de masmorreiros com cartazes gritam palavras de ordem como "Abaixo as licenças de escavação!" e "Minério não! Exploração sim!". No meio da multidão há uma goblin de ar estudioso chamada Professor Naudia Kroople. Ela parece preocupada com a confusão, enquanto o Office of the City Guard (OCG) tenta prendê-la. Dá para ver que ela nem fazia parte do protesto, e ela implora por ajuda enquanto os manifestantes se espalham!
   - O OCG solta a Professor Kroople sem muita confusão se os PJs responderem por ela de algum jeito. Kroople oferece um trabalho a eles, já que foram tão rápidos. Ela procura uma equipe para uma investigação que ajude a acabar com esses protestos.
-  - A Professor Kroople explica que o FDU está sufocando o espírito de exploração com papelada, e talvez até mandando capangas para assustar aspirantes a aventureiros e impedi-los de partir em expedições. A Professor não é membro do FDU, mas tem influência lá, e tem certeza de que, se provar ao Council Master Reegnus que os dungeoneers estão sendo perseguidos, o Conselho vai intervir e resolver a situação.
-  - Kroople sugere que os PJs descubram o que puderem com os manifestantes, investiguem alguns lugares onde dungeoneers disseram ter sido atacados nas ruas e descubram quem está por trás de tudo. Aliás, ela apresenta os PJs ao Council Master Reegnus com prazer, que pode ajudar.
-  - **Falando com Reegnus:** a prioridade dele é explicar por que agora se exigem tantas Licenças de Escavação. As Underlands são perigosas e, ultimamente, cada vez mais aspirantes a dungeoneer sem treinamento se machucam, ou coisa pior. Afinal, nem todo aventureiro por aí é formado na Dungeoneer Academy. A Professor Kroople apoia muito Reegnus e sua decisão de regular a exploração.
-  - **Charla, a wug:** uma manifestante que recebeu duas multas só este mês por ir à Fungal Jungle e coletar amostras sem licença. Charla está pasma que o FDU saiba disso! Será que está sendo vigiada?
-  - **Doc, o boggle:** um manifestante que está comprando ilegalmente uma Licença de Escavação de dois goblins chamados Terry e Perry. Mas eles não parecem dungeoneers: estão mais para malandros de capa roxa. Se abordados, Terry e Perry oferecem animados uma Licença de Escavação falsificada.
+  - A Professor Kroople explica que o FDU está sufocando o espírito de exploração com papelada, e talvez até mandando capangas para assustar aspirantes a aventureiros e impedi-los de partir em expedições. A Professor não é membro do FDU, mas tem influência lá, e tem certeza de que, se provar ao Council Master Reegnus que os masmorreiros estão sendo perseguidos, o Conselho vai intervir e resolver a situação.
+  - Kroople sugere que os PJs descubram o que puderem com os manifestantes, investiguem alguns lugares onde masmorreiros disseram ter sido atacados nas ruas e descubram quem está por trás de tudo. Aliás, ela apresenta os PJs ao Council Master Reegnus com prazer, que pode ajudar.
+  - **Falando com Reegnus:** a prioridade dele é explicar por que agora se exigem tantas Licenças de Escavação. As Subterras são perigosas e, ultimamente, cada vez mais aspirantes a masmorreiro sem treinamento se machucam, ou coisa pior. Afinal, nem todo aventureiro por aí é formado na Dungeoneer Academy. A Professor Kroople apoia muito Reegnus e sua decisão de regular a exploração.
+  - **Charla, a pantalão:** uma manifestante que recebeu duas multas só este mês por ir à Fungal Jungle e coletar amostras sem licença. Charla está pasma que o FDU saiba disso! Será que está sendo vigiada?
+  - **Doc, o boblin:** um manifestante que está comprando ilegalmente uma Licença de Escavação de dois goblins chamados Terry e Perry. Mas eles não parecem masmorreiros: estão mais para malandros de capa roxa. Se abordados, Terry e Perry oferecem animados uma Licença de Escavação falsificada.
   - **Merna, a goblin:** uma manifestante que apanhou de dois brutamontes de capa roxa que disseram: "Saia do ramo das descobertas, ou então!"
   - **Gordy, o moledwerp:** um manifestante que acredita firmemente que não há conspiração nenhuma. Ele tem certeza de que o Free Delver's Union está sendo pressionado pelos Três Grandes para frear a expansão dos exploradores amadores. As grandes empresas só querem os recursos para si. Mas ele mesmo não tem provas. Em vez disso, talvez os PJs queiram falar com Tory Wilgo na sede do FDU.
-  - O grupo é atacado por dois {{Rival Dungeoneer|rival dungeoneers}} que se revelam uma dupla de oficiais do OCG que não sabe para quem trabalha, mas que paga incrivelmente bem!
+  - O grupo é atacado por dois {{Masmorreiro Rival|masmorreiros rivais}} que se revelam uma dupla de oficiais do OCG que não sabe para quem trabalha, mas que paga incrivelmente bem!
   - Falando com Tory Wilgo, ela acredita que o verdadeiro culpado é o próprio Council Master Reegnus. Mas sua única pista é investigar as Goldglitter Falls (veja The Peril of Goldglitter Falls).
-- **The Peril of Goldglitter Falls (Derring-Do):** Tory Wilgo quer respostas. No começo, ela comemorava a descoberta das Goldglitter Falls, um lugar considerado pouco mais que lenda tanto pelos dweorgs de Zrr'gh'grg quanto pelos goblins de New Delve City. Mas depois de levar um grupo de geólogos do Free Delver's Union ao local, ela foi logo proibida e ouviu que era perigoso demais para explorar. Pior ainda, quando recorreu da decisão com o Council Master Reegnus, sua licença de dungeoneer foi cassada! Tory Wilgo acha que tem coisa estranha acontecendo e quer contratar os PJs para entrar escondidos na sala de registros do Free Delver's Union e descobrir o que puderem.
+- **The Peril of Goldglitter Falls (Derring-Do):** Tory Wilgo quer respostas. No começo, ela comemorava a descoberta das Goldglitter Falls, um lugar considerado pouco mais que lenda tanto pelos dweorgs de Zrr'gh'grg quanto pelos goblins de New Delve City. Mas depois de levar um grupo de geólogos do Free Delver's Union ao local, ela foi logo proibida e ouviu que era perigoso demais para explorar. Pior ainda, quando recorreu da decisão com o Council Master Reegnus, sua licença de masmorreiro foi cassada! Tory Wilgo acha que tem coisa estranha acontecendo e quer contratar os PJs para entrar escondidos na sala de registros do Free Delver's Union e descobrir o que puderem.
   - A sala de registros do Free Delver's Union fica no topo da sede e é guardada por Og'log, o Grande Mung.
   - As Goldglitter Falls são de fato perigosas, mas também transbordam de ouro. Prag pretende minerar o local até o fim e encher os próprios bolsos e os dos aliados. O problema é que o lugar é protegido por magia e por um golem ranzinza, e os agentes de Prag ainda tentam descobrir como levar tudo.
   - Prag negou todos os pedidos de licença e até tem agentes vigiando o local, caso a notícia vaze.
 - **The Missing Master (Derring-Do):** Og'log, o Contador, está preocupado. Ele sempre soube que Reegnus Prag era corrupto e ganancioso, mas com os boatos recentes de que a ex-Council Master Madria Madwiff ainda está viva, ele não entende por que Reegnus não mandou uma expedição investigar. Encontrem Madria Madwiff, se estiver viva, e tragam-na de volta ao Free Delver's Union.
-  - Perguntando por aí, descobre-se que uns engenheiros moledwerp acham que viram Madria Madwiff. Ela foi vista vagando quando eles estavam fechando a Mukwade's Quarry, uma área em Coalvein. Os moledwerps estão no momento bebendo umas rascal ciders no Surly Swig, em Rag Bottom.
+  - Perguntando por aí, descobre-se que uns engenheiros moledwerp acham que viram Madria Madwiff. Ela foi vista vagando quando eles estavam fechando a Mukwade's Quarry, uma área em Coalvein. Os moledwerps estão no momento bebendo umas sidra de malandros no Surly Swig, em Rag Bottom.
     - Eles contam que, quando tentaram se aproximar de Madria, ela se assustou e fugiu. Coalvein é perigosa, e eles não estavam preparados para persegui-la no escuro.
   - Madria Madwiff foi drogada com um elixir de névoa da memória por Reegnus Prag quando os dois estavam avaliando a invasão de {{Morglog|morglogs}} em Coalvein. Madria não sabe mais quem é, e foi deixada para morrer pelo canalha do Prag. Mas sobreviveu graças à esperteza e ao conhecimento da natureza.
   - Infelizmente, nesse meio-tempo Madria foi capturada por {{Morglog|morglogs}}. Ela está nas Bone Prisons da masmorra Bone Warrens dos morglogs.
 
 ## Big Vern's Picks and Packs
 
-A melhor loja de equipamento de exploração das Underlands, e Big Vern é uma lenda entre lendas. Você pode não achar o nome dele impresso na capa da Dungeoneer Magazine ao lado do incrível Shane Shandar, mas vai ouvi-lo em mil fogueiras de aventureiros pelas Underlands. E a loja? Bem, é a melhor. O melhor equipamento de exploração e os melhores palitos de cogumelo liofilizado deste lado do Shimmering Shar.
+A melhor loja de equipamento de exploração das Subterras, e Big Vern é uma lenda entre lendas. Você pode não achar o nome dele impresso na capa da Dungeoneer Magazine ao lado do incrível Shane Shandar, mas vai ouvi-lo em mil fogueiras de aventureiros pelas Subterras. E a loja? Bem, é a melhor. O melhor equipamento de exploração e os melhores palitos de cogumelo liofilizado deste lado do Shimmering Shar.
 
 ### Boatos
 
@@ -77,7 +77,7 @@ A melhor loja de equipamento de exploração das Underlands, e Big Vern é uma l
 - **Yamanop:** um dramaturgo spithra do distante reino de Shrym, Yamanop está ansioso para registrar as histórias não contadas de Big Vern Verny antes que o velho moledwerp fique velho demais para contá-las. Yamanop ouviu falar de Big Vern pela primeira vez ao entrevistar o famoso Shane Shandar numa coletiva da Dungeoneer Magazine.
   - *Traços:* educado, acadêmico, não está acostumado a passar perrengue.
   - *Motivação:* registrar as histórias não contadas de Big Vern Verny antes que o velho moledwerp fique velho demais para contá-las.
-- **Harla Wayflounder:** uma marinheira finfolk de uma perna só, do Scalawag Strand nas Mucklands, Harla está a caminho do Under Deep atrás de abyssium.
+- **Harla Wayflounder:** uma marinheira finfolk de uma perna só, do Costa dos Velhacos nas Terras Cacas, Harla está a caminho do Under Deep atrás de abyssium.
   - *Traços:* durona, assobia quando fala, não gosta de piadas.
   - *Motivação:* Harla pode dizer que está atrás de abyssium, mas na verdade está atrás do monstro do Under Deep que levou seu pé.
 - **Dolly the Dracopillar:** uma dracopillar bebê, Dolly foi encontrada ferida numa caverna nos arredores da cidade anos atrás por Big Vern. Depois de cuidada até sarar, a bichinha virou parte fixa da Pick & Pack.
@@ -90,15 +90,15 @@ A melhor loja de equipamento de exploração das Underlands, e Big Vern é uma l
   - Harla não é mineradora de águas profundas: ela está atrás de um leviatã lendário que chama de Grim. Essa fera devorou seu pé e ela não só quer vingança, como quer achar um navio do tesouro desaparecido que dizem que a fera engoliu cem anos atrás.
   - Harla mente para os PJs na viagem ao Under Deep e só revela a verdade quando descarrega um barril enorme de isca podre e pede ajuda urgente para drogar a isca com um elixir gnomo que vai fazer a fera vomitar o conteúdo do estômago.
   - Se o barril for lançado com sucesso na boca da fera, ela vomita um redemoinho de destroços por vários minutos. Por fim, o navio do tesouro sai rodopiando, mas ainda abriga uma tripulação de marinheiros selkie.
-- **The Story Thief (Hijinks):** Yamanop precisa de ajuda. Um impostor que se chama Big Dan Dee roubou o manuscrito de *The Wily Adventures of Big Vern Verny* e assumiu as histórias como suas. As histórias de Big Vern valem uma fortuna, mas, mais importante, são parte da incrível e verdadeira história da exploração de masmorras nas Underlands! Agora Big Dan Dee diz que todas essas histórias são dele e as explora para lucrar muito. Ajudem a provar que Big Vern é de verdade e que Big Dan Dee é uma fraude.
+- **The Story Thief (Hijinks):** Yamanop precisa de ajuda. Um impostor que se chama Big Dan Dee roubou o manuscrito de *The Wily Adventures of Big Vern Verny* e assumiu as histórias como suas. As histórias de Big Vern valem uma fortuna, mas, mais importante, são parte da incrível e verdadeira história da exploração de masmorras nas Subterras! Agora Big Dan Dee diz que todas essas histórias são dele e as explora para lucrar muito. Ajudem a provar que Big Vern é de verdade e que Big Dan Dee é uma fraude.
   - Big Dan Dee contratou malandros encapuzados para roubar o manuscrito de Yamanop. Depois tirou Big Verny da história e se colocou no lugar dele. Big Dan agora vive a boa vida em High Rock, curtindo festas e fechando contratos de publicidade lucrativos com grandes empresas de exploração.
   - Big Vern, por outro lado, parece não ligar. Purista e explorador, ele só parece se importar com as próprias experiências e em compartilhá-las com os clientes da loja. Mas Big Vern começa a ficar um pouco magoado quando os clientes passam a chamá-lo de mentiroso.
   - Há um grupo de ladrões encapuzados trabalhando para Big Dan, garantindo que Yamanop não tenha sucesso. Eles tentam sabotar o jovem dramaturgo e até atacam se ele ou os PJs tentarem ir a High Rock.
   - Big Dan guarda o manuscrito original nos aposentos particulares, mas ele é muito bem protegido por guardas do OCG, além dos capangas pessoais dele.
   - Big Dan vai a uma festa de gala com a família real e outras autoridades de New Delve City em três dias. Se os PJs conseguirem entrar na festa, que é só para convidados, podem confrontá-lo pessoalmente.
 - **Who Dragged in a Dragon? (Derring-Do):** Big Vern Verny não é do tipo que se assusta ou se abala, mas tem um boato sobre um monstro que cospe fogo nos arredores de Salty Town e ele tem quase certeza de que sabe quem é. É que, na juventude, ele pode ou não ter roubado uma relíquia de valor inestimável de um dragão chamado Yowlrang the Jealous. E ela é uma dragoa malvada, que nunca esquece e nunca perdoa. Big Vern não está pedindo que alguém a mate: ele não acredita nesse tipo de coisa. Ele quer negociar. E vocês parecem ter lábia. Big Vern usa a relíquia no pescoço, um amuleto de ouro chamado Amar's Halo, que dá imunidade a fogo a quem o usa. Devolvam-no a Yowlrang the Jealous e Big Vern dá a vocês um item Mágico!
-  - O monstro que cospe fogo NÃO é um dragão: é a mãe dracopillar de Dolly, preocupada e furiosa, procurando o filhote perdido. A dracopillar é extremamente hostil, mas reencontrar Dolly acaba com sua fúria. As duas saem de Salty Town e voltam às Mucklands.
-  - Amar's Halo, porém, é um prêmio muito cobiçado entre os {{Rival Dungeoneer|rival dungeoneers}} e, assim que os PJs saem da Picks and Packs, uma gangue os persegue. A gangue é liderada por um wug chamado Hunkwoe Ironfoot, decidido a pegar o amuleto para saquear tesouros de dragões.
+  - O monstro que cospe fogo NÃO é um dragão: é a mãe dracopillar de Dolly, preocupada e furiosa, procurando o filhote perdido. A dracopillar é extremamente hostil, mas reencontrar Dolly acaba com sua fúria. As duas saem de Salty Town e voltam às Terras Cacas.
+  - Amar's Halo, porém, é um prêmio muito cobiçado entre os {{Masmorreiro Rival|masmorreiros rivais}} e, assim que os PJs saem da Picks and Packs, uma gangue os persegue. A gangue é liderada por um pantalão chamado Hunkwoe Ironfoot, decidido a pegar o amuleto para saquear tesouros de dragões.
 
 ## The Gossamer Mill
 
@@ -146,11 +146,11 @@ A mais antiga das antigas colhedoras de teia, a família Weegle cria moppet spid
   - Seguir a trilha das moppet spiders revela teias que levam até as torres mais altas do Boggernackle. O Abbot Delo conclui que as aranhas estão tentando roubar os cofres do tesouro! Em alerta máximo, o Boggernackle acusa a Granny Weegle de comandar as aranhas e chama o OCG para prendê-la.
   - Com a tensão subindo, o Doctor Fowlar diz que fez tudo o que podia e tenta sair de New Delve City (com os tesouros roubados).
   - Se os tesouros forem descobertos e devolvidos, o nome da Granny Weegle fica limpo e o Boggernackle fica satisfeito.
-  - A Granny Weegle fica tão grata que oferece uma montaria Moppet Spider a qualquer Knight-Errant do grupo, e equipamento de seda aos outros.
+  - A Granny Weegle fica tão grata que oferece uma montaria Moppet Spider a qualquer Cavaleiro Errante do grupo, e equipamento de seda aos outros.
 
 ## Salty Station
 
-Um grande centro de transporte, a Salty Station é a primeira parada do sputter-tram para a maioria dos visitantes de New Delve City. Construído por engenheiros shrym na primeira aliança tecnológica entre os goblins de New Delve City e os shryms de Shrym, o sistema de transporte é uma maravilha da tecnologia de sputter e faísca e uma ferramenta poderosa para manter a cidade conectada e a indústria funcionando.
+Um grande centro de transporte, a Salty Station é a primeira parada do sputter-tram para a maioria dos visitantes de New Delve City. Construído por engenheiros muçaro na primeira aliança tecnológica entre os goblins de New Delve City e os muçaros de Shrym, o sistema de transporte é uma maravilha da tecnologia de sputter e faísca e uma ferramenta poderosa para manter a cidade conectada e a indústria funcionando.
 
 ### Boatos
 

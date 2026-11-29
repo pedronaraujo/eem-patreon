@@ -2,7 +2,7 @@
  "_id": "rms6szjgu4tvavcu",
  "name": "Magic Meteor",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/meteoro.svg",
  "folder": "ThPTuahMUQwRm3VR",
  "system": {
   "description": "<p>Ataque à distância: Uma vez por Combate, cause Pavor a um alvo em Média, Longa ou Remota distância.</p>",

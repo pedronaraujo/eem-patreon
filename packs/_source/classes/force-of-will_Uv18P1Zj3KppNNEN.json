@@ -2,7 +2,7 @@
  "_id": "Uv18P1Zj3KppNNEN",
  "name": "Force of Will",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/coracao_bravo.svg",
  "folder": "ThPTuahMUQwRm3VR",
  "system": {
   "description": "<p><em>Wizard Magic</em></p><p>O Wizard pode gastar 2 de Coragem para adicionar uma palavra rúnica a um feitiço além do seu Combo Máximo, ou para aumentar em +1 um Teste de feitiço de palavras rúnicas antes da rolagem (bônus máximo de +3).</p>",

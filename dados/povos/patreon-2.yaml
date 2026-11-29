@@ -2,13 +2,13 @@
   nome: Finfolk
   descricao: >-
     Espalhados pela Land of Eem em lagos, rios, canais e oceanos, os finfolk entram cada vez mais na sociedade em geral.
-    Especialmente nos Mucklands, os finfolk tendem a ficar juntos para alcançar seus objetivos e explorar os arredores em
+    Especialmente nas Terras Cacas, os finfolk tendem a ficar juntos para alcançar seus objetivos e explorar os arredores em
     segurança. Sendo um povo da água, alguns costumes e tradições de outros povos ainda são novidade para eles. Todos os
     finfolk conseguem respirar debaixo d'água.
   nomes: Panyo, Quish, Ooble, Finnbar, Blubli, Attem, Noey, Benthik
   tamanho: [small, medium, big]
   pericias: {bonus: [perception, vitality, athletics], penalidade: [realms, charm, lore]}
-  terras_natais: [Scalawag Strand, River Country, The Quagmash]
+  terras_natais: [Costa dos Velhacos, Terras Fluviais, O Lamaçal]
   beneficios:
     - {id: swim-like-a-fish-finfolk, nome: Swim Like A Fish, tipo: Ancestral, texto: O PJ tem Proficiência em Nadar e Velocidade 2 na água., auto: {proficiencia: Nadar}}
     - {id: slippery-scales, nome: Slippery Scales, tipo: Ancestral, texto: O PJ ganha Vantagem para escapar de amarras e de ficar Enredado.}
@@ -22,16 +22,16 @@
   nome: Flitterfolk
   descricao: >-
     Diminuto povo-morcego de narizes proeminentes e braços alados, os flitterfolk são quase como diabretes peludos. Têm um
-    ótimo senso de humor, e suas vozes estridentes ecoam pelas cavernas como canto de pássaros. Nativos dos Underlands, os
+    ótimo senso de humor, e suas vozes estridentes ecoam pelas cavernas como canto de pássaros. Nativos das Subterras, os
     flitterfolk costumam viver em pequenas comunidades de cavernas, caçando crag oysters e pastoreando colônias de weevils.
-    Poucos flitterfolk já se aventuraram nos Overlands. Só de pensar nisso é como a pessoa comum desejar mergulhar no fundo
+    Poucos flitterfolk já se aventuraram nas Sobreterras. Só de pensar nisso é como a pessoa comum desejar mergulhar no fundo
     do mar. Todos os flitterfolk voam, mas voar para eles é como correr para humanos, então se cansam relativamente rápido.
   nomes: Fluter, Keel, Tragg, Kalka, Gleaner, Volan, Skimmon, Swit
   tamanho: [small]
   pericias: {bonus: [perception, nimbleness, sneak], penalidade: [might, mettle, lore]}
-  terras_natais: [The Underlands, Grimly Wood]
+  terras_natais: [As Subterras, Grimly Wood]
   beneficios:
-    - {id: echolocation, nome: Echolocation, tipo: Ancestral, texto: "Flitterfolk são navegadores experientes nos Underlands e à noite. Uma vez por sessão, ganhe Vantagem num Teste de Viagem em qualquer dessas circunstâncias.", auto: {uso: sessao}}
+    - {id: echolocation, nome: Echolocation, tipo: Ancestral, texto: "Flitterfolk são navegadores experientes nas Subterras e à noite. Uma vez por sessão, ganhe Vantagem num Teste de Viagem em qualquer dessas circunstâncias.", auto: {uso: sessao}}
     - {id: rock-jock, nome: Rock Jock, tipo: Ancestral, texto: "Flitterfolk são escaladores talentosos. O PJ ganha a Proficiência Escalar. Se houver apoios para os pés, pode andar de cabeça para baixo no teto.", auto: {proficiencia: Escalar}}
     - {id: lifting-laughter, nome: Lifting Laughter, tipo: Cultural, texto: "A cada sessão, fora de Conflito, cure um aliado em 1d8 de Coragem.", auto: {uso: cada_sessao, rolar: [{rotulo: Cura, formula: 1d8, tipo: cura}]}}
   peculiaridades:
@@ -50,7 +50,7 @@
   nomes: Thwin, Shooma, Weeth, Fwina, Tegu, Hish, Sloof, Larvel
   tamanho: [medium, big]
   pericias: {bonus: [nimbleness, perception, vitality], penalidade: [charm, trickery, mettle]}
-  terras_natais: [Grimly Wood, The Drippy Downs, The Quagmash]
+  terras_natais: [Grimly Wood, As Colinas Pingantes, O Lamaçal]
   beneficios:
     - {id: double-strike, nome: Double Strike, tipo: Ancestral, texto: Uma vez por Combate, o PJ pode atacar duas vezes numa rodada., auto: {uso: combate}}
     - {id: drowsy-dust, nome: Drowsy Dust, tipo: Ancestral, texto: "Teste de Vitalidade: Uma vez por sessão, fora de Conflito, faça um Capanga dormir Inconsciente.", auto: {uso: sessao, teste: vitality, condicao_alvo: {6: unconscious, 9: unconscious, 12: unconscious}}}
@@ -63,9 +63,9 @@
 - id: forest-boggle
   nome: Forest Boggle
   descricao: >-
-    Os primos menores dos boggles, os forest boggles têm só duas maçãs de altura. Eles, claro, vivem em florestas, em ocos de
+    Os primos menores dos boblins, os forest boblins têm só duas maçãs de altura. Eles, claro, vivem em florestas, em ocos de
     árvores, troncos caídos e, mais famosamente, casas de esterco petrificado. São excelentes caçadores de insetos e
-    conhecidos por suas personalidades travessas e agressivas, apesar do tamanho diminuto. Todos os forest boggles têm
+    conhecidos por suas personalidades travessas e agressivas, apesar do tamanho diminuto. Todos os forest boblins têm
     Deficiência em Potência e só podem carregar itens em miniatura.
   nomes: Twigs, Terry, Jeen, Pebbles, Cricks, Briar, Rhondi, Scat
   tamanho: [tiny]
@@ -73,7 +73,7 @@
   terras_natais: [Grimly Wood]
   beneficios:
     - {id: beetle-steed, nome: Beetle Steed, tipo: Ancestral, texto: Uma vez por sessão, o PJ pode voar por 5 minutos., auto: {uso: sessao}}
-    - {id: dung-architect, nome: Dung Architect, tipo: Ancestral, texto: "Boggles são mestres arquitetos de esterco. Ao acampar numa floresta ou área arborizada, o PJ pode curar 2d6 de Coragem após uma noite de descanso.", auto: {rolar: [{rotulo: Cura no acampamento, formula: 2d6, tipo: cura_propria}]}}
+    - {id: dung-architect, nome: Dung Architect, tipo: Ancestral, texto: "Boblins são mestres arquitetos de esterco. Ao acampar numa floresta ou área arborizada, o PJ pode curar 2d6 de Coragem após uma noite de descanso.", auto: {rolar: [{rotulo: Cura no acampamento, formula: 2d6, tipo: cura_propria}]}}
     - {id: mischievous, nome: Mischievous, tipo: Cultural, texto: "Após um Teste de Trapaça 9+, a critério do Mestre, cure 1 de Coragem."}
   peculiaridades:
     - {id: squirrelly, nome: Squirrelly, tipo: Cultural, texto: O PJ sofre –1 em Testes de Brio.}
@@ -90,7 +90,7 @@
   nomes: Atouk, Urlo, Brynk, Vortan, Cragma, Prism, Granitar, Flint
   tamanho: [medium, big]
   pericias: {bonus: [might, vitality, lore], penalidade: [trickery, nimbleness, tinker]}
-  terras_natais: [The Underlands]
+  terras_natais: [As Subterras]
   beneficios:
     - {id: ancient-directive, nome: Ancient Directive, tipo: Ancestral, texto: O PJ ganha +1 de bônus em ações que busquem diretamente sua Missão Pessoal.}
     - id: magic-material
@@ -117,7 +117,7 @@
   nomes: Cruncher, Nibbler, Cogz, Nomz, Wizzler, Hee-haw, Rip, Gobbin
   tamanho: [small]
   pericias: {bonus: [nimbleness, search, tinker], penalidade: [inspire, lore, mettle]}
-  terras_natais: [Fleabag County, The Underlands, Shrym]
+  terras_natais: [Condado Pulguento, As Subterras, Shrym]
   beneficios:
     - {id: cog-nition, nome: Cog-nition, tipo: Ancestral, texto: "Teste de Busca: Uma vez por sessão, fareje uma peça ou dispositivo mecânico — uma armadilha, fechadura ou qualquer pequena engenhoca.", auto: {uso: sessao, teste: search}}
     - {id: work-in-tandem, nome: Work In Tandem, tipo: Ancestral, texto: "Uma vez por sessão, tente uma ação que exija que os gremlins estejam em Média ou Longa distância um do outro.", auto: {uso: sessao}}
@@ -135,7 +135,7 @@
   nomes: Retch, Reefus, Garwick, Slyde, Miski, Ingrid, Magga, Zoodi
   tamanho: [small]
   pericias: {bonus: [sneak, trickery, wilderness], penalidade: [mettle, might, vitality]}
-  terras_natais: [Grimly Wood, The Drippy Downs, The Quagmash, The Underlands]
+  terras_natais: [Grimly Wood, As Colinas Pingantes, O Lamaçal, As Subterras]
   beneficios:
     - {id: dwimmercrafty-kobold, nome: Dwimmercrafty, tipo: Ancestral, texto: "No Nível 5, o PJ pode pegar a Habilidade de Gnome Dwimmercrafty no lugar de uma de suas Habilidades de Classe."}
     - {id: horticulture, nome: Horticulture, tipo: Cultural, texto: "Ao Colher Ervas, o PJ sempre pode escolher as Ervas em vez de rolar aleatoriamente."}
@@ -150,12 +150,12 @@
     Grandes crustáceos musculosos que vivem em restos de naufrágios, mariscos gigantes ou cidades escondidas em poças de
     maré. Krabraks variam em cor e tipo, mas todos têm uma carapaça blindada resistente e oito membros, dois dos quais
     terminam em pinças grandes e poderosas. Essas pinças não são só ferozes em batalha, mas úteis para cavar e construir suas
-    cidades, escavadas sob as poças de maré. Dungeoneers há muito tentam empregar krabraks como escavadores e mineradores,
+    cidades, escavadas sob as poças de maré. Masmorreiros há muito tentam empregar krabraks como escavadores e mineradores,
     mas poucos deixam a costa.
   nomes: Klak, Vakra, Cleek, Qo'Rak, Bukko, Mumbo, Sookri, Krush
   tamanho: [big]
   pericias: {bonus: [vitality, intimidate, might], penalidade: [sneak, charm, nimbleness]}
-  terras_natais: [Scalawag Strand]
+  terras_natais: [Costa dos Velhacos]
   beneficios:
     - {id: sturdy-shell, nome: Sturdy Shell, tipo: Ancestral, texto: Ganhe +2 de Bloqueio contra armas cortantes e bichos.}
     - {id: crushing-pincers, nome: Crushing Pincers, tipo: Ancestral, texto: "Teste de Potência: Uma vez por sessão, destrua um item Mundano (3 Espaços ou menos).", auto: {uso: sessao, teste: might}}
@@ -174,7 +174,7 @@
   nomes: Wogg, Salamon, Pangee, Burplejack, Nootar, Olmo, Barbela, Tympi
   tamanho: [small, medium]
   pericias: {bonus: [charm, trickery, athletics], penalidade: [perception, mettle, might]}
-  terras_natais: [River Country, The Quagmash]
+  terras_natais: [Terras Fluviais, O Lamaçal]
   beneficios:
     - {id: slippery-mandra, nome: Slippery, tipo: Ancestral, texto: "Uma vez por Combate, ganhe –1 de Defesa por uma rodada.", auto: {uso: combate, efeito_proprio: {rotulo: "–1 Defesa (1 rodada)", changes: [{key: system.defense, type: add, value: -1}], duracao: {rounds: 1}}}}
     - {id: swallow-whole, nome: Swallow Whole, tipo: Ancestral, texto: "Teste de Vitalidade: Uma vez por Conflito, num 12+, derrote um rastejante Minúsculo.", auto: {uso: combate, teste: vitality, alvo_min: 12}}
@@ -186,13 +186,13 @@
 - id: moledwerp
   nome: Moledwerp
   descricao: >-
-    Vindos do Abyss, os moledwerps são tuneleiros e agricultores consumados dos Underlands profundos. Gostam de viajar
+    Vindos do Abyss, os moledwerps são tuneleiros e agricultores consumados das Subterras profundos. Gostam de viajar
     grandes distâncias para fazer turismo e já interagiram com goblins muitas vezes. Mas, em geral, embora seja difícil não
     se dar maravilhosamente bem com um moledwerp, eles preferem suas propriedades remotas às cidades grandes.
   nomes: Parnell, Delmer, Lauretta, Delila, Wilmer, Gemma, Eulice, Doc
   tamanho: [small, medium]
   pericias: {bonus: [charm, realms, tinker], penalidade: [intimidate, perception, nimbleness]}
-  terras_natais: [The Underlands]
+  terras_natais: [As Subterras]
   beneficios:
     - {id: digger-moledwerp, nome: Digger, tipo: Ancestral, texto: "Teste de Atletismo: Cave rapidamente um buraco ou túnel na terra.", auto: {teste: athletics}}
     - {id: hospitality, nome: Hospitality, tipo: Cultural, texto: Os aliados do PJ curam +1 de Coragem após comer e uma noite de descanso.}
@@ -204,13 +204,13 @@
 - id: mung
   nome: Mung
   descricao: >-
-    Uma espécie de gosma senciente dos Underlands de Eem com fama de perigosa e predadora. Os mung são infames por sua
-    rivalidade com as gelatinous goos, e as duas espécies vivem em conflito nos recantos mais profundos do mundo subterrâneo.
+    Uma espécie de gosma senciente das Subterras de Eem com fama de perigosa e predadora. Os mung são infames por sua
+    rivalidade com as gosmas gelatinosas, e as duas espécies vivem em conflito nos recantos mais profundos do mundo subterrâneo.
     Os mung da City of Slime amenizaram seus modos belicosos e se esforçam para interagir pacificamente com outros povos.
   nomes: Blarb, Oos, Slyck, Vysk, Bloblaw, Foog, Gloor, Splurf
   tamanho: [small, medium, big]
   pericias: {bonus: [vitality, sneak, intimidate], penalidade: [charm, trickery, lore]}
-  terras_natais: [The Underlands]
+  terras_natais: [As Subterras]
   beneficios:
     - {id: corrode, nome: Corrode, tipo: Ancestral, texto: "Teste de Vitalidade: Uma vez por sessão, destrua um item Mundano de 3 Espaços ou menos.", auto: {uso: sessao, teste: vitality}}
     - {id: engulf, nome: Engulf, tipo: Ancestral, texto: "Uma vez por Combate, num Acerto 9+, deixe Enredado um alvo (tamanho Pequeno, Médio ou de Povo).", auto: {uso: combate, ataque: true, condicao_alvo: {9: entangled, 12: entangled}}}
@@ -230,7 +230,7 @@
   nomes: Shambler, Hangteeth, Tim, Whistler, Wretch, Shado, Dorothy
   tamanho: [small, medium, big]
   pericias: {bonus: [intimidate, athletics, sneak], penalidade: [charm, vitality, mettle]}
-  terras_natais: [The Underlands, Fleabag County, The Drippy Downs]
+  terras_natais: [As Subterras, Condado Pulguento, As Colinas Pingantes]
   beneficios:
     - {id: former-life, nome: Former Life, tipo: Ancestral, texto: "Escolha o povo do PJ antes de virar mutant. O PJ tem um Benefício de Povo do seu Povo original.", auto: {beneficio_outro_povo: true}}
     - {id: mutation, nome: Mutation, tipo: Ancestral, texto: "Escolha duas das palavras-chave a seguir que descrevem a mutação do PJ: Strong, Quick, Ferocious, Flying, Resilient, Scary, Weird, Silent, Entangling. Duas vezes por sessão, o PJ ganha Vantagem num Teste que se enquadre nas palavras-chave.", auto: {uso: sessao2}}

@@ -2,7 +2,7 @@
  "_id": "aN45dpo3GM8ku9Bh",
  "name": "Great Climber",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/montanha.svg",
  "folder": "qBckJwOylBPrOstQ",
  "system": {
   "description": "<p>O PJ tem Proficiência em Escalar e gruda em superfícies secas como uma aranha (até de cabeça para baixo).</p>",

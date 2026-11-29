@@ -2,7 +2,7 @@
  "_id": "toRZpFW7NCoQvNvM",
  "name": "Wizard Wards",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/protecao.svg",
  "folder": "K9vW4U0Qnnbo2KlG",
  "system": {
   "description": "<p>Feitiços lançados contra o PJ sofrem Desvantagem, e o PJ ganha Vantagem para resistir a eles.</p>",

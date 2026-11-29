@@ -2,10 +2,10 @@
  "_id": "Xx6KMDEv3IEv2c6d",
  "name": "Willpower",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/coracao_bravo.svg",
  "folder": "ThPTuahMUQwRm3VR",
  "system": {
-  "description": "<p><em>Choose a Virtue</em></p><p>Ganhe +1 Ponto de Missão. A cada sessão, rerrole um Teste para lançar um feitiço.</p>",
+  "description": "<p><em>Escolha uma Virtude</em></p><p>Ganhe +1 Ponto de Missão. A cada sessão, rerrole um Teste para lançar um feitiço.</p>",
   "collapsed": true,
   "source": "Wizard"
  },
@@ -60,7 +60,7 @@
   "eem-patreon": {
    "tipo": "beneficio",
    "classe": "wizard",
-   "grupo": "Choose a Virtue",
+   "grupo": "Escolha uma Virtude",
    "auto": {
     "uso": "cada_sessao",
     "rerrolar": true,

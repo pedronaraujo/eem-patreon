@@ -2,7 +2,7 @@
  "_id": "YZ5JtgiiMfhieyam",
  "name": "One Man's Trash Is A Junkmonger's Treasure",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/bau.svg",
  "folder": "3hQmoR5pK6ZMVmLb",
  "system": {
   "description": "<p>@SkillCheck[search]{Teste de Busca}: A cada sessão, o Junkmonger pode tirar algo especial do Inventário.</p>",

@@ -1,0 +1,43 @@
+{
+ "_id": "HaFS0kQdE0gBqpy9",
+ "name": "Velhos Parças",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/aperto_mao.svg",
+ "folder": "4hxR48KFcJu0LIUA",
+ "system": {
+  "description": "<p>O Parça Leal tem amigos por toda parte. @SkillCheck[charm]{Teste de Charme}: Uma vez por sessão, invente um velho amigo que o Parça Leal encontrou e que pode ajudar ou dar conselhos.</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> Os PJs chegam a uma cidade pequena, sem saber como encontrar as ruínas submersas de Glip.</p><p><strong>Solução do PJ.</strong> — Sabe, minha velha amiga Gragnak mora por aqui. Ela era Masmorreira! Talvez ela saiba onde podemos encontrar um mapa!</p></blockquote>",
+  "collapsed": true,
+  "level": 1,
+  "source": "Parça Leal",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "loyal-chum",
+   "nivel": 1,
+   "nome_pt": null,
+   "auto": {
+    "uso": "sessao",
+    "teste": "charm"
+   }
+  }
+ },
+ "sort": 110,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!HaFS0kQdE0gBqpy9"
+}

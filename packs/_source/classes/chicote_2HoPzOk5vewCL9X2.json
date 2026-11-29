@@ -1,0 +1,43 @@
+{
+ "_id": "2HoPzOk5vewCL9X2",
+ "name": "Chicote",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/chicote.svg",
+ "folder": "0yxRtP7naZDELFu6",
+ "system": {
+  "description": "<p>O Masmorreiro maneja um chicote com grande entusiasmo e habilidade. @SkillCheck[nimbleness]{Teste de Agilidade}: Uma vez por sessão, use o chicote para fazer um feito extraordinário de enrolar, agarrar ou balançar. O chicote pode atingir um alvo em Média distância.</p>",
+  "collapsed": true,
+  "level": 2,
+  "source": "Masmorreiro",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "dungeoneer",
+   "nivel": 2,
+   "nome_pt": null,
+   "auto": {
+    "uso": "sessao",
+    "teste": "nimbleness"
+   }
+  }
+ },
+ "sort": 120,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!2HoPzOk5vewCL9X2"
+}

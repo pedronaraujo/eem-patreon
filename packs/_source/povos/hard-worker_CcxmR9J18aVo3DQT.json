@@ -2,7 +2,7 @@
  "_id": "CcxmR9J18aVo3DQT",
  "name": "Hard Worker",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/martelo.svg",
  "folder": "zCJUDtD7khVm1SFt",
  "system": {
   "description": "<p>O PJ tem Proficiência em Trabalho Braçal. A cada sessão, rerrole um @SkillCheck[tinker]{Teste de Gambiarra}.</p>",

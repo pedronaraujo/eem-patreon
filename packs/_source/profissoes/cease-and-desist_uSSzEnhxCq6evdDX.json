@@ -2,7 +2,7 @@
  "_id": "uSSzEnhxCq6evdDX",
  "name": "Cease and Desist",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/martelo_juiz.svg",
  "folder": "kNwW04ClrUgXVXxv",
  "system": {
   "description": "<p>@SkillCheck[lore]{Teste de Conhecimento}: Uma vez por sessão, faça um PNJ parar o que está fazendo citando uma violação da lei. Em Combate, em um 6+, o alvo fica Atordoado.</p>",

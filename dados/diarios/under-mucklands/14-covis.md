@@ -2,12 +2,12 @@
 
 ## Castle Exile
 
-Antes uma grande cidadela chamada Soth'var, construída pelos sarpathi na fronteira do seu antigo império, esse castelo abandonado com tema de serpentes ficou conhecido nos últimos anos como Castle Exile. Tomado pelo dungeoneer renegado Lazlar Rake e seu bando de ex-alunos da Dungeoneer Academy, chamados Exiles, o Castle Exile (ou Castle X) serviu de base para as operações de saque de tumbas do grupo. Gárgulas de serpente, monumentos sarpathi e calçadas antigas foram depois pichados pelos Exiles e escondidos debaixo de lixo. Mas os Exiles se separaram há pouco, depois da derrota de Lazlar Rake. E nesse tempo os sarpathi voltaram para retomar sua fortaleza ancestral.
+Antes uma grande cidadela chamada Soth'var, construída pelos sarpathi na fronteira do seu antigo império, esse castelo abandonado com tema de serpentes ficou conhecido nos últimos anos como Castle Exile. Tomado pelo masmorreiro renegado Lazlar Rake e seu bando de ex-alunos da Dungeoneer Academy, chamados Exiles, o Castle Exile (ou Castle X) serviu de base para as operações de saque de tumbas do grupo. Gárgulas de serpente, monumentos sarpathi e calçadas antigas foram depois pichados pelos Exiles e escondidos debaixo de lixo. Mas os Exiles se separaram há pouco, depois da derrota de Lazlar Rake. E nesse tempo os sarpathi voltaram para retomar sua fortaleza ancestral.
 
 ### Boatos
 
 - O Castle Exile guarda um vasto arsenal de itens Mágicos.
-- O infame dungeoneer Lazlar Rake foi derrotado, e os Exiles se separaram.
+- O infame masmorreiro Lazlar Rake foi derrotado, e os Exiles se separaram.
 - Outra pessoa se mudou para o Castle Exile depois que os Exiles saíram.
 
 ### Personagens
@@ -21,7 +21,7 @@ Antes uma grande cidadela chamada Soth'var, construída pelos sarpathi na fronte
 - **Margir the Shape Changer:** um ser enigmático, envolto em véus. Margir não é humano, mas a sugestão de um humano, uma criatura única de origem desconhecida que muda de forma. Margir é um aliado exemplar de Lord Zorath. Na verdade, é um feiticeiro (N5-Cm) do Broken Circle e serve ao Gloom King. A relação com Lord Zorath é só de conveniência: ele procura relíquias antigas que vão ajudar a causa do seu verdadeiro mestre.
   - *Traços:* duas caras, mestre do saber, manipulador.
   - *Motivação:* usar Zorath e os sarpathi para conseguir relíquias poderosas.
-- **Dorian Ryder:** o último dos Exiles. Dorian Ryder morava sozinho no castelo antes de os sarpathi chegarem para retomar a antiga fortaleza. Apesar de ser um adolescente angustiado, Dorian é um {{Rival Dungeoneer|dungeoneer rival}} (N4-B) astuto e conseguiu convencer as cobras de que podia ser útil. Mas está ficando cada vez mais claro que ele pode ter arrumado mais do que esperava.
+- **Dorian Ryder:** o último dos Exiles. Dorian Ryder morava sozinho no castelo antes de os sarpathi chegarem para retomar a antiga fortaleza. Apesar de ser um adolescente angustiado, Dorian é um {{Masmorreiro Rival|masmorreiro rival}} (N4-B) astuto e conseguiu convencer as cobras de que podia ser útil. Mas está ficando cada vez mais claro que ele pode ter arrumado mais do que esperava.
   - *Traços:* dissimulado, se enfurece fácil, se acha mais esperto do que é.
   - *Motivação:* se vingar de Coop Cooperson e da Dungeoneer Academy.
 
@@ -63,7 +63,7 @@ Gárgulas sarpathi se enroscam nos pilares e encaram de seus poleiros nas parede
 
 Uma alcova cheia de caixas e engradados de petiscos.
 
-- Há 1d12 Rações Normais (cascas de orch, barras de geleia de mung etc.) e 1d12 Rações de Qualidade (Nork's Noodles deluxe, charque de jackalrabbit etc.).
+- Há 1d12 Rações Normais (cascas de orque, barras de geleia de mung etc.) e 1d12 Rações de Qualidade (Nork's Noodles deluxe, charque de jackalrabbit etc.).
 
 ### Área 4: The Kitchen
 
@@ -184,11 +184,11 @@ Abandonado e empoeirado, mas luzes ainda brilham de aparelhos e tubos estranhos.
 
 Escura e pingando condensação, essa ala do castelo exala pavor e desespero.
 
-- Há uma dúzia de celas comuns. Numa delas está um imp familiar (N6-Cp) chamado Wurm'gug.
+- Há uma dúzia de celas comuns. Numa delas está um diabrete familiar (N6-Cp) chamado Wurm'gug.
   - Wurm'gug era o puxa-saco de Lazlar Rake e dos Exiles e o zelador não oficial do castelo. Conhece cada canto do castelo.
   - Wurm'gug ainda é leal a Dorian Ryder, embora essa lealdade esteja começando a ruir depois que Ryder não tentou impedir os sarpathi de jogá-lo na prisão.
-  - O imp gostaria de expulsar os sarpathi, mas, se não der, só quer fugir. É muito covarde e traiçoeiro.
-- Há cinco gaiolas tipo forca que podem ser baixadas por alçapões em correntes enormes para ficarem penduradas no vazio frio e escuro das Underlands. Uma delas já está pendurada.
+  - O diabrete gostaria de expulsar os sarpathi, mas, se não der, só quer fugir. É muito covarde e traiçoeiro.
+- Há cinco gaiolas tipo forca que podem ser baixadas por alçapões em correntes enormes para ficarem penduradas no vazio frio e escuro das Subterras. Uma delas já está pendurada.
   - Dentro da gaiola pendurada está um sarpathi chamado Captain Zenish, um dos guardas do falecido King Sarlok. Zenish quer matar Lord Zorath e salvar a Princesa Zarra. Ele não sabe que o Prince Sarlo ainda vive (veja a missão The Sarpathi Princess, em Fangrise Peaks).
 - As grades no chão podem ser abertas para entrar na Área 18.
 
@@ -210,7 +210,7 @@ Um fosso enorme que cai no Abyss. Diz-se que o Gordak Chasm foi criado em eras m
 
 ### Personagens
 
-- **Professor Taddy Nandannyhoo:** a professora adjunta boggart de Geologia da Dungeoneer Academy. A Professora Nandannyhoo sempre foi apaixonada pelas maravilhas desconhecidas das Underlands, especialmente o Gordak Chasm, que ela acredita ter um ecossistema próprio.
+- **Professor Taddy Nandannyhoo:** a professora adjunta pantaneiro de Geologia da Dungeoneer Academy. A Professora Nandannyhoo sempre foi apaixonada pelas maravilhas desconhecidas das Subterras, especialmente o Gordak Chasm, que ela acredita ter um ecossistema próprio.
   - *Traços:* curiosa, acadêmica, mestre da gambiarra.
   - *Motivação:* terminar seu elevador autoextensível, que consegue ancorar, desancorar e reancorar num poço de qualquer profundidade.
 

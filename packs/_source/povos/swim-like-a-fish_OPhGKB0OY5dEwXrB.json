@@ -2,7 +2,7 @@
  "_id": "OPhGKB0OY5dEwXrB",
  "name": "Swim Like A Fish",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/peixe.svg",
  "folder": "AV0dunw4KHYk7OHA",
  "system": {
   "description": "<p>O PJ tem Proficiência em Nadar e Velocidade 2 na água.</p>",

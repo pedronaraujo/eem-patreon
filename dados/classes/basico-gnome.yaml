@@ -10,21 +10,24 @@ coragem:
   atributo: vim
 pavor: d8
 beneficios:
-- grupo: Choose a Hat
+- grupo: 'Escolha um Chapéu'
   escolha: 1
   intro: O chapéu de um Gnomo é um dos identificadores mais importantes na sociedade gnômica. A cor do chapéu está intimamente ligada à forma
     como os Gnomos se veem.
   itens:
   - id: spring-hat-green-yellow-pink-or-light-blue
     nome: Spring Hat (Green, Yellow, Pink, or Light Blue)
+    nome_pt: 'Chapéu de Primavera (Verde, Amarelo, Rosa ou Azul-claro)'
     texto: Uma vez por sessão, conserte um item Mundano.
   - id: autumn-hat-brown-gold-orange-or-red
     nome: Autumn Hat (Brown, Gold, Orange, or Red)
+    nome_pt: 'Chapéu de Outono (Marrom, Dourado, Laranja ou Vermelho)'
     texto: Uma vez por sessão, mude a cor de algo.
   - id: winter-hat-dark-blue-purple-grey-or-white
     nome: Winter Hat (Dark Blue, Purple, Grey, or White)
+    nome_pt: 'Chapéu de Inverno (Azul-escuro, Roxo, Cinza ou Branco)'
     texto: Uma vez por sessão, aqueça algo com seu toque.
-- grupo: Choose a Bane
+- grupo: 'Escolha uma Praga'
   escolha: 1
   intro: Todo Gnomo aventureiro ganhou um título especial que faz referência à sua maior vitória contra um Adversário específico. No entanto,
     o título é exibido apenas como uma letra maiúscula. Por exemplo, L. Nerman Fuddle significa Lichmórlia Nerman Fuddle. Os títulos são uma medalha

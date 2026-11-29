@@ -7,26 +7,26 @@ Financiada e construída pela Dungeoneer Academy, a Fungal Jungle Railway foi um
 ### Boatos
 
 - A Dungeoneer Academy procura investidores para financiar a expansão da ferrovia pela Fungal Jungle.
-- Mushrums estão se reunindo em volta da Broken Railway em protesto contra os forasteiros que invadem sua terra.
+- Gogomelos estão se reunindo em volta da Broken Railway em protesto contra os forasteiros que invadem sua terra.
 
 ### Personagens
 
-- **Engineer Agnis Eeker:** supervisionando a construção das linhas de sputter-trem da Dungeoneer Academy, Eeker é uma engenheira especialista com diplomas das melhores faculdades de Shrym. Ela tinha grandes esperanças de revolucionar o transporte nos Mucklands, mas seus sonhos foram sendo podados até ela decidir que trabalhar para a principal escola de aventureiros de Eem lhe daria mais satisfação. Tem sido difícil, para dizer o mínimo, mas ela não quer machucar ninguém e só quer encurtar as distâncias do mundo.
+- **Engineer Agnis Eeker:** supervisionando a construção das linhas de sputter-trem da Dungeoneer Academy, Eeker é uma engenheira especialista com diplomas das melhores faculdades de Shrym. Ela tinha grandes esperanças de revolucionar o transporte nas Terras Cacas, mas seus sonhos foram sendo podados até ela decidir que trabalhar para a principal escola de aventureiros de Eem lhe daria mais satisfação. Tem sido difícil, para dizer o mínimo, mas ela não quer machucar ninguém e só quer encurtar as distâncias do mundo.
   - *Traços:* idealista, gênio técnica, diz "é…" várias vezes por frase.
   - *Motivação:* expandir a ferrovia pela Fungal Jungle.
-- **Lordo'nuba'gaba'tron:** vindo da Far Village, Lordo reuniu mushrums que pensam como ele para lutar contra os forasteiros invasores que querem explorar a Fungal Jungle e tirar dela o que puderem. Eles se chamam Shadowcap Brigade, e seu número só cresce. Ironicamente, Lordo responde a um bruxo wug chamado Gork, que ajuda a comandar a organização nos bastidores, já que os mushrums não têm inclinação natural para o inconformismo.
+- **Lordo'nuba'gaba'tron:** vindo da Far Village, Lordo reuniu gogomelos que pensam como ele para lutar contra os forasteiros invasores que querem explorar a Fungal Jungle e tirar dela o que puderem. Eles se chamam Shadowcap Brigade, e seu número só cresce. Ironicamente, Lordo responde a um bruxo pantalão chamado Gork, que ajuda a comandar a organização nos bastidores, já que os gogomelos não têm inclinação natural para o inconformismo.
   - *Traços:* militante, intransigente, grita tudo.
   - *Motivação:* manter a Fungal Jungle livre de forasteiros.
 
 ### Missões
 
-- **The Angry Protesters (Hijinks):** agora que há uma ligação direta da Dungeoneer Academy até Mycelior, alunos e professores fazem viagens diplomáticas frequentes à cidade. Muitos mushrums adoram isso, mas uma facção descontente que odeia a chegada de forasteiros à Fungal Jungle se reuniu perto da Broken Railway para protestar. Na verdade, eles até começaram a ficar violentos. A Engenheira Eeker precisa de ajuda para tirar os manifestantes antes da próxima chegada de alunos.
-  - Os manifestantes são um grupo de {{Mushrum|mushrums}} (N4-Cp) liderados por Lordo'nuba'gaba'tron (N4-B), que se chamam Shadowcap Brigade. Eles insistem que permitir que forasteiros visitem e se instalem na Fungal Jungle vai levar à destruição do ecossistema, exatamente como aconteceu nos Mucklands.
+- **The Angry Protesters (Hijinks):** agora que há uma ligação direta da Dungeoneer Academy até Mycelior, alunos e professores fazem viagens diplomáticas frequentes à cidade. Muitos gogomelos adoram isso, mas uma facção descontente que odeia a chegada de forasteiros à Fungal Jungle se reuniu perto da Broken Railway para protestar. Na verdade, eles até começaram a ficar violentos. A Engenheira Eeker precisa de ajuda para tirar os manifestantes antes da próxima chegada de alunos.
+  - Os manifestantes são um grupo de {{Gogomelo|gogomelos}} (N4-Cp) liderados por Lordo'nuba'gaba'tron (N4-B), que se chamam Shadowcap Brigade. Eles insistem que permitir que forasteiros visitem e se instalem na Fungal Jungle vai levar à destruição do ecossistema, exatamente como aconteceu nas Terras Cacas.
     - Os manifestantes também são influenciados por um bruxo chamado Gork, que organiza os esforços deles.
-  - Os mushrums carregam armas de cristal e atacam quem invadir seu espaço. Se os alunos chegarem e os mushrums ainda não tiverem saído, a coisa sai do controle. A Shadowcap Brigade começa a tentar destruir a ferrovia e o sputter-trem.
-  - Se Gork souber que os PJs estão se metendo nos assuntos deles, manda mais mushrums para detê-los… ou {{Bogsnap|bogsnaps}}.
-- **The Lost Student (Derring-Do):** uma aluna da Dungeoneer Academy chamada Yespa Finweather desapareceu há pouco numa expedição à Fungal Jungle. Os colegas dizem que todos se separaram para achar comida depois que os suprimentos estragaram, e que ela devia encontrá-los no Endless River. Mas Yespa, a whalen, nunca voltou ao acampamento. Os professores da academia montaram uma equipe de busca, mas toda ajuda é bem-vinda.
-  - Cansada e faminta, Yespa Finweather caiu numa armadilha de fosso dos mushrums, onde machucou o pé. Ironicamente, a armadilha era para um {{Gurblepig|gurblepig}} comedor de gente, que então achou Yespa no fosso. Yespa escapou por pouco, correndo às cegas para as Crystal Caverns.
+  - Os gogomelos carregam armas de cristal e atacam quem invadir seu espaço. Se os alunos chegarem e os gogomelos ainda não tiverem saído, a coisa sai do controle. A Shadowcap Brigade começa a tentar destruir a ferrovia e o sputter-trem.
+  - Se Gork souber que os PJs estão se metendo nos assuntos deles, manda mais gogomelos para detê-los… ou {{Bogsnap|bogsnaps}}.
+- **The Lost Student (Derring-Do):** uma aluna da Dungeoneer Academy chamada Yespa Finweather desapareceu há pouco numa expedição à Fungal Jungle. Os colegas dizem que todos se separaram para achar comida depois que os suprimentos estragaram, e que ela devia encontrá-los no Endless River. Mas Yespa, a balena, nunca voltou ao acampamento. Os professores da academia montaram uma equipe de busca, mas toda ajuda é bem-vinda.
+  - Cansada e faminta, Yespa Finweather caiu numa armadilha de fosso dos gogomelos, onde machucou o pé. Ironicamente, a armadilha era para um {{Gurblepig|gurblepig}} comedor de gente, que então achou Yespa no fosso. Yespa escapou por pouco, correndo às cegas para as Crystal Caverns.
   - Investigar revela pegadas enlameadas dela indo para uma caverna de cristal (num Hexágono à escolha do MC). Mas o gurblepig (N5-B) ataca os PJs em qualquer encontro aleatório.
   - Yespa Finweather agora pode ser encontrada nas Crystal Caverns. Ela se abrigou numa pequena caverna, usando as técnicas de sobrevivência da academia para pegar bichos e se aquecer com a lava próxima.
   - Yespa e os professores ficam radiantes se ela for encontrada. Mas o gurblepig volta para lutar se essa situação nunca tiver sido resolvida.
@@ -36,13 +36,13 @@ Financiada e construída pela Dungeoneer Academy, a Fungal Jungle Railway foi um
 
 ## The Palace of the Mushrum King
 
-Além dos grandes fossos e das paliçadas de ametista, erguem-se as muralhas prismáticas do Palace of the Mushrum King. Antes lar do grande Mushrum King, Myko'morga'megalo'mungas, seus vastos salões de cristais cintilantes e pedras vítreas estão abandonados há muito tempo. Entre o povo mushrum, muitos boatos e histórias fantásticas persistem sobre o destino do palácio. Embora sua verdadeira história tenha se perdido quase toda com o passar das eras, muitos acreditam que é ao mesmo tempo sagrado e assombrado, e carregado de tesouro.
+Além dos grandes fossos e das paliçadas de ametista, erguem-se as muralhas prismáticas do Palace of the Mushrum King. Antes lar do grande Mushrum King, Myko'morga'megalo'mungas, seus vastos salões de cristais cintilantes e pedras vítreas estão abandonados há muito tempo. Entre o povo gogomelo, muitos boatos e histórias fantásticas persistem sobre o destino do palácio. Embora sua verdadeira história tenha se perdido quase toda com o passar das eras, muitos acreditam que é ao mesmo tempo sagrado e assombrado, e carregado de tesouro.
 
 ## Palace of the Mushrum King (Masmorra): Nível 1
 
 ### Área 1: The Glimmering Ramparts
 
-Muralhas prismáticas terminam numa enorme porta de pedra com o emblema de um mushrum coroado no alto. Paliçadas de ametista se erguem em pontas afiadas como navalha. O ronco de magma revolto ecoa pela superfície lisa, vindo de algum lugar fundo e invisível.
+Muralhas prismáticas terminam numa enorme porta de pedra com o emblema de um gogomelo coroado no alto. Paliçadas de ametista se erguem em pontas afiadas como navalha. O ronco de magma revolto ecoa pela superfície lisa, vindo de algum lugar fundo e invisível.
 
 - Um pequeno rebanho de {{Quob|quobs}} perambula, fuçando um matagal fúngico atrás de comida.
 - A grande porta de pedra bloqueia a entrada do palácio para a Área 2. Não há maçaneta, fechadura nem outro ponto de acesso óbvio. A porta pode ser puxada se pelo menos 4 personagens passarem num Teste de Potência.
@@ -91,7 +91,7 @@ Um labirinto de esculturas de cristal lindamente entalhadas, cada uma iluminada 
 
 - Há dezenas de esculturas, em vários estados de desgaste. Três estão em bom estado:
   - Um dragão em tamanho real, perfeito, a não ser pelas asas e pela cauda que faltam.
-  - Um guerreiro mushrum segurando uma espada grande que brilha azul com fungo bioluminescente.
+  - Um guerreiro gogomelo segurando uma espada grande que brilha azul com fungo bioluminescente.
   - Um {{Chromadyte|chromadyte}} enorme (N2-Cm) empunhando um machado de cristal de duas mãos do tamanho de um tronco de árvore. A estátua do chromadyte está, na verdade, viva, só parada e descansando. Se qualquer coisa na sala for tocada, movida ou perturbada, ele acorda para defender seu domínio.
 - O chão está coberto de areia e pedaços de cristal de estátuas esmagadas ou gastas, castigadas por anos de pedras caindo do teto.
 - Esta câmara é um beco sem saída.
@@ -116,9 +116,9 @@ Uma sala escura como breu, sem nenhuma característica a não ser uma pilha de a
 Uma câmara antes magnífica, com prateleiras altas entalhadas direto num aglomerado verde gigante de adamita. Este gabinete real abrigou uma das maiores bibliotecas de Eem.
 
 - Nenhum livro sobreviveu à passagem do tempo e ao lento avanço devorador dos {{Funghoul|funghouls}} que cobrem as prateleiras e paredes. Nenhum livro, a não ser um. Teste de Percepção: no alto de uma prateleira coberta de funghouls há um livro de capa de cristal.
-  - **The Log of Lady Tyka'mana**, que era a Wizard da Corte do Mushrum King. Dá Proficiência em História Antiga das Underlands.
+  - **The Log of Lady Tyka'mana**, que era a Wizard da Corte do Mushrum King. Dá Proficiência em História Antiga das Subterras.
 - Uma das prateleiras está instável, mas vai até uma claraboia que reluz com uma luz fraca. Dentro dessa claraboia há um casebre escondido, onde mora um moledwerp eremita chamado Hugo the Small. Hugo está escalando a claraboia, cavando na tentativa de chegar à superfície.
-  - Se os PJs falarem com ele, ele se distrai e cai. Hugo mora aqui sozinho, trabalhando num túnel novo para ligar as Underlands à superfície. Não lembra por que escolheu este lugar, mas deve ter achado que tinha um bom motivo em algum momento. Hugo the Small não se junta aos PJs, mas avisa para evitarem o Moonstone Dome, dizendo: "Tesouro ou não, não vale a pena ir pro beleléu!"
+  - Se os PJs falarem com ele, ele se distrai e cai. Hugo mora aqui sozinho, trabalhando num túnel novo para ligar as Subterras à superfície. Não lembra por que escolheu este lugar, mas deve ter achado que tinha um bom motivo em algum momento. Hugo the Small não se junta aos PJs, mas avisa para evitarem o Moonstone Dome, dizendo: "Tesouro ou não, não vale a pena ir pro beleléu!"
 
 ### Área 10: The Calcite Hall
 
@@ -132,10 +132,10 @@ Pedra amarelo-clara e branca, lisa como vidro e moldada numa câmara pentagonal.
 
 ### Área 1: The Garnet Gate
 
-Pedras vermelho-sangue afiadas em espinhos fecham o caminho para o palácio interno do antigo reino mushrum. O portão tem trinta metros de altura e está fechado, a não ser por uma rachadura enorme que dá num vestíbulo salpicado de granadas.
+Pedras vermelho-sangue afiadas em espinhos fecham o caminho para o palácio interno do antigo reino gogomelo. O portão tem trinta metros de altura e está fechado, a não ser por uma rachadura enorme que dá num vestíbulo salpicado de granadas.
 
 - Há uma batalha acontecendo aqui. Um dweorg com um martelo de guerra luta contra um par de {{Chromadyte|chromadytes}} (N4-B), que parecem estar levando a melhor.
-- Kydar, o dweorg, é um minerador corajoso, mas está ferido e precisa de ajuda. Ele veio procurar a irmã, Kyla, uma dungeoneer que desapareceu depois de partir numa expedição para estudar o Palace of the Mushrum King.
+- Kydar, o dweorg, é um minerador corajoso, mas está ferido e precisa de ajuda. Ele veio procurar a irmã, Kyla, uma masmorreira que desapareceu depois de partir numa expedição para estudar o Palace of the Mushrum King.
 
 ### Área 2: The Well of Stones
 
@@ -174,8 +174,8 @@ Uma porta de cristal se abre para uma câmara de saída onde cristais verde-mar 
 Além das ruínas do Moonstone Dome há uma ponte estreita que leva a uma torre estreita e inclinada. Como a cúpula antes dela, parece que o teto desabou e quase derrubou a torre.
 
 - Do lado de fora da torre, o caminho está coberto de {{Gobblestones|gobblestones}} e ossos largados.
-- Dentro da torre há uma pequena biblioteca com quadros tortos de mushrums na parede. Esses quadros são tipos de {{Phantasm|phantasms}} inofensivos, mas perguntam aos PJs por que vieram, quem são, quando vão embora etc.
-  - Um quadro de um mushrum particularmente gorducho pede que os PJs o pendurem de novo na Sala do Trono. Nesse momento, todos os quadros pedem para ser pendurados de novo. Cada um é um item de 3 Espaços e fica fazendo perguntas pessoais e diretas enquanto estiver com o grupo. Em troca, os quadros dão +1 em Percepção e Busca enquanto estiverem no Palace of the Mushrum King.
+- Dentro da torre há uma pequena biblioteca com quadros tortos de gogomelos na parede. Esses quadros são tipos de {{Phantasm|phantasms}} inofensivos, mas perguntam aos PJs por que vieram, quem são, quando vão embora etc.
+  - Um quadro de um gogomelo particularmente gorducho pede que os PJs o pendurem de novo na Sala do Trono. Nesse momento, todos os quadros pedem para ser pendurados de novo. Cada um é um item de 3 Espaços e fica fazendo perguntas pessoais e diretas enquanto estiver com o grupo. Em troca, os quadros dão +1 em Percepção e Busca enquanto estiverem no Palace of the Mushrum King.
 - A saída é uma ponte que começa a desmoronar com o peso, mais rápido se os quadros forem arrastados junto. Ela leva à Área 10.
 - Kydar e Kyla tentam sair do Palace of the Mushrum King depois deste encontro, agradecendo aos PJs pela ajuda. Kyla compartilha suas anotações.
 
@@ -228,8 +228,8 @@ O ar gelado denuncia o hálito de quem atravessa o túnel. As paredes apertadas 
 O teto da câmara é tão alto que não dá para vê-lo a olho nu. Luzes flutuam ao longe, lá em cima. O cheiro de canela impregna a sala inteira.
 
 - As paredes da câmara são forradas de prateleiras e nichos de pedra entalhada com todo tipo de item Mundano, 1d12 dos quais ainda em condição razoável.
-- Teste de Conhecimento: esta câmara, antes chamada de Catedral, era onde a realeza mushrum colecionava curiosidades da superfície.
-- As luzes flutuando lá em cima são um enxame de {{Living Lantern|living lanterns}}, e há uma confusão uns trinta metros acima. Um peregrino mushrum chamado Poko está sendo carregado pelas living lanterns e grita por ajuda.
+- Teste de Conhecimento: esta câmara, antes chamada de Catedral, era onde a realeza gogomela colecionava curiosidades da superfície.
+- As luzes flutuando lá em cima são um enxame de {{Living Lantern|living lanterns}}, e há uma confusão uns trinta metros acima. Um peregrino gogomelo chamado Poko está sendo carregado pelas living lanterns e grita por ajuda.
   - Poko veio ao Palace of the Mushrum King buscar uma lembrança para oferecer no Shrine of the Great Mushrum King. Se salvo, Poko sugere que os PJs também peguem uma lembrança cada um e um dia os acompanha ao santuário, onde diz que serão abençoados com uma Bênção.
 - Um grande arco e escadas levam ao Nível 3, Área 1.
 - Um Teste de Busca nas paredes revela uma passagem escondida que brilha verde com esmeraldas e leva ao Nível 3, Área 5.
@@ -247,7 +247,7 @@ Paredes internas de cristal erodidas até o nível do chão revelam um belo pát
 
 O cano de drenagem leva a uma fossa imunda onde chapéus-de-sapo podres se agitam numa poça de lama suja, alimentada por gotejamentos fedidos da caverna de cima.
 
-- Teste de Reinos: pode haver algum tipo de fábrica dos Mucklands lá em cima poluindo esta câmara.
+- Teste de Reinos: pode haver algum tipo de fábrica das Terras Cacas lá em cima poluindo esta câmara.
 - A câmara tem várias saídas que levam a um Labirinto Aleatório. Os Perigos do Labirinto estão na tabela abaixo.
 - No fim do labirinto há uma escada que sobe para a Área 3, mas está bloqueada por um gargantua tão grande que só o globo ocular dele aparece. A criatura está entediada e intrigada com os PJs. Exige ser entretida com uma história, ou tenta arrancá-los do encanamento e comê-los! Se gostar da história, deixa passar, de olho nos PJs enquanto vão.
 
@@ -263,7 +263,7 @@ O cano de drenagem leva a uma fossa imunda onde chapéus-de-sapo podres se agita
 Saindo da fossa dos canos de drenagem, a corte de diamante é de tirar o fôlego. Gemas brancas reluzem no teto escuro como estrelas, iluminadas por baixo por chapéus-de-sapo bioluminescentes de brilho amarelo-claro. Tapeçarias podres pendem como bandeiras por um salão vasto, que leva a uma escadaria de vidro cintilante.
 
 - Afrescos cobrem as paredes, contando várias histórias antigas de Eem.
-  - **Afresco 1:** um poderoso rei mushrum empunhando uma espada azul brilhante contra uma hoste de lorgads que marcha de um fosso na terra.
+  - **Afresco 1:** um poderoso rei gogomelo empunhando uma espada azul brilhante contra uma hoste de lorgads que marcha de um fosso na terra.
   - **Afresco 2:** uma cidade dourada em chamas, cercada por um mar de esqueletos, centenas dos quais erguem um grande palanquim de pedra negra sobre as costas que se quebram. Uma figura medonha com cara de caveira está sentada nele, numa cadeira guardada por guerreiros mascarados e vestidos de preto.
   - **Afresco 3:** um dragão grande e terrível partindo uma cidade da montanha ao meio com um jorro de fogo vermelho.
   - **Afresco 4:** um homem-serpente de duas cabeças erguendo as mãos para o céu enquanto sete olhos reluzentes encaram de uma nuvem de cinzas e fumaça.
@@ -285,8 +285,8 @@ Um salão em cúpula iluminado por uma pedra verde do tamanho de uma carroça no
 
 - Uma parede despedaçada revela o que seria uma passagem secreta. Essa saída verde e reluzente é feita de esmeralda maciça. A passagem vai até o Nível 2, Área 7.
 - Na base da parede despedaçada há um par de picaretas e pás.
-- Uma estátua de um mushrum derramando água numa fonte seca está sem cabeça.
-- Escondido no canto, atrás da cabeça quebrada da estátua, está um {{Mushrum|mushrum}} de verdade chamado Rodo. Ele conseguiu pegar a passagem secreta especial e está numa missão para descobrir o tesouro do palácio, sem saber do King Kath'nath nem da dragoa. Mas Rodo topa se juntar aos PJs e usá-los como distração mesmo assim.
+- Uma estátua de um gogomelo derramando água numa fonte seca está sem cabeça.
+- Escondido no canto, atrás da cabeça quebrada da estátua, está um {{Gogomelo|gogomelo}} de verdade chamado Rodo. Ele conseguiu pegar a passagem secreta especial e está numa missão para descobrir o tesouro do palácio, sem saber do King Kath'nath nem da dragoa. Mas Rodo topa se juntar aos PJs e usá-los como distração mesmo assim.
   - Rodo é um ladrão atrás de um item bem específico, uma Relíquia chamada Deck of Dealing, que está no tesouro.
     - **The Deck of Dealing:** lide com qualquer situação tirando uma carta. Dê +1 ou –1 na rolagem de qualquer um, antes ou depois de rolada. Cargas 10/10.
   - Rodo precisa rolar um Teste de Furtividade +2 para roubar o item.

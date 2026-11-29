@@ -2,7 +2,7 @@
  "_id": "WEF30vx5owwdWnZV",
  "name": "Calming Presence",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/oracao.svg",
  "folder": "chtIeKLAsfI5UOGu",
  "system": {
   "description": "<p>Jovens se acalmam instantaneamente na presença do Unicorn. @SkillCheck[charm]{Teste de Charme}: Uma vez por sessão, acalme o temperamento ou o humor de alguém com uma palavra tranquilizadora. Num Conflito, isso precisa ser feito antes de o Combate começar; sofre Desvantagem contra Campeões e não funciona em mortos-vivos.</p>",

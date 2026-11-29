@@ -1,0 +1,50 @@
+{
+ "_id": "HRLwAPhpLIQyLbZJ",
+ "name": "Arquirrivais",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/raiva.svg",
+ "folder": "moImMVw87m1wH0Os",
+ "system": {
+  "description": "<p>Com o tempo, a rivalidade aumenta. Escolha dois benefícios adicionais para a Praga do Gnomo.  @SkillCheck[intimidate]{Teste de Intimidação}: Em um 9+, quaisquer lacaios da Praga fogem ao ver o Gnomo.  Um aliado à escolha também causa [[/r 1d12]] de Pavor à Praga.  O Gnomo e seus aliados ganham –1 de Defesa contra a Praga.</p>",
+  "collapsed": true,
+  "level": 6,
+  "source": "Gnomo",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "gnome",
+   "nivel": 6,
+   "nome_pt": null,
+   "auto": {
+    "teste": "intimidate",
+    "alvo_min": 9,
+    "rolar": [
+     {
+      "rotulo": "Pavor",
+      "formula": "1d12",
+      "tipo": "pavor"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 161,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!HRLwAPhpLIQyLbZJ"
+}

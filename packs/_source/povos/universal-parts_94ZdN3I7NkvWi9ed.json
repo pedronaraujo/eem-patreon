@@ -2,7 +2,7 @@
  "_id": "94ZdN3I7NkvWi9ed",
  "name": "Universal Parts",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/engrenagem.svg",
  "folder": "hlHIqADZgS5j9ZbZ",
  "system": {
   "description": "<p>O PJ pode ser consertado com 1 Material em vez de 2.</p>",

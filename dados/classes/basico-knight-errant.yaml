@@ -10,20 +10,23 @@ coragem:
   atributo: vim
 pavor: d10
 beneficios:
-- grupo: Choose Equipment
+- grupo: 'Escolha um Equipamento'
   escolha: 1
   intro: Cavaleiros Errantes começam o jogo com um item Magnífico (pág. 82).
   itens:
   - id: arma-magn-fica
     nome: Arma Magnífica
+    nome_pt: 'Arma Magnífica'
     texto: Escolha uma arma e role um Traço aleatório
   - id: peitoral-magn-fico
     nome: Peitoral Magnífico
+    nome_pt: 'Peitoral Magnífico'
     texto: +1 de Bloqueio e [resistente].
   - id: estandarte-magn-fico
     nome: Estandarte Magnífico
+    nome_pt: 'Estandarte Magnífico'
     texto: '[sortudo].'
-- grupo: Choose a Steed
+- grupo: 'Escolha uma Montaria'
   escolha: 1
   intro: Todo Cavaleiro Errante tem uma montaria para percorrer as estradas e carregá-lo para a batalha. Enquanto montado, um Cavaleiro Errante
     não fica Cansado por viajar. Fora de Habilidades especiais, montarias não atacam em Combate e nada as fere, exceto em circunstâncias narrativas
@@ -32,13 +35,16 @@ beneficios:
   itens:
   - id: mucklands-pony
     nome: Mucklands Pony
+    nome_pt: 'Pônei das Terras Cacas'
     texto: Robusto e rápido, com crina desgrenhada e cascos largos. 2 de Velocidade e 6 Espaços de Inventário.
   - id: bogrillian-tortoise
     nome: Bogrillian Tortoise
+    nome_pt: 'Tartaruga Bogrília'
     texto: Besta lenta com pele grossa e casco resistente. Pode flutuar confortavelmente na água. Enquanto montado, o Cavaleiro Errante ganha
       +1 de Bloqueio. 12 Espaços de Inventário
   - id: zozo-bird
     nome: Zozo Bird
+    nome_pt: 'Pássaro Zozo'
     texto: Ave ágil e esbelta com plumagem rosa ou branca. Incapaz de voar, mas pode saltar até 6 metros em qualquer direção com um cavaleiro
       e planar com segurança de lugares altos. 4 Espaços de Inventário.
 habilidades:

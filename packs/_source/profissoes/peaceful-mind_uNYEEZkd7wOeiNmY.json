@@ -2,7 +2,7 @@
  "_id": "uNYEEZkd7wOeiNmY",
  "name": "Peaceful Mind",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/mente.svg",
  "folder": "cYZGXj88QMpEUTac",
  "system": {
   "description": "<p>O Monk não pode ficar Apavorado nem Enfeitiçado, não se abala com pressa e em geral não é afetado por efeitos que alteram a mente.</p>",

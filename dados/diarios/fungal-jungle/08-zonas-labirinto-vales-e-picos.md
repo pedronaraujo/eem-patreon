@@ -2,12 +2,12 @@
 
 ## The Mushroom Maze
 
-Um labirinto infame e retorcido de crescimento fúngico que se estende por quilômetros e quilômetros pela Fungal Jungle. Poucos que entram conseguem sair do outro lado. Mas recentemente a cidade perdida de Mycelior foi encontrada, e os laços com os mushrums reclusos foram restabelecidos. Ainda assim, viajar pelo Mushroom Maze é extremamente difícil e desorientador. Até o guia mushrum mais experiente precisa tomar muito cuidado. As feras nativas são mortais, e a paisagem não para de crescer e mudar, alterando rotas e caminhos todo santo dia.
+Um labirinto infame e retorcido de crescimento fúngico que se estende por quilômetros e quilômetros pela Fungal Jungle. Poucos que entram conseguem sair do outro lado. Mas recentemente a cidade perdida de Mycelior foi encontrada, e os laços com os gogomelos reclusos foram restabelecidos. Ainda assim, viajar pelo Mushroom Maze é extremamente difícil e desorientador. Até o guia gogomelo mais experiente precisa tomar muito cuidado. As feras nativas são mortais, e a paisagem não para de crescer e mudar, alterando rotas e caminhos todo santo dia.
 
 **Modificadores:** –3 nos Testes de Viagem; +1 na chance de Intruso Errante.
 
 ::: tabela Intrusos Errantes: Mushroom Maze | 1d6
-- [1-2] {{Mushrum|Mushrums}}
+- [1-2] {{Gogomelo|Gogomelos}}
 - {{Spongosaur|Spongosaurs}}
 - {{Spore Cobra|Spore Cobras}}
 - {{Fearbolg}}
@@ -19,15 +19,15 @@ Um labirinto infame e retorcido de crescimento fúngico que se estende por quil�
 Trate todo resultado de Imprevisto na Estrada como Perdido. Use as tabelas de Encontros Aleatórios abaixo.
 
 ::: tabela Encontros Perigosos: Mushroom Maze | 1d12
-- Uma longa trilha de terra feita por mushrums serpenteia por uma montanha de cogumelos. O perigo maior são os esporos de zagnoth, que ardem se tocados, causando 1d8 de Pavor. Teste de Brio: com 5 ou menos, o alvo fica PARALISADO. Moscas-roedoras infestam a área e se alimentam das presas paralisadas.
-- Um túnel em saca-rolhas, cheio de subidas, ladeado de chapéus-de-sapo coloridos. Um coletor de chapéus-de-sapo {{Mushrum|mushrum}} perdido, chamado Keelo, está assustado e precisa de ajuda para sair do Mushroom Maze.
+- Uma longa trilha de terra feita por gogomelos serpenteia por uma montanha de cogumelos. O perigo maior são os esporos de zagnoth, que ardem se tocados, causando 1d8 de Pavor. Teste de Brio: com 5 ou menos, o alvo fica PARALISADO. Moscas-roedoras infestam a área e se alimentam das presas paralisadas.
+- Um túnel em saca-rolhas, cheio de subidas, ladeado de chapéus-de-sapo coloridos. Um coletor de chapéus-de-sapo {{Gogomelo|gogomelo}} perdido, chamado Keelo, está assustado e precisa de ajuda para sair do Mushroom Maze.
 - Uma caverna vasta coberta por uma teia gigante de micélio. O temido {{Zarakna'rawr|zarakna'rawr}} pôs ovos aqui, que pulsam em ninhadas pelo chão. Perturbá-los faz eclodir filhotes famintos (como moppet spider N3-B).
 - A Cluttercap Cavern, uma caverna em que o teto e o chão são ligados por centenas de pilares estreitos de cogumelos chamados cluttercaps. Andar aqui é como atravessar um trepa-trepa caótico onde hordas de {{Reegaldeek|reegaldeeks}} fazem ninho.
 - Uma velha ponte de pedra numa fenda estreita entre a base de duas árvores de chapéu-de-sapo gigantes, que os moradores chamam de The Gnarlybells. O lugar é habitado por um troll mal-humorado chamado Steadmun, que não recebe um pedágio decente há anos. Ele gosta de comida e de itens.
 - {{Gremlin|Gremlins}} perdidos, que entraram na Fungal Jungle como clandestinos num barco, ficam radiantes de ver os PJs… porque eles devem ter tecnologia gostosa!
 - Um bando errante de {{Spongosaur|spongosaurs}} tenta surrupiar a comida das mochilas dos PJs. Se os PJs revidarem, os spongosaurs atacam.
 - Um {{Snagbunny|snagbunny}} curioso pula atrás dos PJs enquanto viajam. Ele tenta ser fofo, piscando os olhos, rolando para ganhar carinho na barriga etc. Se os PJs caírem nessa, uma horda de snagbunnies surge para atacar.
-- Teste de Agilidade para evitar um fosso-armadilha coberto de folhas. Se alguém cair, aparece uma patrulha de caçadores mushrum, prontos para pegar a presa.
+- Teste de Agilidade para evitar um fosso-armadilha coberto de folhas. Se alguém cair, aparece uma patrulha de caçadores gogomelo, prontos para pegar a presa.
 - Há um zumbido terrível, e uma nuvem de moscas-roedoras passa pela paisagem.
 - Parece que dweorgs estão pedindo socorro ao longe, mas se os PJs forem investigar, são emboscados por {{Pitwhistler|pitwhistlers}}.
 - Um caminho de pedra desce até uma clareira. Teste de Percepção para notar ossos por perto. As pedras são, na verdade, uma família de {{Gobblestones|gobblestones}} prontos para comer.
@@ -38,11 +38,11 @@ Trate todo resultado de Imprevisto na Estrada como Perdido. Use as tabelas de En
 - Uma horda de {{Spongosaur|spongosaurs}} descansa no seu covil fúngico. Estão em alerta máximo para proteger os filhotes se alguém entrar trombando.
 - Um {{Zarakna'rawr|zarakna'rawr}} jovem ruge e investe contra os PJs. Ele acabou de lutar com o irmão e venceu. Se o bicho crescer o bastante, será o senhor deste domínio.
 - Um {{Fearbolg|fearbolg}} voraz segue os PJs, se alimentando dos medos deles sem que percebam no começo. Se um PJ ficar APAVORADO, a criatura vai atrás dele; senão, espera para emboscar no momento certo.
-- Uma patrulha de guardas {{Mushrum|mushrum}} ataca os PJs assim que os vê, confundindo-os com outro grupo de aventureiros que estava aprontando.
+- Uma patrulha de guardas {{Gogomelo|gogomelo}} ataca os PJs assim que os vê, confundindo-os com outro grupo de aventureiros que estava aprontando.
 - Um grupo de {{Leadralpher|leadralphers}} vaga pelo labirinto, e parecem afligidos por algum tipo de praga que deixa a flora mole e verde por onde passam. Num Acerto de 12+, eles deixam os alvos ENVENENADOS.
 - Os PJs tropeçam num ninho de {{Spore Cobra|spore cobras}}, completamente cercados e fechados por um matagal.
 - Um reservatório natural de óleo onde moram muckmen. Há uma equipe de agrimensores da Subterranean Pits and Lairs tentando extrair o óleo, mas os muckmen os repeliram.
-- Os PJs se veem no meio de uma batalha entre mushrums e cultistas Darkshroom, e os cultistas estão ganhando.
+- Os PJs se veem no meio de uma batalha entre gogomelos e cultistas Darkshroom, e os cultistas estão ganhando.
 - O que parecia um atalho de túnel é na verdade um {{Cavemaw|cavemaw}} faminto!
 - Depois de algumas horas inúteis andando em círculos, os PJs entram numa área ocupada por {{Bogsnap|bogsnaps}}, que lentamente revelam suas caras floridas e horrendas.
 - O chão incha com uma substância preta e grudenta, e formas humanoides começam a se juntar, revelando tarkins que querem tomar os itens dos PJs.
@@ -51,22 +51,22 @@ Trate todo resultado de Imprevisto na Estrada como Perdido. Use as tabelas de En
 ::: tabela Descobertas: Mushroom Maze | 1d12
 - Um labirinto de riachos e córregos se ramifica do Endless River. Há um barco velho amarrado a uma pedra que contém: um balde, corda, uma vara de pescar e uma barbecuda furiosa.
 - Os PJs acham uma entrada linda e cintilante para as Crystal Caverns.
-- Há um mushrum velho com um cajado alto andando por um campo de cogumelos. Ele estende a mão fechada para os PJs. Se alguém estender a mão, um {{Glitterfang|glitterfang}} domesticado chamado Geeba pula nela, e o velho mushrum sorri e vai embora.
+- Há um gogomelo velho com um cajado alto andando por um campo de cogumelos. Ele estende a mão fechada para os PJs. Se alguém estender a mão, um {{Glitterfang|glitterfang}} domesticado chamado Geeba pula nela, e o velho gogomelo sorri e vai embora.
 - Uma centiperson perdida chamada Lorba procura a cidade de Mycelior. Lorba está entregando um pacote de Port Lagoonie, e o emprego dela depende de tudo correr bem.
 - Um ponto alto revela um vislumbre de uma cidade-cogumelo ao longe, dando +2 nos Testes de Viagem se os PJs estiverem indo para Mycelior.
 - No centro de um anel de chapéus-de-sapo há uma poça minúscula de água cintilante. Se bebida, a água cura 2d6 de Coragem.
 - Há um livro grosso no chão, em perfeito estado, mas escrito em mushrumês. O título se traduz como *Os Anais Completos do Lugar em que Estamos Estando*.
-- Os PJs acham uma trilha mushrum que permite viajar um Hexágono a mais.
+- Os PJs acham uma trilha gogomela que permite viajar um Hexágono a mais.
 - Pocket fiddlers simpáticos tocam uma música encantadora que lembra a um PJ a sua infância.
 - Gara the Guide, a famosa desbravadora do Mushroom Maze, cumprimenta os PJs e pergunta se precisam de ajuda. O primeiro dia é de graça.
-- Um grupo de bardos mushrum toca um instrumento estranho chamado wizzybell, que soa como contas melódicas tilintando nos raios de uma bicicleta.
+- Um grupo de bardos gogomelo toca um instrumento estranho chamado wizzybell, que soa como contas melódicas tilintando nos raios de uma bicicleta.
 - Uma dríade acordando de um longo sono fica feliz de conversar com as primeiras pessoas que encontra em mil anos.
 :::
 
 ### Boatos
 
 - Se perder no Mushroom Maze é praticamente uma sentença de morte!
-- A cidade mushrum de Mycelior fica aninhada no ventre perigoso do Mushroom Maze.
+- A cidade gogomela de Mycelior fica aninhada no ventre perigoso do Mushroom Maze.
 - Os cogumelos mais raros de todos só se acham no Mushroom Maze.
 
 ### Personagens
@@ -86,10 +86,10 @@ Trate todo resultado de Imprevisto na Estrada como Perdido. Use as tabelas de En
 - **The Rarest Mushrooms (Derring-Do):** Roompaloom'dawa'phor está à caça de cogumelos raros. Normalmente ela não pediria ajuda, mas parece que alguém anda pegando ou comendo os cogumelos nos lugares de sempre dela. Enquanto atravessam o Mushroom Maze, fiquem de olho em jumbo helix, bulbed lattice, dancing milkcap, mottled black cap, skycap e onion top. Nada impede vocês de ficar com eles, mas Roompaloom paga Moedas de Prata se a encontrarem em Mycelior daqui a uma semana.
   - Agora que os PJs sabem o que procurar, podem usar a tabela condensada abaixo para Colher Ervas no Mushroom Maze.
   - Um {{Fearbolg|fearbolg}} (N5-Cm) chamado Caprender é o culpado que devora os cogumelos raros. A criatura desenvolveu um gosto pelos cogumelos deliciosos como sobremesa depois do jantar de carne. Caprender ataca os PJs assim que acharem alguns cogumelos: uma bela harmonização!
-- **Lost for Words (Derring-Do):** um mushrum pequeno e mudo puxa a sua calça para chamar a atenção. Depois de um tempo de vai e vem, vocês percebem que o mushrum está perdido e tentando voltar ao que vocês supõem ser a cidade mushrum. Queiram ou não, o mushrum vai junto.
-  - O mushrum pequeno responde perguntas de sim ou não, mas parece não conseguir falar. É muito educado e fofo, fazendo coisas adoráveis como descansar no colo de alguém, sorrir largo, assentir feliz etc.
-  - Em algum momento depois do primeiro dia, cultistas mushrum Darkshroom atacam o grupo, mas na verdade querem o mushrum pequeno.
-  - O mushrum pequeno é, na verdade, um mensageiro da Far Village chamado Zorna'wee'gex, que carrega uma mensagem secreta (escondida embaixo do chapéu) para os anciões de Mycelior. O mushrum já foi atacado e quase morto, mas se partiu em dois. Só a metade menor sobreviveu, e ela ainda não recuperou a capacidade de falar.
+- **Lost for Words (Derring-Do):** um gogomelo pequeno e mudo puxa a sua calça para chamar a atenção. Depois de um tempo de vai e vem, vocês percebem que o gogomelo está perdido e tentando voltar ao que vocês supõem ser a cidade gogomela. Queiram ou não, o gogomelo vai junto.
+  - O gogomelo pequeno responde perguntas de sim ou não, mas parece não conseguir falar. É muito educado e fofo, fazendo coisas adoráveis como descansar no colo de alguém, sorrir largo, assentir feliz etc.
+  - Em algum momento depois do primeiro dia, cultistas gogomelo Darkshroom atacam o grupo, mas na verdade querem o gogomelo pequeno.
+  - O gogomelo pequeno é, na verdade, um mensageiro da Far Village chamado Zorna'wee'gex, que carrega uma mensagem secreta (escondida embaixo do chapéu) para os anciões de Mycelior. O gogomelo já foi atacado e quase morto, mas se partiu em dois. Só a metade menor sobreviveu, e ela ainda não recuperou a capacidade de falar.
     - A mensagem avisa que o Darkshroom Clan está tentando corromper a Sporespire e se infiltrar em Mycelior. Há um traidor entre os membros do conselho de anciões.
   - Se a mensagem for levada ao Parasol Palace em Mycelior, os Eldcaps ficam em choque. Isso leva à missão The Bell Ball.
 
@@ -104,7 +104,7 @@ Trate todo resultado de Imprevisto na Estrada como Perdido. Use as tabelas de En
 
 ## Sporewell Valley
 
-Um vale raso onde fungos coloridos e variadíssimos bombeiam uma nevasca de esporos no ar, flutuando e girando com o vento. No folclore mushrum, diz-se que todos os cogumelos e plantas da Fungal Jungle se originaram neste vale e no alto chapéu-de-sapo da Sporespire. Além das nuvens de esporos, a zona é conhecida pelo rio e pelo lago, e pela abundância de bichos grandes que não são nativos de nenhum outro lugar das Underlands, como terrorsaurs e terrorpins. Até os {{Spongosaur|spongosaurs}} são maiores que o normal, rondando o vale como lobos.
+Um vale raso onde fungos coloridos e variadíssimos bombeiam uma nevasca de esporos no ar, flutuando e girando com o vento. No folclore gogomelo, diz-se que todos os cogumelos e plantas da Fungal Jungle se originaram neste vale e no alto chapéu-de-sapo da Sporespire. Além das nuvens de esporos, a zona é conhecida pelo rio e pelo lago, e pela abundância de bichos grandes que não são nativos de nenhum outro lugar das Subterras, como terrorsaurs e terrorpins. Até os {{Spongosaur|spongosaurs}} são maiores que o normal, rondando o vale como lobos.
 
 **Modificadores:** –1 nos Testes de Viagem; +1 no Intruso Errante.
 
@@ -129,7 +129,7 @@ Um vale raso onde fungos coloridos e variadíssimos bombeiam uma nevasca de espo
 - **Professor Meeshka'abba'vulg:** professor de micologia, Meeshka'abba'vulg estuda a ecologia do Sporewell Valley. Natural de Mycelior, mora na natureza há mais de uma década, catalogando espécies de cogumelos e animais. Curioso por natureza, o professor costuma se pôr em perigo em nome da pesquisa e da ciência.
   - *Traços:* curioso demais, vive no próprio mundo, divaga.
   - *Motivação:* descobrir por que a fauna é tão grande no Sporewell Valley.
-- **Nanny Toadstool:** uma bruxa troll que tem uma casa de veraneio no Sporewell Valley, e a outra casa no sopé da Great Undermountain. Não chega a ser uma vilã, mas Nanny Toadstool está sempre aprontando alguma, tramando contra alguém. Historicamente ela tem conflitos com os mushrums de Mycelior, mas ultimamente tem um problema maior e mais feio.
+- **Nanny Toadstool:** uma bruxa troll que tem uma casa de veraneio no Sporewell Valley, e a outra casa no sopé da Great Undermountain. Não chega a ser uma vilã, mas Nanny Toadstool está sempre aprontando alguma, tramando contra alguém. Historicamente ela tem conflitos com os gogomelos de Mycelior, mas ultimamente tem um problema maior e mais feio.
   - *Traços:* muito cordial, tramadora, ama os animais.
   - *Motivação:* voltar para a outra casa, onde faz suas melhores tramas.
 
@@ -137,9 +137,9 @@ Um vale raso onde fungos coloridos e variadíssimos bombeiam uma nevasca de espo
 
 - **Big Things Growing (Hijinks):** o Professor Meeshka'abba'vulg está fascinado com o porquê de tudo no Sporewell Valley ser enorme! Até os sinkworms são como cobras! Agora ele supõe que deve ser algo no solo. Se juntarem solo suficiente de todo o vale, Meeshka pode testá-lo e descobrir suas propriedades misteriosas. Normalmente Meeshka faria isso pessoalmente, mas acabou de ser mordido ao meio por um terrorsaur e precisa se recuperar mais um pouco enquanto prepara o experimento.
   - O Professor Meeshka quer que os PJs colham solo em cada Hexágono da zona.
-  - Há um {{Rival Dungeoneer|dungeoneer rival}} chamado Grubberton Mullgroany, um goblin da Krog & Sons Inc., que começa a seguir os PJs. Se pego, Mullgroany nega qualquer má intenção. Mas ele pretende roubar a pesquisa do professor quando estiver pronta.
+  - Há um {{Masmorreiro Rival|masmorreiro rival}} chamado Grubberton Mullgroany, um goblin da Krog & Sons Inc., que começa a seguir os PJs. Se pego, Mullgroany nega qualquer má intenção. Mas ele pretende roubar a pesquisa do professor quando estiver pronta.
   - Se os PJs conseguirem, o Professor Meeshka leva um dia fazendo experimentos e isola um esporo microscópico único no solo. Curiosamente, o esporo parece antigo: nada no Well of Spores produz esse esporo hoje. Mas o professor acredita que esse esporo causou uma mutação na fauna local.
-  - Grubberton Mullgroany espiona os PJs. Ele rouba as informações do Professor Meeshka se ninguém lidar com ele e as leva para Krogland. Lá, começam a criar versões gigantes de bichos como wungalopes, hippogruffs e doggarts, usados como feras de transporte e segurança.
+  - Grubberton Mullgroany espiona os PJs. Ele rouba as informações do Professor Meeshka se ninguém lidar com ele e as leva para Krogland. Lá, começam a criar versões gigantes de bichos como wungalopes, hippogruffs e pantachorros, usados como feras de transporte e segurança.
 - **The Wishful Witch (Doom & Gloom):** Nanny Toadstool normalmente não faz favor a ninguém, mas foi expulsa do seu casebre principal na Great Undermountain. Ela só vem ao Sporewell Valley visitar o casebre de veraneio nos meses chuvosos, mas uma criatura terrível tomou a montanha há algum tempo. Um vampiro sanguinário! Ele ficava na dele, mas ficou mais ousado e expulsou Nanny Toadstool. Então, se vocês puderem gentilmente dar um jeito no vampiro e deixar o casebre dela seguro de novo, Nanny Toadstool entrega algumas coisas valiosas e mágicas que juntou ao longo dos anos.
   - O vampiro (N8-Cm) é conhecido como Eater of Kings (veja a missão A Matter of Honor, na Great Undermountain).
   - O casebre de Nanny Toadstool na montanha fica num Hexágono à escolha do MC. É bem mais espaçoso e mobiliado que a casa de veraneio. Mas o vampiro o anda usando para guardar ossos e outras coisas macabras. Ele vai lá mais ou menos uma vez por semana (1 chance em 8 de estar lá).
@@ -151,7 +151,7 @@ A maior zona da Fungal Jungle. A Toadstool Forest é cheia de árvores de chapé
 **Modificadores:** –1 nos Testes de Viagem; +1 no Intruso Errante.
 
 ::: tabela Intrusos Errantes: Toadstool Forest | 1d6
-- {{Mushrum|Mushrums}}
+- {{Gogomelo|Gogomelos}}
 - Fadas
 - Spindlestriders
 - Merga Toad
@@ -167,7 +167,7 @@ A maior zona da Fungal Jungle. A Toadstool Forest é cheia de árvores de chapé
 ### O Que Há Lá
 
 - **The Forest Floor:** a Toadstool Forest tem a maior variedade de cogumelos de qualquer zona, criando uma aparência quase de terra dos doces, de cores e formas. Colher Ervas aqui tem Vantagem.
-  - Em especial, há uma área ao norte do Mushroom Maze chamada Bulb Fields, cheia de bulbos grandes e rendados que parecem jaulas fúngicas. Na verdade, caçadores mushrum usam esses cogumelos rendados como jaulas para caça e prisioneiros.
+  - Em especial, há uma área ao norte do Mushroom Maze chamada Bulb Fields, cheia de bulbos grandes e rendados que parecem jaulas fúngicas. Na verdade, caçadores gogomelo usam esses cogumelos rendados como jaulas para caça e prisioneiros.
 - **The Canopy Level:** há outro mundo acima da copa da Toadstool Forest, onde fadas e pixies esvoaçam no meio de uma revoada de esporos fofos e flutuantes. Chegar ao mundo da copa exige escalar as árvores de chapéu-de-sapo, que podem ter de doze a trinta metros ou mais.
   - Até criaturas como kobolds e {{Pale Folk|pale folk}} moram no alto dos chapéus-de-sapo, quase sempre totalmente alheias ao que acontece lá embaixo. A mais notável é uma gnoma que mora neste nível, e placas indicam o caminho até sua árvore (num Hexágono à escolha do MC), cujo caule tem degraus de escada de madeira pregados.
 
@@ -190,12 +190,12 @@ A maior zona da Fungal Jungle. A Toadstool Forest é cheia de árvores de chapé
 - **The Darkened Forest (Derring-Do):** a vida é tranquila na copa da Toadstool Forest, mas as coisas andam menos pacíficas ultimamente. E S. Geraldine Toodlebee não está falando das fadas briguentas. Não, há algo muito mais alarmante em andamento. Esporos estranhos andam flutuando no ar. E, investigando a origem, Geraldine descobriu que partes da floresta foram infestadas de chapéus-de-sapo pretos e doentes e de uma abundância de darkshrooms. Por favor, vão à Sporespire investigar e depois contem a Geraldine.
   - A Sporespire está afligida pela mesma praga, embora não pareça tão grave. Mas não há dúvida de que os esporos pretos saem da Sporespire. Isso leva à missão Spreading the Spores.
   - Se os PJs voltarem a Geraldine com a notícia, ela insiste que a acompanhem para acabar com a praga indo ao Darkshroom Lair.
-    - S. Geraldine Toodlebee: Ataque +1, Defesa –2, Coragem 16, Pavor 1d8. Habilidades de Gnome: Stoutheart, Fie!.
+    - S. Geraldine Toodlebee: Ataque +1, Defesa –2, Coragem 16, Pavor 1d8. Habilidades de Gnomo: Stoutheart, Fie!.
     - Se Geraldine for sozinha, ela morre, e a notícia se espalha pela Fungal Jungle de que o Darkshroom Clan está ganhando poder.
 
 ## Whitecap Mountains
 
-Chapéus-de-sapo gigantes, brancos e gelados, do tamanho de montanhas se erguem da Fungal Jungle. Suas proporções épicas tornam impossível contemplar toda a sua enormidade, e a largura é tanta que atravessá-los não é diferente de escalar os morros e montanhas da superfície. São tão grandes que são uma natureza selvagem à parte, com um ecossistema próspero de flora e fauna, muito dele diferente de qualquer outro lugar das Underlands.
+Chapéus-de-sapo gigantes, brancos e gelados, do tamanho de montanhas se erguem da Fungal Jungle. Suas proporções épicas tornam impossível contemplar toda a sua enormidade, e a largura é tanta que atravessá-los não é diferente de escalar os morros e montanhas da superfície. São tão grandes que são uma natureza selvagem à parte, com um ecossistema próspero de flora e fauna, muito dele diferente de qualquer outro lugar das Subterras.
 
 ### O Que Está Acontecendo
 

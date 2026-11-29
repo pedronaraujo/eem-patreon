@@ -2,7 +2,7 @@
  "_id": "qwBFKjGfexnNkR3o",
  "name": "Prestidigitation",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/cajado.svg",
  "folder": "PnvTccfVhJX5q26w",
  "system": {
   "description": "<p>@SkillCheck[nimbleness]{Teste de Agilidade}: Uma vez por sessão, faça um truque de prestidigitação que beira a magia de verdade.</p>",

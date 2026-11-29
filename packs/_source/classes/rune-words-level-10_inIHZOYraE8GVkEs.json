@@ -2,7 +2,7 @@
  "_id": "inIHZOYraE8GVkEs",
  "name": "Rune Words (Level 10)",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/runa.svg",
  "folder": "ThPTuahMUQwRm3VR",
  "system": {
   "description": "<p>Role 4, escolha 2, ou escolha 1 e role 2 palavras rúnicas da lista de Nível 10.</p>",

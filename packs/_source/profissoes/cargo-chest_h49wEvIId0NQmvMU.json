@@ -2,7 +2,7 @@
  "_id": "h49wEvIId0NQmvMU",
  "name": "Cargo Chest",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/mochila.svg",
  "folder": "3FyBe4g6J2ot1irO",
  "system": {
   "description": "<p>No início de cada sessão, role um Componente e um item Mundano aleatórios.</p>",

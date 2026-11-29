@@ -2,7 +2,7 @@
  "_id": "YQVVryUs7VY8zKas",
  "name": "Light Sleeper",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/sono.svg",
  "folder": "BlbDNIgAZPAY6JuL",
  "system": {
   "description": "<p>Durante o acampamento, o PJ não precisa dormir para curar e pode passar o tempo acordado fazendo outras coisas. Se estiver Cansado, um Turno de Viagem de sono remove a Condição.</p>",

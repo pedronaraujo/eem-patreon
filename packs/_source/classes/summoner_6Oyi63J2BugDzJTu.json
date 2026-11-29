@@ -2,7 +2,7 @@
  "_id": "6Oyi63J2BugDzJTu",
  "name": "Summoner",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/portal.svg",
  "folder": "ThPTuahMUQwRm3VR",
  "system": {
   "description": "<p>O Wizard invoca uma entidade de um lugar distante em Eem. @SkillCheck[realms]{Teste de Terras}: Uma vez por sessão, invoque um PNJ aleatório da tabela do Livro Básico, ou um Adversário criatura, bicho ou rastejante aleatório do Bestiário. Em Combate, um Adversário invocado é hostil a alvos aleatórios, salvo indicação em contrário.</p>",

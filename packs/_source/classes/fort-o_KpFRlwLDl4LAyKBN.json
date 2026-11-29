@@ -1,0 +1,36 @@
+{
+ "_id": "KpFRlwLDl4LAyKBN",
+ "name": "Fortão",
+ "type": "perk",
+ "img": "modules/eem-patreon/assets/icones/punho.svg",
+ "folder": "0yxRtP7naZDELFu6",
+ "system": {
+  "description": "<p><em>Escolha um Subordinado</em></p><p>+1 Vigor</p>",
+  "collapsed": true,
+  "source": "Masmorreiro"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio",
+   "classe": "dungeoneer",
+   "grupo": "Escolha um Subordinado"
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!KpFRlwLDl4LAyKBN"
+}

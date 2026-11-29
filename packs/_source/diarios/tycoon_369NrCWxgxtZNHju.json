@@ -50,7 +50,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Choose a Career Path</h2><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.0JSOPWTg6emVXcGd]{Noble}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.e52rPM03jsrVwEcN]{Merchant}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.4FTIbS7PAkIqYcau]{Magnate}</p><h2>Choose a Wardrobe</h2><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.IvhqZ2O9AkV7XUxo]{Fancy}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.DO3GEEGo3tjGz5iN]{Functional}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.20tLZaSMrlm3Z9Oy]{Formal}</p>"
+    "content": "<h2>Escolha uma Carreira</h2><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.0JSOPWTg6emVXcGd]{Noble}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.e52rPM03jsrVwEcN]{Merchant}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.4FTIbS7PAkIqYcau]{Magnate}</p><h2>Escolha um Guarda-roupa</h2><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.IvhqZ2O9AkV7XUxo]{Fancy}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.DO3GEEGo3tjGz5iN]{Functional}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.20tLZaSMrlm3Z9Oy]{Formal}</p>"
    },
    "sort": 100000,
    "ownership": {

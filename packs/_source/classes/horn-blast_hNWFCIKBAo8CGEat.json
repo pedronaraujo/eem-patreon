@@ -2,7 +2,7 @@
  "_id": "hNWFCIKBAo8CGEat",
  "name": "Horn Blast",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/corneta.svg",
  "folder": "chtIeKLAsfI5UOGu",
  "system": {
   "description": "<p>Uma vez por Combate, o Unicorn pode fazer um Ataque à distância ou corpo a corpo contra um alvo, disparando energia do chifre.</p>",

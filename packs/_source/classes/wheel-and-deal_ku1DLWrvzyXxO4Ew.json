@@ -2,7 +2,7 @@
  "_id": "ku1DLWrvzyXxO4Ew",
  "name": "Wheel and Deal",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/balanca.svg",
  "folder": "WJTgqMRPiHzl1QVG",
  "system": {
   "description": "<p>A cada sessão, o Tycoon pode vender um item a um vendedor pelo seu custo em Moedas. @SkillCheck[charm]{Teste de Charme} ou Trapaça: Uma vez por sessão, faça uma troca ou negociação favorável que um PNJ normalmente não consideraria.</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> O Tycoon pergunta por aí sobre um assassino procurado, mas o troll capanga não abre a boca.</p><p><strong>Solução do PJ.</strong> “Olha, posso fazer valer a pena. Eu não queria me desfazer dela, mas dá uma olhada nesta linda espada antiga. Olha só a ferrugem. Antiquíssima.”</p></blockquote>",

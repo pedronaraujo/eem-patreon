@@ -19,7 +19,7 @@ beneficios:
         nome: Dwimmercrafty
         texto: Witches podem atacar com raios crepitantes de magia, corpo a corpo ou à distância.
         auto: {passivo: true}
-  - grupo: Choose a Familiar
+  - grupo: 'Escolha um Familiar'
     escolha: 1
     intro: >-
       O Familiar da Witch é um ajudante mágico e falante que acompanha a Witch aonde ela for. Ele compartilha
@@ -29,20 +29,20 @@ beneficios:
       - id: familiar-creeper
         nome: Creeper
         texto: >-
-          (Minúsculo/Pequeno — moonrat, Mucklands bat, singe viper etc.) Uma vez por sessão,
+          (Minúsculo/Pequeno — moonrat, Terras Cacas bat, singe viper etc.) Uma vez por sessão,
           o familiar rastejante pode se esgueirar, espionar ou fazer reconhecimento sem ser visto em um local fechado.
         auto: {uso: sessao}
       - id: familiar-critter
         nome: Critter
         texto: >-
-          (Pequeno — rack owl, eyebat, cattypillar etc.) Uma vez por sessão, o familiar bicho pode
+          (Pequeno — rack owl, eyebat, gaturana etc.) Uma vez por sessão, o familiar bicho pode
           se esgueirar, espionar ou fazer reconhecimento sem ser visto em um local ao ar livre.
         auto: {uso: sessao}
       - id: familiar-creature
         nome: Creature
-        texto: (Pequeno/Povo — imp, kobold, homunculus etc.) Uma vez por sessão, rerrole um Teste de Conhecimento, Busca ou Gambiarra.
+        texto: (Pequeno/Povo — diabrete, kobold, homunculus etc.) Uma vez por sessão, rerrole um Teste de Conhecimento, Busca ou Gambiarra.
         auto: {uso: sessao, rerrolar: true}
-  - grupo: Choose a Craft
+  - grupo: 'Escolha um Ofício'
     escolha: 1
     itens:
       - id: craft-alchemy
@@ -249,7 +249,7 @@ habilidades:
       opcoes:
         - "Werewolf. Ataque: Duas vezes por Combate, o lobisomem pode atacar duas vezes em uma rodada."
         - "Mindless Skeleton. Uma vez por sessão, bloqueie 1d4+1 de Pavor contra a Witch, um familiar ou um aliado em Curta distância."
-        - "Inkpot Spider. Teste de Sobrevivência: Uma vez por sessão, deixe ENREDADO um alvo em Curta ou Média distância."
+        - "Aranha Tinteira. Teste de Sobrevivência: Uma vez por sessão, deixe ENREDADO um alvo em Curta ou Média distância."
       auto:
         efeitos: [{key: system.dreadDie, type: override, value: d10}, {key: system.courage.max, type: add, value: 2}]
         rolar: [{rotulo: "Bloqueio do Mindless Skeleton", formula: 1d4+1, tipo: bloqueio}]

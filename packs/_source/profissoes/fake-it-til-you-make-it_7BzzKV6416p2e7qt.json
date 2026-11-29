@@ -2,7 +2,7 @@
  "_id": "7BzzKV6416p2e7qt",
  "name": "Fake It Til You Make It",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/disfarce.svg",
  "folder": "Y33D32nSMq6cG0US",
  "system": {
   "description": "<p>Duas vezes por sessão, ganhe Vantagem num Teste de Perícia com modificador negativo.</p>",

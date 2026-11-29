@@ -2,7 +2,7 @@
  "_id": "GRZmyrrGJHDNqSOi",
  "name": "Pure Heart",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/coracao.svg",
  "folder": "chtIeKLAsfI5UOGu",
  "system": {
   "description": "<p><em>Equine Body</em></p><p>Unicorns ganham +1 de Coragem por Nível.</p>",

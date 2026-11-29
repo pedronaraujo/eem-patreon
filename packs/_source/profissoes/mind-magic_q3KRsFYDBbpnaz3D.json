@@ -2,7 +2,7 @@
  "_id": "q3KRsFYDBbpnaz3D",
  "name": "Mind Magic",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/mente.svg",
  "folder": "PtOHmzOHmfgFiPrK",
  "system": {
   "description": "<p>@SkillCheck[mettle]{Teste de Brio}: Uma vez por sessão, o Mystic pode mover com a mente um objeto em Média distância ou ter uma conversa telepática com alguém em Curta ou Média distância.</p>",

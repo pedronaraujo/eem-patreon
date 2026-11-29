@@ -2,7 +2,7 @@
  "_id": "uoDuqJz5O1YQZLj3",
  "name": "Lucky Number",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/trevo.svg",
  "folder": "Z84uAWscCyBiSg84",
  "system": {
   "description": "<p>No início de cada sessão, role [[/r 1d12]]. O resultado é o número da sorte do Gambler na sessão. Sempre que o Gambler rolar o número da sorte, adicione um “a mais” narrativo à situação.</p>",

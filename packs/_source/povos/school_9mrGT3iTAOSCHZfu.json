@@ -2,7 +2,7 @@
  "_id": "9mrGT3iTAOSCHZfu",
  "name": "School",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/livro.svg",
  "folder": "AV0dunw4KHYk7OHA",
  "system": {
   "description": "<p>O PJ pode escolher uma Proficiência adicional da sua Terra Natal.</p>",

@@ -2,7 +2,7 @@
  "_id": "iaRU7oXGIqZZqEFs",
  "name": "Boon",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/oracao.svg",
  "folder": "KKgQIbk4mrVMjRyV",
  "system": {
   "description": "<p>A cada sessão, lance uma Bênção aleatória em alguém.</p>",

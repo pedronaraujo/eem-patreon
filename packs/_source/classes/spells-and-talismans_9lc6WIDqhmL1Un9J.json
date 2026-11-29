@@ -2,7 +2,7 @@
  "_id": "9lc6WIDqhmL1Un9J",
  "name": "Spells and Talismans",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/cajado.svg",
  "folder": "5D6XSIPSxLKX3NZ0",
  "system": {
   "description": "<p>No início de cada sessão, role um pergaminho de feitiço aleatório da tabela de Feitiços (que só a Witch pode lançar). Uma vez por sessão, nomeie uma fonte específica de Pavor, como um tipo de arma, pedras, garras de bichos, feitiços mágicos etc. A Witch e todos os aliados em Média distância ganham +1 de Bloqueio contra ela durante um Conflito ou cena.</p>",

@@ -9,7 +9,7 @@
   nomes: Rootsetter, Leafwyn, Bramblebeard, Verda, Arboran, Bloombough, Gnarlfoot, Creakeye
   tamanho: [big]
   pericias: {bonus: [wilderness, lore, mettle], penalidade: [sneak, nimbleness, trickery]}
-  terras_natais: [The Drippy Downs, River Country, The Quagmash, Grimly Wood, The Dingledell]
+  terras_natais: [As Colinas Pingantes, Terras Fluviais, O Lamaçal, Grimly Wood, O Tilin-Vale]
   beneficios:
     - {id: resident-animal, nome: Resident Animal, tipo: Cultural, texto: "Um animal companheiro vive entre os galhos do beamkin e dá conselhos. Uma vez por sessão, rerrole um Teste de Sobrevivência ou Percepção.", auto: {uso: sessao, rerrolar: true}}
     - {id: tree-song, nome: Tree Song, tipo: Ancestral, texto: "Brio: Uma vez por sessão, peça a ajuda de árvores ou outras plantas para auxiliar numa tarefa.", auto: {uso: sessao, teste: mettle}}
@@ -22,14 +22,14 @@
   nome: Beevil
   descricao: >-
     Originários do reino de Shrym, os beevils são uma espécie resistente de insetoides subterrâneos que aos poucos, um a um,
-    se espalharam pelos Mucklands através dos Underlands. Curiosamente, todo beevil acredita ser de linhagem real. Beevils
+    se espalharam pelas Terras Cacas através das Subterras. Curiosamente, todo beevil acredita ser de linhagem real. Beevils
     costumam enxertar gemas e armaduras em suas carapaças cintilantes, vestir capas e até usar coroas ornamentadas de vidro.
     Embora não exista uma sociedade formal entre eles, frequentemente negociam, dividem recursos e travam pequenas
     escaramuças e justas para reivindicar a supremacia.
   nomes: King Kez, Queen Alzabez, Emperor Zarl, Empress Orelleaz, Princess Mandibella, Prince Carapan, Lady Thoraxa, Duke Dungsworth
   tamanho: [medium, big]
   pericias: {bonus: [inspire, intimidate, tinker], penalidade: [perception, sneak, lore]}
-  terras_natais: [The Underlands, Shrym]
+  terras_natais: [As Subterras, Shrym]
   beneficios:
     - {id: loyal-subjects, nome: Loyal Subjects, tipo: Ancestral, texto: "Teste de Inspirar: Uma vez por sessão, convoque uma colônia de insetos para ajudar a completar uma tarefa.", auto: {uso: sessao, teste: inspire}}
     - {id: royal-air, nome: Royal Air, tipo: Cultural, texto: "Charme: Uma vez por sessão, consiga uma audiência com nobres ou a realeza.", auto: {uso: sessao, teste: charm}}
@@ -48,7 +48,7 @@
   nomes: Ruella, Trodder, Shandrina, Gartag, Callup, Marshel, Roe, Trimble
   tamanho: [medium, big]
   pericias: {bonus: [athletics, wilderness, charm], penalidade: [sneak, tinker, realms]}
-  terras_natais: [Grimly Wood, The Dingledell, The Drippy Downs]
+  terras_natais: [Grimly Wood, O Tilin-Vale, As Colinas Pingantes]
   beneficios:
     - {id: gallop, nome: Gallop, tipo: Ancestral, texto: O PJ tem Velocidade 2.}
     - {id: centaur-charge, nome: Centaur Charge, tipo: Ancestral, texto: "Uma vez por Combate, o PJ pode investir e atacar um alvo em Longa distância, ganhando +1 de Ataque e Vantagem no Pavor.", auto: {uso: combate, ataque: true, bonus_ataque: 1, vantagem_pavor: true}}
@@ -67,7 +67,7 @@
   nomes: Telly, Oodrin, Wemby, Bup, Pilly, Kelly, Guppa, Smanch
   tamanho: [medium, big]
   pericias: {bonus: [nimbleness, vitality, lore], penalidade: [tinker, athletics, sneak]}
-  terras_natais: [The Underlands, Shrym]
+  terras_natais: [As Subterras, Shrym]
   beneficios:
     - {id: wiggly, nome: Wiggly, tipo: Ancestral, texto: "O PJ não pode ficar Enredado por cordas, cipós e afins.", auto: {imune: [entangled]}}
     - {id: collector, nome: Collector, tipo: Cultural, texto: "A cada sessão, encontre um item Mundano aleatório ao viajar ou explorar um local.", auto: {uso: cada_sessao, tabela: mundano}}
@@ -79,13 +79,13 @@
 - id: chromadyte
   nome: Chromadyte
   descricao: >-
-    Criaturas coloridas e espinhosas feitas de cristal duro, os chromadytes vivem nos Underlands protegendo os minerais da
+    Criaturas coloridas e espinhosas feitas de cristal duro, os chromadytes vivem nas Subterras protegendo os minerais da
     terra. Em geral são uma espécie pacífica, interessada apenas na preservação de cristais, rochas e gemas preciosas.
     Mas quem cava, polui ou destrói seu território com certeza vai conhecer sua ira.
   nomes: Krkk, Rak, Koom, Pok, Urrbio, Saphryk, Quar, Krstar
   tamanho: [medium, big]
   pericias: {bonus: [vitality, intimidate, wilderness], penalidade: [nimbleness, charm, athletics]}
-  terras_natais: [The Underlands]
+  terras_natais: [As Subterras]
   beneficios:
     - {id: hard-crystal, nome: Hard Crystal, tipo: Ancestral, texto: "Ganhe +1 de Bloqueio. O PJ tem Proficiência em Esconder-se entre Cristais.", auto: {efeitos: [{key: system.block, type: add, value: 1}], proficiencia: Esconder-se entre Cristais}}
     - {id: sharp-appendages, nome: Sharp Appendages, tipo: Ancestral, texto: "Os membros do PJ têm o traço de arma Magnífica [corte]."}
@@ -106,7 +106,7 @@
   nomes: Axel, Gromm, Skortch, Orl, Yala, Eetch, Grinnar, Skalshi
   tamanho: [big]
   pericias: {bonus: [might, vitality, search], penalidade: [charm, nimbleness, tinker]}
-  terras_natais: [Fleabag County, The Used T'Be Forest, Shrym]
+  terras_natais: [Condado Pulguento, Já Foiresta, Shrym]
   beneficios:
     - {id: thick-skin-dratch, nome: Thick Skin, tipo: Ancestral, texto: O PJ tem +1 de Bloqueio., auto: {efeitos: [{key: system.block, type: add, value: 1}]}}
     - {id: tail-whip, nome: Tail Whip, tipo: Ancestral, texto: "Uma vez por Combate, faça um alvo Grande ou menor cair Prostrado.", auto: {uso: combate, condicao_alvo: {1: prone}}}
@@ -118,7 +118,7 @@
 - id: dweorg
   nome: Dweorg
   descricao: >-
-    Conhecidos por suas caravanas mercantes que percorrem tanto os Underlands quanto os Overlands, muitos dweorgs procuram
+    Conhecidos por suas caravanas mercantes que percorrem tanto as Subterras quanto as Sobreterras, muitos dweorgs procuram
     criaturas raras para suas coleções de animais. Embora alguns falem a Língua do Povo, os dweorgs se comunicam entre si
     com assobios guturais e berros de barriga, que outros povos têm dificuldade de traduzir. Mas pouca conversa é necessária
     ao encontrar dweorgs nos ermos: ou você fica deslumbrado com sua exibição de riquezas, ou é capturado e adicionado à
@@ -126,7 +126,7 @@
   nomes: Hrg, Furgen, Arjog, Darrn, Nalga, Wyrgis, Eesar, Hlki
   tamanho: [small]
   pericias: {bonus: [search, realms, wilderness], penalidade: [inspire, mettle, nimbleness]}
-  terras_natais: [The Underlands, The Drippy Downs, Grimly Wood]
+  terras_natais: [As Subterras, As Colinas Pingantes, Grimly Wood]
   beneficios:
     - {id: hoot-and-holler, nome: Hoot and Holler, tipo: Cultural, texto: "A cada sessão, ganhe Vantagem para Amansar um bicho.", auto: {uso: cada_sessao}}
     - {id: nomad, nome: Nomad, tipo: Cultural, texto: Uma vez por sessão, ganhe +2 num Teste de Viagem., auto: {uso: sessao}}
@@ -147,7 +147,7 @@
   nomes: Twilla, Herona, Melodus, Fwizzel, Ooni, Poonda, Glitz, Winky
   tamanho: [tiny]
   pericias: {bonus: [trickery, wilderness, sneak], penalidade: [realms, intimidate, vitality]}
-  terras_natais: [The Drippy Downs, Grimly Wood, The Dingledell, The Quagmash]
+  terras_natais: [As Colinas Pingantes, Grimly Wood, O Tilin-Vale, O Lamaçal]
   beneficios:
     - {id: boon, nome: Boon, tipo: Ancestral, texto: "A cada sessão, lance uma Bênção aleatória em alguém.", auto: {uso: cada_sessao, tabela: bencaos}}
     - {id: pocket-sized, nome: Pocket-Sized, tipo: Ancestral, texto: "O PJ ganha –1 de Defesa contra adversários Grandes e Enormes e tem Proficiência em Esconder-se.", auto: {proficiencia: Esconder-se}}

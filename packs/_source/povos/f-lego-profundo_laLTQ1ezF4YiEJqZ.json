@@ -1,0 +1,36 @@
+{
+ "_id": "laLTQ1ezF4YiEJqZ",
+ "name": "Fôlego Profundo",
+ "type": "perk",
+ "img": "modules/eem-patreon/assets/icones/onda.svg",
+ "folder": "oMW0qyEy7WqmFlPk",
+ "system": {
+  "description": "<p>Bogrílios são historicamente um povo de pântanos e rios. O PJ pode prender a respiração por 30 minutos.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "bogrils",
+   "nome_pt": null
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!laLTQ1ezF4YiEJqZ"
+}

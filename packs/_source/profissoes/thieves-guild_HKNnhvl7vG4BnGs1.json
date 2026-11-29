@@ -2,7 +2,7 @@
  "_id": "HKNnhvl7vG4BnGs1",
  "name": "Thieves Guild",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/capuz.svg",
  "folder": "Km3OW1oqHSLHIfvv",
  "system": {
   "description": "<p>O Thief tem acesso a um esconderijo de colegas ladrões — uma cornucópia de personalidades criminosas. O Thief fala a gíria dos ladrões com outros ladrões e ensinou os membros do grupo a entender a linguagem cifrada. @SkillCheck[realms]{Teste de Terras}: Uma vez por sessão, crie um rumor do submundo que a guilda descobriu sobre uma pessoa ou facção.</p>",

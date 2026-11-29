@@ -1,0 +1,119 @@
+{
+ "_id": "BHZSUyZi5QsfQ2OY",
+ "name": "Cavaleiro Errante: Biografia",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Como você se tornou um cavaleiro?</p>",
+ "results": [
+  {
+   "_id": "aR5SgNtJJgI0hpDU",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Minha casa jurou lealdade à ordem por gerações. Sou dedicado à honra.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!BHZSUyZi5QsfQ2OY.aR5SgNtJJgI0hpDU"
+  },
+  {
+   "_id": "S3WUbodewRLzwlCy",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Defendi a cidade de bandidos e empunhei a espada para proteger outros.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!BHZSUyZi5QsfQ2OY.S3WUbodewRLzwlCy"
+  },
+  {
+   "_id": "kzfC3IaBv9rjOlho",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Encontrei um velho cavaleiro moribundo e fui inspirado a continuar sua missão.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!BHZSUyZi5QsfQ2OY.kzfC3IaBv9rjOlho"
+  },
+  {
+   "_id": "G7FUYUzC7v2TLNIw",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Sou um guerreiro forte e fui escolhido por minha vila para representá-la no grande conflito que se aproxima.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!BHZSUyZi5QsfQ2OY.G7FUYUzC7v2TLNIw"
+  },
+  {
+   "_id": "n6IKPYtn3XvO78x0",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Nunca quis ser cavaleiro, mas me vi amarrado a essa responsabilidade por causa de uma promessa.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!BHZSUyZi5QsfQ2OY.n6IKPYtn3XvO78x0"
+  },
+  {
+   "_id": "ucFmUc4gVEfpLVnQ",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Quando criança, fui inspirado pelas histórias que meus pais contavam sobre cavaleiros honrados.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!BHZSUyZi5QsfQ2OY.ucFmUc4gVEfpLVnQ"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "Dqq2Y0ONrrlNcgrX",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!BHZSUyZi5QsfQ2OY"
+}

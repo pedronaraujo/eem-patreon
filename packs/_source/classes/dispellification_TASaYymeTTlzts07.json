@@ -2,7 +2,7 @@
  "_id": "TASaYymeTTlzts07",
  "name": "Dispellification",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/protecao.svg",
  "folder": "ThPTuahMUQwRm3VR",
  "system": {
   "description": "<p>@SkillCheck[mettle]{Teste de Brio}: Uma vez por sessão, desfaça um efeito mágico por [Nível] minutos, ou anule um feitiço lançado por um Adversário. Ação Instantânea.</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> O grupo dá de cara com um campo de força mágico bloqueando a entrada de uma masmorra.</p><p><strong>Solução do PJ.</strong> “Vou tentar dissipar o campo de força tempo suficiente para a gente entrar.”</p></blockquote>",

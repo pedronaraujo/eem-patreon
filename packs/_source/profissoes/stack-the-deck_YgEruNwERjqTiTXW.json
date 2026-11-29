@@ -2,7 +2,7 @@
  "_id": "YgEruNwERjqTiTXW",
  "name": "Stack the Deck",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/cartas.svg",
  "folder": "Z84uAWscCyBiSg84",
  "system": {
   "description": "<p>Uma vez por sessão, ganhe Vantagem em qualquer rolagem antes de ela ser feita. Ou imponha Desvantagem numa rolagem do Mestre antes de ela ser feita.</p>",

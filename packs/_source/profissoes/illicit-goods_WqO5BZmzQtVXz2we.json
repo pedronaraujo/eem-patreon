@@ -2,7 +2,7 @@
  "_id": "WqO5BZmzQtVXz2we",
  "name": "Illicit Goods",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/capuz.svg",
  "folder": "76vwijGQjlfiAVtS",
  "system": {
   "description": "<p>@SkillCheck[realms]{Teste de Terras}: Uma vez por sessão, o Smuggler pode revelar um item raro ou incomum do Inventário. Sofra Desvantagem para revelar um item Mágico com propriedade de uso único.</p>",

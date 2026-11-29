@@ -1,0 +1,46 @@
+{
+ "_id": "GB3yRNaZ3yo2rUrt",
+ "name": "Vigorar",
+ "type": "perk",
+ "img": "modules/eem-patreon/assets/icones/mao_cura.svg",
+ "folder": "6XkEx91gF3is2uMX",
+ "system": {
+  "description": "<p><em>A Música do Bardo</em></p><p>Vigorar é o termo que o Bardo usa para curar Coragem com sua música. Duas vezes por sessão, quando fora de Conflito, o Bardo pode Vigorar um alvo, recuperando [[/r 1d6]] de Coragem.</p>",
+  "collapsed": true,
+  "source": "Bardo"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio",
+   "classe": "bard",
+   "grupo": "A Música do Bardo",
+   "auto": {
+    "uso": "sessao2",
+    "rolar": [
+     {
+      "rotulo": "Cura",
+      "formula": "1d6",
+      "tipo": "cura"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!GB3yRNaZ3yo2rUrt"
+}

@@ -9,7 +9,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Um jardineiro <strong>mushrum</strong> desconfiado apara as pontas de cogumelos cordyceps em forma de salsicha que parecem paliçadas defensivas.",
+   "description": "Um jardineiro <strong>gogomelo</strong> desconfiado apara as pontas de cogumelos cordyceps em forma de salsicha que parecem paliçadas defensivas.",
    "weight": 1,
    "range": [
     1,
@@ -24,7 +24,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Um guarda mushrum lasca com uma pedra a ponta de um tridente de cristal, deixando-a afiada como navalha.",
+   "description": "Um guarda gogomelo lasca com uma pedra a ponta de um tridente de cristal, deixando-a afiada como navalha.",
    "weight": 1,
    "range": [
     2,
@@ -39,7 +39,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Um mushrum com uma pá tira com todo o cuidado um <strong>funghoul</strong> rosnando do meio da rua.",
+   "description": "Um gogomelo com uma pá tira com todo o cuidado um <strong>funghoul</strong> rosnando do meio da rua.",
    "weight": 1,
    "range": [
     3,
@@ -54,7 +54,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Um mushrum toca uma flauta em saca-rolhas, ninando os funghouls à beira do caminho.",
+   "description": "Um gogomelo toca uma flauta em saca-rolhas, ninando os funghouls à beira do caminho.",
    "weight": 1,
    "range": [
     4,
@@ -69,7 +69,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Dois moradores mushrum carregando sacos enormes de esporos fúngicos enxugam o suor da testa.",
+   "description": "Dois moradores gogomelo carregando sacos enormes de esporos fúngicos enxugam o suor da testa.",
    "weight": 1,
    "range": [
     5,
@@ -84,7 +84,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Um mercador mushrum repinta uma placa que diz: \"Toadstool Market agora aberto sob o Great Parasol!\"",
+   "description": "Um mercador gogomelo repinta uma placa que diz: \"Toadstool Market agora aberto sob o Great Parasol!\"",
    "weight": 1,
    "range": [
     6,

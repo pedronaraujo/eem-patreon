@@ -2,7 +2,7 @@
  "_id": "gXEXutrz0IWFlYnu",
  "name": "Uncanny Heap",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/objeto_estranho.svg",
  "folder": "3hQmoR5pK6ZMVmLb",
  "system": {
   "description": "<p>Ganhe +20 de Inventário. O Junkmonger não pode usar Furtividade, mas pode carregar itens volumosos (coisas que normalmente uma pessoa não carrega) no Inventário.</p>",

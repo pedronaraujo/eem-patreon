@@ -2,7 +2,7 @@
  "_id": "S1ww0rxmU5vxEMkw",
  "name": "Friends In Every Corner",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/aperto_mao.svg",
  "folder": "NmnGH6WYTq1xaoQF",
  "system": {
   "description": "<p>@SkillCheck[realms]{Teste de Terras}: Uma vez por sessão, ao viajar (não num povoado, masmorra etc.), crie um amigo que o Pilgrim encontra por acaso.</p>",

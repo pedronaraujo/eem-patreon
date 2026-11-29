@@ -2,7 +2,7 @@
  "_id": "KjTn6ClFBe7ytrPI",
  "name": "Scare",
  "type": "perk",
- "img": "systems/land-of-eem-rpg/assets/tokens/perk.webp",
+ "img": "modules/eem-patreon/assets/icones/medo.svg",
  "folder": "3vGEet0JAe5EH1Q6",
  "system": {
   "description": "<p>@SkillCheck[intimidate]{Teste de Intimidação}: Uma vez por sessão, espante um Capanga de Nível 4 ou menor.</p>",

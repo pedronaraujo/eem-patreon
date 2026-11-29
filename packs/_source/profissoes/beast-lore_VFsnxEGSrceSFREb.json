@@ -2,7 +2,7 @@
  "_id": "VFsnxEGSrceSFREb",
  "name": "Beast Lore",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/livro.svg",
  "folder": "5rWXwYKedb1UpuXb",
  "system": {
   "description": "<p>Ganhe Perícia Superior ao Caçar. @SkillCheck[wilderness]{Teste de Sobrevivência}: Uma vez por sessão, em um 6+, descubra as Vulnerabilidades de um bicho ou rastejante.</p>",

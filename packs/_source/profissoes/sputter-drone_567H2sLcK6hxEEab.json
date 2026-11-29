@@ -2,7 +2,7 @@
  "_id": "567H2sLcK6hxEEab",
  "name": "Sputter-Drone",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/robo.svg",
  "folder": "Ga7gQwAbVXbwwfv7",
  "system": {
   "description": "<p>O Mechanic tem um assistente sputter-drone, um robô de um olho só, cabeça em forma de cúpula e membros mecânicos; não tem personalidade de verdade, mas é obediente e capaz. O sputter-drone faz tarefas simples, ergue cargas pesadas e fabrica itens Mundanos se tiver ferramentas e tempo. Uma vez por sessão, concede Vantagem num @SkillCheck[tinker]{Teste de Gambiarra} ou Potência.</p>",

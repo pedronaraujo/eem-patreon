@@ -2,7 +2,7 @@
  "_id": "Z0DJbXlhY1QbA1be",
  "name": "Streetwise",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/conversa.svg",
  "folder": "cG3FhLaKeMOxKSFT",
  "system": {
   "description": "<p>@SkillCheck[realms]{Teste de Terras}: Uma vez por sessão, invente um local mal-afamado cheio de criminosos ou um costume local entre criminosos.</p>",

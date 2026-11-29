@@ -2,7 +2,7 @@
  "_id": "AK1qUIjIDebIgVDW",
  "name": "Organized Crime",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/capuz.svg",
  "folder": "cG3FhLaKeMOxKSFT",
  "system": {
   "description": "<p>@SkillCheck[trickery]{Teste de Trapaça}: Uma vez por sessão, declare retroativamente que a gangue do Gangster já cuidou de algo. Por exemplo, mandou uma mensagem a um PNJ, plantou um item útil, destrancou uma porta etc.</p>",

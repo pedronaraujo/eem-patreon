@@ -2,7 +2,7 @@
  "_id": "eSvxoXwoOoDgFB70",
  "name": "Law Enforcer",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/martelo_juiz.svg",
  "folder": "HTNzZ7RFAZF8siAj",
  "system": {
   "description": "<p>@SkillCheck[lore]{Teste de Conhecimento}: Uma vez por sessão, acuse um PNJ de violar uma lei local.</p>",

@@ -1,0 +1,39 @@
+{
+ "_id": "KjeK3y8AWjYAv94X",
+ "name": "Ferramentas de Exploração",
+ "type": "perk",
+ "img": "modules/eem-patreon/assets/icones/mochila.svg",
+ "folder": "0yxRtP7naZDELFu6",
+ "system": {
+  "description": "<p><em>Escolha um Equipamento</em></p><p>No início da sessão, o Masmorreiro sempre tem equipamento básico de exploração que não ocupa Espaços de Inventário: corda, tocha, vara de três metros, pá, picareta.</p>",
+  "collapsed": true,
+  "source": "Masmorreiro"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio",
+   "classe": "dungeoneer",
+   "grupo": "Escolha um Equipamento",
+   "auto": {
+    "inicio_sessao": true
+   }
+  }
+ },
+ "sort": 5,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!KjeK3y8AWjYAv94X"
+}

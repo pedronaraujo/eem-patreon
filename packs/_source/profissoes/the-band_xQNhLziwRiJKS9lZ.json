@@ -2,7 +2,7 @@
  "_id": "xQNhLziwRiJKS9lZ",
  "name": "The Band",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/plateia.svg",
  "folder": "CYAXnmYc7OaV4kIK",
  "system": {
   "description": "<p>O Musician tem uma banda pronta para tocar e ajudar em qualquer empreitada criativa. Também tem uma equipe de roadies para carregar, montar e desmontar coisas (+2 de Potência para esses fins).</p>",

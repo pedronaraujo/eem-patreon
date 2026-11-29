@@ -2,7 +2,7 @@
  "_id": "0uRmBLqy049sivRJ",
  "name": "Nature Magic",
  "type": "ability",
- "img": "systems/land-of-eem-rpg/assets/tokens/ability.webp",
+ "img": "modules/eem-patreon/assets/icones/folha.svg",
  "folder": "chtIeKLAsfI5UOGu",
  "system": {
   "description": "<p>@SkillCheck[wilderness]{Teste de Sobrevivência}: Uma vez por sessão, o Unicorn pode realizar magia da natureza — como fazer plantas crescerem, manipular a terra, influenciar animais comuns etc. O feitiço é aberto, mas deve se relacionar tematicamente com a natureza.</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> Uma horda de bandidos persegue o grupo floresta adentro.</p><p><strong>Solução do PJ.</strong> “Vou fazer uma parede de espinheiros crescer rapidamente do chão para bloqueá-los e prendê-los!”</p></blockquote>",

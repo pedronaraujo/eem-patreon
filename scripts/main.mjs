@@ -2,8 +2,10 @@
 import { ID, registrarSocket, limparEfeitos, CONDICOES, estado, tpl, TEMPLATES, aplicarComoGM } from './util.mjs'
 import { usarItem, aoClicarBotao, autoDe, usosRestantes, LIMITE, ROTULO_USO, zerarUsos, rolarTabela } from './automacao.mjs'
 import { CriacaoPersonagem } from './criacao.mjs'
-import { SubirNivel } from './nivel.mjs'
+import { SubirNivel, classeDoAtor } from './nivel.mjs'
 import { PainelMestre, novaSessao, rolarRunas } from './mestre.mjs'
+import { registrarFicha, CLASSE_FICHA } from './ficha.mjs'
+import { registrarFichaAdversario } from './ficha-adversario.mjs'
 import { gerarCovil, pungeonSala, pungeonChave, registrarConfigGeradores } from './geradores.mjs'
 
 const hooks = []
@@ -22,7 +24,11 @@ const api = {
   pungeonChave,
   abrirCriacao: (actor) => new CriacaoPersonagem({ actor }).render(true),
   abrirSubirNivel: (actor) => new SubirNivel({ actor }).render(true),
+  /** Personagem sem classe está no nível 0: subir de nível abre a criação; depois, o Subir de Nível normal. */
+  subirNivel: (actor) => (classeDoAtor(actor) ? new SubirNivel({ actor }) : new CriacaoPersonagem({ actor })).render(true),
   abrirPainelMestre: () => new PainelMestre().render(true),
+  registrarFicha,
+  registrarFichaAdversario,
   _hooks: hooks,
 }
 
@@ -31,6 +37,7 @@ async function carregarDados() {
   let txt = await r.text()
   if (estado.dev) txt = txt.replaceAll(`modules/${ID}/assets`, `${estado.base}/assets`)
   api.dados = JSON.parse(txt)
+  try { api.icones = await (await fetch(`${estado.base}/data/icones.json`)).json() } catch (err) { api.icones = {}; console.warn(ID, err) }
 }
 
 estado.api = api
@@ -48,6 +55,8 @@ Hooks.once('init', () => {
   })
   registrarConfigGeradores()
   patchAtor()
+  registrarFicha()
+  registrarFichaAdversario()
 })
 
 Hooks.once('ready', async () => {
@@ -153,8 +162,9 @@ function decorarFicha(app, element) {
   const root = element instanceof HTMLElement ? element : element[0]
   if (!root || !actor?.isOwner) return
   // Cabeçalho: Criação e Subir de Nível
+  const ilustrada = root.classList.contains(CLASSE_FICHA)
   const header = root.querySelector('.window-header')
-  if (header && !header.querySelector('.eem-hdr')) {
+  if (header && !ilustrada && !header.querySelector('.eem-hdr')) {
     const mk = (icone, titulo, fn) => {
       const b = document.createElement('button')
       b.type = 'button'
@@ -165,8 +175,7 @@ function decorarFicha(app, element) {
       return b
     }
     const ref = header.querySelector('[data-action="close"]')
-    header.insertBefore(mk('fa-wand-magic-sparkles', 'Criação de Personagem', () => api.abrirCriacao(actor)), ref)
-    header.insertBefore(mk('fa-arrow-up-right-dots', 'Subir de Nível', () => api.abrirSubirNivel(actor)), ref)
+    header.insertBefore(mk('fa-arrow-up-right-dots', 'Subir de Nível', () => api.subirNivel(actor)), ref)
   }
   // Itens com automação: botão Usar + marcadores de uso
   root.querySelectorAll('.item[data-item-id]').forEach((el) => {
@@ -207,13 +216,16 @@ export async function devBoot(base) {
   estado.dev = true
   if (game.modules.get(ID)) game.modules.get(ID).api = api
   try { registrarConfigGeradores() } catch (err) { console.warn(ID, err) }
+  try { registrarFicha() } catch (err) { console.warn(ID, err) }
+  try { registrarFichaAdversario() } catch (err) { console.warn(ID, err) }
   patchAtor()
   for (const n of TEMPLATES) {
     const txt = await (await fetch(`${base}/templates/${n}`)).text()
     Handlebars.registerPartial(tpl(n), Handlebars.compile(txt))
   }
-  if (!document.querySelector('#eem-patreon-css')) {
-    const l = document.createElement('link'); l.id = 'eem-patreon-css'; l.rel = 'stylesheet'; l.href = `${base}/styles/eem-patreon.css`
+  for (const css of ['eem-patreon', 'ficha']) {
+    if (document.querySelector(`#eem-patreon-css-${css}`)) continue
+    const l = document.createElement('link'); l.id = `eem-patreon-css-${css}`; l.rel = 'stylesheet'; l.href = `${base}/styles/${css}.css`
     document.head.append(l)
   }
   await carregarDados()
