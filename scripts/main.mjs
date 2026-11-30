@@ -64,7 +64,15 @@ Hooks.once('init', () => {
   registrarFichaAdversario()
 })
 
+// A v14 só preenche CONFIG.Actor.sheetClasses depois do init: a ficha ilustrada é registrada quando a do sistema aparece.
+function registrarFichas(ultimaTentativa = false) {
+  const ok = [registrarFicha(), registrarFichaAdversario()]
+  if (ultimaTentativa && ok.some((x) => !x)) console.warn(`${ID} | ficha do sistema não encontrada; ficha ilustrada não registrada.`)
+}
+Hooks.once('setup', () => registrarFichas())
+
 Hooks.once('ready', async () => {
+  registrarFichas(true)
   await carregarDados()
   registrarSocket()
   registrarHooks()
