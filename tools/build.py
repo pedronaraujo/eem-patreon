@@ -912,7 +912,16 @@ def build_cenas(P_cen):
     for i, (k, nome, arq, w, h) in enumerate(CENAS):
         sid = gid('cenas', k)
         src = f'modules/{MOD}/assets/mapas/{arq}'
+        # Foundry 14: a imagem de fundo fica no Nível (scene.levels), não mais em scene.background.
+        # O compile-packs.mjs grava cada Nível como subdocumento (!scenes.levels!<cena>.<nível>).
+        nivel = {'_id': 'defaultLevel0000', 'name': nome,
+                 'background': {'color': '#999999', 'src': src, 'tint': '#ffffff', 'alphaThreshold': 0.75},
+                 'elevation': {'top': 4, 'bottom': 0}, 'foreground': {'src': None, 'tint': '#ffffff', 'alphaThreshold': 0.75},
+                 'fog': {'src': None, 'tint': '#ffffff'},
+                 'textures': {'anchorX': 0.5, 'anchorY': 0.5, 'offsetX': 0, 'offsetY': 0, 'fit': 'fill', 'scaleX': 1, 'scaleY': 1, 'rotation': 0},
+                 'visibility': {'levels': []}, 'sort': 0, 'flags': {}}
         P_cen.add({'_id': sid, 'name': nome, 'active': False, 'navigation': False, 'navOrder': i,
+                   'levels': [nivel], 'initialLevel': nivel['_id'],
                    'background': {'src': src}, 'width': w, 'height': h, 'padding': 0.05,
                    'grid': {'type': 0, 'size': 100}, 'tokenVision': False, 'fog': {'exploration': False},
                    'thumb': src, 'folder': None, 'sort': i, 'ownership': {'default': 0}, 'flags': {},

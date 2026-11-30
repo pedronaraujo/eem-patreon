@@ -4,6 +4,47 @@
  "active": false,
  "navigation": false,
  "navOrder": 3,
+ "levels": [
+  {
+   "_id": "defaultLevel0000",
+   "name": "Raldar's Reliquary",
+   "background": {
+    "color": "#999999",
+    "src": "modules/eem-patreon/assets/mapas/raldars-reliquary.webp",
+    "tint": "#ffffff",
+    "alphaThreshold": 0.75
+   },
+   "elevation": {
+    "top": 4,
+    "bottom": 0
+   },
+   "foreground": {
+    "src": null,
+    "tint": "#ffffff",
+    "alphaThreshold": 0.75
+   },
+   "fog": {
+    "src": null,
+    "tint": "#ffffff"
+   },
+   "textures": {
+    "anchorX": 0.5,
+    "anchorY": 0.5,
+    "offsetX": 0,
+    "offsetY": 0,
+    "fit": "fill",
+    "scaleX": 1,
+    "scaleY": 1,
+    "rotation": 0
+   },
+   "visibility": {
+    "levels": []
+   },
+   "sort": 0,
+   "flags": {}
+  }
+ ],
+ "initialLevel": "defaultLevel0000",
  "background": {
   "src": "modules/eem-patreon/assets/mapas/raldars-reliquary.webp"
  },

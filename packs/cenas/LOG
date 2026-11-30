@@ -1,5 +1,5 @@
-2026/11/29-17:17:05.882491 7f508dbfc6c0 Delete type=3 #1
-2026/11/29-17:17:05.883782 7f508d3fb6c0 Level-0 table #5: started
-2026/11/29-17:17:05.884441 7f508d3fb6c0 Level-0 table #5: 1220 bytes OK
-2026/11/29-17:17:05.884746 7f508d3fb6c0 Delete type=0 #3
-2026/11/29-17:17:05.884804 7f508d3fb6c0 Manual compaction at level-0 from '!scenes!8naoXVpuWwrSJX64' @ 72057594037927935 : 1 .. '!scenes!w1NIXww1b4vT8vyh' @ 0 : 0; will stop at (end)
+2026/11/30-12:55:11.690458 7f5fb63fd6c0 Recovering log #7
+2026/11/30-12:55:11.690518 7f5fb63fd6c0 Level-0 table #9: started
+2026/11/30-12:55:11.691131 7f5fb63fd6c0 Level-0 table #9: 2092 bytes OK
+2026/11/30-12:55:11.692120 7f5fb63fd6c0 Delete type=0 #7
+2026/11/30-12:55:11.692133 7f5fb63fd6c0 Delete type=3 #6
