@@ -1,0 +1,45 @@
+{
+ "_id": "ClE8oy67drOhx9rO",
+ "name": "Vial of Liquid Midnight",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/pocao.svg",
+ "folder": "eyB4VNMRcMq2iEe2",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Alquímicos</p><p>Este agente mágico absorve toda a luz num raio de 9 metros.</p><blockquote class=\"eem-im-historia\"><p><em>Esta garrafa sobreviveu séculos escondida na adega da casa menor de Felmog, Brakhorn. Mas foi roubada e vendida a um sucateiro ambulante por uma bolsa de moedas de cobre.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "alchemical",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Vial of Liquid Midnight",
+   "magico": true,
+   "im": {
+    "n": 6,
+    "tipo": "Alchemicals",
+    "dx": 6,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 6,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!ClE8oy67drOhx9rO"
+}

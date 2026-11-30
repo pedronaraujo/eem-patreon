@@ -1,0 +1,45 @@
+{
+ "_id": "mOT73DwBLdb11csA",
+ "name": "The Glass Egg",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/pao.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>Quebre este ovo de vidro para congelar o tempo por até 5 minutos.</p><blockquote class=\"eem-im-historia\"><p><em>Um enfeite de vidro do tamanho de um ovo de galinha. Há muito tempo, um mago criou este item frágil para evitar um erro… mas nunca teve a chance.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "The Glass Egg",
+   "magico": true,
+   "im": {
+    "n": 321,
+    "tipo": "Trinkets",
+    "dx": 1,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 321,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!mOT73DwBLdb11csA"
+}

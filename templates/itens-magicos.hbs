@@ -1,0 +1,65 @@
+<div class="eem-im-corpo">
+  <aside class="eem-im-lateral">
+    <div class="eem-im-selo"><i class="fas fa-gem"></i><span>{{total}} itens</span></div>
+    <label class="eem-im-rotulo">Tipo</label>
+    <select name="tipo">
+      <option value="">Qualquer tipo (1d400)</option>
+      {{#each cats}}<option value="{{id}}" {{#if sel}}selected{{/if}}>{{nome}} (1d{{dado}})</option>{{/each}}
+    </select>
+    <label class="eem-im-check"><input type="checkbox" name="amaldicoados" {{#if o.amaldicoados}}checked{{/if}}> Incluir amaldiçoados</label>
+    <label class="eem-im-rotulo">Quantidade</label>
+    <input type="number" name="quantidade" min="1" max="6" value="{{o.quantidade}}">
+    <button type="button" class="eem-im-sortear" data-action="sortear"><i class="fas fa-dice-d20"></i> Sortear <small>{{dado}}</small></button>
+    <p class="hint">{{#if o.tipo}}Rola a coluna do tipo escolhido.{{else}}1d4 escolhe a centena (1: 1–100 … 4: 301–400) e 1d100 o item.{{/if}}</p>
+    {{#if pjs.length}}
+    <label class="eem-im-rotulo">Entregar a</label>
+    <select name="ator">{{#each pjs}}<option value="{{id}}" {{#if sel}}selected{{/if}}>{{nome}}</option>{{/each}}</select>
+    {{/if}}
+  </aside>
+  <section class="eem-im-principal">
+    <nav class="eem-im-abas">
+      <a data-action="aba" data-aba="sorteio" class="{{#if sorteio}}ativa{{/if}}"><i class="fas fa-dice"></i> Sorteio{{#if resultados.length}} ({{resultados.length}}){{/if}}</a>
+      <a data-action="aba" data-aba="catalogo" class="{{#unless sorteio}}ativa{{/unless}}"><i class="fas fa-book"></i> Catálogo</a>
+      {{#if sorteio}}{{#if resultados.length}}<a class="eem-im-limpar" data-action="limpar"><i class="fas fa-broom"></i> Limpar</a>{{/if}}{{/if}}
+    </nav>
+    {{#if sorteio}}
+    <div class="eem-im-resultados">
+      {{#each resultados}}
+      <article class="eem-im-carta" data-i="{{i}}" data-grupo="{{grupo}}">
+        <header>
+          <img src="{{img}}" alt="">
+          <div class="eem-im-titulo">
+            <h2>{{nome}}</h2>
+            <div class="eem-im-tags"><span class="eem-im-tipo">{{tipoNome}}</span>{{#if esp}}<span>{{esp}}</span>{{/if}}{{#if uso}}<span>Dado de Uso {{uso}}</span>{{/if}}{{#if amaldicoado}}<span class="eem-im-maldito"><i class="fas fa-skull"></i> Amaldiçoado</span>{{/if}}</div>
+          </div>
+          <div class="eem-im-rolagem"><i class="fas fa-dice-d20"></i> {{texto}}</div>
+        </header>
+        <div class="eem-im-texto">{{{html}}}</div>
+        {{#if descartados}}<p class="hint">Amaldiçoados descartados: {{descartados}}</p>{{/if}}
+        <footer>
+          <button type="button" data-action="chat"><i class="fas fa-comment"></i> Chat</button>
+          <button type="button" data-action="dar"><i class="fas fa-hand-holding"></i> Entregar</button>
+          <button type="button" data-action="abrir"><i class="fas fa-up-right-from-square"></i> Abrir</button>
+          <button type="button" data-action="rerolar"><i class="fas fa-rotate"></i> Rolar de novo</button>
+          <button type="button" data-action="remover" class="eem-im-x" data-tooltip="Remover"><i class="fas fa-xmark"></i></button>
+        </footer>
+      </article>
+      {{else}}
+      <div class="eem-im-vazio"><i class="fas fa-gem"></i><p>Escolha o tipo e clique em <strong>Sortear</strong>.</p><p class="hint">Ou procure um item no Catálogo.</p></div>
+      {{/each}}
+    </div>
+    {{else}}
+    <div class="eem-im-filtros">
+      <input type="search" name="busca" value="{{o.busca}}" placeholder="Procurar por nome ou efeito…">
+      <select name="filtro"><option value="">Todos os tipos</option>{{#each cats}}<option value="{{id}}" {{#if selFiltro}}selected{{/if}}>{{nome}}</option>{{/each}}</select>
+    </div>
+    <div class="eem-im-catalogo">
+      {{#each catalogo}}
+      <a class="eem-im-linha" data-action="ver" data-n="{{n}}" data-grupo="{{grupo}}">
+        <span class="eem-im-num">{{faixa}}</span><img src="{{img}}" alt=""><span class="eem-im-nome">{{nome}}{{#if amaldicoado}} <i class="fas fa-skull" data-tooltip="Amaldiçoado"></i>{{/if}}</span><span class="eem-im-tipo">{{tipoNome}}</span>
+      </a>
+      {{else}}<p class="eem-im-vazio">Nada encontrado.</p>{{/each}}
+    </div>
+    {{/if}}
+  </section>
+</div>

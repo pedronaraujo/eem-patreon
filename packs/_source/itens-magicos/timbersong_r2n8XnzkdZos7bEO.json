@@ -1,0 +1,45 @@
+{
+ "_id": "r2n8XnzkdZos7bEO",
+ "name": "Timbersong",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/lanca.svg",
+ "folder": "sx6zeppyLZIM16fP",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armas de Haste</p><p>Concede -1 de Defesa contra Adversários Mortos-vivos e Feiticeiros. Também concede a Habilidade de Bardo REUNIR.</p><blockquote class=\"eem-im-historia\"><p><em>Um bastão trançado com detalhes, feito de uma mecha das raízes-cabelo de uma dríade. Timbersong ficou famoso nas mãos de um capitão da Brigada Arco-Íris, que reuniu suas tropas contra as forças do Rei Sombrio.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 3,
+  "usage": "",
+  "traitType": "polearm",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Timbersong",
+   "magico": true,
+   "im": {
+    "n": 239,
+    "tipo": "Polearms",
+    "dx": 3,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 239,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!r2n8XnzkdZos7bEO"
+}

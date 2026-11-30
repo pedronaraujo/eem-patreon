@@ -1,0 +1,48 @@
+{
+ "_id": "KOgtRtye1WfuE17t",
+ "name": "The Scorpion",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/chicote.svg",
+ "folder": "BT01bwUOKCiL4RBo",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armas Flexíveis</p><p>Ataque: uma vez por Combate, ferroe um alvo, causando <a class=\"eem-cond\" data-eem-condicao=\"poisoned\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> ENVENENADO</a>.</p><blockquote class=\"eem-im-historia\"><p><em>Um chicote segmentado parecido com a cauda de um escorpião vermelho. Este chicote semiorgânico foi cultivado por um feiticeiro numa poça de mutagênico, para enfraquecer oponentes com um veneno não letal aplicado por um ferrão.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "flexible",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "The Scorpion",
+   "magico": true,
+   "im": {
+    "n": 108,
+    "tipo": "Flexible Weapons",
+    "dx": 6,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "combate"
+   }
+  }
+ },
+ "sort": 108,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!KOgtRtye1WfuE17t"
+}

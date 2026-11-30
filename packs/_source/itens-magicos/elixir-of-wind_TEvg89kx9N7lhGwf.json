@@ -1,0 +1,45 @@
+{
+ "_id": "TEvg89kx9N7lhGwf",
+ "name": "Elixir of Wind",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/pocao.svg",
+ "folder": "eyB4VNMRcMq2iEe2",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Alquímicos</p><p>Quem bebe consegue soprar um vento forte pelas duas pontas, capaz de derrubar pessoas ou impulsionar quem bebeu como um foguete.</p><blockquote class=\"eem-im-historia\"><p><em>Bruxas costumam preparar poções com uma boa dose de humor.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "alchemical",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Elixir of Wind",
+   "magico": true,
+   "im": {
+    "n": 1,
+    "tipo": "Alchemicals",
+    "dx": 1,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!TEvg89kx9N7lhGwf"
+}

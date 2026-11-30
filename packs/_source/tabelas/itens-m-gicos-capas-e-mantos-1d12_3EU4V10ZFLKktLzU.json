@@ -1,0 +1,221 @@
+{
+ "_id": "3EU4V10ZFLKktLzU",
+ "name": "Itens Mágicos: Capas e Mantos (1d12)",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "gpJ4d6NPCvxQ5C75",
+   "type": "document",
+   "name": "Eladoria’s Cape",
+   "img": "modules/eem-patreon/assets/icones/capa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.vSi6tK7zBinPfnuK",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!3EU4V10ZFLKktLzU.gpJ4d6NPCvxQ5C75"
+  },
+  {
+   "_id": "XswNscJrTN5oV0sv",
+   "type": "document",
+   "name": "Cape of Capers",
+   "img": "modules/eem-patreon/assets/icones/capa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.MgAtYobONtCkEGd0",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!3EU4V10ZFLKktLzU.XswNscJrTN5oV0sv"
+  },
+  {
+   "_id": "9rhsQuyVUPOC5E8y",
+   "type": "document",
+   "name": "Razor Tips",
+   "img": "modules/eem-patreon/assets/icones/tesoura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.L4oBxLKMItkkd82G",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!3EU4V10ZFLKktLzU.9rhsQuyVUPOC5E8y"
+  },
+  {
+   "_id": "Dw52RDGdDH7HY5uI",
+   "type": "document",
+   "name": "Cowl of the Destroyer",
+   "img": "modules/eem-patreon/assets/icones/capa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.vmnRPcUkzagE5iyb",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!3EU4V10ZFLKktLzU.Dw52RDGdDH7HY5uI"
+  },
+  {
+   "_id": "8kxFdAPfcKVompgV",
+   "type": "document",
+   "name": "Glider of the Tree-Witch",
+   "img": "modules/eem-patreon/assets/icones/chapeu_bruxa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.HsmYpTZYTKH7rqwN",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!3EU4V10ZFLKktLzU.8kxFdAPfcKVompgV"
+  },
+  {
+   "_id": "ULcdcA8M8t6yrXh9",
+   "type": "document",
+   "name": "Cloak of Elusiveness",
+   "img": "modules/eem-patreon/assets/icones/capa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.HbXussimLdQXW0Ve",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!3EU4V10ZFLKktLzU.ULcdcA8M8t6yrXh9"
+  },
+  {
+   "_id": "Db4XUtTkEe90e2Od",
+   "type": "document",
+   "name": "Bearskin of Trivia",
+   "img": "modules/eem-patreon/assets/icones/capa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.XSepQJGQbvjCilpO",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!3EU4V10ZFLKktLzU.Db4XUtTkEe90e2Od"
+  },
+  {
+   "_id": "JtzICIA6GSIwJszn",
+   "type": "document",
+   "name": "The Will o' the Wisp",
+   "img": "modules/eem-patreon/assets/icones/capa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.d1JKntDTXfaCeYq5",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!3EU4V10ZFLKktLzU.JtzICIA6GSIwJszn"
+  },
+  {
+   "_id": "PUGsz5mXZhxnvAvW",
+   "type": "document",
+   "name": "Ventriloquist's Cloak",
+   "img": "modules/eem-patreon/assets/icones/fantoche.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.3NIDTW8MHr1PTImi",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!3EU4V10ZFLKktLzU.PUGsz5mXZhxnvAvW"
+  },
+  {
+   "_id": "Vd5tMYauR1FHT3Lz",
+   "type": "document",
+   "name": "The Velvet Sparrow",
+   "img": "modules/eem-patreon/assets/icones/capa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.eY2iQpkQu3qZZtXb",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!3EU4V10ZFLKktLzU.Vd5tMYauR1FHT3Lz"
+  },
+  {
+   "_id": "Mh3K5D4YrEEk8l2H",
+   "type": "document",
+   "name": "Humphree's Flowing Cape",
+   "img": "modules/eem-patreon/assets/icones/capa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.CHTj9l9eCXBpBYR7",
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!3EU4V10ZFLKktLzU.Mh3K5D4YrEEk8l2H"
+  },
+  {
+   "_id": "O3BO1bCgeDZTEwqL",
+   "type": "document",
+   "name": "Cloak of Coordination",
+   "img": "modules/eem-patreon/assets/icones/capa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.7jcModuYM753S5NE",
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!3EU4V10ZFLKktLzU.O3BO1bCgeDZTEwqL"
+  }
+ ],
+ "formula": "1d12",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "NbkiDKvSXwRE3e1J",
+ "sort": 12,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!3EU4V10ZFLKktLzU"
+}

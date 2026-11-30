@@ -1,0 +1,45 @@
+{
+ "_id": "9LHMZsH7EEivpkv5",
+ "name": "Thundering Armor",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/armadura.svg",
+ "folder": "wojkdbh3UpisdZx8",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armaduras de Peito (Pesada)</p><p>Quando atingida, a armadura reverbera e causa 2 de Pavor a quem atacou. Os Ataques de quem usa com armas contundentes causam +2 de Pavor.</p><blockquote class=\"eem-im-historia\"><p><em>Desafie um Guerreiro Trovão de Eenos se tiver coragem. Eles nunca caem em silêncio, e golpear sua armadura lendária faz bater os dentes e chacoalhar os ossos.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 3,
+  "usage": "",
+  "traitType": "armorHeavy",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Thundering Armor",
+   "magico": true,
+   "im": {
+    "n": 71,
+    "tipo": "Chest Armor",
+    "dx": 7,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 71,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!9LHMZsH7EEivpkv5"
+}

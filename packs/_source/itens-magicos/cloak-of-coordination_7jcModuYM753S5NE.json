@@ -1,0 +1,49 @@
+{
+ "_id": "7jcModuYM753S5NE",
+ "name": "Cloak of Coordination",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/capa.svg",
+ "folder": "0MJBCIus4wGVWe75",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Capas e Mantos</p><p>Quem usa nunca se atrapalha nem tropeça durante um Conflito. Uma vez por sessão, role de novo um @SkillCheck[nimbleness]{Teste de Agilidade} que falhou.</p><blockquote class=\"eem-im-historia\"><p><em>Uma capa discreta de lã verde, encantada por uma maga para ajudar com seu desajeito lendário.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Cloak of Coordination",
+   "magico": true,
+   "im": {
+    "n": 96,
+    "tipo": "Cloaks & Capes",
+    "dx": 12,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao",
+    "teste": "nimbleness"
+   }
+  }
+ },
+ "sort": 96,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!7jcModuYM753S5NE"
+}

@@ -1,0 +1,45 @@
+{
+ "_id": "FyqbLuonEl6SqVT0",
+ "name": "Balloon of Forecasting",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/lua_estrelas.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>Se mandado para a atmosfera, escolha um tipo de clima para afetar um Grupo de Hexágonos inteiro.</p><blockquote class=\"eem-im-historia\"><p><em>A maga chamada Myndlian passava os dias estudando os padrões do clima de Eem e inventou um aparelho incrível para criar um tempo mais gentil para os fazendeiros locais.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Balloon of Forecasting",
+   "magico": true,
+   "im": {
+    "n": 392,
+    "tipo": "Trinkets",
+    "dx": 72,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 392,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!FyqbLuonEl6SqVT0"
+}

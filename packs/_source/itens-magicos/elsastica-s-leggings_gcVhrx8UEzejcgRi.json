@@ -1,0 +1,48 @@
+{
+ "_id": "gcVhrx8UEzejcgRi",
+ "name": "Elsastica’s Leggings",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/roupa.svg",
+ "folder": "s4lAmFvyGA8CkuGf",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Calças e Perneiras</p><p>Uma vez por sessão, quem usa pode pular de bungee jump, ou saltar no ar como se as pernas fossem molas de borracha.</p><blockquote class=\"eem-im-historia\"><p><em>Elastica, a Ágil, era uma maga especialmente ligeira e habilidosa, famosa por um arsenal de equipamentos mágicos borrachudos: as perneiras, o lenço e o martelo.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Elsastica’s Leggings",
+   "magico": true,
+   "im": {
+    "n": 192,
+    "tipo": "Legwear",
+    "dx": 4,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 192,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!gcVhrx8UEzejcgRi"
+}

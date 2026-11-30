@@ -1,0 +1,45 @@
+{
+ "_id": "FdgPqQlLVWh3ypSQ",
+ "name": "Magic Fishing Pole",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/estrela_magica.svg",
+ "folder": "Ijpt343D0DmoeZT2",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Ferramentas</p><p>3 Cargas. Num 12 natural, pescando num corpo d'água, use 1 Carga para encontrar um item Mágico aleatório em vez de um peixe.</p><blockquote class=\"eem-im-historia\"><p><em>P. Nudward Bindlebaum pescava tesouros perdidos nos Estreitos dos Naufrágios até encontrar o tubarão-ligre errado.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 3,
+  "usage": "",
+  "traitType": "tool",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Magic Fishing Pole",
+   "magico": true,
+   "im": {
+    "n": 312,
+    "tipo": "Tools",
+    "dx": 32,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 312,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!FdgPqQlLVWh3ypSQ"
+}

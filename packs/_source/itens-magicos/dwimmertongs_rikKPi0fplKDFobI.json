@@ -1,0 +1,45 @@
+{
+ "_id": "rikKPi0fplKDFobI",
+ "name": "Dwimmertongs",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/estrela_magica.svg",
+ "folder": "Ijpt343D0DmoeZT2",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Ferramentas</p><p>Estas pinças podem tocar qualquer coisa sem danificá-la e não passam maldições nem venenos para quem as usa.</p><blockquote class=\"eem-im-historia\"><p><em>As favoritas de bruxas e bruxos para manusear com cuidado objetos AMALDIÇOADOS e venenos mortais.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "tool",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Dwimmertongs",
+   "magico": true,
+   "im": {
+    "n": 308,
+    "tipo": "Tools",
+    "dx": 28,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 308,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!rikKPi0fplKDFobI"
+}

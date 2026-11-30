@@ -1,0 +1,45 @@
+{
+ "_id": "gfjOqF0NDF4nBfnX",
+ "name": "Volcanic Detonator",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/bomba.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>1 Carga. Use 1 Carga para provocar uma erupção programada de um vulcão no mesmo Hexágono.</p><blockquote class=\"eem-im-historia\"><p><em>Feito por um falador-de-pedra dweorg chamado Gyrwig Tark como um jeito de drenar túneis de lava que poderiam ser ricos em minerais. Infelizmente, Tark morreu usando o aparelho, depois de acordar um magmar furioso.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Volcanic Detonator",
+   "magico": true,
+   "im": {
+    "n": 327,
+    "tipo": "Trinkets",
+    "dx": 7,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 327,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!gfjOqF0NDF4nBfnX"
+}

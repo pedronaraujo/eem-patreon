@@ -1,0 +1,48 @@
+{
+ "_id": "HsmYpTZYTKH7rqwN",
+ "name": "Glider of the Tree-Witch",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/chapeu_bruxa.svg",
+ "folder": "0MJBCIus4wGVWe75",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Capas e Mantos</p><p>Plane de grandes alturas com segurança até o chão. Uma vez por sessão, decole do chão com uma corrida e voe por 1 minuto.</p><blockquote class=\"eem-im-historia\"><p><em>Esta capa muda sutilmente de cores e texturas para combinar com o ambiente de quem usa. A origem é misteriosa, mas mestres do saber acham que foi tecida com os pelos de uma criatura pouco conhecida que vive nas Terras de Fora.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Glider of the Tree-Witch",
+   "magico": true,
+   "im": {
+    "n": 89,
+    "tipo": "Cloaks & Capes",
+    "dx": 5,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 89,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!HsmYpTZYTKH7rqwN"
+}

@@ -1,0 +1,49 @@
+{
+ "_id": "HbXussimLdQXW0Ve",
+ "name": "Cloak of Elusiveness",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/capa.svg",
+ "folder": "0MJBCIus4wGVWe75",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Capas e Mantos</p><p>Quem usa ganha a Proficiência Esconder-se. @SkillCheck[sneak]{Teste de Furtividade}: uma vez por sessão, fique totalmente indetectável para quem ainda não te viu.</p><blockquote class=\"eem-im-historia\"><p><em>Sir Vyn, o Sabujo, era um Cavaleiro Felmog detetive que investigava crimes cometidos dentro das casas importantes de Felmog. Este era seu bacinete característico.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Cloak of Elusiveness",
+   "magico": true,
+   "im": {
+    "n": 90,
+    "tipo": "Cloaks & Capes",
+    "dx": 6,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao",
+    "teste": "sneak"
+   }
+  }
+ },
+ "sort": 90,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!HbXussimLdQXW0Ve"
+}

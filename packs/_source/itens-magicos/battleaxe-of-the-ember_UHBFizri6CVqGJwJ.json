@@ -1,0 +1,45 @@
+{
+ "_id": "UHBFizri6CVqGJwJ",
+ "name": "Battleaxe of the Ember",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/espadas_cruzadas.svg",
+ "folder": "W37Zq3jKnBUlAdHs",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armas Cortantes</p><p>Concede +4 de Pavor contra Mortos-vivos. Acertos Críticos causam <a class=\"eem-cond\" data-eem-condicao=\"burning\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> QUEIMANDO</a>.</p><blockquote class=\"eem-im-historia\"><p><em>Um machado pesado de duas mãos e lâmina dupla. Esta arma poderosa foi forjada por anões há séculos, mas foi dada há pouco a um Cavaleiro da Brasa para proteger contra os mortos-vivos. A paixão do ferreiro ardia tanto que a lâmina nunca vai esfriar.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 3,
+  "usage": "",
+  "traitType": "bladed",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Battleaxe of the Ember",
+   "magico": true,
+   "im": {
+    "n": 39,
+    "tipo": "Bladed Weapons",
+    "dx": 7,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 39,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!UHBFizri6CVqGJwJ"
+}

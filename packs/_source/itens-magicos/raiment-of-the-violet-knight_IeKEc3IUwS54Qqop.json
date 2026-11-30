@@ -1,0 +1,45 @@
+{
+ "_id": "IeKEc3IUwS54Qqop",
+ "name": "Raiment of the Violet Knight",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/escudo_brasao.svg",
+ "folder": "wojkdbh3UpisdZx8",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armaduras de Peito (Pesada)</p><p>Concede +1 em Charme, -1 de Defesa e +2 de Bloqueio.</p><blockquote class=\"eem-im-historia\"><p><em>Uma bela armadura de placas, esmaltada em roxo e enfeitada com videiras douradas.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 3,
+  "usage": "",
+  "traitType": "armorHeavy",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Raiment of the Violet Knight",
+   "magico": true,
+   "im": {
+    "n": 70,
+    "tipo": "Chest Armor",
+    "dx": 6,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 70,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!IeKEc3IUwS54Qqop"
+}

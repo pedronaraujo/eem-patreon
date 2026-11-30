@@ -1,0 +1,45 @@
+{
+ "_id": "hu3bP03yIZ6DELvh",
+ "name": "Quiver of Flames",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/arco.svg",
+ "folder": "rfRYxJsf0dwuW3WB",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armas à Distância</p><p>Todas as flechas tiradas desta aljava saem em chamas e causam <a class=\"eem-cond\" data-eem-condicao=\"burning\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> QUEIMANDO</a>.</p><blockquote class=\"eem-im-historia\"><p><em>Dizem que é obra de Seamus, o Vermelho, um mestre nômade do fogo.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "ranged",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Quiver of Flames",
+   "magico": true,
+   "im": {
+    "n": 254,
+    "tipo": "Ranged Weapons",
+    "dx": 8,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 254,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!hu3bP03yIZ6DELvh"
+}

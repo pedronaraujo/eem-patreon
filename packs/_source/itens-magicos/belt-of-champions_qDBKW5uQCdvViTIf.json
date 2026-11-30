@@ -1,0 +1,45 @@
+{
+ "_id": "qDBKW5uQCdvViTIf",
+ "name": "Belt of Champions",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/trofeu.svg",
+ "folder": "cpjjSJPCwcGKq11t",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Cintos</p><p>Concede +1 de Velocidade. Em competições físicas, faça os Testes com Vantagem.</p><blockquote class=\"eem-im-historia\"><p><em>Este cinturão de luta está impregnado do suor de Balabor, o Maior, um dos Quarenta Imortais anões, conhecido como o maior campeão esportivo de todos os tempos em Eem.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Belt of Champions",
+   "magico": true,
+   "im": {
+    "n": 28,
+    "tipo": "Belts",
+    "dx": 8,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 28,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!qDBKW5uQCdvViTIf"
+}

@@ -1,0 +1,45 @@
+{
+ "_id": "UYwzW5UUlm2LKYUh",
+ "name": "Ring Mail of the Pirate King",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/armadura.svg",
+ "folder": "wojkdbh3UpisdZx8",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armaduras de Peito (Média)</p><p>Concede +1 de Bloqueio. Atrai um LACAIO, como na habilidade do Masmorreiro.</p><blockquote class=\"eem-im-historia\"><p><em>Uma cota de anéis digna de rei, feita com os anéis cravejados de mercadores e nobres que a famosa pirata Lady Shin Shin MaDoor roubou até o último centavo.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "armorMedium",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Ring Mail of the Pirate King",
+   "magico": true,
+   "im": {
+    "n": 78,
+    "tipo": "Chest Armor",
+    "dx": 14,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 78,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!UYwzW5UUlm2LKYUh"
+}

@@ -1,0 +1,45 @@
+{
+ "_id": "Fl2oVyaskz3k6yT3",
+ "name": "The Harrower Sword",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/espada.svg",
+ "folder": "W37Zq3jKnBUlAdHs",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armas Cortantes</p><p>Contra Mortos-vivos, concede +2 em Ataque e +2 de Pavor. Quem empunha não pode ser afetado por feitiços de LICH e é imune à MALDIÇÃO: Olhar do Rei Sombrio.</p><blockquote class=\"eem-im-historia\"><p><em>Esta espada de aparência comum já foi empunhada por um simples homem de armas conhecido apenas como Yoren. Há muito tempo, na queda de Epoli, Yoren defendeu a sala do trono contra as legiões do Rei Sombrio por três dias, até enfrentar o mal esmagador de um lich. Yoren morreu, mas não antes de matar o lich num último ato heroico. Todos os liches se lembram da lâmina, e até o Rei Sombrio se lembra dela. E, para desgosto deles, ela os lembra de que heróis podem vir de qualquer lugar.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "bladed",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "The Harrower Sword",
+   "magico": true,
+   "im": {
+    "n": 36,
+    "tipo": "Bladed Weapons",
+    "dx": 4,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 36,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!Fl2oVyaskz3k6yT3"
+}

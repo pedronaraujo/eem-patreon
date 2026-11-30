@@ -1,0 +1,45 @@
+{
+ "_id": "3zhpEelWVT5YjTNa",
+ "name": "Tamer's Arrow",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/arco.svg",
+ "folder": "rfRYxJsf0dwuW3WB",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armas à Distância</p><p>Num acerto, um bicho desprevenido fica domado e segue quem usa por uma sessão.</p><blockquote class=\"eem-im-historia\"><p><em>Feita por gnomos, esta flecha de domar é uma ferramenta inofensiva, mas poderosa, para lidar com bichos ranzinzas.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "ranged",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Tamer's Arrow",
+   "magico": true,
+   "im": {
+    "n": 258,
+    "tipo": "Ranged Weapons",
+    "dx": 12,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 258,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!3zhpEelWVT5YjTNa"
+}

@@ -1,0 +1,221 @@
+{
+ "_id": "7aB9IWrzPNFyr79i",
+ "name": "Itens Mágicos: Comidas e Bebidas (1d12)",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "pJuP0we2U9EurExW",
+   "type": "document",
+   "name": "Miracle Mab’s 100% Goodly Wellness Solution",
+   "img": "modules/eem-patreon/assets/icones/alvo.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Vobbr0NtTiSXIfCb",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!7aB9IWrzPNFyr79i.pJuP0we2U9EurExW"
+  },
+  {
+   "_id": "ZXFD2TrqgZ7yFbvb",
+   "type": "document",
+   "name": "Dirty Bill’s Getup Swill",
+   "img": "modules/eem-patreon/assets/icones/lama.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.JXE2fRHxMiDLItBb",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!7aB9IWrzPNFyr79i.ZXFD2TrqgZ7yFbvb"
+  },
+  {
+   "_id": "6WqJ6lmNfbRFZuk7",
+   "type": "document",
+   "name": "Rummy Tum Yums",
+   "img": "modules/eem-patreon/assets/icones/comida.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.4bLD1ivPlN2RKH9Y",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!7aB9IWrzPNFyr79i.6WqJ6lmNfbRFZuk7"
+  },
+  {
+   "_id": "ySM7IGwIqPpKYOUW",
+   "type": "document",
+   "name": "Homunculus Cookies",
+   "img": "modules/eem-patreon/assets/icones/panela.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.hXzrsOHOr5jpNOCT",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!7aB9IWrzPNFyr79i.ySM7IGwIqPpKYOUW"
+  },
+  {
+   "_id": "mxD3l1rXdDIY88U8",
+   "type": "document",
+   "name": "Bogril Glowing Cheese",
+   "img": "modules/eem-patreon/assets/icones/sol.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.MKQ14pw3BFdqQsoy",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!7aB9IWrzPNFyr79i.mxD3l1rXdDIY88U8"
+  },
+  {
+   "_id": "b1IZMs0ETXZzT6P3",
+   "type": "document",
+   "name": "Draught of the Campfire",
+   "img": "modules/eem-patreon/assets/icones/tenda.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.MYUhyhePVQBqBIpv",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!7aB9IWrzPNFyr79i.b1IZMs0ETXZzT6P3"
+  },
+  {
+   "_id": "bUvcNodhKHjavC7Q",
+   "type": "document",
+   "name": "Hasted Pastry of the Tycoon",
+   "img": "modules/eem-patreon/assets/icones/cartola.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.cocrcd1cRj06QNAG",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!7aB9IWrzPNFyr79i.bUvcNodhKHjavC7Q"
+  },
+  {
+   "_id": "R1zbDTtAh7MUbtY8",
+   "type": "document",
+   "name": "Friendship Breath Mints",
+   "img": "modules/eem-patreon/assets/icones/aperto_mao.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.ylL0cEZ72e5JrNQ8",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!7aB9IWrzPNFyr79i.R1zbDTtAh7MUbtY8"
+  },
+  {
+   "_id": "C7FanUAHNgOZ0tsy",
+   "type": "document",
+   "name": "Sizeable Mushroom",
+   "img": "modules/eem-patreon/assets/icones/cogumelo.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.5rn8ORpArwQZ9qoN",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!7aB9IWrzPNFyr79i.C7FanUAHNgOZ0tsy"
+  },
+  {
+   "_id": "vhSA6R9EiH7Glw4h",
+   "type": "document",
+   "name": "Radish of Truth",
+   "img": "modules/eem-patreon/assets/icones/comida.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.H4KhKxwg0JlzcicM",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!7aB9IWrzPNFyr79i.vhSA6R9EiH7Glw4h"
+  },
+  {
+   "_id": "QYKCm45jZxwZcoNo",
+   "type": "document",
+   "name": "Frying Pan of the Fortress",
+   "img": "modules/eem-patreon/assets/icones/castelo.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.fWKiDqF2zvoOvErg",
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!7aB9IWrzPNFyr79i.QYKCm45jZxwZcoNo"
+  },
+  {
+   "_id": "McZidFB0hoiqJopn",
+   "type": "document",
+   "name": "The Everlasting Boghopper",
+   "img": "modules/eem-patreon/assets/icones/comida.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.GAUFvTL8rJ8uZzkT",
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!7aB9IWrzPNFyr79i.McZidFB0hoiqJopn"
+  }
+ ],
+ "formula": "1d12",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "NbkiDKvSXwRE3e1J",
+ "sort": 15,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!7aB9IWrzPNFyr79i"
+}

@@ -1,0 +1,45 @@
+{
+ "_id": "cyrqfgUsL9SlaXEj",
+ "name": "The Doggy Paddler",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/cachorro.svg",
+ "folder": "Ijpt343D0DmoeZT2",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Ferramentas</p><p>Uma estatueta de cachorro que vira uma canoa autopropelida, que nada como cachorrinho.</p><blockquote class=\"eem-im-historia\"><p><em>Entalhada no galho de uma árvore mágica à semelhança do bicho de estimação favorito de Z. Wilhemeena Groom, a canoa é tema de muitas histórias infantis na Terra dos Rios.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "tool",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "The Doggy Paddler",
+   "magico": true,
+   "im": {
+    "n": 317,
+    "tipo": "Tools",
+    "dx": 37,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 317,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!cyrqfgUsL9SlaXEj"
+}

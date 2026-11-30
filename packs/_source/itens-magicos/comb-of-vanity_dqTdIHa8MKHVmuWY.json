@@ -1,0 +1,45 @@
+{
+ "_id": "dqTdIHa8MKHVmuWY",
+ "name": "Comb of Vanity",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/objeto_estranho.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas · <strong>Amaldiçoado</strong></p><p>Penteia o cabelo do dono e limpa suas roupas, mas ele fica mais obcecado com a aparência a cada uso.</p><blockquote class=\"eem-im-historia\"><p><em>Muitos topetes luxuosos foram penteados até uma calvície rala por este delicado pente de madeira.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Comb of Vanity",
+   "magico": true,
+   "im": {
+    "n": 398,
+    "tipo": "Trinkets",
+    "dx": 78,
+    "amaldicoado": true
+   }
+  }
+ },
+ "sort": 398,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!dqTdIHa8MKHVmuWY"
+}

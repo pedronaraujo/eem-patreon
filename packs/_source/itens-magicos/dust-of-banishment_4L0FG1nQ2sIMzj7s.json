@@ -1,0 +1,45 @@
+{
+ "_id": "4L0FG1nQ2sIMzj7s",
+ "name": "Dust of Banishment",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/pocao.svg",
+ "folder": "eyB4VNMRcMq2iEe2",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Alquímicos</p><p>Polvilhe num item não Mágico para fazê-lo desaparecer. Dado de Uso [[/r 1d6]].</p><blockquote class=\"eem-im-historia\"><p><em>Um pó poderoso, restos da morte de um lich.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "d6",
+  "traitType": "alchemical",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Dust of Banishment",
+   "magico": true,
+   "im": {
+    "n": 13,
+    "tipo": "Alchemicals",
+    "dx": 13,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 13,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!4L0FG1nQ2sIMzj7s"
+}

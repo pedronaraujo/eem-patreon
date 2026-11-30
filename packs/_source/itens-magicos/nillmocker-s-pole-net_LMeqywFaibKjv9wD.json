@@ -1,0 +1,49 @@
+{
+ "_id": "LMeqywFaibKjv9wD",
+ "name": "Nillmocker’s Pole Net",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/rede.svg",
+ "folder": "Ijpt343D0DmoeZT2",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Ferramentas</p><p>@SkillCheck[wilderness]{Teste de Sobrevivência}: uma vez por sessão, capture um Adversário rastejante, um peixe Pequeno ou Médio, ou desarme uma armadilha.</p><blockquote class=\"eem-im-historia\"><p><em>Nils Nillmocker era um explorador masmorreiro e gambiarreiro talentoso. Tanto que conseguiu desmontar um arco longo mágico e remontá-lo como uma rede de vara de 3 metros, perfeita para eliminar perigos chatos como rastejantes e armadilhas mortais.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 3,
+  "usage": "",
+  "traitType": "tool",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Nillmocker’s Pole Net",
+   "magico": true,
+   "im": {
+    "n": 288,
+    "tipo": "Tools",
+    "dx": 8,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao",
+    "teste": "wilderness"
+   }
+  }
+ },
+ "sort": 288,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!LMeqywFaibKjv9wD"
+}

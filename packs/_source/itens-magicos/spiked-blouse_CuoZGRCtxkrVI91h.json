@@ -1,0 +1,54 @@
+{
+ "_id": "CuoZGRCtxkrVI91h",
+ "name": "Spiked Blouse",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/roupa.svg",
+ "folder": "9lpRNXR0fz7ixHT0",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Túnicas e Camisas</p><p>Se um agressor agarrar quem usa, surgem espinhos, causando [[/r 1d8]] de Pavor.</p><blockquote class=\"eem-im-historia\"><p><em>Criada pela Armadilhas Sob Medida do Urny Doidão para as lojas de departamento de Muckland, como prevenção contra furtos. Os espinhos funcionavam muito bem, mas ninguém queria parecer um pirata almofadinha.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Spiked Blouse",
+   "magico": true,
+   "im": {
+    "n": 265,
+    "tipo": "Robes & Shirts",
+    "dx": 7,
+    "amaldicoado": false
+   },
+   "auto": {
+    "rolar": [
+     {
+      "rotulo": "Pavor",
+      "formula": "1d8",
+      "tipo": "pavor"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 265,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!CuoZGRCtxkrVI91h"
+}

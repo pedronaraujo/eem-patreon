@@ -1,0 +1,45 @@
+{
+ "_id": "XsdiZRQPLe3Wbs33",
+ "name": "Shandworth's Book of Machination",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/livro.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>O dono ganha a Proficiência Engenharia enquanto estiver com o livro.</p><blockquote class=\"eem-im-historia\"><p><em>Shandworth foi um dos pioneiros mecânicos-de-motor do reino de Shrym. Restam poucas cópias do livro, muito cobiçadas por magnatas e senhores da guerra goblins.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Shandworth's Book of Machination",
+   "magico": true,
+   "im": {
+    "n": 352,
+    "tipo": "Trinkets",
+    "dx": 32,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 352,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!XsdiZRQPLe3Wbs33"
+}

@@ -1,0 +1,45 @@
+{
+ "_id": "aelFJ6kK3cvwrIkB",
+ "name": "Winged Staff of Hamarung",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/martelo_guerra.svg",
+ "folder": "jYWgqxPOzZZwNduL",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armas de Impacto</p><p>Concede +3 de Pavor. 3 Cargas: use 1 Carga para bater no chão e criar uma linha de 15 metros em qualquer direção que ninguém além de quem empunha consegue atravessar.</p><blockquote class=\"eem-im-historia\"><p><em>Este cajado negro, enfeitado com asas de morcego, era empunhado pelos Guardiões da Cidade Imperial de Hamarung para proteger a família real e a nobreza.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 3,
+  "usage": "",
+  "traitType": "blunt",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Winged Staff of Hamarung",
+   "magico": true,
+   "im": {
+    "n": 63,
+    "tipo": "Blunt Weapons",
+    "dx": 11,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 63,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!aelFJ6kK3cvwrIkB"
+}

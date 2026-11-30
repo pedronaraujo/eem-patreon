@@ -1,0 +1,55 @@
+{
+ "_id": "tNPrUOm4Q9ojlxYc",
+ "name": "Tenderheart Gloves",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/punho.svg",
+ "folder": "FsF9GPN5ydKYjfjW",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Luvas</p><p>Uma vez por sessão, toque um aliado para curar [[/r 1d12+1]] de Coragem dele.</p><blockquote class=\"eem-im-historia\"><p><em>Estas luvas encantadas foram de um gnomo que viajava por Huxweald ajudando animais feridos.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Tenderheart Gloves",
+   "magico": true,
+   "im": {
+    "n": 143,
+    "tipo": "Gloves",
+    "dx": 7,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao",
+    "rolar": [
+     {
+      "rotulo": "Cura",
+      "formula": "1d12+1",
+      "tipo": "cura"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 143,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!tNPrUOm4Q9ojlxYc"
+}

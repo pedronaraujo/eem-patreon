@@ -1,0 +1,45 @@
+{
+ "_id": "H4KhKxwg0JlzcicM",
+ "name": "Radish of Truth",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/comida.svg",
+ "folder": "ADigyVEs42Vcdlk0",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Comidas e Bebidas</p><p>Quem come este rabanete não consegue mentir por um mês. 1 Uso.</p><blockquote class=\"eem-im-historia\"><p><em>Provar da fartura de uma horta gnoma costuma ser extraordinário.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "consumable",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Radish of Truth",
+   "magico": true,
+   "im": {
+    "n": 122,
+    "tipo": "Food & Drink",
+    "dx": 10,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 122,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!H4KhKxwg0JlzcicM"
+}

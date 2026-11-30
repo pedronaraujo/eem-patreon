@@ -1,0 +1,50 @@
+{
+ "_id": "swLvMVyJyNsL3DIU",
+ "name": "Bone-Hand Brooch",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/chapeu.svg",
+ "folder": "2CYXHKdtEmv3NrQM",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Joias</p><p>Concede +2 de Bloqueio contra magia e feitiços, mas quem usa não pode lançar feitiços. @SkillCheck[mettle]{Teste de Brio}: uma vez por Combate, num 9+, um feitiço lançado contra quem usa falha.</p><blockquote class=\"eem-im-historia\"><p><em>A feiticeira Tyrra, a Mão-de-Osso, mandou seus lacaios destruírem Audrastica, a Impiedosa, na fortaleza dela. Cada um usava um broche de mão esquelética impregnado de magia protetora, e cada um foi morto sem piedade.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Bone-Hand Brooch",
+   "magico": true,
+   "im": {
+    "n": 178,
+    "tipo": "Jewelry",
+    "dx": 10,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "combate",
+    "teste": "mettle",
+    "alvo_min": 9
+   }
+  }
+ },
+ "sort": 178,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!swLvMVyJyNsL3DIU"
+}

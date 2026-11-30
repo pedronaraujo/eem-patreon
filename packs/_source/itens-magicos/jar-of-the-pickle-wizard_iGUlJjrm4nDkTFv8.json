@@ -1,0 +1,48 @@
+{
+ "_id": "iGUlJjrm4nDkTFv8",
+ "name": "Jar of the Pickle Wizard",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/cajado.svg",
+ "folder": "0wymJ3NaAuuGbZZB",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Recipientes</p><p>Indestrutível. Uma vez por sessão, guarde uma Ração Normal no pote para transformá-la numa Ração Gourmet.</p><blockquote class=\"eem-im-historia\"><p><em>Juro, o Mago das Conservas, era obcecado em fazer conserva de praticamente tudo. O pote foi selado com uma magia tão poderosa que, além de conservar, não pode ser destruído, a não ser talvez jogando-o nas profundezas vulcânicas do núcleo de Eem.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "containerMedium",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Jar of the Pickle Wizard",
+   "magico": true,
+   "im": {
+    "n": 101,
+    "tipo": "Containers",
+    "dx": 5,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 101,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!iGUlJjrm4nDkTFv8"
+}

@@ -1,0 +1,45 @@
+{
+ "_id": "BVmZfPXsOF9z6wU3",
+ "name": "Pommel of the Lion",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/martelo_guerra.svg",
+ "folder": "jYWgqxPOzZZwNduL",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armas de Impacto</p><p>Concede +1 em Ataque. Quem empunha ganha a Proficiência Bravura e nunca pode ficar <a class=\"eem-cond\" data-eem-condicao=\"frightened\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> APAVORADO</a>.</p><blockquote class=\"eem-im-historia\"><p><em>Um pomo e um punho dourados em forma de leão, de uma espada larga de duas mãos de Lionen. Dizem as lendas que cavaleiros montavam leões alados para a batalha e cortavam os céus como aves grandes e terríveis.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "blunt",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Pommel of the Lion",
+   "magico": true,
+   "im": {
+    "n": 64,
+    "tipo": "Blunt Weapons",
+    "dx": 12,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 64,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!BVmZfPXsOF9z6wU3"
+}

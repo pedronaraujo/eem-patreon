@@ -1,0 +1,45 @@
+{
+ "_id": "EoRfGjeFdGNeBc3Y",
+ "name": "The Cod Piece",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/roupa.svg",
+ "folder": "cpjjSJPCwcGKq11t",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Cintos · <strong>Amaldiçoado</strong></p><p>O bacalhau deste cinto canta nas piores horas possíveis. Concede Conhecimento Oceânico, a capacidade de falar com peixes e +3 de Bloqueio contra Adversários Aquáticos.</p><blockquote class=\"eem-im-historia\"><p><em>Este cinto de argolas enferrujado tem um grande bacalhau falante montado na fivela como um enfeite de parede. Criado por um mago eremita do povo-barbatana que queria companhia, o bacalhau vive cantando velhas modinhas finfolk, para desgosto de quem estiver por perto.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 3,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "The Cod Piece",
+   "magico": true,
+   "im": {
+    "n": 26,
+    "tipo": "Belts",
+    "dx": 6,
+    "amaldicoado": true
+   }
+  }
+ },
+ "sort": 26,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!EoRfGjeFdGNeBc3Y"
+}

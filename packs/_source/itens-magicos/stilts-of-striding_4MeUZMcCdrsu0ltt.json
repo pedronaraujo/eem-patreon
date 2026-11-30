@@ -1,0 +1,45 @@
+{
+ "_id": "4MeUZMcCdrsu0ltt",
+ "name": "Stilts of Striding",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/chave_inglesa.svg",
+ "folder": "Ijpt343D0DmoeZT2",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Ferramentas</p><p>Estas pernas de pau podem crescer de 30 centímetros a 3 metros sob os pés e não exigem nenhuma habilidade para usar.</p><blockquote class=\"eem-im-historia\"><p><em>Quando Quagmash era ainda mais lamacenta e inóspita, o grande pioneiro boggart Teamond Dogwater usou estas pernas de pau para atravessar o Estreito Nojento.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 3,
+  "usage": "",
+  "traitType": "tool",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Stilts of Striding",
+   "magico": true,
+   "im": {
+    "n": 309,
+    "tipo": "Tools",
+    "dx": 29,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 309,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!4MeUZMcCdrsu0ltt"
+}

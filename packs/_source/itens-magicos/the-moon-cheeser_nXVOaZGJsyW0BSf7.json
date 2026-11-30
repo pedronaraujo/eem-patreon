@@ -1,0 +1,48 @@
+{
+ "_id": "nXVOaZGJsyW0BSf7",
+ "name": "The Moon Cheeser",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/escudo.svg",
+ "folder": "QlRHdxJkM1Szm3nh",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Escudos</p><p>Escudo médio. A cada sessão, conjure um pedaço de queijo (Ração Normal). Concede +1 em Ataque contra todos os Adversários parecidos com ratos e camundongos.</p><blockquote class=\"eem-im-historia\"><p><em>Um escudo peculiar com um queijo cheddar brega pintado na frente. Por dentro, há uma cantiga de ninar curta e estranha rabiscada, chamada Lazy Jack, o Queijeiro da Lua: &quot;Rato no saco e camundongo na parede, queijo da lua cai de muito alto; o rato dá a volta e nem sinal do velho Jack, então de volta ao saco e dá-lhe um tapa.&quot;</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "armorMediumShield",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "The Moon Cheeser",
+   "magico": true,
+   "im": {
+    "n": 274,
+    "tipo": "Shields",
+    "dx": 4,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "cada_sessao"
+   }
+  }
+ },
+ "sort": 274,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!nXVOaZGJsyW0BSf7"
+}

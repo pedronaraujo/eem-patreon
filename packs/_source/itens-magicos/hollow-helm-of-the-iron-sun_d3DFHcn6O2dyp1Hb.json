@@ -1,0 +1,45 @@
+{
+ "_id": "d3DFHcn6O2dyp1Hb",
+ "name": "Hollow Helm of the Iron Sun",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/elmo.svg",
+ "folder": "0VZHbE27XDuMpeC1",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Chapéus e Elmos · <strong>Amaldiçoado</strong></p><p>Impõe Desvantagem em Testes de Percepção e Busca, mas concede +4 de Pavor.</p><blockquote class=\"eem-im-historia\"><p><em>Há quem sacrifique a vista de uma bela paisagem, de um nascer do sol espetacular ou do sorriso quente de quem ama para causar pavor nos inimigos.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Hollow Helm of the Iron Sun",
+   "magico": true,
+   "im": {
+    "n": 159,
+    "tipo": "Headwear",
+    "dx": 11,
+    "amaldicoado": true
+   }
+  }
+ },
+ "sort": 159,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!d3DFHcn6O2dyp1Hb"
+}

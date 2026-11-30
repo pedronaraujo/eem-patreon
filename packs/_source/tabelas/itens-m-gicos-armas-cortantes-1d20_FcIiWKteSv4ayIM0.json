@@ -1,0 +1,349 @@
+{
+ "_id": "FcIiWKteSv4ayIM0",
+ "name": "Itens Mágicos: Armas Cortantes (1d20)",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "jeNPBgJr1Al02VCn",
+   "type": "document",
+   "name": "Beatrice the Bold",
+   "img": "modules/eem-patreon/assets/icones/espada.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.1eGClxjsPvfldFNn",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!FcIiWKteSv4ayIM0.jeNPBgJr1Al02VCn"
+  },
+  {
+   "_id": "gbP1wMr8fLNH1Z8u",
+   "type": "document",
+   "name": "Longbiter",
+   "img": "modules/eem-patreon/assets/icones/espada.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.uDeJdmkNGHing5vg",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!FcIiWKteSv4ayIM0.gbP1wMr8fLNH1Z8u"
+  },
+  {
+   "_id": "U4s8gjruOeAOuUlo",
+   "type": "document",
+   "name": "Radwake’s Riposte",
+   "img": "modules/eem-patreon/assets/icones/espada.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.bitTKAQyC9mZdtCr",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!FcIiWKteSv4ayIM0.U4s8gjruOeAOuUlo"
+  },
+  {
+   "_id": "fgOrmAy6y2nSXBv0",
+   "type": "document",
+   "name": "The Harrower Sword",
+   "img": "modules/eem-patreon/assets/icones/espada.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Fl2oVyaskz3k6yT3",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!FcIiWKteSv4ayIM0.fgOrmAy6y2nSXBv0"
+  },
+  {
+   "_id": "2U6nADGpQGAF8zpV",
+   "type": "document",
+   "name": "Dragonward",
+   "img": "modules/eem-patreon/assets/icones/espada.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.KzL8wQ09X0C87r0k",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!FcIiWKteSv4ayIM0.2U6nADGpQGAF8zpV"
+  },
+  {
+   "_id": "qpfHTLAk7oVco93B",
+   "type": "document",
+   "name": "Horker’s Chopper",
+   "img": "modules/eem-patreon/assets/icones/espada.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.oq9cndcpxeoQm6Us",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!FcIiWKteSv4ayIM0.qpfHTLAk7oVco93B"
+  },
+  {
+   "_id": "mZpFLdavAexqEUym",
+   "type": "document",
+   "name": "Battleaxe of the Ember",
+   "img": "modules/eem-patreon/assets/icones/espadas_cruzadas.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.UHBFizri6CVqGJwJ",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!FcIiWKteSv4ayIM0.mZpFLdavAexqEUym"
+  },
+  {
+   "_id": "OEtLSMEZPfzQLADp",
+   "type": "document",
+   "name": "Sword of Sleighing",
+   "img": "modules/eem-patreon/assets/icones/espada.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.FXnLbHd8QlBV9qCH",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!FcIiWKteSv4ayIM0.OEtLSMEZPfzQLADp"
+  },
+  {
+   "_id": "RvLec8nu61pBr8QY",
+   "type": "document",
+   "name": "Whirling Main Gauche",
+   "img": "modules/eem-patreon/assets/icones/adaga_costas.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.vI4kiJNnejPaohEd",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!FcIiWKteSv4ayIM0.RvLec8nu61pBr8QY"
+  },
+  {
+   "_id": "bVatCv72xVgFASqm",
+   "type": "document",
+   "name": "Serio’s Saber",
+   "img": "modules/eem-patreon/assets/icones/espadas_cruzadas.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.3B19xuik9URjvNkn",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!FcIiWKteSv4ayIM0.bVatCv72xVgFASqm"
+  },
+  {
+   "_id": "YLB7BYSnoU6FTj8S",
+   "type": "document",
+   "name": "The Bearded Twins",
+   "img": "modules/eem-patreon/assets/icones/espada.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.hglWYo5VjJiTgEyW",
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!FcIiWKteSv4ayIM0.YLB7BYSnoU6FTj8S"
+  },
+  {
+   "_id": "647CFphIBZxXg1Wf",
+   "type": "document",
+   "name": "Skyfire",
+   "img": "modules/eem-patreon/assets/icones/espada.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.B9XzFXOx7qcvLJLl",
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!FcIiWKteSv4ayIM0.647CFphIBZxXg1Wf"
+  },
+  {
+   "_id": "Hj6fVVeiUExKDvN3",
+   "type": "document",
+   "name": "Coral Saber of the Nyad King",
+   "img": "modules/eem-patreon/assets/icones/espada.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.0TnBSl7jTUnsnocv",
+   "weight": 1,
+   "range": [
+    13,
+    13
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!FcIiWKteSv4ayIM0.Hj6fVVeiUExKDvN3"
+  },
+  {
+   "_id": "RHW1ukDq0uafRVOV",
+   "type": "document",
+   "name": "The Diamond Cleaver of Skash",
+   "img": "modules/eem-patreon/assets/icones/machado.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.FgiQcJ6ATM0gGft2",
+   "weight": 1,
+   "range": [
+    14,
+    14
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!FcIiWKteSv4ayIM0.RHW1ukDq0uafRVOV"
+  },
+  {
+   "_id": "zmEterwekmnktAEu",
+   "type": "document",
+   "name": "Fedwor, Great Axe of the Octopus",
+   "img": "modules/eem-patreon/assets/icones/machado.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.RnZHMwCCzOrcL2uA",
+   "weight": 1,
+   "range": [
+    15,
+    15
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!FcIiWKteSv4ayIM0.zmEterwekmnktAEu"
+  },
+  {
+   "_id": "xgHLMcJuabfSx6L9",
+   "type": "document",
+   "name": "Longsword of the Jester",
+   "img": "modules/eem-patreon/assets/icones/espada.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.abhHEC2ebqsqSTp4",
+   "weight": 1,
+   "range": [
+    16,
+    16
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!FcIiWKteSv4ayIM0.xgHLMcJuabfSx6L9"
+  },
+  {
+   "_id": "F4Gw5dNOVB1hptJq",
+   "type": "document",
+   "name": "Soothsayer's Word",
+   "img": "modules/eem-patreon/assets/icones/espada.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.wGdanjLcuX3tEsVt",
+   "weight": 1,
+   "range": [
+    17,
+    17
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!FcIiWKteSv4ayIM0.F4Gw5dNOVB1hptJq"
+  },
+  {
+   "_id": "KghIGZzNb8SVd4rP",
+   "type": "document",
+   "name": "Steel Blossom",
+   "img": "modules/eem-patreon/assets/icones/espada.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.iQd1DAjggpMuVDNn",
+   "weight": 1,
+   "range": [
+    18,
+    18
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!FcIiWKteSv4ayIM0.KghIGZzNb8SVd4rP"
+  },
+  {
+   "_id": "ozjKjnfryjO8ymPx",
+   "type": "document",
+   "name": "Vrang's Dual Axes of the Conquering Crab",
+   "img": "modules/eem-patreon/assets/icones/machado.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.FzmWVjRo5JkLeGAf",
+   "weight": 1,
+   "range": [
+    19,
+    19
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!FcIiWKteSv4ayIM0.ozjKjnfryjO8ymPx"
+  },
+  {
+   "_id": "RlphJrYL0ItH0fPL",
+   "type": "document",
+   "name": "Battleaxe of the Shedu",
+   "img": "modules/eem-patreon/assets/icones/espadas_cruzadas.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.IYGcUGAnEck0g7Ky",
+   "weight": 1,
+   "range": [
+    20,
+    20
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!FcIiWKteSv4ayIM0.RlphJrYL0ItH0fPL"
+  }
+ ],
+ "formula": "1d20",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "NbkiDKvSXwRE3e1J",
+ "sort": 4,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!FcIiWKteSv4ayIM0"
+}

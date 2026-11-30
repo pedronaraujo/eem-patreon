@@ -1,0 +1,48 @@
+{
+ "_id": "C7rSWyI5cJi2bw7f",
+ "name": "Chains of Morja",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/corda.svg",
+ "folder": "BT01bwUOKCiL4RBo",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armas Flexíveis</p><p>Ataque: uma vez por Combate, num 6+, deixe um alvo <a class=\"eem-cond\" data-eem-condicao=\"entangled\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> ENREDADO</a> e cause <a class=\"eem-cond\" data-eem-condicao=\"burning\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> QUEIMANDO</a>.</p><blockquote class=\"eem-im-historia\"><p><em>Forjadas por dweorgs pela graça de Kra, estas correntes queimam ao toque de todos, menos de quem as empunha. Foram feitas para prender e domar as criaturas e adversários mais ferozes que um guerreiro dweorg pode enfrentar nas Subterras.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 3,
+  "usage": "",
+  "traitType": "flexible",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Chains of Morja",
+   "magico": true,
+   "im": {
+    "n": 107,
+    "tipo": "Flexible Weapons",
+    "dx": 5,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "combate"
+   }
+  }
+ },
+ "sort": 107,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!C7rSWyI5cJi2bw7f"
+}

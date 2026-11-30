@@ -1,0 +1,45 @@
+{
+ "_id": "lPSZCwt477V0y9eG",
+ "name": "Tornado Trunks",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/roupa.svg",
+ "folder": "s4lAmFvyGA8CkuGf",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Calças e Perneiras</p><p>3 Cargas. Use 1 Carga para produzir um tornado em miniatura do fundilho das calças de quem usa.</p><blockquote class=\"eem-im-historia\"><p><em>Feitas como presente de brincadeira de um mago para outro, depois que o segundo soltou um pum numa festa de aniversário, para seu grande constrangimento. As calças são amarelas com listras verdes finas e servem em gente de qualquer tamanho.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Tornado Trunks",
+   "magico": true,
+   "im": {
+    "n": 190,
+    "tipo": "Legwear",
+    "dx": 2,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 190,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!lPSZCwt477V0y9eG"
+}

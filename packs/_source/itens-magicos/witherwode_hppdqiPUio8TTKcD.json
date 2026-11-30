@@ -1,0 +1,48 @@
+{
+ "_id": "hppdqiPUio8TTKcD",
+ "name": "Witherwode",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/objeto_estranho.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>Uma vez por sessão, sugue a força de um alvo Médio, do Povo ou menor; ele precisa fazer um Teste de Moral. Num 5-, o alvo mal consegue levantar um lápis e murcha sob o peso da armadura por Nível minutos.</p><blockquote class=\"eem-im-historia\"><p><em>Um pequeno galho de olmo retorcido, com marcas que parecem garranchos: a varinha de uma rara bruxa gremlin.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Witherwode",
+   "magico": true,
+   "im": {
+    "n": 336,
+    "tipo": "Trinkets",
+    "dx": 16,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 336,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!hppdqiPUio8TTKcD"
+}

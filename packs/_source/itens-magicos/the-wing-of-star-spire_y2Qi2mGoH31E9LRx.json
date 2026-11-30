@@ -1,0 +1,48 @@
+{
+ "_id": "y2Qi2mGoH31E9LRx",
+ "name": "The Wing of Star Spire",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/escudo.svg",
+ "folder": "QlRHdxJkM1Szm3nh",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Escudos</p><p>Escudo grande. Uma vez por sessão, quem empunha pode fazer o escudo voar para: bloquear Pavor de um aliado até distância Longa; ou atacar um alvo até distância Longa.</p><blockquote class=\"eem-im-historia\"><p><em>Forjado na forma de uma asa em mergulho, este glorioso escudo prateado é uma relíquia da Agulha Estelar, uma famosa seita guerreira que vive nos ninhos falkin mais altos de Shrym.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 3,
+  "usage": "",
+  "traitType": "armorLargeShield",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "The Wing of Star Spire",
+   "magico": true,
+   "im": {
+    "n": 272,
+    "tipo": "Shields",
+    "dx": 2,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 272,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!y2Qi2mGoH31E9LRx"
+}

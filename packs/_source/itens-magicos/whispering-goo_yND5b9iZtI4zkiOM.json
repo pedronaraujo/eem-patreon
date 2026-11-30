@@ -1,0 +1,45 @@
+{
+ "_id": "yND5b9iZtI4zkiOM",
+ "name": "Whispering Goo",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/sussurro.svg",
+ "folder": "QmL7sr0079tdRYMV",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Mascotes e Personalidades</p><p>Esta gosminha bebê só fala Gosmês Gelatinoso sussurrado, mas tem +3 em Sobrevivência para Coletar Materiais e +1 em Caça ao Tesouro.</p><blockquote class=\"eem-im-historia\"><p><em>Muitas gosmas gelatinosas são roubadas das ninhadas e escravizadas pelos dweorgs, como este carinha tímido.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Whispering Goo",
+   "magico": true,
+   "im": {
+    "n": 234,
+    "tipo": "Pets & Personalities",
+    "dx": 18,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 234,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!yND5b9iZtI4zkiOM"
+}

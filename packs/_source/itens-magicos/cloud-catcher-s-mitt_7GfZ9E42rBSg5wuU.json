@@ -1,0 +1,48 @@
+{
+ "_id": "7GfZ9E42rBSg5wuU",
+ "name": "Cloud Catcher’s Mitt",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/nuvem_tempo.svg",
+ "folder": "FsF9GPN5ydKYjfjW",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Luvas</p><p>Uma vez por sessão, pegue qualquer item, objeto ou pessoa arremessado ou caindo.</p><blockquote class=\"eem-im-historia\"><p><em>Vanwain, o Alegre, herói dos Quarenta Imortais, era amigo de muitos, e fez amizade até com gigantes reclusos. Por um tempo, era comum vê-lo brincando de pegar com pedregulhos com uma gigante chamada Randi nas Montanhas de Hetch.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Cloud Catcher’s Mitt",
+   "magico": true,
+   "im": {
+    "n": 137,
+    "tipo": "Gloves",
+    "dx": 1,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 137,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!7GfZ9E42rBSg5wuU"
+}

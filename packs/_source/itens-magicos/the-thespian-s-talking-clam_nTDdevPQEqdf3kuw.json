@@ -1,0 +1,45 @@
+{
+ "_id": "nTDdevPQEqdf3kuw",
+ "name": "The Thespian's Talking Clam",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/fala.svg",
+ "folder": "QmL7sr0079tdRYMV",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Mascotes e Personalidades</p><p>Fala em citações e frases de efeito de peças e livros antigos, e soprar falas ao dono quando chamado o deixa feliz.</p><blockquote class=\"eem-im-historia\"><p><em>Muito trouxa e muito pateta já usou este marisco antigo para conquistar seus amores com diálogos floreados de peças há muito esquecidas. Dizem que o marisco pertenceu a um ator famoso, que ensaiava falas por horas com o bivalve falante.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 3,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "The Thespian's Talking Clam",
+   "magico": true,
+   "im": {
+    "n": 231,
+    "tipo": "Pets & Personalities",
+    "dx": 15,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 231,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!nTDdevPQEqdf3kuw"
+}

@@ -1,0 +1,48 @@
+{
+ "_id": "7QiGRFaXMwbx3ElV",
+ "name": "The Ogre Baby",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/pata.svg",
+ "folder": "QmL7sr0079tdRYMV",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Mascotes e Personalidades</p><p>O pequeno ogro tem o tamanho de um whalen, consegue cambalear e balbuciar. Adora colo e chora e se chateia fácil, chegando a quebrar coisas (Ataque +2, Defesa +2, Coragem 15, Pavor [[/r 1d8]], Brio -2). Uma vez por sessão, o bebê ogro pode comer um rastejante ou bichos Minúsculos/Pequenos para matar a fome. Role [[/r 1d12]]: num 9+, todos os rastejantes ou [[/r 1d6]] bichos são comidos (num 8-, os rastejantes continuam sendo ameaça). Se o bebê não comer assim, precisa de 2 Rações por dia.</p><blockquote class=\"eem-im-historia\"><p><em>Este bebê ogro ainda sem nome, de pele azul escamosa e três chifrinhos, parece abandonado há um tempo desconhecido. Uma estranha magia de estase impediu que a criatura crescesse além do estágio de bebê.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 6,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "The Ogre Baby",
+   "magico": true,
+   "im": {
+    "n": 222,
+    "tipo": "Pets & Personalities",
+    "dx": 6,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 222,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!7QiGRFaXMwbx3ElV"
+}

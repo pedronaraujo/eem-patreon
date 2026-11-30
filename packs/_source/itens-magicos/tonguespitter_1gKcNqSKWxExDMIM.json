@@ -1,0 +1,45 @@
+{
+ "_id": "1gKcNqSKWxExDMIM",
+ "name": "Tonguespitter",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/arco.svg",
+ "folder": "rfRYxJsf0dwuW3WB",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armas à Distância</p><p>Ataque: aperte a barriga deste sapo para a língua grudenta dele estalar num alvo em distância Curta ou Média. Pode agarrar objetos de mão e trazê-los de volta, ou puxar quem usa até um objeto, como um gancho de escalada.</p><blockquote class=\"eem-im-historia\"><p><em>Supõe-se que este sapo engoliu uma fada e desde então foi tocado pela magia feérica, na forma de uma língua assombrosamente longa e grudenta.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 3,
+  "usage": "",
+  "traitType": "ranged",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Tonguespitter",
+   "magico": true,
+   "im": {
+    "n": 256,
+    "tipo": "Ranged Weapons",
+    "dx": 10,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 256,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!1gKcNqSKWxExDMIM"
+}

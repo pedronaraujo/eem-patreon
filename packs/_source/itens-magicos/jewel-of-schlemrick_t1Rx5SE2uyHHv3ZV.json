@@ -1,0 +1,48 @@
+{
+ "_id": "t1Rx5SE2uyHHv3ZV",
+ "name": "Jewel of Schlemrick",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/gema.svg",
+ "folder": "2CYXHKdtEmv3NrQM",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Joias</p><p>Uma vez por sessão, quem usa pode criar uma ilusão de si mesmo.</p><blockquote class=\"eem-im-historia\"><p><em>Uma pequena joia azul cintilante num engaste de prata ornamentado. Encontrada em ruínas nas Terras Remanescentes. Esta safira ficou famosa nas mãos do arrombador Orlin Schlemrick, que a usou para roubar o tesouro de um dragão.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Jewel of Schlemrick",
+   "magico": true,
+   "im": {
+    "n": 180,
+    "tipo": "Jewelry",
+    "dx": 12,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 180,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!t1Rx5SE2uyHHv3ZV"
+}

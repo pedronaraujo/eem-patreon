@@ -1,0 +1,45 @@
+{
+ "_id": "gmlpIkTjH4ob4DdT",
+ "name": "Miraculous Cube",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/alvo.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas · <strong>Amaldiçoado</strong></p><p>Este é o cubo mais miraculoso que alguém já viu. Não faz nada, mas, minha nossa, todo mundo que vê quer um.</p><blockquote class=\"eem-im-historia\"><p><em>O cubo não passa de um dado de jogo, pintado de dourado e AMALDIÇOADO com cobiça por um mago que queria desviar a atenção de um bandido dos tesouros de verdade.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Miraculous Cube",
+   "magico": true,
+   "im": {
+    "n": 386,
+    "tipo": "Trinkets",
+    "dx": 66,
+    "amaldicoado": true
+   }
+  }
+ },
+ "sort": 386,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!gmlpIkTjH4ob4DdT"
+}

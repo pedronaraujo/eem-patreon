@@ -1,0 +1,45 @@
+{
+ "_id": "5S8McDN2rMfy0liO",
+ "name": "Handcuffs of the Wraith Warden",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/protecao.svg",
+ "folder": "Ijpt343D0DmoeZT2",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Ferramentas</p><p>Estas algemas fantasmagóricas ficam sólidas ou incorpóreas conforme a culpa ou a inocência do prisioneiro.</p><blockquote class=\"eem-im-historia\"><p><em>Não são do mundo dos vivos, mas forjadas na escuridão absoluta do Vale de Tinta pelos ferreiros dos vampiros que governam o reino sem luz no fundo dos Cânions de Pim.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "tool",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Handcuffs of the Wraith Warden",
+   "magico": true,
+   "im": {
+    "n": 320,
+    "tipo": "Tools",
+    "dx": 40,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 320,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!5S8McDN2rMfy0liO"
+}

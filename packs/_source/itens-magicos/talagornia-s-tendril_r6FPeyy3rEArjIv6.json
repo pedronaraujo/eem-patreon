@@ -1,0 +1,48 @@
+{
+ "_id": "r6FPeyy3rEArjIv6",
+ "name": "Talagornia’s Tendril",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/chicote.svg",
+ "folder": "BT01bwUOKCiL4RBo",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armas Flexíveis</p><p>Ataque: uma vez por sessão, agarre um item em distância Média. Concede a Proficiência Escalada.</p><blockquote class=\"eem-im-historia\"><p><em>Tecido com a barba dura como ferro de um minotauro e com uma mão de ouro na ponta, este gancho de escalada foi usado pela bruxa-heroína Talagornia para subir os Cânions de Pim e derrubar a besta tirana dos Portões de Osso de Kargath.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "flexible",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Talagornia’s Tendril",
+   "magico": true,
+   "im": {
+    "n": 103,
+    "tipo": "Flexible Weapons",
+    "dx": 1,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 103,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!r6FPeyy3rEArjIv6"
+}

@@ -1,0 +1,45 @@
+{
+ "_id": "Blz0P2xXK6hR8hWu",
+ "name": "Star Brand Hammer",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/lua_estrelas.svg",
+ "folder": "Ijpt343D0DmoeZT2",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Ferramentas</p><p>Concede +1 em Ataque. Indestrutível. Também concede +1 em Testes de Manufatura ao forjar armaduras e armas.</p><blockquote class=\"eem-im-historia\"><p><em>Um martelo mágico arcaico de ferreiro anão; cintila com uma luz estelar fria. Nos tempos antigos, quando os dragões dominavam o mundo, o Star Brand Hammer forjava as melhores armas e equipamentos que o ouro podia comprar.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "tool",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Star Brand Hammer",
+   "magico": true,
+   "im": {
+    "n": 294,
+    "tipo": "Tools",
+    "dx": 14,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 294,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!Blz0P2xXK6hR8hWu"
+}

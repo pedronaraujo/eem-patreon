@@ -1,0 +1,45 @@
+{
+ "_id": "OkXla1gnNGonFoog",
+ "name": "Dweorg Lure",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/objeto_estranho.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>3 Cargas. Use 1 Carga para atrair o dweorg mais próximo até o local de quem usa.</p><blockquote class=\"eem-im-historia\"><p><em>Uma bugiganga feita originalmente por um Mago das Profundezas muito preguiçoso, que nunca gostava de sair da torre para buscar componentes.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Dweorg Lure",
+   "magico": true,
+   "im": {
+    "n": 382,
+    "tipo": "Trinkets",
+    "dx": 62,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 382,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!OkXla1gnNGonFoog"
+}

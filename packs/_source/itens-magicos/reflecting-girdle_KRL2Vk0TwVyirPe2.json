@@ -1,0 +1,48 @@
+{
+ "_id": "KRL2Vk0TwVyirPe2",
+ "name": "Reflecting Girdle",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/roupa.svg",
+ "folder": "cpjjSJPCwcGKq11t",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Cintos</p><p>Uma vez por sessão, pode refletir luz para deixar um Adversário <a class=\"eem-cond\" data-eem-condicao=\"blinded\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> CEGO</a> pelo resto do encontro.</p><blockquote class=\"eem-im-historia\"><p><em>Polida por pixies até brilhar como espelho, esta armadura brilhante com certeza vai fazer seus inimigos piscarem.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Reflecting Girdle",
+   "magico": true,
+   "im": {
+    "n": 31,
+    "tipo": "Belts",
+    "dx": 11,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 31,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!KRL2Vk0TwVyirPe2"
+}

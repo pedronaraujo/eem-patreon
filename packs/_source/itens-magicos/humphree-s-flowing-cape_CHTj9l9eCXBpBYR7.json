@@ -1,0 +1,48 @@
+{
+ "_id": "CHTj9l9eCXBpBYR7",
+ "name": "Humphree's Flowing Cape",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/capa.svg",
+ "folder": "0MJBCIus4wGVWe75",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Capas e Mantos</p><p>Ataque: uma vez por Combate, a capa pode roubar a arma que um alvo em distância Curta ou Média está segurando.</p><blockquote class=\"eem-im-historia\"><p><em>Humphree Hutch não era grande duelista, mas quando comprou esta capa de um mago andarilho descobriu que ela desarmava inimigos melhor do que ele.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Humphree's Flowing Cape",
+   "magico": true,
+   "im": {
+    "n": 95,
+    "tipo": "Cloaks & Capes",
+    "dx": 11,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "combate"
+   }
+  }
+ },
+ "sort": 95,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!CHTj9l9eCXBpBYR7"
+}

@@ -1,0 +1,45 @@
+{
+ "_id": "RP3gXcnlaIyzveVH",
+ "name": "Burping Backpack",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/mochila.svg",
+ "folder": "0wymJ3NaAuuGbZZB",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Recipientes</p><p>Esta mochila consciente cospe qualquer item que estiver dentro dela sob comando, lançando-o a até 9 metros.</p><blockquote class=\"eem-im-historia\"><p><em>A origem é discutida, mas o talento para arrotar é lendário. Uma mochila de couro simples, com alças gastas, uma fileira de dentes grossos e brancos sorrindo e uma grande língua vermelha.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "containerMedium",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Burping Backpack",
+   "magico": true,
+   "im": {
+    "n": 98,
+    "tipo": "Containers",
+    "dx": 2,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 98,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!RP3gXcnlaIyzveVH"
+}

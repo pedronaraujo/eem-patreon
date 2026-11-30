@@ -1,0 +1,45 @@
+{
+ "_id": "aEZPbrewfjSItoev",
+ "name": "Scumseer Chains",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/corda.svg",
+ "folder": "wojkdbh3UpisdZx8",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armaduras de Peito (Leve)</p><p>Concede -1 de Defesa. Quem usa pode nadar e respirar debaixo d'água livremente.</p><blockquote class=\"eem-im-historia\"><p><em>Uma cota de malha encardida e enferrujada, impregnada com os dons dos scumseers, criaturas das profundezas que vivem em águas escuras e sonham com o dia em que vão emergir como senhores de Eem.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "armorLight",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Scumseer Chains",
+   "magico": true,
+   "im": {
+    "n": 84,
+    "tipo": "Chest Armor",
+    "dx": 20,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 84,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!aEZPbrewfjSItoev"
+}

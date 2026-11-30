@@ -1,0 +1,49 @@
+{
+ "_id": "POaX1UwRxHjZQ67g",
+ "name": "Tricky Imp Thimblerig",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/asa_morcego.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>3 Cargas. Estes três copinhos de metal e uma caveira de esquilo formam um jogo dos copinhos, feito para fascinar e confundir uma pequena plateia. Use 1 Carga para desafiar um PNJ a apostar no jogo por dinheiro ou para fechar um acordo. @SkillCheck[trickery]{Teste de Trapaça}: num 9+, fique com as moedas que ele carrega ou feche o acordo combinado.</p><blockquote class=\"eem-im-historia\"><p><em>A servidão não é uma origem incomum para muitos diabretes de Eem. E muitas vezes escapar exige uma solução astuta e esperta. A aposta original deste jogo dos copinhos foi a liberdade de um certo Figiddy&#x27;womble&#x27;hoodle.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Tricky Imp Thimblerig",
+   "magico": true,
+   "im": {
+    "n": 328,
+    "tipo": "Trinkets",
+    "dx": 8,
+    "amaldicoado": false
+   },
+   "auto": {
+    "teste": "trickery",
+    "alvo_min": 9
+   }
+  }
+ },
+ "sort": 328,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!POaX1UwRxHjZQ67g"
+}

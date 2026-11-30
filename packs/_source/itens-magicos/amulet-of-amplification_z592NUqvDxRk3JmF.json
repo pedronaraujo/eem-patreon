@@ -1,0 +1,45 @@
+{
+ "_id": "z592NUqvDxRk3JmF",
+ "name": "Amulet of Amplification",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/amuleto.svg",
+ "folder": "2CYXHKdtEmv3NrQM",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Joias</p><p>6 Cargas. Use 1 Carga para quem usa projetar a voz a até 5 Hexágonos de distância. Use 1 Carga para estilhaçar todo vidro e deixar <a class=\"eem-cond\" data-eem-condicao=\"deafened\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> SURDO</a> qualquer um em distância Longa.</p><blockquote class=\"eem-im-historia\"><p><em>O General Orix Venkar comandou um dos maiores exércitos Felmog durante a Era da Chama. Sua voz dava arrepios nos inimigos, e suas manobras de batalha não tinham igual.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Amulet of Amplification",
+   "magico": true,
+   "im": {
+    "n": 169,
+    "tipo": "Jewelry",
+    "dx": 1,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 169,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!z592NUqvDxRk3JmF"
+}

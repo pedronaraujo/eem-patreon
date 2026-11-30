@@ -1,0 +1,45 @@
+{
+ "_id": "75BF4uT4efwCdME2",
+ "name": "Schlemrick's Book of Useful Excuses",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/livro.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>O dono ganha a Proficiência Dar Desculpas enquanto estiver com o livro.</p><blockquote class=\"eem-im-historia\"><p><em>O famoso ladrão Orlin Schlemrick tinha sempre uma lista magnífica de desculpas para suas patifarias. Tantas que, alguns anos depois da morte dele, seu aprendiz fez um livro com elas para ajudar patifes iniciantes a melhorar.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Schlemrick's Book of Useful Excuses",
+   "magico": true,
+   "im": {
+    "n": 354,
+    "tipo": "Trinkets",
+    "dx": 34,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 354,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!75BF4uT4efwCdME2"
+}

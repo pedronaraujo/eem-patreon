@@ -1,0 +1,48 @@
+{
+ "_id": "2Va6bEQzaUZP3Uth",
+ "name": "Penny the High Wheeler",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/pata.svg",
+ "folder": "QmL7sr0079tdRYMV",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Mascotes e Personalidades</p><p>Serve como montaria com Velocidade 2. Uma vez por sessão, a bicicleta tem Velocidade 3 por uma rodada.</p><blockquote class=\"eem-im-historia\"><p><em>Uma bicicleta de roda alta consciente, com a personalidade de uma campeã de corrida convencida e despreocupada chamada Penny. Dizem que já pertenceu ao mago Ambrosius Isdemus Ix.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 4,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Penny the High Wheeler",
+   "magico": true,
+   "im": {
+    "n": 221,
+    "tipo": "Pets & Personalities",
+    "dx": 5,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 221,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!2Va6bEQzaUZP3Uth"
+}

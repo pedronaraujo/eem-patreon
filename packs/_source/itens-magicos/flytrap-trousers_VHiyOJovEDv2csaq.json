@@ -1,0 +1,45 @@
+{
+ "_id": "VHiyOJovEDv2csaq",
+ "name": "Flytrap Trousers",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/roupa.svg",
+ "folder": "s4lAmFvyGA8CkuGf",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Calças e Perneiras</p><p>Qualquer um que tente roubar ou tirar algo de quem usa fica <a class=\"eem-cond\" data-eem-condicao=\"entangled\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> ENREDADO</a> na hora por uma grude mágica.</p><blockquote class=\"eem-im-historia\"><p><em>Feitas como defesa contra os ratos-batedores que infestavam as ruas de Harp&#x27;s Edge nos primeiros tempos da cidade.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Flytrap Trousers",
+   "magico": true,
+   "im": {
+    "n": 196,
+    "tipo": "Legwear",
+    "dx": 8,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 196,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!VHiyOJovEDv2csaq"
+}

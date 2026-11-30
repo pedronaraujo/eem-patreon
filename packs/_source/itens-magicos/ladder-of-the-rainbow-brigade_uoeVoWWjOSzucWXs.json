@@ -1,0 +1,45 @@
+{
+ "_id": "uoeVoWWjOSzucWXs",
+ "name": "Ladder of the Rainbow Brigade",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/arco_iris.svg",
+ "folder": "Ijpt343D0DmoeZT2",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Ferramentas</p><p>Este gravetinho se expande numa escada que alcança até 30 metros.</p><blockquote class=\"eem-im-historia\"><p><em>Uma ferramenta útil para os soldados da Brigada Arco-Íris, usada pela primeira vez para escalar as muralhas do Castelo Rengwere e derrotar os Lobisomens de Nok.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "tool",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Ladder of the Rainbow Brigade",
+   "magico": true,
+   "im": {
+    "n": 311,
+    "tipo": "Tools",
+    "dx": 31,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 311,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!uoeVoWWjOSzucWXs"
+}

@@ -1,0 +1,45 @@
+{
+ "_id": "sflhZbRVDpmum0nI",
+ "name": "Elixir of Gliding",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/pocao.svg",
+ "folder": "eyB4VNMRcMq2iEe2",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Alquímicos</p><p>Beba para planar de uma altura como se estivesse numa asa-delta. Dado de Uso [[/r 1d6]].</p><blockquote class=\"eem-im-historia\"><p><em>Depois de perder o marido para os perigos de um passo em falso numa trilha íngreme e sinuosa, uma encantadora fez 30 garrafas deste elixir para celebrar os 30 anos de amor e amizade dos dois.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "d6",
+  "traitType": "alchemical",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Elixir of Gliding",
+   "magico": true,
+   "im": {
+    "n": 15,
+    "tipo": "Alchemicals",
+    "dx": 15,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 15,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!sflhZbRVDpmum0nI"
+}

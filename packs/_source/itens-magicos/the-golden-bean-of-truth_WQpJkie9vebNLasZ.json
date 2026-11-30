@@ -1,0 +1,45 @@
+{
+ "_id": "WQpJkie9vebNLasZ",
+ "name": "The Golden Bean of Truth",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/moedas.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas · <strong>Amaldiçoado</strong></p><p>Quem tiver este feijão não consegue mentir, trapacear ou roubar sem se entregar na hora.</p><blockquote class=\"eem-im-historia\"><p><em>Tirado de um pé de feijão mágico cultivado pelos gigantes da Costa Cintilante, este feijão de ouro maciço recebeu um grande poder para impedir que ladrões subissem o pé de feijão e descobrissem um segredo guardado há muito tempo.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "The Golden Bean of Truth",
+   "magico": true,
+   "im": {
+    "n": 324,
+    "tipo": "Trinkets",
+    "dx": 4,
+    "amaldicoado": true
+   }
+  }
+ },
+ "sort": 324,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!WQpJkie9vebNLasZ"
+}

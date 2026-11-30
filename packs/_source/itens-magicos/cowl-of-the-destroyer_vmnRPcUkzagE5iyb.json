@@ -1,0 +1,48 @@
+{
+ "_id": "vmnRPcUkzagE5iyb",
+ "name": "Cowl of the Destroyer",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/capa.svg",
+ "folder": "0MJBCIus4wGVWe75",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Capas e Mantos</p><p>Concede +1 de Bloqueio e +1 em Intimidação. Uma vez por sessão, deixe <a class=\"eem-cond\" data-eem-condicao=\"frightened\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> APAVORADO</a> um PNJ ou Capanga ou Bruto (Teste de Moral para resistir).</p><blockquote class=\"eem-im-historia\"><p><em>Uma capa pesada de pele negra com capuz pesado, usada por um senhor da guerra Felmog chamado Korodar, o Destruidor. Dizem que é feita do couro de um fearbolg, e Korodar fez bom uso dela quando saqueou a cidade de Maax, quatrocentos anos atrás.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 3,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Cowl of the Destroyer",
+   "magico": true,
+   "im": {
+    "n": 88,
+    "tipo": "Cloaks & Capes",
+    "dx": 4,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 88,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!vmnRPcUkzagE5iyb"
+}

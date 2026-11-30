@@ -1,0 +1,48 @@
+{
+ "_id": "yxcMW35g8md85GUo",
+ "name": "Glynda’s Glittering Sash",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/roupa.svg",
+ "folder": "cpjjSJPCwcGKq11t",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Cintos</p><p>Brilha no escuro como uma lanterna. Uma vez por sessão, quem usa pode ficar leve como uma pena por 10 minutos.</p><blockquote class=\"eem-im-historia\"><p><em>A bruxa moledwerp Glynda, a Alegre, adorava se aventurar no Dwark com estilo. Ela fez esta faixa mágica tecendo a luz encantada de vaga-lumes em mil milhares de fios de teia de aranha.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Glynda’s Glittering Sash",
+   "magico": true,
+   "im": {
+    "n": 23,
+    "tipo": "Belts",
+    "dx": 3,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 23,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!yxcMW35g8md85GUo"
+}

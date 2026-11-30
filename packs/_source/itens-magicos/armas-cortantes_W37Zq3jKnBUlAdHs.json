@@ -1,0 +1,23 @@
+{
+ "_id": "W37Zq3jKnBUlAdHs",
+ "name": "Armas Cortantes",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 3,
+ "color": null,
+ "description": "",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!folders!W37Zq3jKnBUlAdHs"
+}

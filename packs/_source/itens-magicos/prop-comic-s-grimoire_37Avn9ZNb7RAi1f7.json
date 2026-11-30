@@ -1,0 +1,48 @@
+{
+ "_id": "37Avn9ZNb7RAi1f7",
+ "name": "Prop Comic's Grimoire",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/objeto_estranho.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>Uma vez por sessão, pode tirar um item Mundano para fins cômicos.</p><blockquote class=\"eem-im-historia\"><p><em>O kobold Rutabaga Trot, pioneiro da comédia com objetos, era mais que um comediante. Ele manejava magia e escreveu com fartura cada um dos encantamentos de seus objetos para fazer a plateia uivar de rir.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Prop Comic's Grimoire",
+   "magico": true,
+   "im": {
+    "n": 351,
+    "tipo": "Trinkets",
+    "dx": 31,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 351,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!37Avn9ZNb7RAi1f7"
+}

@@ -1,0 +1,45 @@
+{
+ "_id": "VGQd5LkFUQqdKoxp",
+ "name": "Meesus’s Magic Bird",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/estrela_magica.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>Este passarinho de corda leva uma mensagem curta gravada para um lugar conhecido a até 10 Hexágonos de distância (viajando 4 Hexágonos por dia).</p><blockquote class=\"eem-im-historia\"><p><em>Um protótipo antigo da tecnologia de motor que não é magia exatamente, mas funciona como magia. Infelizmente, o inventor do pássaro, Meesus Skitterfoot, morreu tragicamente num ataque de ciclopes, e a tecnologia nunca foi produzida em massa.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Meesus’s Magic Bird",
+   "magico": true,
+   "im": {
+    "n": 355,
+    "tipo": "Trinkets",
+    "dx": 35,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 355,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!VGQd5LkFUQqdKoxp"
+}

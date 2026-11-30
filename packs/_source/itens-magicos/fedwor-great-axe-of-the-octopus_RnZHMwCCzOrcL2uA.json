@@ -1,0 +1,45 @@
+{
+ "_id": "RnZHMwCCzOrcL2uA",
+ "name": "Fedwor, Great Axe of the Octopus",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/machado.svg",
+ "folder": "W37Zq3jKnBUlAdHs",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armas Cortantes</p><p>Concede +2 de Pavor. Num Acerto 8, o alvo não pode Contra-atacar e quem empunha pode atacar o mesmo alvo de novo.</p><blockquote class=\"eem-im-historia\"><p><em>Esta arma ágil já foi empunhada pelo senhor das profundezas Elobek, o Polvo, e era a quarta das oito armas míticas do poderoso cefalópode.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 3,
+  "usage": "",
+  "traitType": "bladed",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Fedwor, Great Axe of the Octopus",
+   "magico": true,
+   "im": {
+    "n": 47,
+    "tipo": "Bladed Weapons",
+    "dx": 15,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 47,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!RnZHMwCCzOrcL2uA"
+}

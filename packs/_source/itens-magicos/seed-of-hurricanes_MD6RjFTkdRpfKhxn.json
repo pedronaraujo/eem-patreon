@@ -1,0 +1,45 @@
+{
+ "_id": "MD6RjFTkdRpfKhxn",
+ "name": "Seed of Hurricanes",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/erva.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>Plante esta semente e um furacão atinge o Hexágono atual num momento escolhido, até 1 dia depois. A tempestade se move duas vezes ao acaso para outro Hexágono antes de se dissipar. 1 Uso.</p><blockquote class=\"eem-im-historia\"><p><em>Um feiticeiro tentou certa vez capturar um furacão. Conseguiu, mas nunca mais se ouviu falar dele.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Seed of Hurricanes",
+   "magico": true,
+   "im": {
+    "n": 394,
+    "tipo": "Trinkets",
+    "dx": 74,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 394,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!MD6RjFTkdRpfKhxn"
+}

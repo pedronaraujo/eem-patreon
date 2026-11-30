@@ -1,0 +1,45 @@
+{
+ "_id": "TDfAv5WhC9AKQ3s1",
+ "name": "Dungeoneer's Expanding Trident",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/lanca.svg",
+ "folder": "sx6zeppyLZIM16fP",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armas de Haste</p><p>Esta haste de bolso se expande num tridente quando você quiser. Concede +2 de Pavor na forma de tridente.</p><blockquote class=\"eem-im-historia\"><p><em>O Tridente oficial da Marca Masmorreiro é um item básico da gerência da Poços e Covis Subterrâneos Ltda., muitas vezes dado de presente aos Gerentes do Ano.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "polearm",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Dungeoneer's Expanding Trident",
+   "magico": true,
+   "im": {
+    "n": 246,
+    "tipo": "Polearms",
+    "dx": 10,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 246,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!TDfAv5WhC9AKQ3s1"
+}

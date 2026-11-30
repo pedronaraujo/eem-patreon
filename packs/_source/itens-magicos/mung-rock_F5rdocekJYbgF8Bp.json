@@ -1,0 +1,45 @@
+{
+ "_id": "F5rdocekJYbgF8Bp",
+ "name": "Mung Rock",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/pedra.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>3 Cargas. Use 1 Carga: faça um Ataque à distância e, num Acerto 6+, o alvo fica <a class=\"eem-cond\" data-eem-condicao=\"entangled\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> ENREDADO</a> por uma gosma grudenta espalhada.</p><blockquote class=\"eem-im-historia\"><p><em>Fruto do uso criativo da Mãe Natureza e da magia por um mago elemental, esta pedra encantada guarda as propriedades de um mung impiedoso das profundezas das Subterras.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Mung Rock",
+   "magico": true,
+   "im": {
+    "n": 365,
+    "tipo": "Trinkets",
+    "dx": 45,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 365,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!F5rdocekJYbgF8Bp"
+}

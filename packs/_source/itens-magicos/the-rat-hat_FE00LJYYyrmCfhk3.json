@@ -1,0 +1,49 @@
+{
+ "_id": "FE00LJYYyrmCfhk3",
+ "name": "The Rat Hat",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/chapeu.svg",
+ "folder": "0VZHbE27XDuMpeC1",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Chapéus e Elmos</p><p>Ganhe a Proficiência Ratês. @SkillCheck[perception]{Teste de Percepção}: uma vez por sessão, fareje comida ou descubra para que lado virar numa masmorra.</p><blockquote class=\"eem-im-historia\"><p><em>Um chapéu de bucaneiro enfeitado com um rato empalhado consciente, que pertenceu ao Temido Pirata Brian. Brian amava tanto seu rato de estimação, Skuzzo, que pagou uma fortuna a uma bruxa para manter a personalidade do rato intacta.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "The Rat Hat",
+   "magico": true,
+   "im": {
+    "n": 149,
+    "tipo": "Headwear",
+    "dx": 1,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao",
+    "teste": "perception"
+   }
+  }
+ },
+ "sort": 149,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!FE00LJYYyrmCfhk3"
+}

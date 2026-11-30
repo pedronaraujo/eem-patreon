@@ -1,0 +1,50 @@
+{
+ "_id": "OQIP1m6nj36RjBwe",
+ "name": "Turtle's Neck Turtleneck",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/tartaruga.svg",
+ "folder": "9lpRNXR0fz7ixHT0",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Túnicas e Camisas</p><p>Quem usa pode recolher a cabeça para dentro da roupa como uma tartaruga, parecendo sem cabeça. @SkillCheck[nimbleness]{Teste de Agilidade}: uma vez por Combate, num 6+, evite um Acerto com um Contra-ataque.</p><blockquote class=\"eem-im-historia\"><p><em>Uma gola alta verde e estilosa, de tecido macio, encantada por um mago quortle para proteger seus amigos mais próximos.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Turtle's Neck Turtleneck",
+   "magico": true,
+   "im": {
+    "n": 267,
+    "tipo": "Robes & Shirts",
+    "dx": 9,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "combate",
+    "teste": "nimbleness",
+    "alvo_min": 6
+   }
+  }
+ },
+ "sort": 267,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!OQIP1m6nj36RjBwe"
+}

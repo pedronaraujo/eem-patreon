@@ -1,0 +1,45 @@
+{
+ "_id": "YzbxIu5p7CjZbTdj",
+ "name": "Pantaloons of the Wandering Monster",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/varinha.svg",
+ "folder": "s4lAmFvyGA8CkuGf",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Calças e Perneiras</p><p>Quem usa pode invocar uma criatura amigável aleatória da tabela de Intruso Errante (p184).</p><blockquote class=\"eem-im-historia\"><p><em>Estas calças enormes são amarelo-vivo com bolinhas roxas. É impossível não reparar nelas, de propósito.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Pantaloons of the Wandering Monster",
+   "magico": true,
+   "im": {
+    "n": 199,
+    "tipo": "Legwear",
+    "dx": 11,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 199,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!YzbxIu5p7CjZbTdj"
+}

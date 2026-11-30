@@ -1,0 +1,45 @@
+{
+ "_id": "fWKiDqF2zvoOvErg",
+ "name": "Frying Pan of the Fortress",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/castelo.svg",
+ "folder": "ADigyVEs42Vcdlk0",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Comidas e Bebidas</p><p>Comida fresca feita nesta frigideira alimenta +12 pessoas por uso.</p><blockquote class=\"eem-im-historia\"><p><em>Gnomos adoram cozinhar para reuniões de amigos. Às vezes essa bondade mágica pode ganhar outro uso, neste caso, alimentar um exército.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "consumable",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Frying Pan of the Fortress",
+   "magico": true,
+   "im": {
+    "n": 123,
+    "tipo": "Food & Drink",
+    "dx": 11,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 123,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!fWKiDqF2zvoOvErg"
+}

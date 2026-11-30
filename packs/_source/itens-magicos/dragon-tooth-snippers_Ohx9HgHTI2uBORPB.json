@@ -1,0 +1,45 @@
+{
+ "_id": "Ohx9HgHTI2uBORPB",
+ "name": "Dragon Tooth Snippers",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/chave_inglesa.svg",
+ "folder": "Ijpt343D0DmoeZT2",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Ferramentas</p><p>Esta tesoura corta qualquer material.</p><blockquote class=\"eem-im-historia\"><p><em>Feita dos dentes do dragão Zoldar Frillgallix, que um dia atravessou a Ponte de Hamarung com uma mordida.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "tool",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Dragon Tooth Snippers",
+   "magico": true,
+   "im": {
+    "n": 300,
+    "tipo": "Tools",
+    "dx": 20,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 300,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!Ohx9HgHTI2uBORPB"
+}

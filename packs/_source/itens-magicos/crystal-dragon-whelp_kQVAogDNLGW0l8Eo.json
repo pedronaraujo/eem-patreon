@@ -1,0 +1,45 @@
+{
+ "_id": "kQVAogDNLGW0l8Eo",
+ "name": "Crystal Dragon Whelp",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/cristal.svg",
+ "folder": "QmL7sr0079tdRYMV",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Mascotes e Personalidades</p><p>Inerte, o Crystal Dragon Whelp parece um pequeno enfeite que pode ser colocado em qualquer lugar para bisbilhotar e repassar a informação ao dono quando for recolhido. Ativo, o filhote é muito falante, voa e pode lutar em Combate à distância com seu sopro minúsculo (Ataque +0, Defesa -1, Coragem 10, Pavor [[/r 1d4]]). Quando derrotado, fica inerte até a próxima sessão.</p><blockquote class=\"eem-im-historia\"><p><em>Um enfeite de cristal do tamanho da palma da mão, de um dragão apoiado nas patas traseiras. Pertenceu a um príncipe gosma gelatinosa e protegia o quarto dele numa estante, ganhando vida como um cão de guarda quando chamado.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Crystal Dragon Whelp",
+   "magico": true,
+   "im": {
+    "n": 224,
+    "tipo": "Pets & Personalities",
+    "dx": 8,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 224,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!kQVAogDNLGW0l8Eo"
+}

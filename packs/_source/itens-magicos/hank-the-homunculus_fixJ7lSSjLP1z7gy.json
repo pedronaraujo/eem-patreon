@@ -1,0 +1,48 @@
+{
+ "_id": "fixJ7lSSjLP1z7gy",
+ "name": "Hank the Homunculus",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/pata.svg",
+ "folder": "QmL7sr0079tdRYMV",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Mascotes e Personalidades</p><p>Concede +1 em Testes de Manufatura quando presente. Colher Ervas: uma vez por sessão, num 6–11, escolha um Componente de Erva da lista.</p><blockquote class=\"eem-im-historia\"><p><em>Um humanoide tímido de argila, do tamanho de uma boneca. Hank é um assistente manso, concordante e prestativo para manufatura e coleta. Não lembra o nome de quem o criou, só que era &quot;sempre zangado&quot;. Hank prefere muito mais você como companhia.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Hank the Homunculus",
+   "magico": true,
+   "im": {
+    "n": 223,
+    "tipo": "Pets & Personalities",
+    "dx": 7,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 223,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!fixJ7lSSjLP1z7gy"
+}

@@ -1,0 +1,48 @@
+{
+ "_id": "L4oBxLKMItkkd82G",
+ "name": "Razor Tips",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/tesoura.svg",
+ "folder": "0MJBCIus4wGVWe75",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Capas e Mantos</p><p>Uma vez por Combate, gire no lugar para atacar todos os Adversários em distância Curta. Usando-a, o PJ é considerado muito chique e estiloso.</p><blockquote class=\"eem-im-historia\"><p><em>Uma capa de gala elegante usada por um mago que vagava pelas ruas da cidade à noite e tinha um medo especial de batedores de carteira.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Razor Tips",
+   "magico": true,
+   "im": {
+    "n": 87,
+    "tipo": "Cloaks & Capes",
+    "dx": 3,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "combate"
+   }
+  }
+ },
+ "sort": 87,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!L4oBxLKMItkkd82G"
+}

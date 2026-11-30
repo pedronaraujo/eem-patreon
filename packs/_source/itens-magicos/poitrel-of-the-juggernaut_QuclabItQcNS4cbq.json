@@ -1,0 +1,48 @@
+{
+ "_id": "QuclabItQcNS4cbq",
+ "name": "Poitrel of the Juggernaut",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/ferradura.svg",
+ "folder": "hLhn7cwMZOYXA4ix",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armaduras de Montaria</p><p>Concede +1 de Bloqueio ao cavaleiro ou Unicórnio. Ataque: uma vez por sessão, investa contra um alvo para jogá-lo 3 metros para trás; num 9+, o alvo também é desarmado.</p><blockquote class=\"eem-im-historia\"><p><em>Uma peitoral larga e cheia de espinhos, forjada pelos ferreiros de metal-estelar de Maax para o cavalo da Baronesa-Cavaleira Kurza, Juggernaut, que levou a dona a nove vitórias em torneios de justa.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 3,
+  "usage": "",
+  "traitType": "armorMount",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Poitrel of the Juggernaut",
+   "magico": true,
+   "im": {
+    "n": 204,
+    "tipo": "Mount Armor",
+    "dx": 4,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 204,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!QuclabItQcNS4cbq"
+}

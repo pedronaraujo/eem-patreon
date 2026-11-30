@@ -1,0 +1,45 @@
+{
+ "_id": "jtM2AL5MFrVbO0fQ",
+ "name": "Brigand's Ball and Chain",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/martelo_guerra.svg",
+ "folder": "jYWgqxPOzZZwNduL",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armas de Impacto</p><p>Também é uma arma Flexível com [Derrubar]. Concede +2 de Pavor. Testes de Intimidação ganham Vantagem contra bandidos e ladrões.</p><blockquote class=\"eem-im-historia\"><p><em>Antes um instrumento para acorrentar os piores bandidos, esta pesada bola de ferro com corrente virou arma nas mãos de Mauvra, a Esmagadora, salteadora e senhora da guerra da Terra do Rio.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 3,
+  "usage": "",
+  "traitType": "blunt",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Brigand's Ball and Chain",
+   "magico": true,
+   "im": {
+    "n": 59,
+    "tipo": "Blunt Weapons",
+    "dx": 7,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 59,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!jtM2AL5MFrVbO0fQ"
+}

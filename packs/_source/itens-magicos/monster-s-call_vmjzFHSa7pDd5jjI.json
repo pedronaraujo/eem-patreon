@@ -1,0 +1,48 @@
+{
+ "_id": "vmjzFHSa7pDd5jjI",
+ "name": "Monster's Call",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/lanca.svg",
+ "folder": "sx6zeppyLZIM16fP",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armas de Haste</p><p>Uma vez por sessão, esta arma pode chamar e invocar um Adversário aleatório da tabela de Intruso Errante, sob o controle de quem usa (p184).</p><blockquote class=\"eem-im-historia\"><p><em>A arma bugbear mais famosa do mundo, forjada pela caçadora Una Unda.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 3,
+  "usage": "",
+  "traitType": "polearm",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Monster's Call",
+   "magico": true,
+   "im": {
+    "n": 245,
+    "tipo": "Polearms",
+    "dx": 9,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 245,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!vmjzFHSa7pDd5jjI"
+}

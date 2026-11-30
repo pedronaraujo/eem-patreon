@@ -1,0 +1,221 @@
+{
+ "_id": "ygqOMP3px7f9Udsj",
+ "name": "Itens Mágicos: Túnicas e Camisas (1d12)",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "6Ik1ncqI7MNo8nHZ",
+   "type": "document",
+   "name": "Tabard of Crests",
+   "img": "modules/eem-patreon/assets/icones/armadura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.wZiHDvYB0RkxlIC6",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ygqOMP3px7f9Udsj.6Ik1ncqI7MNo8nHZ"
+  },
+  {
+   "_id": "uGXRfiK3hZ7Rm9AD",
+   "type": "document",
+   "name": "Vest of Wings",
+   "img": "modules/eem-patreon/assets/icones/asas.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.3LW3IJ6IRfoDjv9E",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ygqOMP3px7f9Udsj.uGXRfiK3hZ7Rm9AD"
+  },
+  {
+   "_id": "impUd8FxXQRblEkN",
+   "type": "document",
+   "name": "The Black Threads",
+   "img": "modules/eem-patreon/assets/icones/agulha_linha.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.AdMbaxy25Rb9PkPB",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ygqOMP3px7f9Udsj.impUd8FxXQRblEkN"
+  },
+  {
+   "_id": "vou1527xIu5WXdQg",
+   "type": "document",
+   "name": "Crystal Ballgown",
+   "img": "modules/eem-patreon/assets/icones/bola_cristal.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Yc9wvxacnmmP376D",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ygqOMP3px7f9Udsj.vou1527xIu5WXdQg"
+  },
+  {
+   "_id": "EeHehy9kPNZ0wrkv",
+   "type": "document",
+   "name": "Eetoo's Tunic",
+   "img": "modules/eem-patreon/assets/icones/roupa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.g55JtQySwU33jlXD",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ygqOMP3px7f9Udsj.EeHehy9kPNZ0wrkv"
+  },
+  {
+   "_id": "qLQAywLh72fz0npm",
+   "type": "document",
+   "name": "The Fluent Robes",
+   "img": "modules/eem-patreon/assets/icones/roupa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.gwRsPlIB3smCwlkW",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ygqOMP3px7f9Udsj.qLQAywLh72fz0npm"
+  },
+  {
+   "_id": "hnrBgHT9TPVG6xn8",
+   "type": "document",
+   "name": "Spiked Blouse",
+   "img": "modules/eem-patreon/assets/icones/roupa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.CuoZGRCtxkrVI91h",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ygqOMP3px7f9Udsj.hnrBgHT9TPVG6xn8"
+  },
+  {
+   "_id": "sOJIykSM1RgrM0Ag",
+   "type": "document",
+   "name": "Suspenders of Shadows",
+   "img": "modules/eem-patreon/assets/icones/capuz.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.2Y3pPeMYBgdDoWlL",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ygqOMP3px7f9Udsj.sOJIykSM1RgrM0Ag"
+  },
+  {
+   "_id": "FbWLPBIjglhZEZBI",
+   "type": "document",
+   "name": "Turtle's Neck Turtleneck",
+   "img": "modules/eem-patreon/assets/icones/tartaruga.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.OQIP1m6nj36RjBwe",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ygqOMP3px7f9Udsj.FbWLPBIjglhZEZBI"
+  },
+  {
+   "_id": "tetZKl3IyVRJeuBi",
+   "type": "document",
+   "name": "Valorous Frock of the Centipede",
+   "img": "modules/eem-patreon/assets/icones/besouro.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.O1yD1hZIReO5YmrC",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ygqOMP3px7f9Udsj.tetZKl3IyVRJeuBi"
+  },
+  {
+   "_id": "VF3yCLnsWnqsVayY",
+   "type": "document",
+   "name": "Vestments of Larbie's Make",
+   "img": "modules/eem-patreon/assets/icones/roupa.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.y5lYteUfn4vjvlry",
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ygqOMP3px7f9Udsj.VF3yCLnsWnqsVayY"
+  },
+  {
+   "_id": "K3vzPIsA7DEmqsZV",
+   "type": "document",
+   "name": "Tabard of the Hanged Man",
+   "img": "modules/eem-patreon/assets/icones/armadura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.9RRL5y9QZZzR9AQO",
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!ygqOMP3px7f9Udsj.K3vzPIsA7DEmqsZV"
+  }
+ ],
+ "formula": "1d12",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "NbkiDKvSXwRE3e1J",
+ "sort": 23,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!ygqOMP3px7f9Udsj"
+}

@@ -1,0 +1,45 @@
+{
+ "_id": "BsuBCVljgRAoeUIa",
+ "name": "Gum of Clairvoyance",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/objeto_estranho.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>Coloque um chiclete mascado num lugar para vigiar a área em distância Média de longe, com poderes de clarividência. 3 chicletes.</p><blockquote class=\"eem-im-historia\"><p><em>Uma maga viciada em chiclete tinha muita vergonha disso e queria saber se os outros magos falavam dela. Falavam, sim.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Gum of Clairvoyance",
+   "magico": true,
+   "im": {
+    "n": 368,
+    "tipo": "Trinkets",
+    "dx": 48,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 368,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!BsuBCVljgRAoeUIa"
+}

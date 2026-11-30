@@ -1,0 +1,45 @@
+{
+ "_id": "4Naa5TfHmD4D0XrE",
+ "name": "Storm Skis",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/nuvem_tempo.svg",
+ "folder": "Ijpt343D0DmoeZT2",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Ferramentas</p><p>2 Cargas. Use 1 Carga para criar uma nevasca no Hexágono. Os esquis deixam quem usa imune aos efeitos da nevasca.</p><blockquote class=\"eem-im-historia\"><p><em>Feitos por uma bruxa da montanha que queria ter um plano de fuga caso algum inimigo viesse atrás dela.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 3,
+  "usage": "",
+  "traitType": "tool",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Storm Skis",
+   "magico": true,
+   "im": {
+    "n": 298,
+    "tipo": "Tools",
+    "dx": 18,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 298,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!4Naa5TfHmD4D0XrE"
+}

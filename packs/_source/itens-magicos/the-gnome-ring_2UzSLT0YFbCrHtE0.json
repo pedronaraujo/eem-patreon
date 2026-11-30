@@ -1,0 +1,45 @@
+{
+ "_id": "2UzSLT0YFbCrHtE0",
+ "name": "The Gnome Ring",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/joia.svg",
+ "folder": "2CYXHKdtEmv3NrQM",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Joias</p><p>Quem usa pode falar com bichos.</p><blockquote class=\"eem-im-historia\"><p><em>Um anel de ouro simples. Um gnomo o fez de presente para seu companheiro mais próximo, que não conseguia entender os animais.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "The Gnome Ring",
+   "magico": true,
+   "im": {
+    "n": 187,
+    "tipo": "Jewelry",
+    "dx": 19,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 187,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!2UzSLT0YFbCrHtE0"
+}

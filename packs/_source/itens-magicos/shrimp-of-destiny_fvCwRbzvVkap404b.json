@@ -1,0 +1,48 @@
+{
+ "_id": "fvCwRbzvVkap404b",
+ "name": "Shrimp of Destiny",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/objeto_estranho.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>Uma vez por sessão, o dono pode rolar de novo qualquer rolagem. Se o camarão for libertado, todo membro do grupo ganha 5 XP.</p><blockquote class=\"eem-im-historia\"><p><em>Uma garrafinha transparente com um camarão luminescente de olhar curioso e inquisitivo, até simpático. É o camarão mais especial de toda Eem, uma maravilha de magia e mistério, pego totalmente por acaso enquanto bisbilhotava uma garrafa velha no fundo do mar.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Shrimp of Destiny",
+   "magico": true,
+   "im": {
+    "n": 339,
+    "tipo": "Trinkets",
+    "dx": 19,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 339,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!fvCwRbzvVkap404b"
+}

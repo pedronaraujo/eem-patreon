@@ -1,0 +1,45 @@
+{
+ "_id": "ubpNX9fAi9Ncu8zf",
+ "name": "Expanding Foam",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/chave_inglesa.svg",
+ "folder": "Ijpt343D0DmoeZT2",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Ferramentas</p><p>2 Cargas. Use 1 Carga para expandir na hora num cubo de espuma rígida de 3 metros. À prova d'água, conta como tendo 12 de Coragem para ser arrombado.</p><blockquote class=\"eem-im-historia\"><p><em>Este material rosa, borbulhante e fofo se expande na hora até preencher um volume sólido de 3 metros quando bate com força numa superfície. A Capitã do Mar Juniper Scarlet o usou para tapar um buraco no navio depois do ataque de um kraken.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "tool",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Expanding Foam",
+   "magico": true,
+   "im": {
+    "n": 291,
+    "tipo": "Tools",
+    "dx": 11,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 291,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!ubpNX9fAi9Ncu8zf"
+}

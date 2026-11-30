@@ -1,0 +1,45 @@
+{
+ "_id": "CfW7b3OehGSIFCBf",
+ "name": "Gauntlets of the Minotaur",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/armadura.svg",
+ "folder": "jYWgqxPOzZZwNduL",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armas de Impacto</p><p>Armadura de Peças. Quem usa pode atacar duas vezes por rodada em Combate. Numa Falha Crítica, quem usa sempre causa Pavor a si mesmo, além de qualquer outro efeito narrativo.</p><blockquote class=\"eem-im-historia\"><p><em>Luvas de ferro enormes moldadas nos punhos carnudos de um minotauro. Foram desenterradas pelo infame Lazlar Rake em Shrym, que as vendeu no mercado negro.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 3,
+  "usage": "",
+  "traitType": "armorPiecemeal",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Gauntlets of the Minotaur",
+   "magico": true,
+   "im": {
+    "n": 53,
+    "tipo": "Blunt Weapons",
+    "dx": 1,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 53,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!CfW7b3OehGSIFCBf"
+}

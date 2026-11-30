@@ -1,0 +1,49 @@
+{
+ "_id": "z8OFjYE2RxNvpiaB",
+ "name": "Mallet of Kargamak",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/martelo.svg",
+ "folder": "jYWgqxPOzZZwNduL",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armas de Impacto</p><p>Concede +2 de Pavor. Uma vez por sessão, destrua um item Mundano; ou @SkillCheck[might]{Teste de Potência}: destrua um objeto grande ou uma parede.</p><blockquote class=\"eem-im-historia\"><p><em>Um martelo de pedra grande e tosco, decorado com o entalhe de um olho de ciclope. Mestres do saber reconhecem o olho como o emblema de Kargamak, o antigo ciclope tirano de Shrym. Este malho era uma das ferramentas dele para desfazer o mundo.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 5,
+  "usage": "",
+  "traitType": "blunt",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Mallet of Kargamak",
+   "magico": true,
+   "im": {
+    "n": 58,
+    "tipo": "Blunt Weapons",
+    "dx": 6,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao",
+    "teste": "might"
+   }
+  }
+ },
+ "sort": 58,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!z8OFjYE2RxNvpiaB"
+}

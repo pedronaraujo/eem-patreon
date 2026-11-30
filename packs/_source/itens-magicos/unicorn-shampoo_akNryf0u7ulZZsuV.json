@@ -1,0 +1,45 @@
+{
+ "_id": "akNryf0u7ulZZsuV",
+ "name": "Unicorn Shampoo",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/unicornio.svg",
+ "folder": "eyB4VNMRcMq2iEe2",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Alquímicos</p><p>Faz crescer ou revitaliza uma cabeleira farta, longa e de cores vivas. Dado de Uso [[/r 1d12]].</p><blockquote class=\"eem-im-historia\"><p><em>Feito com fios de crina de unicórnio, que absolutamente nunca perdem pelo nem têm dias de cabelo ruim.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "d12",
+  "traitType": "alchemical",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Unicorn Shampoo",
+   "magico": true,
+   "im": {
+    "n": 11,
+    "tipo": "Alchemicals",
+    "dx": 11,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 11,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!akNryf0u7ulZZsuV"
+}

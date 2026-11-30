@@ -1,0 +1,45 @@
+{
+ "_id": "Bgou3joymsavz6tA",
+ "name": "Kobold Gloves of Pickpocketing",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/mao_leve.svg",
+ "folder": "FsF9GPN5ydKYjfjW",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Luvas</p><p>Concede a Habilidade do Malandro DEDOS LEVES.</p><blockquote class=\"eem-im-historia\"><p><em>Estas luvinhas pretas feitas por kobolds são a melhor amiga de qualquer aspirante a malandro.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Kobold Gloves of Pickpocketing",
+   "magico": true,
+   "im": {
+    "n": 148,
+    "tipo": "Gloves",
+    "dx": 12,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 148,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!Bgou3joymsavz6tA"
+}

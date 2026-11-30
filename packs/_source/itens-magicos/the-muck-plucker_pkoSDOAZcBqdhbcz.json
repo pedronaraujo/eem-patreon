@@ -1,0 +1,45 @@
+{
+ "_id": "pkoSDOAZcBqdhbcz",
+ "name": "The Muck Plucker",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/brejo.svg",
+ "folder": "hmDL2fs7tOj42Pkp",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Instrumentos Musicais</p><p>Nas mãos de um Bardo, Revigorar cura +1 de Coragem. Toque para andar sobre água lamacenta e terreno enlameado como se fosse terra firme.</p><blockquote class=\"eem-im-historia\"><p><em>Diziam que o Gnomo Alegre de Puddlejump andava sobre água lamacenta enquanto dedilhava o banjo feito louco.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "tool",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "The Muck Plucker",
+   "magico": true,
+   "im": {
+    "n": 215,
+    "tipo": "Musical Instruments",
+    "dx": 9,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 215,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!pkoSDOAZcBqdhbcz"
+}

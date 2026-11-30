@@ -1,0 +1,45 @@
+{
+ "_id": "H2IGOIpx3LUx3lal",
+ "name": "The Wordsmith's Dorgon",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/fala.svg",
+ "folder": "QmL7sr0079tdRYMV",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Mascotes e Personalidades</p><p>Este dorgon falante busca itens e até lê livros inteiros, se tiver tempo.</p><blockquote class=\"eem-im-historia\"><p><em>Bookwyrm, a familiar de P. Gandy Gandermun, ajudava o dono a ler tomos e pergaminhos de conhecimento antigo enquanto o gnomo escrevia sua obra-prima, a enciclopédia de Eem.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": "",
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "The Wordsmith's Dorgon",
+   "magico": true,
+   "im": {
+    "n": 232,
+    "tipo": "Pets & Personalities",
+    "dx": 16,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 232,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!H2IGOIpx3LUx3lal"
+}

@@ -1,0 +1,45 @@
+{
+ "_id": "8JxW0XDr6VnLxgdU",
+ "name": "Snake Skewer Longbow",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/arco.svg",
+ "folder": "rfRYxJsf0dwuW3WB",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armas à Distância</p><p>Concede +1 em Ataque e +5 de Pavor contra Adversários parecidos com cobras.</p><blockquote class=\"eem-im-historia\"><p><em>Shrym e cobras geralmente não combinam, e é por isso que o astuto mago Sheldon de Shrym encordoou este arco Mágico.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 3,
+  "usage": "",
+  "traitType": "ranged",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Snake Skewer Longbow",
+   "magico": true,
+   "im": {
+    "n": 253,
+    "tipo": "Ranged Weapons",
+    "dx": 7,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 253,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!8JxW0XDr6VnLxgdU"
+}

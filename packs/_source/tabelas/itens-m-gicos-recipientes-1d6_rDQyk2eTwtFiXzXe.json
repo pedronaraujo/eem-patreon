@@ -1,0 +1,125 @@
+{
+ "_id": "rDQyk2eTwtFiXzXe",
+ "name": "Itens Mágicos: Recipientes (1d6)",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "ZEAlxeqO6rpfAaQ9",
+   "type": "document",
+   "name": "Ezrica’s Elastic Strongbox",
+   "img": "modules/eem-patreon/assets/icones/cadeado.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.oi4KPxKWEPVHy0u5",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!rDQyk2eTwtFiXzXe.ZEAlxeqO6rpfAaQ9"
+  },
+  {
+   "_id": "Ypf4QBELKRs9lMOr",
+   "type": "document",
+   "name": "Burping Backpack",
+   "img": "modules/eem-patreon/assets/icones/mochila.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.RP3gXcnlaIyzveVH",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!rDQyk2eTwtFiXzXe.Ypf4QBELKRs9lMOr"
+  },
+  {
+   "_id": "6zpTMRDGxDfQAL7h",
+   "type": "document",
+   "name": "The Buried Chest",
+   "img": "modules/eem-patreon/assets/icones/bau.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.eHm7CwCms1leAqrv",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!rDQyk2eTwtFiXzXe.6zpTMRDGxDfQAL7h"
+  },
+  {
+   "_id": "8ZS0igtZj2ywx89w",
+   "type": "document",
+   "name": "Hershel’s Useful Satchel",
+   "img": "modules/eem-patreon/assets/icones/mochila.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.JMrDWvDTH47FZVUL",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!rDQyk2eTwtFiXzXe.8ZS0igtZj2ywx89w"
+  },
+  {
+   "_id": "Yz2YKoySg7hMiaH3",
+   "type": "document",
+   "name": "Jar of the Pickle Wizard",
+   "img": "modules/eem-patreon/assets/icones/cajado.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.iGUlJjrm4nDkTFv8",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!rDQyk2eTwtFiXzXe.Yz2YKoySg7hMiaH3"
+  },
+  {
+   "_id": "E4xqVc4NnSTkHGF1",
+   "type": "document",
+   "name": "The Bat Pack",
+   "img": "modules/eem-patreon/assets/icones/asa_morcego.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.6r9s4SmNYcyO6SQY",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!rDQyk2eTwtFiXzXe.E4xqVc4NnSTkHGF1"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "NbkiDKvSXwRE3e1J",
+ "sort": 22,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!rDQyk2eTwtFiXzXe"
+}

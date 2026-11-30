@@ -1,0 +1,45 @@
+{
+ "_id": "FgiQcJ6ATM0gGft2",
+ "name": "The Diamond Cleaver of Skash",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/machado.svg",
+ "folder": "W37Zq3jKnBUlAdHs",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armas Cortantes</p><p>Concede +1 em Ataque e Pavor. Pode virar um saco de pó de carvão e voltar ao normal à vontade.</p><blockquote class=\"eem-im-historia\"><p><em>A Guerra do Shar Cintilante desenterrou muitos tesouros e esquisitices, incluindo este antigo e reluzente machado dos skash. A magia usada para criá-lo se perdeu, mas suas propriedades metamórficas ainda são potentes: carvão em diamante, e diamante de volta em carvão.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "bladed",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "The Diamond Cleaver of Skash",
+   "magico": true,
+   "im": {
+    "n": 46,
+    "tipo": "Bladed Weapons",
+    "dx": 14,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 46,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!FgiQcJ6ATM0gGft2"
+}

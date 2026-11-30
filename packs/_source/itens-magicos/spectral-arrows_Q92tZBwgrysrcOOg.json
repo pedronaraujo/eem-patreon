@@ -1,0 +1,45 @@
+{
+ "_id": "Q92tZBwgrysrcOOg",
+ "name": "Spectral Arrows",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/arco.svg",
+ "folder": "rfRYxJsf0dwuW3WB",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armas à Distância</p><p>Dado de Uso [[/r 1d10]]. Concede +1 em Ataque ao disparar. As flechas podem atravessar objetos ou obstáculos físicos para atingir um alvo.</p><blockquote class=\"eem-im-historia\"><p><em>Flechas pálidas, fantasmagóricas e translúcidas, frias como pingentes de gelo. Já descansaram na aljava de um arqueiro morto há muito tempo; agora persistem como fantasmas.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "d10",
+  "traitType": "ranged",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Spectral Arrows",
+   "magico": true,
+   "im": {
+    "n": 250,
+    "tipo": "Ranged Weapons",
+    "dx": 4,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 250,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!Q92tZBwgrysrcOOg"
+}

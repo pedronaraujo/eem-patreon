@@ -1,0 +1,45 @@
+{
+ "_id": "Xzac33Iw8TCowyk7",
+ "name": "Gizmo of the Chronomancer",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/objeto_estranho.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>Quem usa pode parar o tempo por [Nível] minutos, fazendo todos os outros seres congelarem como se o tempo parasse. Qualquer um que quem usa tocar descongela e pode agir durante esse tempo.</p><blockquote class=\"eem-im-historia\"><p><em>Este emaranhado de engrenagens e piões foi construído pela misteriosa Cronomante Leelyn Loolyn, a Dama Sem Tempo, uma maga obcecada por escolhas e consequências durante a Guerra dos Magos.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Gizmo of the Chronomancer",
+   "magico": true,
+   "im": {
+    "n": 384,
+    "tipo": "Trinkets",
+    "dx": 64,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 384,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!Xzac33Iw8TCowyk7"
+}

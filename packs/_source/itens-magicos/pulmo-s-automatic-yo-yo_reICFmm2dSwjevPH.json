@@ -1,0 +1,45 @@
+{
+ "_id": "reICFmm2dSwjevPH",
+ "name": "Pulmo's Automatic Yo-Yo",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/robo.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>Este ioiô mágico faz truques sozinho e com certeza atrai uma plateia.</p><blockquote class=\"eem-im-historia\"><p><em>Se apresentar pode ser cansativo. É por isso que Pulmo, o Bobo Mágico, encantou seu ioiô para ocupar o palco tempo o bastante para ele fazer uma pausa rápida.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Pulmo's Automatic Yo-Yo",
+   "magico": true,
+   "im": {
+    "n": 387,
+    "tipo": "Trinkets",
+    "dx": 67,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 387,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!reICFmm2dSwjevPH"
+}

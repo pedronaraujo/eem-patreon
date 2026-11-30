@@ -1,0 +1,49 @@
+{
+ "_id": "s03wuhlhTp58uw8x",
+ "name": "The Amber Cage",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/joia.svg",
+ "folder": "2CYXHKdtEmv3NrQM",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Joias</p><p>@SkillCheck[mettle]{Teste de Brio}: uma vez por sessão, pode congelar um Capanga ou Bruto em âmbar por [[/r 1d4]] horas.</p><blockquote class=\"eem-im-historia\"><p><em>Um amuleto de âmbar com uma sombra pulsando dentro. Dizem que foi forjado por criaturas do Abismo para impedir que intrusos chegassem ao palácio escondido delas.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "The Amber Cage",
+   "magico": true,
+   "im": {
+    "n": 182,
+    "tipo": "Jewelry",
+    "dx": 14,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao",
+    "teste": "mettle"
+   }
+  }
+ },
+ "sort": 182,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!s03wuhlhTp58uw8x"
+}

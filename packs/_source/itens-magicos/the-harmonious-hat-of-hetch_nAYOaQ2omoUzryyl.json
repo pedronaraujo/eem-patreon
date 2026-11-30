@@ -1,0 +1,45 @@
+{
+ "_id": "nAYOaQ2omoUzryyl",
+ "name": "The Harmonious Hat of Hetch",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/chapeu.svg",
+ "folder": "0VZHbE27XDuMpeC1",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Chapéus e Elmos</p><p>Quem usa nunca sofre penalidades em Testes de Charme. 3 Cargas. Use 1 Carga para Negociar com qualquer alvo, não importa o tipo ou o temperamento.</p><blockquote class=\"eem-im-historia\"><p><em>Este chapéu cerúleo de aba larga tem plumas de penas de grifo. O último dono foi um yeti chamado Skreev de Hetch, que escreveu o nome por dentro da aba.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "The Harmonious Hat of Hetch",
+   "magico": true,
+   "im": {
+    "n": 151,
+    "tipo": "Headwear",
+    "dx": 3,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 151,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!nAYOaQ2omoUzryyl"
+}

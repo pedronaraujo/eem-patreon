@@ -1,0 +1,45 @@
+{
+ "_id": "GLm2Kl4VxHDxs8yc",
+ "name": "The Fisherman's Muzzle",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/peixe.svg",
+ "folder": "Ijpt343D0DmoeZT2",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Ferramentas</p><p>2 Cargas. Use 1 Carga para domar um bicho Aquático por uma sessão. Depois, o bicho vai embora em paz.</p><blockquote class=\"eem-im-historia\"><p><em>Uma malha fina e flexível, cor de água-marinha, que parece crescer ou encolher sozinha para se ajustar a animais de qualquer tamanho. Quem criou este tesouro se perdeu no tempo, mas seu poder de domar feras aquáticas é lendário.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "tool",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "The Fisherman's Muzzle",
+   "magico": true,
+   "im": {
+    "n": 295,
+    "tipo": "Tools",
+    "dx": 15,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 295,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!GLm2Kl4VxHDxs8yc"
+}

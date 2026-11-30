@@ -1,0 +1,48 @@
+{
+ "_id": "RzMrocICNRWp36cy",
+ "name": "Paw of Necromancy",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/caveira.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>Uma vez por sessão, tome o controle de um Capanga morto-vivo por [Nível] minutos. Em Combate, dura até o fim do Conflito, quando o morto-vivo vira pó.</p><blockquote class=\"eem-im-historia\"><p><em>Arrancada do membro de um lobisomem, esta bugiganga mórbida conduz os mortos-vivos menores como um cão conduz ovelhas.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Paw of Necromancy",
+   "magico": true,
+   "im": {
+    "n": 397,
+    "tipo": "Trinkets",
+    "dx": 77,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 397,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!RzMrocICNRWp36cy"
+}

@@ -1,0 +1,56 @@
+{
+ "_id": "w1kqsOZiBLhcZb8O",
+ "name": "Pardood’s Parabola",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/chapeu.svg",
+ "folder": "0VZHbE27XDuMpeC1",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Chapéus e Elmos · <strong>Amaldiçoado</strong></p><p>@SkillCheck[perception]{Teste de Percepção}: uma vez por sessão, descubra o que um Adversário ou PNJ está pensando, mas sofra [[/r 1d6]] de Pavor.</p><blockquote class=\"eem-im-historia\"><p><em>Um chapéu de mago roxo e cônico com um espelho-mental parabólico mágico por dentro. Durante a Guerra dos Magos, Pardood, o Exemplar, enlouqueceu ao descobrir os pensamentos sombrios dos colegas do conselho.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Pardood’s Parabola",
+   "magico": true,
+   "im": {
+    "n": 153,
+    "tipo": "Headwear",
+    "dx": 5,
+    "amaldicoado": true
+   },
+   "auto": {
+    "uso": "sessao",
+    "teste": "perception",
+    "rolar": [
+     {
+      "rotulo": "Pavor",
+      "formula": "1d6",
+      "tipo": "pavor"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 153,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!w1kqsOZiBLhcZb8O"
+}

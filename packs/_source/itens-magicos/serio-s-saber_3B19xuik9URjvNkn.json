@@ -1,0 +1,48 @@
+{
+ "_id": "3B19xuik9URjvNkn",
+ "name": "Serio’s Saber",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/espadas_cruzadas.svg",
+ "folder": "W37Zq3jKnBUlAdHs",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armas Cortantes</p><p>Ignora Bloqueio. Ataque: uma vez por Combate, montado, num 6+, desarme ou atordoe um alvo.</p><blockquote class=\"eem-im-historia\"><p><em>Um velho sabre de cavalaria de lâmina estreita, encantado por uma ordem esquecida de magos-cavaleiros. A bainha está amassada e coberta de pátina, mas a lâmina brilha e é afiada como aço de estrela cadente.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "bladed",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Serio’s Saber",
+   "magico": true,
+   "im": {
+    "n": 42,
+    "tipo": "Bladed Weapons",
+    "dx": 10,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "combate"
+   }
+  }
+ },
+ "sort": 42,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!3B19xuik9URjvNkn"
+}

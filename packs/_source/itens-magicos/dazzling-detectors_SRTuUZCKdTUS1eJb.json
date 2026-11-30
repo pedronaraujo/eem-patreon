@@ -1,0 +1,48 @@
+{
+ "_id": "SRTuUZCKdTUS1eJb",
+ "name": "Dazzling Detectors",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/espiral.svg",
+ "folder": "FsF9GPN5ydKYjfjW",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Luvas</p><p>Uma vez por sessão, pode nomear um objeto ou criatura. As luvas brilham num branco forte quando o alvo nomeado está em distância Longa.</p><blockquote class=\"eem-im-historia\"><p><em>Estas luvas de couro deslumbrantes foram encantadas para ajudar uma gnoma produtora de trufas a proteger suas trufas.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Dazzling Detectors",
+   "magico": true,
+   "im": {
+    "n": 146,
+    "tipo": "Gloves",
+    "dx": 10,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 146,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!SRTuUZCKdTUS1eJb"
+}

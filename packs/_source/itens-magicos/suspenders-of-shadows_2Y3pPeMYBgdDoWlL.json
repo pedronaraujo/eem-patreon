@@ -1,0 +1,48 @@
+{
+ "_id": "2Y3pPeMYBgdDoWlL",
+ "name": "Suspenders of Shadows",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/capuz.svg",
+ "folder": "9lpRNXR0fz7ixHT0",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Túnicas e Camisas</p><p>Uma vez por sessão, quem usa pode virar uma sombra por [Nível] minutos.</p><blockquote class=\"eem-im-historia\"><p><em>Os suspensórios de couro preto do Rei Ladrão de Thurf, o lendário batedor de carteiras e patife. Estale os suspensórios e transforme-se numa sombra viva.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Suspenders of Shadows",
+   "magico": true,
+   "im": {
+    "n": 266,
+    "tipo": "Robes & Shirts",
+    "dx": 8,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 266,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!2Y3pPeMYBgdDoWlL"
+}

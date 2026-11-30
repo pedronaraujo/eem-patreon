@@ -1,0 +1,48 @@
+{
+ "_id": "wZiHDvYB0RkxlIC6",
+ "name": "Tabard of Crests",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/armadura.svg",
+ "folder": "9lpRNXR0fz7ixHT0",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Túnicas e Camisas</p><p>Uma vez por sessão, a tabarda pode imitar qualquer uniforme de pano, com qualquer heráldica ou desenho.</p><blockquote class=\"eem-im-historia\"><p><em>Tecida por mágicos spithra, esta tabarda modesta foi criada para ajudar um herói esquecido a se infiltrar na fortaleza de Vago, o Tirano.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Tabard of Crests",
+   "magico": true,
+   "im": {
+    "n": 259,
+    "tipo": "Robes & Shirts",
+    "dx": 1,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 259,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!wZiHDvYB0RkxlIC6"
+}

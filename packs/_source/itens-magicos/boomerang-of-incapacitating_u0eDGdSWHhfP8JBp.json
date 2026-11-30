@@ -1,0 +1,48 @@
+{
+ "_id": "u0eDGdSWHhfP8JBp",
+ "name": "Boomerang of Incapacitating",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/estilingue.svg",
+ "folder": "rfRYxJsf0dwuW3WB",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armas à Distância</p><p>Sempre volta para a mão de quem empunha depois de um ataque. Ataque: uma vez por sessão, num Acerto 9+, deixe um Capanga ou Bruto inconsciente.</p><blockquote class=\"eem-im-historia\"><p><em>Caçar é muito mais fácil quando a presa está atordoada. É por isso que os bugbears impregnam seus instrumentos de caça com agentes atordoantes feitos de cogumelos mágicos e sapos venenosos.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "ranged",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Boomerang of Incapacitating",
+   "magico": true,
+   "im": {
+    "n": 257,
+    "tipo": "Ranged Weapons",
+    "dx": 11,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 257,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!u0eDGdSWHhfP8JBp"
+}

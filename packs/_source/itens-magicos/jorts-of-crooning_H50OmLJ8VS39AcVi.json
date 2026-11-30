@@ -1,0 +1,48 @@
+{
+ "_id": "H50OmLJ8VS39AcVi",
+ "name": "Jorts of Crooning",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/roupa.svg",
+ "folder": "s4lAmFvyGA8CkuGf",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Calças e Perneiras</p><p>Concede aos Bardos +1 em Revigorar. Uma vez por sessão, quem usa pode cantarolar uma rima para atrair a atenção de um PNJ.</p><blockquote class=\"eem-im-historia\"><p><em>Este short jeans multicolorido muda o tom da voz de quem canta para um cantarolar suave e sedoso, inspirado no estilo de Frankie Boobay, pioneiro das tradições bárdicas boggarts.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 3,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Jorts of Crooning",
+   "magico": true,
+   "im": {
+    "n": 193,
+    "tipo": "Legwear",
+    "dx": 5,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 193,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!H50OmLJ8VS39AcVi"
+}

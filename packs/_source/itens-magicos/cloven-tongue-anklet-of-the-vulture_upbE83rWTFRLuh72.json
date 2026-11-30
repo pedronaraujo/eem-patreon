@@ -1,0 +1,54 @@
+{
+ "_id": "upbE83rWTFRLuh72",
+ "name": "Cloven Tongue Anklet of the Vulture",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/fala.svg",
+ "folder": "2CYXHKdtEmv3NrQM",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Joias</p><p>Ao derrotar um Adversário, ganhe [[/r 1d4]] de Coragem.</p><blockquote class=\"eem-im-historia\"><p><em>A Condessa da Língua Bífida de Khet parecia invencível em batalha.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Cloven Tongue Anklet of the Vulture",
+   "magico": true,
+   "im": {
+    "n": 184,
+    "tipo": "Jewelry",
+    "dx": 16,
+    "amaldicoado": false
+   },
+   "auto": {
+    "rolar": [
+     {
+      "rotulo": "Cura",
+      "formula": "1d4",
+      "tipo": "cura"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 184,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!upbE83rWTFRLuh72"
+}

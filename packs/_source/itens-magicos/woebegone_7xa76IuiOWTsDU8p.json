@@ -1,0 +1,55 @@
+{
+ "_id": "7xa76IuiOWTsDU8p",
+ "name": "Woebegone",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/escudo.svg",
+ "folder": "QlRHdxJkM1Szm3nh",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Escudos</p><p>Escudo médio. Duas vezes por Combate, bloqueie [[/r 1d8+2]] de Pavor.</p><blockquote class=\"eem-im-historia\"><p><em>Um escudo de carvalho entalhado por fadas. Foi originalmente um presente a um Cavaleiro Andante que lutou para proteger a aldeia das fadas de um exército de esqueletos, algumas gerações atrás.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "armorMediumShield",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Woebegone",
+   "magico": true,
+   "im": {
+    "n": 280,
+    "tipo": "Shields",
+    "dx": 10,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "combate2",
+    "rolar": [
+     {
+      "rotulo": "Pavor",
+      "formula": "1d8+2",
+      "tipo": "pavor"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 280,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!7xa76IuiOWTsDU8p"
+}

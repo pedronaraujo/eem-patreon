@@ -1,0 +1,45 @@
+{
+ "_id": "zIlmi8ZZDu6BefNL",
+ "name": "Gleaming Doohickey",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/objeto_estranho.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>Brilha como uma estrela na escuridão. Criaturas Mortas-vivas sofrem -1 em Ataque e Pavor na presença dela.</p><blockquote class=\"eem-im-historia\"><p><em>Feita originalmente como luz noturna gnoma, mas reaproveitada como repelente de demônios de cripta.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Gleaming Doohickey",
+   "magico": true,
+   "im": {
+    "n": 377,
+    "tipo": "Trinkets",
+    "dx": 57,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 377,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!zIlmi8ZZDu6BefNL"
+}

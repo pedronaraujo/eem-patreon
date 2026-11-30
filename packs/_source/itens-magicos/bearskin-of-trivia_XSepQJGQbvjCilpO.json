@@ -1,0 +1,49 @@
+{
+ "_id": "XSepQJGQbvjCilpO",
+ "name": "Bearskin of Trivia",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/capa.svg",
+ "folder": "0MJBCIus4wGVWe75",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Capas e Mantos</p><p>@SkillCheck[lore]{Teste de Conhecimento}: uma vez por sessão, invente uma curiosidade verdadeira sobre um bicho, rastejante ou animal.</p><blockquote class=\"eem-im-historia\"><p><em>Uma capa de pele de urso usada pela grande gnoma L. Dorothy Tanno, que viajou por toda Eem conversando com todas as suas criaturas. Tanno foi citada como fonte da Enciclopédia de Eem de P. Gandy Gandermun.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Bearskin of Trivia",
+   "magico": true,
+   "im": {
+    "n": 91,
+    "tipo": "Cloaks & Capes",
+    "dx": 7,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao",
+    "teste": "lore"
+   }
+  }
+ },
+ "sort": 91,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!XSepQJGQbvjCilpO"
+}

@@ -1,0 +1,45 @@
+{
+ "_id": "lKPMPoKmZbns5iGg",
+ "name": "Bag of Marbles",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/mochila.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>Use uma bolinha de gude para fazer Adversários que perseguem tropeçarem, atrasando-os o bastante para escapar. Dado de Uso [[/r 1d6]].</p><blockquote class=\"eem-im-historia\"><p><em>Bolinhas de gude coloridas num saco de pano simples. Encantadas por um mágico boggle que invocou criaturas assustadoras sem querer vezes demais.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "d6",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Bag of Marbles",
+   "magico": true,
+   "im": {
+    "n": 381,
+    "tipo": "Trinkets",
+    "dx": 61,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 381,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!lKPMPoKmZbns5iGg"
+}

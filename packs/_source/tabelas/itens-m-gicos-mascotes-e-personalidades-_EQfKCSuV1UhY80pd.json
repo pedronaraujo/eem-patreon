@@ -1,0 +1,349 @@
+{
+ "_id": "EQfKCSuV1UhY80pd",
+ "name": "Itens Mágicos: Mascotes e Personalidades (1d20)",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "OJoundD7OQl5jWZQ",
+   "type": "document",
+   "name": "Dog of Rengwere",
+   "img": "modules/eem-patreon/assets/icones/cachorro.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.RjQt4ciS9FXZrjFc",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EQfKCSuV1UhY80pd.OJoundD7OQl5jWZQ"
+  },
+  {
+   "_id": "iraptZsLcnLMOL1H",
+   "type": "document",
+   "name": "Inkvale Gargoyle",
+   "img": "modules/eem-patreon/assets/icones/pata.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.5FJ1fJXep2AzxgY5",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EQfKCSuV1UhY80pd.iraptZsLcnLMOL1H"
+  },
+  {
+   "_id": "cEdDN4OUux1LPMVH",
+   "type": "document",
+   "name": "Reefrunner’s Mount",
+   "img": "modules/eem-patreon/assets/icones/cavalo.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.4utVIedQvWgIOESJ",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EQfKCSuV1UhY80pd.cEdDN4OUux1LPMVH"
+  },
+  {
+   "_id": "mVHQe4uuLMf0ogQu",
+   "type": "document",
+   "name": "Sputter-Mule of the Electric Wizards",
+   "img": "modules/eem-patreon/assets/icones/cajado.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.hRR93RBq4zqkz1I0",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EQfKCSuV1UhY80pd.mVHQe4uuLMf0ogQu"
+  },
+  {
+   "_id": "dw07xvkhN9uK8Fkz",
+   "type": "document",
+   "name": "Penny the High Wheeler",
+   "img": "modules/eem-patreon/assets/icones/pata.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.2Va6bEQzaUZP3Uth",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EQfKCSuV1UhY80pd.dw07xvkhN9uK8Fkz"
+  },
+  {
+   "_id": "S56b7o16CNVgWBbY",
+   "type": "document",
+   "name": "The Ogre Baby",
+   "img": "modules/eem-patreon/assets/icones/pata.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.7QiGRFaXMwbx3ElV",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EQfKCSuV1UhY80pd.S56b7o16CNVgWBbY"
+  },
+  {
+   "_id": "wdkNkv0JG5cgYjOk",
+   "type": "document",
+   "name": "Hank the Homunculus",
+   "img": "modules/eem-patreon/assets/icones/pata.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.fixJ7lSSjLP1z7gy",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EQfKCSuV1UhY80pd.wdkNkv0JG5cgYjOk"
+  },
+  {
+   "_id": "9D4IMoR6VZYO9SSI",
+   "type": "document",
+   "name": "Crystal Dragon Whelp",
+   "img": "modules/eem-patreon/assets/icones/cristal.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.kQVAogDNLGW0l8Eo",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EQfKCSuV1UhY80pd.9D4IMoR6VZYO9SSI"
+  },
+  {
+   "_id": "2MrZyF3bSrxRcCZ2",
+   "type": "document",
+   "name": "Thimble Thym",
+   "img": "modules/eem-patreon/assets/icones/pata.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.xVzFNhmApzblsp95",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EQfKCSuV1UhY80pd.2MrZyF3bSrxRcCZ2"
+  },
+  {
+   "_id": "c16bU6MXH6UnexKh",
+   "type": "document",
+   "name": "Odwolp the Oyster",
+   "img": "modules/eem-patreon/assets/icones/pata.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.wkKEO0khwuuLFrPv",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EQfKCSuV1UhY80pd.c16bU6MXH6UnexKh"
+  },
+  {
+   "_id": "KZt44AoiOJVNCwbH",
+   "type": "document",
+   "name": "The Amazing Elastic Snail",
+   "img": "modules/eem-patreon/assets/icones/pata.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.nDfm3n2XkaOcyfYy",
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EQfKCSuV1UhY80pd.KZt44AoiOJVNCwbH"
+  },
+  {
+   "_id": "zKO1zMRtBq1u2OPB",
+   "type": "document",
+   "name": "Filo Symm, the Welkin Ghost",
+   "img": "modules/eem-patreon/assets/icones/fantasma.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.4tf3lqJkqNF7au4k",
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EQfKCSuV1UhY80pd.zKO1zMRtBq1u2OPB"
+  },
+  {
+   "_id": "wzithP7EkZVeEgoK",
+   "type": "document",
+   "name": "Guardian Golem",
+   "img": "modules/eem-patreon/assets/icones/distintivo.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.MU5oqvmcayGmx3ou",
+   "weight": 1,
+   "range": [
+    13,
+    13
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EQfKCSuV1UhY80pd.wzithP7EkZVeEgoK"
+  },
+  {
+   "_id": "hTmecQ8esl68OdwH",
+   "type": "document",
+   "name": "Ishta, the Cat Familiar",
+   "img": "modules/eem-patreon/assets/icones/gato.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.8muOAzxQz8owmvEi",
+   "weight": 1,
+   "range": [
+    14,
+    14
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EQfKCSuV1UhY80pd.hTmecQ8esl68OdwH"
+  },
+  {
+   "_id": "cLFbMYVugLUFG2KQ",
+   "type": "document",
+   "name": "The Thespian's Talking Clam",
+   "img": "modules/eem-patreon/assets/icones/fala.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.nTDdevPQEqdf3kuw",
+   "weight": 1,
+   "range": [
+    15,
+    15
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EQfKCSuV1UhY80pd.cLFbMYVugLUFG2KQ"
+  },
+  {
+   "_id": "Zbt6TannViHMyuGg",
+   "type": "document",
+   "name": "The Wordsmith's Dorgon",
+   "img": "modules/eem-patreon/assets/icones/fala.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.H2IGOIpx3LUx3lal",
+   "weight": 1,
+   "range": [
+    16,
+    16
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EQfKCSuV1UhY80pd.Zbt6TannViHMyuGg"
+  },
+  {
+   "_id": "Nai9a49eKy9jV7mn",
+   "type": "document",
+   "name": "Wandering Garden",
+   "img": "modules/eem-patreon/assets/icones/varinha.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.ret2CH89iTKPOQQ1",
+   "weight": 1,
+   "range": [
+    17,
+    17
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EQfKCSuV1UhY80pd.Nai9a49eKy9jV7mn"
+  },
+  {
+   "_id": "znaClFe3jxfdxswl",
+   "type": "document",
+   "name": "Whispering Goo",
+   "img": "modules/eem-patreon/assets/icones/sussurro.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.yND5b9iZtI4zkiOM",
+   "weight": 1,
+   "range": [
+    18,
+    18
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EQfKCSuV1UhY80pd.znaClFe3jxfdxswl"
+  },
+  {
+   "_id": "xLWbluHerFvZhn1N",
+   "type": "document",
+   "name": "Smith's Homunculus",
+   "img": "modules/eem-patreon/assets/icones/bigorna.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.I3WIqmO3hkgoN1ly",
+   "weight": 1,
+   "range": [
+    19,
+    19
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EQfKCSuV1UhY80pd.xLWbluHerFvZhn1N"
+  },
+  {
+   "_id": "MSmSuRWHlLQdKvYx",
+   "type": "document",
+   "name": "Floating Skull of Spelunking",
+   "img": "modules/eem-patreon/assets/icones/caveira.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.pQ3eU5leUsEymDCs",
+   "weight": 1,
+   "range": [
+    20,
+    20
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!EQfKCSuV1UhY80pd.MSmSuRWHlLQdKvYx"
+  }
+ ],
+ "formula": "1d20",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "NbkiDKvSXwRE3e1J",
+ "sort": 21,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!EQfKCSuV1UhY80pd"
+}

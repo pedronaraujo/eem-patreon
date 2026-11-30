@@ -1,0 +1,45 @@
+{
+ "_id": "sCOhYeH9baMMKTw6",
+ "name": "Tinker’s Cannon",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/bacamarte.svg",
+ "folder": "rfRYxJsf0dwuW3WB",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armas à Distância</p><p>10 Cargas. Use 1 Carga para transformar o canhão numa pequena arma de Artilharia pela duração do Combate.</p><blockquote class=\"eem-im-historia\"><p><em>Um canhão de pólvora em miniatura, do tamanho de uma moeda de cobre. Foi criado por um fabricante de brinquedos de Dingledell e dado a um brownie para proteger sua árvore das pragas da Floresta Grimly.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "ranged",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Tinker’s Cannon",
+   "magico": true,
+   "im": {
+    "n": 251,
+    "tipo": "Ranged Weapons",
+    "dx": 5,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 251,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!sCOhYeH9baMMKTw6"
+}

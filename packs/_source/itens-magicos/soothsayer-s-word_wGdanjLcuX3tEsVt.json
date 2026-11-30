@@ -1,0 +1,48 @@
+{
+ "_id": "wGdanjLcuX3tEsVt",
+ "name": "Soothsayer's Word",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/espada.svg",
+ "folder": "W37Zq3jKnBUlAdHs",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armas Cortantes</p><p>Uma vez por Combate, role de novo um Ataque. A cada sessão, pode fazer ao Mestre uma pergunta de sim ou não e esperar uma resposta confiável.</p><blockquote class=\"eem-im-historia\"><p><em>Forjada pelo famoso Stroud, o Ferreiro Adivinho. Ele sempre enfrentava a Corrida da Rota do Meio e decidiu que a espada devia prever as coisas com a mesma precisão que ele.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "bladed",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Soothsayer's Word",
+   "magico": true,
+   "im": {
+    "n": 49,
+    "tipo": "Bladed Weapons",
+    "dx": 17,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "combate"
+   }
+  }
+ },
+ "sort": 49,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!wGdanjLcuX3tEsVt"
+}

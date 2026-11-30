@@ -1,0 +1,45 @@
+{
+ "_id": "oi4KPxKWEPVHy0u5",
+ "name": "Ezrica’s Elastic Strongbox",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/cadeado.svg",
+ "folder": "0wymJ3NaAuuGbZZB",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Recipientes</p><p>Um recipiente flexível e compacto que magicamente comporta +11 de Inventário.</p><blockquote class=\"eem-im-historia\"><p><em>Feito de um material maleável mas resistente, este recipiente mágico de borracha de algum jeito cabe muita coisa. Ezrica era uma bruxa de cerca andarilha que adorava colecionar lembrancinhas e gibis e queria mantê-los bem protegidos nas viagens pelo pântano.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "containerMedium",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Ezrica’s Elastic Strongbox",
+   "magico": true,
+   "im": {
+    "n": 97,
+    "tipo": "Containers",
+    "dx": 1,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 97,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!oi4KPxKWEPVHy0u5"
+}

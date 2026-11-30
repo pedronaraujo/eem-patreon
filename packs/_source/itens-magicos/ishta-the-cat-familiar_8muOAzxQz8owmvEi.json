@@ -1,0 +1,45 @@
+{
+ "_id": "8muOAzxQz8owmvEi",
+ "name": "Ishta, the Cat Familiar",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/gato.svg",
+ "folder": "QmL7sr0079tdRYMV",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Mascotes e Personalidades</p><p>Esta gata peculiar entende qualquer língua, mas só fala a língua comum. Ela também identifica ingredientes alquímicos.</p><blockquote class=\"eem-im-historia\"><p><em>Antiga familiar da bruxa Velga Doddersmoot, esta gata escapou das garras dela depois de anos de maus-tratos. Exige petiscos nas horas mais inoportunas.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": "",
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Ishta, the Cat Familiar",
+   "magico": true,
+   "im": {
+    "n": 230,
+    "tipo": "Pets & Personalities",
+    "dx": 14,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 230,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!8muOAzxQz8owmvEi"
+}

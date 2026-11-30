@@ -1,0 +1,49 @@
+{
+ "_id": "uTOR9nKUUuggQYat",
+ "name": "The Clay Mask",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/mascara.svg",
+ "folder": "0VZHbE27XDuMpeC1",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Chapéus e Elmos</p><p>Uma vez por sessão, esta máscara pode ser esculpida para mudar a aparência de quem usa. @SkillCheck[tinker]{Teste de Gambiarra} para ficar parecido com uma pessoa específica.</p><blockquote class=\"eem-im-historia\"><p><em>Usada por um gelpie que não queria nada além de ser adorado por todo mundo.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "The Clay Mask",
+   "magico": true,
+   "im": {
+    "n": 166,
+    "tipo": "Headwear",
+    "dx": 18,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao",
+    "teste": "tinker"
+   }
+  }
+ },
+ "sort": 166,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!uTOR9nKUUuggQYat"
+}

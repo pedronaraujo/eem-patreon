@@ -1,0 +1,45 @@
+{
+ "_id": "XTSCFtoMdhDvHhep",
+ "name": "The Twinkletoes",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/bota.svg",
+ "folder": "Bb8EKPjlg7sguj0i",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Calçados</p><p>Estas botas resistem a escorregar e grudar e são imunes a calor e frio.</p><blockquote class=\"eem-im-historia\"><p><em>Estas galochas berrantes e espalhafatosas são essenciais para qualquer masmorreiro manter o equilíbrio nas Subterras, onde umidade, teia, magma ou gelo podem mandar alguém para a cova cedo. Pena que só três pares foram feitos.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "The Twinkletoes",
+   "magico": true,
+   "im": {
+    "n": 132,
+    "tipo": "Footwear",
+    "dx": 8,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 132,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!XTSCFtoMdhDvHhep"
+}

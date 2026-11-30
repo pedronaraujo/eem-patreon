@@ -1,0 +1,55 @@
+{
+ "_id": "Mknrhv7e9xfLBTEi",
+ "name": "Horseshoes of the Flame",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/ferradura.svg",
+ "folder": "hLhn7cwMZOYXA4ix",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armaduras de Montaria</p><p>O cavalo ou Unicórnio ganha +1 de Velocidade. Uma vez por sessão, quem usa pode deixar um rastro de chamas por onde passa, com até 9 metros de comprimento e 1 metro de altura. As chamas causam [[/r 1d6]] de Pavor e <a class=\"eem-cond\" data-eem-condicao=\"burning\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> QUEIMANDO</a>.</p><blockquote class=\"eem-im-historia\"><p><em>A unidade de cavalaria de elite de Epoli, chamada Guarda de Fogo, equipava os cavalos com os melhores adornos, mas nenhum mais poderoso que as encantadas Horseshoes of the Flame.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "armorMount",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Horseshoes of the Flame",
+   "magico": true,
+   "im": {
+    "n": 202,
+    "tipo": "Mount Armor",
+    "dx": 2,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao",
+    "rolar": [
+     {
+      "rotulo": "Pavor",
+      "formula": "1d6",
+      "tipo": "pavor"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 202,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!Mknrhv7e9xfLBTEi"
+}

@@ -1,0 +1,45 @@
+{
+ "_id": "kTfbp3dbCoKcShux",
+ "name": "Evil Gum",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/objeto_estranho.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas · <strong>Amaldiçoado</strong></p><p>Este chiclete brilha de magia e implora para ser mascado. Quem mascar vai obedecer ao próximo comando que receber.</p><blockquote class=\"eem-im-historia\"><p><em>Até um dragão poderoso pode cair no chiclete aparentemente inofensivo, e delicioso, de uma fada maldosa.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Evil Gum",
+   "magico": true,
+   "im": {
+    "n": 334,
+    "tipo": "Trinkets",
+    "dx": 14,
+    "amaldicoado": true
+   }
+  }
+ },
+ "sort": 334,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!kTfbp3dbCoKcShux"
+}

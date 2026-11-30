@@ -1,0 +1,45 @@
+{
+ "_id": "TowPkbN73SEO94LG",
+ "name": "Molten Spoon",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/objeto_estranho.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>Transforma uma colherada de água em lava derretida. Totalmente resistente ao calor.</p><blockquote class=\"eem-im-historia\"><p><em>Ferreiros dweorgs criaram esta colher para alimentar vulcanoides cativos com magma quente, a única coisa que essas criaturas comem.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Molten Spoon",
+   "magico": true,
+   "im": {
+    "n": 357,
+    "tipo": "Trinkets",
+    "dx": 37,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 357,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!TowPkbN73SEO94LG"
+}

@@ -1,0 +1,45 @@
+{
+ "_id": "Q3Bfqj8ckiBkmhFH",
+ "name": "Brownie's Morning Star",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/martelo_guerra.svg",
+ "folder": "jYWgqxPOzZZwNduL",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armas de Impacto</p><p>Concede +1 de Pavor. Esta maça-estrela em miniatura ajusta o tamanho a quem a empunha.</p><blockquote class=\"eem-im-historia\"><p><em>A aventureira brownie Crumji Crumplesturgeon sempre odiou usar armas que não combinavam com ela. Então fez a sua própria, e teve o cuidado de deixar esta maça em forma de estrela adaptável a qualquer um.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": "0-3",
+  "usage": "",
+  "traitType": "blunt",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Brownie's Morning Star",
+   "magico": true,
+   "im": {
+    "n": 57,
+    "tipo": "Blunt Weapons",
+    "dx": 5,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 57,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!Q3Bfqj8ckiBkmhFH"
+}

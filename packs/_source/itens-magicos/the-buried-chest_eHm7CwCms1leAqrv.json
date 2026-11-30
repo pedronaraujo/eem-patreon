@@ -1,0 +1,45 @@
+{
+ "_id": "eHm7CwCms1leAqrv",
+ "name": "The Buried Chest",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/bau.svg",
+ "folder": "0wymJ3NaAuuGbZZB",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Recipientes</p><p>Enterrado, este baú de tesouro é impossível de encontrar por qualquer um que não seja o dono.</p><blockquote class=\"eem-im-historia\"><p><em>O Capitão Gunkeye escondeu sua fortuna tão bem que a perdeu para sempre. Quando enfim foi encontrado, as propriedades milagrosas do baú se mostraram mais valiosas do que a coleção de selos escondida dentro dele.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "containerMedium",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "The Buried Chest",
+   "magico": true,
+   "im": {
+    "n": 99,
+    "tipo": "Containers",
+    "dx": 3,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 99,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!eHm7CwCms1leAqrv"
+}

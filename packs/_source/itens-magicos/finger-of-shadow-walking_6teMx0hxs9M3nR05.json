@@ -1,0 +1,45 @@
+{
+ "_id": "6teMx0hxs9M3nR05",
+ "name": "Finger of Shadow-Walking",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/capuz.svg",
+ "folder": "2CYXHKdtEmv3NrQM",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Joias</p><p>Quem usa pode se mover em silêncio e se esconder nas sombras sem ser notado.</p><blockquote class=\"eem-im-historia\"><p><em>Usado por muitos ladrões e uma rainha, este anel feito de essência das trevas facilita esgueirar-se e bisbilhotar.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Finger of Shadow-Walking",
+   "magico": true,
+   "im": {
+    "n": 188,
+    "tipo": "Jewelry",
+    "dx": 20,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 188,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!6teMx0hxs9M3nR05"
+}

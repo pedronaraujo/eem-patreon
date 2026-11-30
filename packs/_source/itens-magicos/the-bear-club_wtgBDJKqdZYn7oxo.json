@@ -1,0 +1,45 @@
+{
+ "_id": "wtgBDJKqdZYn7oxo",
+ "name": "The Bear Club",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/martelo_guerra.svg",
+ "folder": "jYWgqxPOzZZwNduL",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armas de Impacto</p><p>Concede +2 de Pavor e +1 em Potência. Quem empunha ganha Vantagem ao Domar ursos e bichos parecidos com ursos. 2 Cargas. Use 1 Carga para convocar um urso companheiro que dura até ser derrotado (Ataque +2, Defesa +0, Coragem 17, Pavor [[/r 1d10]]).</p><blockquote class=\"eem-im-historia\"><p><em>Este porrete é feito de uma garra preservada de um urso amaldiçoado de Grimly, conhecido como a Cicatriz da Meada, que mandava em todos os outros ursos da região. Quando a Cicatriz finalmente caiu nas mãos do herói L. Nerman Fuddle, o gnomo transformou a garra num porrete, muito usado para receber os ursos de volta à floresta.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 3,
+  "usage": "",
+  "traitType": "blunt",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "The Bear Club",
+   "magico": true,
+   "im": {
+    "n": 56,
+    "tipo": "Blunt Weapons",
+    "dx": 4,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 56,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!wtgBDJKqdZYn7oxo"
+}

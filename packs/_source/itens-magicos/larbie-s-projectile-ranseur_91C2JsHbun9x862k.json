@@ -1,0 +1,45 @@
+{
+ "_id": "91C2JsHbun9x862k",
+ "name": "Larbie’s Projectile Ranseur",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/lanca.svg",
+ "folder": "sx6zeppyLZIM16fP",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armas de Haste</p><p>Num Acerto Crítico, o alvo fica <a class=\"eem-cond\" data-eem-condicao=\"entangled\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> ENREDADO</a>, preso pela ponta do ranseur. Quem empunha pode fazer um ataque à distância contra um alvo em distância Média ou Longa, disparando a cabeça em forma de meia-lua, que volta para a arma depois de cada tiro, a menos que ENREDE.</p><blockquote class=\"eem-im-historia\"><p><em>Uma arma de haste curiosa e poderosa, feita pelo inventor gnomo Larbie Flabishum quatrocentos anos atrás. Era para ser uma de várias, armando tropas de armaduras encantadas que serviam de sentinela nas fronteiras de Dingledell.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 3,
+  "usage": "",
+  "traitType": "polearm",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Larbie’s Projectile Ranseur",
+   "magico": true,
+   "im": {
+    "n": 237,
+    "tipo": "Polearms",
+    "dx": 1,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 237,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!91C2JsHbun9x862k"
+}

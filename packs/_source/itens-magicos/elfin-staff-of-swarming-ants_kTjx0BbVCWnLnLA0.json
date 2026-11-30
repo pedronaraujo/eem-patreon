@@ -1,0 +1,55 @@
+{
+ "_id": "kTjx0BbVCWnLnLA0",
+ "name": "Elfin Staff of Swarming Ants",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/martelo_guerra.svg",
+ "folder": "jYWgqxPOzZZwNduL",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armas de Impacto</p><p>Uma vez por sessão, convoque um enxame de formigas para ajudar a carregar peso ou atacar um alvo; como ataque, as formigas causam [[/r 1d4]] de Pavor e deixam <a class=\"eem-cond\" data-eem-condicao=\"slowed\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> LENTO</a> um alvo do tamanho de um povo.</p><blockquote class=\"eem-im-historia\"><p><em>Os elfos escondidos da Floresta Grimly são grandes amigos dos insetos, das pragas e dos rastejantes.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 3,
+  "usage": "",
+  "traitType": "blunt",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Elfin Staff of Swarming Ants",
+   "magico": true,
+   "im": {
+    "n": 55,
+    "tipo": "Blunt Weapons",
+    "dx": 3,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao",
+    "rolar": [
+     {
+      "rotulo": "Pavor",
+      "formula": "1d4",
+      "tipo": "pavor"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 55,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!kTjx0BbVCWnLnLA0"
+}

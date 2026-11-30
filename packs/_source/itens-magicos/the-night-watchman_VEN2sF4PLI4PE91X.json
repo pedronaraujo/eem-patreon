@@ -1,0 +1,48 @@
+{
+ "_id": "VEN2sF4PLI4PE91X",
+ "name": "The Night Watchman",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/martelo_guerra.svg",
+ "folder": "jYWgqxPOzZZwNduL",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armas de Impacto</p><p>Uma vez por sessão, olhe pelo vidro no centro do punho para enxergar bem no escuro. 3 Cargas: use 1 Carga para perceber se alguém está mentindo. Recupere 1 Carga passando uma noite sem dormir.</p><blockquote class=\"eem-im-historia\"><p><em>Este cassetete era a relíquia de família da Prefeita Marylin Froun de Hedgewater Mabel.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "blunt",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "The Night Watchman",
+   "magico": true,
+   "im": {
+    "n": 61,
+    "tipo": "Blunt Weapons",
+    "dx": 9,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 61,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!VEN2sF4PLI4PE91X"
+}

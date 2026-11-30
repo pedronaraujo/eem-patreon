@@ -1,0 +1,48 @@
+{
+ "_id": "QCtHhpfgH1ZEGMRS",
+ "name": "Griddle Girdle of Gram Bambahoo",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/roupa.svg",
+ "folder": "cpjjSJPCwcGKq11t",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Cintos</p><p>Concede -1 de Defesa contra armas cortantes e garras. Também serve de utensílio de cozinha. Teste de Culinária: uma vez por sessão, faça waffles.</p><blockquote class=\"eem-im-historia\"><p><em>O famoso capitão troll Gram Bambahoo lutou com a Brigada do Arco-Íris para repelir os goblins no início da Era das Masmorras. Mas ficou mais conhecido pelos waffles de acampamento, fofinhos e sempre dourados na medida certa.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 3,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Griddle Girdle of Gram Bambahoo",
+   "magico": true,
+   "im": {
+    "n": 25,
+    "tipo": "Belts",
+    "dx": 5,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 25,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!QCtHhpfgH1ZEGMRS"
+}

@@ -1,0 +1,45 @@
+{
+ "_id": "4bLD1ivPlN2RKH9Y",
+ "name": "Rummy Tum Yums",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/comida.svg",
+ "folder": "ADigyVEs42Vcdlk0",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Comidas e Bebidas</p><p>Concede a Habilidade de Gnomo Pés Mágicos pelo resto da sessão.</p><blockquote class=\"eem-im-historia\"><p><em>Um doce gnomo das antigas, com validade absurdamente longa, que não é fabricado desde a Era da Chama.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "consumable",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Rummy Tum Yums",
+   "magico": true,
+   "im": {
+    "n": 115,
+    "tipo": "Food & Drink",
+    "dx": 3,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 115,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!4bLD1ivPlN2RKH9Y"
+}

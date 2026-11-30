@@ -1,0 +1,45 @@
+{
+ "_id": "ylL0cEZ72e5JrNQ8",
+ "name": "Friendship Breath Mints",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/aperto_mao.svg",
+ "folder": "ADigyVEs42Vcdlk0",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Comidas e Bebidas</p><p>Comer esta bala de menta enquanto conversa com alguém cria uma conexão amigável. Dado de Uso [[/r 1d6]].</p><blockquote class=\"eem-im-historia\"><p><em>Hálito bom é uma gentileza ao conhecer gente nova. Gnomos sabem bem disso, e é por isso que as balas de menta deles são tão boas.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "d6",
+  "traitType": "consumable",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Friendship Breath Mints",
+   "magico": true,
+   "im": {
+    "n": 120,
+    "tipo": "Food & Drink",
+    "dx": 8,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 120,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!ylL0cEZ72e5JrNQ8"
+}

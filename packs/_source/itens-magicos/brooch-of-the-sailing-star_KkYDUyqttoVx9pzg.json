@@ -1,0 +1,45 @@
+{
+ "_id": "KkYDUyqttoVx9pzg",
+ "name": "Brooch of the Sailing Star",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/lua_estrelas.svg",
+ "folder": "2CYXHKdtEmv3NrQM",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Joias</p><p>Concede +1 em Inspirar se usado por um Bardo ou Cavaleiro Andante.</p><blockquote class=\"eem-im-historia\"><p><em>Este raro broche dourado era usado pelos Cavaleiros de Epoli, dado a eles pela nobreza da cidade dourada quando voltavam da guerra ou de aventuras ousadas.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Brooch of the Sailing Star",
+   "magico": true,
+   "im": {
+    "n": 185,
+    "tipo": "Jewelry",
+    "dx": 17,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 185,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!KkYDUyqttoVx9pzg"
+}

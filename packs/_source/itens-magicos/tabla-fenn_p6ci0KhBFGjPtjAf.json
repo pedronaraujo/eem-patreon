@@ -1,0 +1,45 @@
+{
+ "_id": "p6ci0KhBFGjPtjAf",
+ "name": "Tabla & Fenn",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/punho.svg",
+ "folder": "FsF9GPN5ydKYjfjW",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Luvas</p><p>Um par de luvas travessas. Tabla concede Vantagem em Arrombamento. Fenn concede Vantagem em Jogos de Azar. Usadas separadas, as luvas reclamam, impondo -1 em Furtividade. Usadas juntas, ficam contentes e concedem +1 em Trapaça.</p><blockquote class=\"eem-im-historia\"><p><em>Tabla e Fenn eram uma dupla de ladrões de rua Felmog que roubou a torre do mago errado. O mago os amaldiçoou e prendeu suas almas num par de luvas marrons encardidas que estavam numa bancada.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Tabla & Fenn",
+   "magico": true,
+   "im": {
+    "n": 138,
+    "tipo": "Gloves",
+    "dx": 2,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 138,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!p6ci0KhBFGjPtjAf"
+}

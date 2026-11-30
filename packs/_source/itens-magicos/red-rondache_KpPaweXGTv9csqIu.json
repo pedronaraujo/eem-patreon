@@ -1,0 +1,48 @@
+{
+ "_id": "KpPaweXGTv9csqIu",
+ "name": "Red Rondache",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/escudo.svg",
+ "folder": "QlRHdxJkM1Szm3nh",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Escudos</p><p>Escudo pequeno. Uma vez por Combate, role de novo um Acerto Crítico contra quem empunha.</p><blockquote class=\"eem-im-historia\"><p><em>Uma rodela vermelha e cintilante, finamente forjada. Brilha mesmo com pouca luz e, quando golpeada, soa desafiadora com um tilintar musical.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "armorSmallShield",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Red Rondache",
+   "magico": true,
+   "im": {
+    "n": 275,
+    "tipo": "Shields",
+    "dx": 5,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "combate"
+   }
+  }
+ },
+ "sort": 275,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!KpPaweXGTv9csqIu"
+}

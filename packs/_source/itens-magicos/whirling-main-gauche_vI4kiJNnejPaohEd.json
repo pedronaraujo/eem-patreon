@@ -1,0 +1,48 @@
+{
+ "_id": "vI4kiJNnejPaohEd",
+ "name": "Whirling Main Gauche",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/adaga_costas.svg",
+ "folder": "W37Zq3jKnBUlAdHs",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armas Cortantes</p><p>Concede +1 de Bloqueio contra armas corpo a corpo. Uma vez por Combate, quem empunha pode anular até 3 ataques contra si nesta rodada.</p><blockquote class=\"eem-im-historia\"><p><em>O grande espadachim Napier Landcaster ficou famoso por enfrentar sozinho uma frota inteira de piratas de Sheda, armado com sua rapieira lendária e esta incrível main gauche.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "bladed",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Whirling Main Gauche",
+   "magico": true,
+   "im": {
+    "n": 41,
+    "tipo": "Bladed Weapons",
+    "dx": 9,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "combate"
+   }
+  }
+ },
+ "sort": 41,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!vI4kiJNnejPaohEd"
+}

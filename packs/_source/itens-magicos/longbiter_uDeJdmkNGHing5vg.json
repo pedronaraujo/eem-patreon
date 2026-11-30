@@ -1,0 +1,48 @@
+{
+ "_id": "uDeJdmkNGHing5vg",
+ "name": "Longbiter",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/espada.svg",
+ "folder": "W37Zq3jKnBUlAdHs",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armas Cortantes</p><p>Concede +1 de Pavor. Pode atacar alvos em distância Média sem se mover. Uma vez por Combate, faça um Ataque corpo a corpo contra um alvo em distância Longa (que não pode Contra-atacar).</p><blockquote class=\"eem-im-historia\"><p><em>Esta deslumbrante espada longa de alcance mágico era a arma característica de uma heroína do povo chamada Amra, a Donzela-Mendiga, que não era ágil mas ainda assim era uma duelista notável.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "bladed",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Longbiter",
+   "magico": true,
+   "im": {
+    "n": 34,
+    "tipo": "Bladed Weapons",
+    "dx": 2,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "combate"
+   }
+  }
+ },
+ "sort": 34,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!uDeJdmkNGHing5vg"
+}

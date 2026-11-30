@@ -1,0 +1,49 @@
+{
+ "_id": "IbgRjEfJlFc5cwgK",
+ "name": "The General's Visor",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/chapeu.svg",
+ "folder": "0VZHbE27XDuMpeC1",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Chapéus e Elmos</p><p>Uma vez por Combate, depois que um Adversário é derrotado, pode obrigar [[/r 1d4]] Capangas ou um Bruto a fazer um @SkillCheck[mettle]{Teste de Brio} ou fugir.</p><blockquote class=\"eem-im-historia\"><p><em>O grande elmo de safira do General Jarbag, a Pinça. Uma lenda no campo de batalha, porque sempre sabia quando recuar e quando avançar.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "The General's Visor",
+   "magico": true,
+   "im": {
+    "n": 162,
+    "tipo": "Headwear",
+    "dx": 14,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "combate",
+    "teste": "mettle"
+   }
+  }
+ },
+ "sort": 162,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!IbgRjEfJlFc5cwgK"
+}

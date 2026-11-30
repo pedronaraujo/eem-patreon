@@ -1,0 +1,50 @@
+{
+ "_id": "bZnIf7S1YP2oQmtK",
+ "name": "Polar Bolas",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/estilingue.svg",
+ "folder": "BT01bwUOKCiL4RBo",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armas Flexíveis</p><p>Ataque: uma vez por sessão, num 9+, congele um objeto ou alvo (@SkillCheck[mettle]{Teste de Brio} para resistir) num bloco de gelo por [[/r 1d4]] minutos.</p><blockquote class=\"eem-im-historia\"><p><em>Equipamento padrão, raro e antigo, dos legionários de linha da tirana maga Audrastica, a Impiedosa.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "flexible",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Polar Bolas",
+   "magico": true,
+   "im": {
+    "n": 109,
+    "tipo": "Flexible Weapons",
+    "dx": 7,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao",
+    "teste": "mettle",
+    "alvo_min": 9
+   }
+  }
+ },
+ "sort": 109,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!bZnIf7S1YP2oQmtK"
+}

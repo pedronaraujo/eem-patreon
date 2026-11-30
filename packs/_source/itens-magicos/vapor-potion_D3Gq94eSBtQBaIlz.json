@@ -1,0 +1,45 @@
+{
+ "_id": "D3Gq94eSBtQBaIlz",
+ "name": "Vapor Potion",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/pocao.svg",
+ "folder": "eyB4VNMRcMq2iEe2",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Alquímicos</p><p>Quem bebe vira um vapor vivo por 3 minutos. Pode se espremer por rachaduras e frestas impossíveis e fica imune a ataques físicos.</p><blockquote class=\"eem-im-historia\"><p><em>Batizada de Poção de Fuga pela alquimista que a criou, Neena de Roog, até que um acidente azarado com um hipogrufo fez a alquimista ser inalada como vapor e ficar presa na barriga da criatura por alguns momentos assustadores, até ele arrotá-la de volta.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "alchemical",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Vapor Potion",
+   "magico": true,
+   "im": {
+    "n": 2,
+    "tipo": "Alchemicals",
+    "dx": 2,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!D3Gq94eSBtQBaIlz"
+}

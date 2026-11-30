@@ -1,0 +1,45 @@
+{
+ "_id": "QJu9tjJBJZRx5bno",
+ "name": "Barding of the Messenger",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/ferradura.svg",
+ "folder": "hLhn7cwMZOYXA4ix",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armaduras de Montaria</p><p>A montaria consegue disparar em velocidades incríveis por curtas distâncias. Em Combate, a montaria tem Velocidade 3.</p><blockquote class=\"eem-im-historia\"><p><em>O destino dos antigos reinos às vezes caía no colo dos arautos, que precisavam levar mensagens depressa pela Terra de Eem.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 3,
+  "usage": "",
+  "traitType": "armorMount",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Barding of the Messenger",
+   "magico": true,
+   "im": {
+    "n": 206,
+    "tipo": "Mount Armor",
+    "dx": 6,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 206,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!QJu9tjJBJZRx5bno"
+}

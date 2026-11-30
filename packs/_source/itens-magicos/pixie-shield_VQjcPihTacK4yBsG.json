@@ -1,0 +1,45 @@
+{
+ "_id": "VQjcPihTacK4yBsG",
+ "name": "Pixie Shield",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/escudo.svg",
+ "folder": "2CYXHKdtEmv3NrQM",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Joias</p><p>Um escudo bem pequeno, usado como anel. Concede Vantagem para Negociar com fadinhas.</p><blockquote class=\"eem-im-historia\"><p><em>Distribuídos aos cavaleiros-fadinha da Guarda de Fronteira de Dingledell, estes escudos são raros fora de Grimdingle, e qualquer fadinha que vir um com certeza vai reparar.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Pixie Shield",
+   "magico": true,
+   "im": {
+    "n": 171,
+    "tipo": "Jewelry",
+    "dx": 3,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 171,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!VQjcPihTacK4yBsG"
+}

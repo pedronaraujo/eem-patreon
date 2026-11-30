@@ -1,0 +1,48 @@
+{
+ "_id": "vPcVScomelMG1v6l",
+ "name": "Farmer's Fork",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/lanca.svg",
+ "folder": "sx6zeppyLZIM16fP",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armas de Haste</p><p>Concede Vantagem no Pavor contra PUNKINS e ESPANTALHOS. A cada sessão, conjure um mix de legumes (Ração Normal).</p><blockquote class=\"eem-im-historia\"><p><em>O cabo foi talhado da casca de um beamkin ancestral e o garfo de ferro foi tirado do coração derretido de um vulcanoide por um feiticeiro que largou a busca gananciosa por poder e se acomodou numa vida simples, arando o campo.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 3,
+  "usage": "",
+  "traitType": "polearm",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Farmer's Fork",
+   "magico": true,
+   "im": {
+    "n": 241,
+    "tipo": "Polearms",
+    "dx": 5,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "cada_sessao"
+   }
+  }
+ },
+ "sort": 241,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!vPcVScomelMG1v6l"
+}

@@ -1,0 +1,45 @@
+{
+ "_id": "R8Fh6PTbGukhNxb3",
+ "name": "Balm of Fury",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/pocao.svg",
+ "folder": "eyB4VNMRcMq2iEe2",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Alquímicos</p><p>Aplicado nas mãos, concede dois ataques por rodada em Combate. Dado de Uso [[/r 1d6]].</p><blockquote class=\"eem-im-historia\"><p><em>Fede até o céu a peixe e pum de sapo, mas com certeza deixa qualquer um furioso.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "d6",
+  "traitType": "alchemical",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Balm of Fury",
+   "magico": true,
+   "im": {
+    "n": 9,
+    "tipo": "Alchemicals",
+    "dx": 9,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 9,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!R8Fh6PTbGukhNxb3"
+}

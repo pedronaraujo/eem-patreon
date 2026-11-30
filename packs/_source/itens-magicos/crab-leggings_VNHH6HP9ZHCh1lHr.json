@@ -1,0 +1,49 @@
+{
+ "_id": "VNHH6HP9ZHCh1lHr",
+ "name": "Crab Leggings",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/pinca.svg",
+ "folder": "s4lAmFvyGA8CkuGf",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Calças e Perneiras</p><p>Armadura de Peças. Uma vez por sessão, quem usa pode fazer crescer patas de caranguejo para ter -1 de Defesa por uma rodada ou Vantagem num @SkillCheck[nimbleness]{Teste de Agilidade}.</p><blockquote class=\"eem-im-historia\"><p><em>O traje característico da Rainha Pirata Mauvra Forktongue, que ganhou estas perneiras de Quarn, Príncipe dos Krabraks. Elas resistiram a muitos perigos e escaparam de ainda mais.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "armorPiecemeal",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Crab Leggings",
+   "magico": true,
+   "im": {
+    "n": 195,
+    "tipo": "Legwear",
+    "dx": 7,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao",
+    "teste": "nimbleness"
+   }
+  }
+ },
+ "sort": 195,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!VNHH6HP9ZHCh1lHr"
+}

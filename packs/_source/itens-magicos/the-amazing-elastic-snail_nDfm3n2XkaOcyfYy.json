@@ -1,0 +1,45 @@
+{
+ "_id": "nDfm3n2XkaOcyfYy",
+ "name": "The Amazing Elastic Snail",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/pata.svg",
+ "folder": "QmL7sr0079tdRYMV",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Mascotes e Personalidades</p><p>O molusco pode se esticar, achatar e se espremer por praticamente qualquer coisa.</p><blockquote class=\"eem-im-historia\"><p><em>Comum em todos os sentidos menos um: este caracol comeu sem querer uma flor encantada no jardim do famoso mago Ambrosious Isdemus Ix e agora consegue se espremer, esticar, dobrar e achatar em qualquer forma de massa equivalente, sob comando.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "The Amazing Elastic Snail",
+   "magico": true,
+   "im": {
+    "n": 227,
+    "tipo": "Pets & Personalities",
+    "dx": 11,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 227,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!nDfm3n2XkaOcyfYy"
+}

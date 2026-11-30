@@ -1,0 +1,55 @@
+{
+ "_id": "2UUQwDjvpySJCP8N",
+ "name": "Electric Marbles",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/raios_mecanicos.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>Uma vez por sessão, quando alguém tropeça nelas, estas bolinhas explodem e estalam num campo de eletricidade, causando [[/r 1d8]] de Pavor a qualquer um em distância Curta ou Média.</p><blockquote class=\"eem-im-historia\"><p><em>&quot;Vou mostrar pra vocês!&quot; foram as últimas palavras do mago Borgam na Competição de Bolinhas de Gude do Condado de Tri-Muck, logo antes de derrubar as bolinhas.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Electric Marbles",
+   "magico": true,
+   "im": {
+    "n": 383,
+    "tipo": "Trinkets",
+    "dx": 63,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao",
+    "rolar": [
+     {
+      "rotulo": "Pavor",
+      "formula": "1d8",
+      "tipo": "pavor"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 383,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!2UUQwDjvpySJCP8N"
+}

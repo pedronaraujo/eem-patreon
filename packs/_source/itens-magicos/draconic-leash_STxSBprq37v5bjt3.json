@@ -1,0 +1,45 @@
+{
+ "_id": "STxSBprq37v5bjt3",
+ "name": "Draconic Leash",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/laco.svg",
+ "folder": "Ijpt343D0DmoeZT2",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Ferramentas</p><p>Concede a quem empunha a Habilidade de Gnomo DOMAR BICHO, que também pode ser usada contra dragões e dracos.</p><blockquote class=\"eem-im-historia\"><p><em>Trançada por seres de poder e maravilha para domar dragões.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "tool",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Draconic Leash",
+   "magico": true,
+   "im": {
+    "n": 305,
+    "tipo": "Tools",
+    "dx": 25,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 305,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!STxSBprq37v5bjt3"
+}

@@ -1,0 +1,48 @@
+{
+ "_id": "W3fUMlWEGNVt9cUO",
+ "name": "The Counting Crowbar",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/calculo.svg",
+ "folder": "Ijpt343D0DmoeZT2",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Ferramentas</p><p>Este pé-de-cabra conta com precisão qualquer tipo de objeto em que encostar. Uma vez por sessão, o dono pode virar as chances de uma situação a seu favor, concedendo ao grupo um Ponto de Missão comunitário que qualquer um pode usar.</p><blockquote class=\"eem-im-historia\"><p><em>Uma ferramenta favorita do grande ladrão Duri das Pantufas Silenciosas, famoso por roubar 1.342.299 peças de ouro de um dragão que não o pegou se esgueirando.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "tool",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "The Counting Crowbar",
+   "magico": true,
+   "im": {
+    "n": 290,
+    "tipo": "Tools",
+    "dx": 10,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 290,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!W3fUMlWEGNVt9cUO"
+}

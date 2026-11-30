@@ -1,0 +1,349 @@
+{
+ "_id": "txKkD2YVecpTO21q",
+ "name": "Itens Mágicos: Alquímicos (1d20)",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "Z2tSGJlWhrVdv23r",
+   "type": "document",
+   "name": "Elixir of Wind",
+   "img": "modules/eem-patreon/assets/icones/pocao.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.TEvg89kx9N7lhGwf",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!txKkD2YVecpTO21q.Z2tSGJlWhrVdv23r"
+  },
+  {
+   "_id": "8QD2c09XFV0C1GZ4",
+   "type": "document",
+   "name": "Vapor Potion",
+   "img": "modules/eem-patreon/assets/icones/pocao.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.D3Gq94eSBtQBaIlz",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!txKkD2YVecpTO21q.8QD2c09XFV0C1GZ4"
+  },
+  {
+   "_id": "R1BveLn9mZ9K2EDt",
+   "type": "document",
+   "name": "Doubling Potion",
+   "img": "modules/eem-patreon/assets/icones/pocao.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.E6Ud7bqAzO6j2r6u",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!txKkD2YVecpTO21q.R1BveLn9mZ9K2EDt"
+  },
+  {
+   "_id": "GaCWEXEK7XPF7Brj",
+   "type": "document",
+   "name": "Blazing Bubbles",
+   "img": "modules/eem-patreon/assets/icones/pocao.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.LU62ptDsqdovXWWI",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!txKkD2YVecpTO21q.GaCWEXEK7XPF7Brj"
+  },
+  {
+   "_id": "1fU9A7huJOIJrmg6",
+   "type": "document",
+   "name": "Mega Burp Powder",
+   "img": "modules/eem-patreon/assets/icones/pocao.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Vorr9OAFRzriR0a6",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!txKkD2YVecpTO21q.1fU9A7huJOIJrmg6"
+  },
+  {
+   "_id": "j3AgLL63SqoyliBi",
+   "type": "document",
+   "name": "Vial of Liquid Midnight",
+   "img": "modules/eem-patreon/assets/icones/pocao.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.ClE8oy67drOhx9rO",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!txKkD2YVecpTO21q.j3AgLL63SqoyliBi"
+  },
+  {
+   "_id": "PzOtXRoZr93KkKj0",
+   "type": "document",
+   "name": "Petrifying Dust",
+   "img": "modules/eem-patreon/assets/icones/pocao.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.OQv1qUqoW71OFnyj",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!txKkD2YVecpTO21q.PzOtXRoZr93KkKj0"
+  },
+  {
+   "_id": "t8qh9I898xZvuSui",
+   "type": "document",
+   "name": "Elixir of Cloud Running",
+   "img": "modules/eem-patreon/assets/icones/pocao.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.y4OrR8wA5PVAJZjI",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!txKkD2YVecpTO21q.t8qh9I898xZvuSui"
+  },
+  {
+   "_id": "lklzqjQ9RkOtMoVP",
+   "type": "document",
+   "name": "Balm of Fury",
+   "img": "modules/eem-patreon/assets/icones/pocao.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.R8Fh6PTbGukhNxb3",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!txKkD2YVecpTO21q.lklzqjQ9RkOtMoVP"
+  },
+  {
+   "_id": "I7HSH0xUFy9uMqGH",
+   "type": "document",
+   "name": "Epolian Poultice",
+   "img": "modules/eem-patreon/assets/icones/bandagem.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.ZMG2Memli0hfSPFW",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!txKkD2YVecpTO21q.I7HSH0xUFy9uMqGH"
+  },
+  {
+   "_id": "1HTcyOMMwolVfR37",
+   "type": "document",
+   "name": "Unicorn Shampoo",
+   "img": "modules/eem-patreon/assets/icones/unicornio.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.akNryf0u7ulZZsuV",
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!txKkD2YVecpTO21q.1HTcyOMMwolVfR37"
+  },
+  {
+   "_id": "A4UsNCstKUizPSHY",
+   "type": "document",
+   "name": "Welkin Ointment",
+   "img": "modules/eem-patreon/assets/icones/passaro.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.4xWD8VXnHkjYj6il",
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!txKkD2YVecpTO21q.A4UsNCstKUizPSHY"
+  },
+  {
+   "_id": "hQ7Np12KoZfS6HQq",
+   "type": "document",
+   "name": "Dust of Banishment",
+   "img": "modules/eem-patreon/assets/icones/pocao.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.4L0FG1nQ2sIMzj7s",
+   "weight": 1,
+   "range": [
+    13,
+    13
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!txKkD2YVecpTO21q.hQ7Np12KoZfS6HQq"
+  },
+  {
+   "_id": "dxP5sm4PENNhaJ5E",
+   "type": "document",
+   "name": "Elixir of Ettin Speech",
+   "img": "modules/eem-patreon/assets/icones/pocao.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Nm2MQ4V26sc3NyJZ",
+   "weight": 1,
+   "range": [
+    14,
+    14
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!txKkD2YVecpTO21q.dxP5sm4PENNhaJ5E"
+  },
+  {
+   "_id": "Vb1eLBSC8mjSsWfz",
+   "type": "document",
+   "name": "Elixir of Gliding",
+   "img": "modules/eem-patreon/assets/icones/pocao.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.sflhZbRVDpmum0nI",
+   "weight": 1,
+   "range": [
+    15,
+    15
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!txKkD2YVecpTO21q.Vb1eLBSC8mjSsWfz"
+  },
+  {
+   "_id": "rznQPwMKIjwNQp98",
+   "type": "document",
+   "name": "Elixir of Mimicry",
+   "img": "modules/eem-patreon/assets/icones/pocao.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Eqdpc7fi8TdVxC4T",
+   "weight": 1,
+   "range": [
+    16,
+    16
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!txKkD2YVecpTO21q.rznQPwMKIjwNQp98"
+  },
+  {
+   "_id": "zBJHVqi0bbXDQboM",
+   "type": "document",
+   "name": "Jumping Blood",
+   "img": "modules/eem-patreon/assets/icones/bota.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.HJUjRrcLrIUeJi1k",
+   "weight": 1,
+   "range": [
+    17,
+    17
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!txKkD2YVecpTO21q.zBJHVqi0bbXDQboM"
+  },
+  {
+   "_id": "dGGKvQACJwYdC9Gk",
+   "type": "document",
+   "name": "Potion of Dreams",
+   "img": "modules/eem-patreon/assets/icones/lua_estrelas.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.F2wvlhlbxFaHNhlc",
+   "weight": 1,
+   "range": [
+    18,
+    18
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!txKkD2YVecpTO21q.dGGKvQACJwYdC9Gk"
+  },
+  {
+   "_id": "jrX8eaqZMHK1kjBC",
+   "type": "document",
+   "name": "Cagey Potion",
+   "img": "modules/eem-patreon/assets/icones/pocao.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.KidC23cmVYeStvXQ",
+   "weight": 1,
+   "range": [
+    19,
+    19
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!txKkD2YVecpTO21q.jrX8eaqZMHK1kjBC"
+  },
+  {
+   "_id": "LqjVJdJOogwPMMtz",
+   "type": "document",
+   "name": "Tonic of Shouting",
+   "img": "modules/eem-patreon/assets/icones/pocao.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.NsJxP2iqA16xtAkU",
+   "weight": 1,
+   "range": [
+    20,
+    20
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!txKkD2YVecpTO21q.LqjVJdJOogwPMMtz"
+  }
+ ],
+ "formula": "1d20",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "NbkiDKvSXwRE3e1J",
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!txKkD2YVecpTO21q"
+}

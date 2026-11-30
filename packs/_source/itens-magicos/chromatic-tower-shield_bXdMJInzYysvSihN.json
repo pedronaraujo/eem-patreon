@@ -1,0 +1,54 @@
+{
+ "_id": "bXdMJInzYysvSihN",
+ "name": "Chromatic Tower Shield",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/escudo.svg",
+ "folder": "QlRHdxJkM1Szm3nh",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Escudos</p><p>Escudo grande. Concede +1 de Bloqueio e +1 de Coragem. Ataques mágicos contra quem empunha refletem [[/r 1d6]] de Pavor de volta em quem atacou.</p><blockquote class=\"eem-im-historia\"><p><em>Durante a Guerra dos Magos, não bastava ser um encantador poderoso. Os magos reuniam exércitos de soldados e criaturas para lutar contra os rivais, e este poderoso escudo de torre já foi equipamento padrão das forças expedicionárias de Vago, o Tirano.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 3,
+  "usage": "",
+  "traitType": "armorLargeShield",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Chromatic Tower Shield",
+   "magico": true,
+   "im": {
+    "n": 273,
+    "tipo": "Shields",
+    "dx": 3,
+    "amaldicoado": false
+   },
+   "auto": {
+    "rolar": [
+     {
+      "rotulo": "Pavor",
+      "formula": "1d6",
+      "tipo": "pavor"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 273,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!bXdMJInzYysvSihN"
+}

@@ -1,0 +1,49 @@
+{
+ "_id": "sWM19rDzI2s04Ct0",
+ "name": "Hands of Sleight",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/punho.svg",
+ "folder": "FsF9GPN5ydKYjfjW",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Luvas</p><p>@SkillCheck[nimbleness]{Teste de Agilidade}: uma vez por sessão, quem usa pode fazer um objeto que está segurando sumir por até [Nível] minutos.</p><blockquote class=\"eem-im-historia\"><p><em>A melhor amiga de um mágico. Estas luvas mágicas encantadoras são perfeitas para transformar uma apresentação de rua sem graça num espetáculo incrível.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Hands of Sleight",
+   "magico": true,
+   "im": {
+    "n": 145,
+    "tipo": "Gloves",
+    "dx": 9,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao",
+    "teste": "nimbleness"
+   }
+  }
+ },
+ "sort": 145,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!sWM19rDzI2s04Ct0"
+}

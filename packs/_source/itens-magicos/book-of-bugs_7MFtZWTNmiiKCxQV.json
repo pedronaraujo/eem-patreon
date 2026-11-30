@@ -1,0 +1,45 @@
+{
+ "_id": "7MFtZWTNmiiKCxQV",
+ "name": "Book of Bugs",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/livro.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>5 Cargas. Use 1 Carga para invocar um rastejante aleatório.</p><blockquote class=\"eem-im-historia\"><p><em>Um livro favorito do mago Ambrosius Isdemus Ix, criado para pentelhar de brincadeira um velho companheiro dele, que por acaso tinha aversão a insetos.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Book of Bugs",
+   "magico": true,
+   "im": {
+    "n": 346,
+    "tipo": "Trinkets",
+    "dx": 26,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 346,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!7MFtZWTNmiiKCxQV"
+}

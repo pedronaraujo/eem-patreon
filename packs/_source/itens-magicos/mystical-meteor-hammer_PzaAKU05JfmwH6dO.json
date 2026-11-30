@@ -1,0 +1,45 @@
+{
+ "_id": "PzaAKU05JfmwH6dO",
+ "name": "Mystical Meteor Hammer",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/chicote.svg",
+ "folder": "BT01bwUOKCiL4RBo",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armas Flexíveis</p><p>Quando atacado, quem empunha pode Contra-atacar num resultado de 6-11. Se precisar Desafiar a Morte, pode escolher chocar o filhote de dragão dentro do peso de metal, destruindo a arma, mas se livrando de Desafiar a Morte.</p><blockquote class=\"eem-im-historia\"><p><em>Empunhada por um herói esquecido das Terras de Fora, a corda longa e fina desta arma rara é feita de tendão de dragão, e a cabeça de metal tem a forma de um ovo de dragão. Alguns dizem que é um ovo de dragão de verdade.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "flexible",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Mystical Meteor Hammer",
+   "magico": true,
+   "im": {
+    "n": 105,
+    "tipo": "Flexible Weapons",
+    "dx": 3,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 105,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!PzaAKU05JfmwH6dO"
+}

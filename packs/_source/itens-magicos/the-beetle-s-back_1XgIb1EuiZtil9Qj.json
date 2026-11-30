@@ -1,0 +1,49 @@
+{
+ "_id": "1XgIb1EuiZtil9Qj",
+ "name": "The Beetle's Back",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/escudo.svg",
+ "folder": "QlRHdxJkM1Szm3nh",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Escudos</p><p>Escudo grande. @SkillCheck[might]{Teste de Potência}: uma vez por sessão, derrube uma estrutura firme, como um muro de pedra, um pedregulho ou uma árvore. Ataque: uma vez por Combate, deixe um Adversário <a class=\"eem-cond\" data-eem-condicao=\"stunned\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> ATORDOADO</a> e <a class=\"eem-cond\" data-eem-condicao=\"prone\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> PROSTRADO</a>.</p><blockquote class=\"eem-im-historia\"><p><em>Este fóssil de besouro gigante foi descoberto por um shrym chamado Rindy numa cidade perdida de pedregulhos no Deserto Sem Nome. Rindy supôs que ali viviam besouros mágicos do tamanho de boggarts, e que suas carapaças poderosas foram usadas para construir a cidade.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 3,
+  "usage": "",
+  "traitType": "armorLargeShield",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "The Beetle's Back",
+   "magico": true,
+   "im": {
+    "n": 278,
+    "tipo": "Shields",
+    "dx": 8,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "combate",
+    "teste": "might"
+   }
+  }
+ },
+ "sort": 278,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!1XgIb1EuiZtil9Qj"
+}

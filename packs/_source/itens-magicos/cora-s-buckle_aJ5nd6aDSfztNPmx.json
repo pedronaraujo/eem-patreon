@@ -1,0 +1,48 @@
+{
+ "_id": "aJ5nd6aDSfztNPmx",
+ "name": "Cora’s Buckle",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/espadas_cruzadas.svg",
+ "folder": "cpjjSJPCwcGKq11t",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Cintos</p><p>Uma vez por sessão, solte a fivela para usar o cinto como uma corda que se estica magicamente até 60 metros, ou para arremessá-lo como um bumerangue que volta para quem o empunha.</p><blockquote class=\"eem-im-historia\"><p><em>Um cinto trançado de seda azul preso por uma fivela de prata em forma de lua crescente, que cintila como a luz das estrelas.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Cora’s Buckle",
+   "magico": true,
+   "im": {
+    "n": 21,
+    "tipo": "Belts",
+    "dx": 1,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 21,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!aJ5nd6aDSfztNPmx"
+}

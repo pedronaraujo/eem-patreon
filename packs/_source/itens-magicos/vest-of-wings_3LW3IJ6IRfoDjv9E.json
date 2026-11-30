@@ -1,0 +1,49 @@
+{
+ "_id": "3LW3IJ6IRfoDjv9E",
+ "name": "Vest of Wings",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/asas.svg",
+ "folder": "9lpRNXR0fz7ixHT0",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Túnicas e Camisas</p><p>@SkillCheck[athletics]{Teste de Atletismo}: uma vez por sessão, voe por até 3 minutos.</p><blockquote class=\"eem-im-historia\"><p><em>Asas brancas de pássaro brotam das costas deste colete azul com acabamento dourado. Dizem que um gambiarreiro-feiticeiro welkin fez estes coletes para ajudar visitantes estrangeiros de confiança a chegar a Cloudcap.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Vest of Wings",
+   "magico": true,
+   "im": {
+    "n": 260,
+    "tipo": "Robes & Shirts",
+    "dx": 2,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao",
+    "teste": "athletics"
+   }
+  }
+ },
+ "sort": 260,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!3LW3IJ6IRfoDjv9E"
+}

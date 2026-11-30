@@ -1,0 +1,49 @@
+{
+ "_id": "wkKEO0khwuuLFrPv",
+ "name": "Odwolp the Oyster",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/pata.svg",
+ "folder": "QmL7sr0079tdRYMV",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Mascotes e Personalidades</p><p>@SkillCheck[inspire]{Teste de Inspirar}: uma vez por sessão, crie uma pérola de sabedoria sobre filosofia, sociologia ou relacionamentos. A cada sessão, produza uma pérola que vale Moedas de Prata.</p><blockquote class=\"eem-im-historia\"><p><em>Uma ostra encantada com o dom notável de produzir pérolas preciosas com a mesma facilidade que pérolas de sabedoria.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Odwolp the Oyster",
+   "magico": true,
+   "im": {
+    "n": 226,
+    "tipo": "Pets & Personalities",
+    "dx": 10,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao",
+    "teste": "inspire"
+   }
+  }
+ },
+ "sort": 226,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!wkKEO0khwuuLFrPv"
+}

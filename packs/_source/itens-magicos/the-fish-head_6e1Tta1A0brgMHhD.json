@@ -1,0 +1,45 @@
+{
+ "_id": "6e1Tta1A0brgMHhD",
+ "name": "The Fish Head",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/peixe.svg",
+ "folder": "0VZHbE27XDuMpeC1",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Chapéus e Elmos</p><p>Este elmo de peixe com olhos esbugalhados permite respirar debaixo d'água.</p><blockquote class=\"eem-im-historia\"><p><em>O ferreiro mágico que fez este elmo resistente o enfeitou com olhos esbugalhados para parecer mais simpático aos peixes nativos.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "The Fish Head",
+   "magico": true,
+   "im": {
+    "n": 156,
+    "tipo": "Headwear",
+    "dx": 8,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 156,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!6e1Tta1A0brgMHhD"
+}

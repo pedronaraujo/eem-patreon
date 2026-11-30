@@ -1,0 +1,45 @@
+{
+ "_id": "oq9cndcpxeoQm6Us",
+ "name": "Horker’s Chopper",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/espada.svg",
+ "folder": "W37Zq3jKnBUlAdHs",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armas Cortantes</p><p>Concede +1 em Ataque e +2 de Pavor. Orques temem e respeitam quem empunha (mas usurpadores ainda podem desafiar o PJ). Quem empunha precisa comer duas Rações por dia.</p><blockquote class=\"eem-im-historia\"><p><em>Um machado enorme e robusto de um lendário orque grande chamado Horker. A cabeça de metal foi forjada com as cabeças dos machados de dez orques grandes rivais, e é tão pesada quanto gloriosa. Dizem até que, nas mãos de Horker, derrubou uma poderosa árvore wurlwood com um só golpe.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 3,
+  "usage": "",
+  "traitType": "bladed",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Horker’s Chopper",
+   "magico": true,
+   "im": {
+    "n": 38,
+    "tipo": "Bladed Weapons",
+    "dx": 6,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 38,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!oq9cndcpxeoQm6Us"
+}

@@ -1,0 +1,48 @@
+{
+ "_id": "NQtQLIRypa1pMiTr",
+ "name": "Vyn’s Visor",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/chapeu.svg",
+ "folder": "0VZHbE27XDuMpeC1",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Chapéus e Elmos</p><p>Uma vez por sessão, olhe através de uma parede, porta ou qualquer material sólido de até 3 metros de espessura.</p><blockquote class=\"eem-im-historia\"><p><em>Sir Vyn, o Sabujo, era um Cavaleiro Felmog detetive que investigava crimes cometidos dentro das casas importantes de Felmog. Este era seu bacinete característico.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Vyn’s Visor",
+   "magico": true,
+   "im": {
+    "n": 152,
+    "tipo": "Headwear",
+    "dx": 4,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 152,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!NQtQLIRypa1pMiTr"
+}

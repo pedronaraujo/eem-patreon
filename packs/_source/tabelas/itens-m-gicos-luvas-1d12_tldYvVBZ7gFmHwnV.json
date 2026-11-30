@@ -1,0 +1,221 @@
+{
+ "_id": "tldYvVBZ7gFmHwnV",
+ "name": "Itens Mágicos: Luvas (1d12)",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "BJ16oS5G3xX0oz8F",
+   "type": "document",
+   "name": "Cloud Catcher’s Mitt",
+   "img": "modules/eem-patreon/assets/icones/nuvem_tempo.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.7GfZ9E42rBSg5wuU",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!tldYvVBZ7gFmHwnV.BJ16oS5G3xX0oz8F"
+  },
+  {
+   "_id": "2m8mhYFXn6qw790n",
+   "type": "document",
+   "name": "Tabla & Fenn",
+   "img": "modules/eem-patreon/assets/icones/punho.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.p6ci0KhBFGjPtjAf",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!tldYvVBZ7gFmHwnV.2m8mhYFXn6qw790n"
+  },
+  {
+   "_id": "YkIqjLS8UoZeabQL",
+   "type": "document",
+   "name": "Spithra Bracers",
+   "img": "modules/eem-patreon/assets/icones/punho.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.WT97k16ibnOwiQDy",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!tldYvVBZ7gFmHwnV.YkIqjLS8UoZeabQL"
+  },
+  {
+   "_id": "Jkz27CVLM20bjWlV",
+   "type": "document",
+   "name": "Gargantua Grips",
+   "img": "modules/eem-patreon/assets/icones/punho.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.23xHrUuZoV9F9llA",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!tldYvVBZ7gFmHwnV.Jkz27CVLM20bjWlV"
+  },
+  {
+   "_id": "ILFwUu3rQeRnANlJ",
+   "type": "document",
+   "name": "Shalyndria’s Speakers",
+   "img": "modules/eem-patreon/assets/icones/fala.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.1IJ2wayjE2jNqQVM",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!tldYvVBZ7gFmHwnV.ILFwUu3rQeRnANlJ"
+  },
+  {
+   "_id": "f6L4IoXlTQP5y0va",
+   "type": "document",
+   "name": "Nailbiters",
+   "img": "modules/eem-patreon/assets/icones/punho.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.L2SlUqsQPpVUb8dn",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!tldYvVBZ7gFmHwnV.f6L4IoXlTQP5y0va"
+  },
+  {
+   "_id": "8kt9qm14SV9o0NwF",
+   "type": "document",
+   "name": "Tenderheart Gloves",
+   "img": "modules/eem-patreon/assets/icones/punho.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.tNPrUOm4Q9ojlxYc",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!tldYvVBZ7gFmHwnV.8kt9qm14SV9o0NwF"
+  },
+  {
+   "_id": "3ag1AmeZZB8MGNMF",
+   "type": "document",
+   "name": "Gauntlets of the Giant",
+   "img": "modules/eem-patreon/assets/icones/armadura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.KusYQToKSwHASlkA",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!tldYvVBZ7gFmHwnV.3ag1AmeZZB8MGNMF"
+  },
+  {
+   "_id": "sAXybRQ4OMYshde4",
+   "type": "document",
+   "name": "Hands of Sleight",
+   "img": "modules/eem-patreon/assets/icones/punho.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.sWM19rDzI2s04Ct0",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!tldYvVBZ7gFmHwnV.sAXybRQ4OMYshde4"
+  },
+  {
+   "_id": "NjMd6uM0pTwj0tua",
+   "type": "document",
+   "name": "Dazzling Detectors",
+   "img": "modules/eem-patreon/assets/icones/espiral.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.SRTuUZCKdTUS1eJb",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!tldYvVBZ7gFmHwnV.NjMd6uM0pTwj0tua"
+  },
+  {
+   "_id": "Wz8PPgmwzcsOzTAm",
+   "type": "document",
+   "name": "Mittens of Obliteration",
+   "img": "modules/eem-patreon/assets/icones/punho.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.tREDpHA0j0YaoRod",
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!tldYvVBZ7gFmHwnV.Wz8PPgmwzcsOzTAm"
+  },
+  {
+   "_id": "7VgSMGWpLcgcOoyH",
+   "type": "document",
+   "name": "Kobold Gloves of Pickpocketing",
+   "img": "modules/eem-patreon/assets/icones/mao_leve.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Bgou3joymsavz6tA",
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!tldYvVBZ7gFmHwnV.7VgSMGWpLcgcOoyH"
+  }
+ ],
+ "formula": "1d12",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "NbkiDKvSXwRE3e1J",
+ "sort": 20,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!tldYvVBZ7gFmHwnV"
+}

@@ -1,0 +1,55 @@
+{
+ "_id": "hLwFx4H4RGtWm9sM",
+ "name": "Volcanoid Armor",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/armadura.svg",
+ "folder": "wojkdbh3UpisdZx8",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armaduras de Peito (Pesada)</p><p>Concede a capacidade de nadar em lava sem se ferir. Ataque à distância: uma vez por Combate, atinja um alvo com uma explosão de magma de [[/r 1d8]] de Pavor.</p><blockquote class=\"eem-im-historia\"><p><em>Armadura de pedra de corpo inteiro, com magma borbulhando nas frestas. Criada na Forja de Kra por um ferreiro dweorg que queria observar os vulcanoides bem de perto.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 3,
+  "usage": "",
+  "traitType": "armorHeavy",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Volcanoid Armor",
+   "magico": true,
+   "im": {
+    "n": 67,
+    "tipo": "Chest Armor",
+    "dx": 3,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "combate",
+    "rolar": [
+     {
+      "rotulo": "Pavor",
+      "formula": "1d8",
+      "tipo": "pavor"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 67,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!hLwFx4H4RGtWm9sM"
+}

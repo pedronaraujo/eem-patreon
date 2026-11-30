@@ -1,0 +1,57 @@
+{
+ "_id": "pyn2rjpgIaELxs9M",
+ "name": "The Wisecracking Headband",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/chapeu.svg",
+ "folder": "0VZHbE27XDuMpeC1",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Chapéus e Elmos</p><p>@SkillCheck[intimidate]{Teste de Intimidação}: uma vez por sessão, num 9+, insulte um alvo para causar [[/r 1d8]] de Pavor ou impor Desvantagem na próxima ação dele.</p><blockquote class=\"eem-im-historia\"><p><em>Uma língua afiada corta mais fundo que aço. Esta faixa de seda verde, com uma placa de metal gravada com o rosto de um quortle rindo, já “queimou” tanto um dragão que ele chorou lágrimas de fogo por uma semana.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "The Wisecracking Headband",
+   "magico": true,
+   "im": {
+    "n": 158,
+    "tipo": "Headwear",
+    "dx": 10,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao",
+    "teste": "intimidate",
+    "alvo_min": 9,
+    "rolar": [
+     {
+      "rotulo": "Pavor",
+      "formula": "1d8",
+      "tipo": "pavor"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 158,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!pyn2rjpgIaELxs9M"
+}

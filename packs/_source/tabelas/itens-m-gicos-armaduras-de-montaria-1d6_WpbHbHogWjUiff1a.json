@@ -1,0 +1,125 @@
+{
+ "_id": "WpbHbHogWjUiff1a",
+ "name": "Itens Mágicos: Armaduras de Montaria (1d6)",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "eZ89AIH8Ed15FuL1",
+   "type": "document",
+   "name": "Brilliant Chanfron of Thalatos",
+   "img": "modules/eem-patreon/assets/icones/ferradura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.2rLUXps1wUSI7JlS",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!WpbHbHogWjUiff1a.eZ89AIH8Ed15FuL1"
+  },
+  {
+   "_id": "vZjyuiD2OlRgcHyI",
+   "type": "document",
+   "name": "Horseshoes of the Flame",
+   "img": "modules/eem-patreon/assets/icones/ferradura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Mknrhv7e9xfLBTEi",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!WpbHbHogWjUiff1a.vZjyuiD2OlRgcHyI"
+  },
+  {
+   "_id": "IYquf4zdyMeM25gt",
+   "type": "document",
+   "name": "Light-Heart Barding",
+   "img": "modules/eem-patreon/assets/icones/ferradura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.d2k7b4uvwPHRPPEM",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!WpbHbHogWjUiff1a.IYquf4zdyMeM25gt"
+  },
+  {
+   "_id": "W4n27gqru4O5g5V0",
+   "type": "document",
+   "name": "Poitrel of the Juggernaut",
+   "img": "modules/eem-patreon/assets/icones/ferradura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.QuclabItQcNS4cbq",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!WpbHbHogWjUiff1a.W4n27gqru4O5g5V0"
+  },
+  {
+   "_id": "FGU6UZIJyWwj3Swp",
+   "type": "document",
+   "name": "Barding of the Ember",
+   "img": "modules/eem-patreon/assets/icones/ferradura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.MW2iMz5zwPjmdocv",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!WpbHbHogWjUiff1a.FGU6UZIJyWwj3Swp"
+  },
+  {
+   "_id": "BdvWgnPqYEKkasL5",
+   "type": "document",
+   "name": "Barding of the Messenger",
+   "img": "modules/eem-patreon/assets/icones/ferradura.svg",
+   "description": "",
+   "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.QJu9tjJBJZRx5bno",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!WpbHbHogWjUiff1a.BdvWgnPqYEKkasL5"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "NbkiDKvSXwRE3e1J",
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!WpbHbHogWjUiff1a"
+}

@@ -1,0 +1,45 @@
+{
+ "_id": "9wbjo7LYXur89vsi",
+ "name": "Aromatic Arrows",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/arco.svg",
+ "folder": "rfRYxJsf0dwuW3WB",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armas à Distância</p><p>Dado de Uso [[/r 1d20]]. Escolha um cheiro para uma flecha e, quando ela acertar um alvo, o aroma se espalha até distância Longa.</p><blockquote class=\"eem-im-historia\"><p><em>Criadas por uma bruxa chamada Harli Hangtooth, as flechas eram um jeito esperto de atrair caça grande para fora da densa e perigosa Floresta Grimly.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "d20",
+  "traitType": "ranged",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Aromatic Arrows",
+   "magico": true,
+   "im": {
+    "n": 247,
+    "tipo": "Ranged Weapons",
+    "dx": 1,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 247,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!9wbjo7LYXur89vsi"
+}

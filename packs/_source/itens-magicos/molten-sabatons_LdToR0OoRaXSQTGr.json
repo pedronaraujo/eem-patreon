@@ -1,0 +1,48 @@
+{
+ "_id": "LdToR0OoRaXSQTGr",
+ "name": "Molten Sabatons",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/bota.svg",
+ "folder": "Bb8EKPjlg7sguj0i",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Calçados</p><p>+1 de Bloqueio. Uma vez por sessão, pode perfurar e esfarelar rocha com um único chute.</p><blockquote class=\"eem-im-historia\"><p><em>Feitas de metal de magma, guerreiros dweorgs as usaram na Guerra Invisível para causar avalanches subterrâneas.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Molten Sabatons",
+   "magico": true,
+   "im": {
+    "n": 129,
+    "tipo": "Footwear",
+    "dx": 5,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 129,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!LdToR0OoRaXSQTGr"
+}

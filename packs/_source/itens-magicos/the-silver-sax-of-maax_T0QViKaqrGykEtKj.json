@@ -1,0 +1,49 @@
+{
+ "_id": "T0QViKaqrGykEtKj",
+ "name": "The Silver Sax of Maax",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/moedas.svg",
+ "folder": "hmDL2fs7tOj42Pkp",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Instrumentos Musicais</p><p>@SkillCheck[charm]{Teste de Charme}: uma vez por sessão, fora de Conflito, conquiste um Capanga ou Bruto com uma balada de saxofone sensual.</p><blockquote class=\"eem-im-historia\"><p><em>Um bardo de Epoli viajou ao norte para levar seu saxofone suave e sedoso a Felmog. No caminho conquistou o coração de muita gente, inclusive da Dama de Maax, que largou o título para virar tiete.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "tool",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "The Silver Sax of Maax",
+   "magico": true,
+   "im": {
+    "n": 208,
+    "tipo": "Musical Instruments",
+    "dx": 2,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao",
+    "teste": "charm"
+   }
+  }
+ },
+ "sort": 208,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!T0QViKaqrGykEtKj"
+}

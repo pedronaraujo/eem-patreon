@@ -1,0 +1,45 @@
+{
+ "_id": "hB1jvaE1K8UwPiya",
+ "name": "Dr. Farthingtin's Balloon Bauble",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/balao.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>Um pequeno enfeite que vira um balão de ar quente, e volta a ser enfeite, sempre que o dono diz as palavras de comando: \"Bauble Bauble Balloon!\"</p><blockquote class=\"eem-im-historia\"><p><em>O grande Dr. Farthingtin era tão mágico quanto inventor. Este microaparelho notável parece um enfeite de pendurar numa lareira de Hearthlight, mas se expande numa máquina voadora espaçosa, com um balão do tamanho de um celeiro.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Dr. Farthingtin's Balloon Bauble",
+   "magico": true,
+   "im": {
+    "n": 342,
+    "tipo": "Trinkets",
+    "dx": 22,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 342,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!hB1jvaE1K8UwPiya"
+}

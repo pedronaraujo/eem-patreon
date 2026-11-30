@@ -1,0 +1,45 @@
+{
+ "_id": "kfn5gzIzl6PNOjE9",
+ "name": "Unicorn Tchotchke",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/unicornio.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>+1 em Caça ao Tesouro. Mas o povo das fadas antipatiza com quem o carrega.</p><blockquote class=\"eem-im-historia\"><p><em>Um amuleto entalhado por goblins gananciosos do chifre reluzente de um unicórnio.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Unicorn Tchotchke",
+   "magico": true,
+   "im": {
+    "n": 379,
+    "tipo": "Trinkets",
+    "dx": 59,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 379,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!kfn5gzIzl6PNOjE9"
+}

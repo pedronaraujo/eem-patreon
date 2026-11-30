@@ -1,0 +1,45 @@
+{
+ "_id": "8zhPHuO3to5JttQj",
+ "name": "Top Hat of the Pirate King",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/coroa.svg",
+ "folder": "0VZHbE27XDuMpeC1",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Chapéus e Elmos</p><p>Atrai um PNJ seguidor SUBALTERNO, como no Benefício do Masmorreiro.</p><blockquote class=\"eem-im-historia\"><p><em>Quanto maior o chapéu, melhor o pirata, como dizem. Esta cartola pomposa e espalhafatosa já atraiu muito patife para a causa de um pirata carismático, o Rei Huely Spitfork, o Boggart da Baía Sangrenta.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Top Hat of the Pirate King",
+   "magico": true,
+   "im": {
+    "n": 167,
+    "tipo": "Headwear",
+    "dx": 19,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 167,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!8zhPHuO3to5JttQj"
+}

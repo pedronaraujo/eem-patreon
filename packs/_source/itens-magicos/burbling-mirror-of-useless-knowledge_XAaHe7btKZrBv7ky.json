@@ -1,0 +1,49 @@
+{
+ "_id": "XAaHe7btKZrBv7ky",
+ "name": "Burbling Mirror of Useless Knowledge",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/livro.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas</p><p>@SkillCheck[lore]{Teste de Conhecimento}: uma vez por sessão, pode criar uma curiosidade inútil.</p><blockquote class=\"eem-im-historia\"><p><em>A entidade que mora no reflexo deste espelho sabe muito sobre nada. Com que propósito? Ninguém sabe dizer. Mas há algo a se dizer sobre magos vingativos com senso de humor.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Burbling Mirror of Useless Knowledge",
+   "magico": true,
+   "im": {
+    "n": 374,
+    "tipo": "Trinkets",
+    "dx": 54,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "sessao",
+    "teste": "lore"
+   }
+  }
+ },
+ "sort": 374,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!XAaHe7btKZrBv7ky"
+}

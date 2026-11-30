@@ -1,0 +1,45 @@
+{
+ "_id": "HJUjRrcLrIUeJi1k",
+ "name": "Jumping Blood",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/bota.svg",
+ "folder": "eyB4VNMRcMq2iEe2",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Alquímicos</p><p>Uma gota deste sangue num objeto inanimado faz com que ele consiga pular até 6 metros de altura sob o comando de quem usa. Dado de Uso [[/r 1d6]].</p><blockquote class=\"eem-im-historia\"><p><em>Víboras-saltadoras são conhecidas por pular e atacar a presa de longe, e parece que uma bruxa prendeu essa habilidade natural num frasco de sangue.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "d6",
+  "traitType": "alchemical",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Jumping Blood",
+   "magico": true,
+   "im": {
+    "n": 17,
+    "tipo": "Alchemicals",
+    "dx": 17,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 17,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!HJUjRrcLrIUeJi1k"
+}

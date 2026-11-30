@@ -1,0 +1,45 @@
+{
+ "_id": "y4OrR8wA5PVAJZjI",
+ "name": "Elixir of Cloud Running",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/pocao.svg",
+ "folder": "eyB4VNMRcMq2iEe2",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Alquímicos</p><p>Quem bebe pode pular e correr sobre nuvens, névoa, neblina ou qualquer outro vapor como se fosse chão firme.</p><blockquote class=\"eem-im-historia\"><p><em>Atribuído à Bruxa-Corcunda de Ix, este elixir foi usado por um Cavaleiro Felmog chamado Lothar para ajudá-lo a domar um dragonete infame.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 0,
+  "usage": "",
+  "traitType": "alchemical",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Elixir of Cloud Running",
+   "magico": true,
+   "im": {
+    "n": 8,
+    "tipo": "Alchemicals",
+    "dx": 8,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 8,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!y4OrR8wA5PVAJZjI"
+}

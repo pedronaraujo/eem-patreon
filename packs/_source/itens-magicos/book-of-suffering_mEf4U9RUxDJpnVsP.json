@@ -1,0 +1,54 @@
+{
+ "_id": "mEf4U9RUxDJpnVsP",
+ "name": "Book of Suffering",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/livro.svg",
+ "folder": "gMChmxU51SH5dPkw",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Bugigangas · <strong>Amaldiçoado</strong></p><p>Quem lê as páginas deste livro sofre na hora [[/r 1d12]] de Pavor e um revés na sua Missão Pessoal (chances contra, um novo acontecimento ruim etc.). Concede +2 de Pavor.</p><blockquote class=\"eem-im-historia\"><p><em>Nem todo livro mágico traz maravilhas. Alguns são coisas vingativas, odiosas e punitivas, escritas por autores que só querem passar a própria angústia para os outros.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "trinket",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Book of Suffering",
+   "magico": true,
+   "im": {
+    "n": 330,
+    "tipo": "Trinkets",
+    "dx": 10,
+    "amaldicoado": true
+   },
+   "auto": {
+    "rolar": [
+     {
+      "rotulo": "Pavor",
+      "formula": "1d12",
+      "tipo": "pavor"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 330,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!mEf4U9RUxDJpnVsP"
+}

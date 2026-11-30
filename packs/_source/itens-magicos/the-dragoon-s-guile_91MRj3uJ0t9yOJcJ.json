@@ -1,0 +1,48 @@
+{
+ "_id": "91MRj3uJ0t9yOJcJ",
+ "name": "The Dragoon's Guile",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/chapeu.svg",
+ "folder": "0VZHbE27XDuMpeC1",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Chapéus e Elmos</p><p>Concede +1 em Trapaça. Uma vez por Combate, num resultado de Ataque 5, acerte com um Contra-ataque em vez disso.</p><blockquote class=\"eem-im-historia\"><p><em>Este grande elmo verde com chifres esconde os olhos de quem usa. Um bom dragão sabe que para cada grama de garra é preciso dois gramas de astúcia.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "clothing",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "The Dragoon's Guile",
+   "magico": true,
+   "im": {
+    "n": 160,
+    "tipo": "Headwear",
+    "dx": 12,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "combate"
+   }
+  }
+ },
+ "sort": 160,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!91MRj3uJ0t9yOJcJ"
+}

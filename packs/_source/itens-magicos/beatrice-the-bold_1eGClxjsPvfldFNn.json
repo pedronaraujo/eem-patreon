@@ -1,0 +1,48 @@
+{
+ "_id": "1eGClxjsPvfldFNn",
+ "name": "Beatrice the Bold",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/espada.svg",
+ "folder": "W37Zq3jKnBUlAdHs",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Armas Cortantes</p><p>Uma espada consciente com a personalidade de uma princesa guerreira confiante. Concede +1 em Ataque e a Proficiência História da Guerra. Uma vez por Combate, insulte um Adversário, impondo -1 de Pavor até o fim do Conflito.</p><blockquote class=\"eem-im-historia\"><p><em>Passada de dono em dono desde a época dos Reinos Médios, esta elegante espada bastarda com guarda de asas douradas já viu de tudo.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 2,
+  "usage": "",
+  "traitType": "bladed",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Beatrice the Bold",
+   "magico": true,
+   "im": {
+    "n": 33,
+    "tipo": "Bladed Weapons",
+    "dx": 1,
+    "amaldicoado": false
+   },
+   "auto": {
+    "uso": "combate"
+   }
+  }
+ },
+ "sort": 33,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!1eGClxjsPvfldFNn"
+}

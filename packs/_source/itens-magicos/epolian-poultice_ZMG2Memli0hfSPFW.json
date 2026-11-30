@@ -1,0 +1,45 @@
+{
+ "_id": "ZMG2Memli0hfSPFW",
+ "name": "Epolian Poultice",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/bandagem.svg",
+ "folder": "eyB4VNMRcMq2iEe2",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Alquímicos</p><p>Cura todos os FERIMENTOS, VENENOS e Lesões Duradouras. Dado de Uso [[/r 1d6]].</p><blockquote class=\"eem-im-historia\"><p><em>As artes medicinais de Epoli estão entre as muitas maravilhas esquecidas da história, mas em lugares secretos algumas ainda restam.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "d6",
+  "traitType": "alchemical",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Epolian Poultice",
+   "magico": true,
+   "im": {
+    "n": 10,
+    "tipo": "Alchemicals",
+    "dx": 10,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 10,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!ZMG2Memli0hfSPFW"
+}

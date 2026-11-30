@@ -1,0 +1,45 @@
+{
+ "_id": "6RUrMFgi854LzTpS",
+ "name": "Parachute Pot",
+ "type": "gear",
+ "img": "modules/eem-patreon/assets/icones/asas.svg",
+ "folder": "Ijpt343D0DmoeZT2",
+ "system": {
+  "description": "<p class=\"eem-im-meta\"><strong>Item Mágico</strong> · Ferramentas</p><p>Segure de cabeça para baixo sobre a cabeça ao cair para flutuar até um lugar seguro.</p><blockquote class=\"eem-im-historia\"><p><em>Os cozinheiros militares gnomos na Guerra de Hetch iam no fim da coluna de marcha e muitas vezes sofriam ataques de pedregulhos de ettins, que os mandavam despencando montanha abaixo. O chef gourmet E. Minty Shudswurth criou este modelo para a Brigada Arco-Íris.</em></p></blockquote>",
+  "collapsed": true,
+  "slots": 1,
+  "usage": "",
+  "traitType": "tool",
+  "worn": false,
+  "cost": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "nome_en": "Parachute Pot",
+   "magico": true,
+   "im": {
+    "n": 319,
+    "tipo": "Tools",
+    "dx": 39,
+    "amaldicoado": false
+   }
+  }
+ },
+ "sort": 319,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!6RUrMFgi854LzTpS"
+}

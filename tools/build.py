@@ -894,6 +894,7 @@ def build_diarios_md(P_jr, P_tab, criacao):
         {'acao': 'gerarCovil', 'nome': 'Gerar Covil', 'icone': 'fa-dungeon'},
         {'acao': 'pungeonSala', 'nome': 'Pungeon: Nova Sala', 'icone': 'fa-door-open'},
         {'acao': 'pungeonChave', 'nome': 'Pungeon: Chaves', 'icone': 'fa-key'},
+        {'acao': 'itensMagicos', 'nome': 'Sortear Item Mágico', 'icone': 'fa-gem'},
     ] + [{'acao': 'abrirDiario', 'nome': d['nome'], 'icone': 'fa-book-open', 'uuid': d['uuid']}
          for d in criacao['diarios'] if d['nome'] in ('Pungeon Quest', 'Gerador de Covis')]
 
@@ -936,9 +937,118 @@ def build_macros(P_mac):
                    '_stats': STATS, '_key': f'!macros!{mid}'})
 
 
+# ------------------------------------------------------------ itens mágicos
+CAT_IM = {  # tipo do compendium -> (rótulo PT, traitType do sistema, ícone padrão)
+    'Alchemicals': ('Alquímicos', 'alchemical', 'pocao'),
+    'Belts': ('Cintos', 'clothing', 'roupa'),
+    'Bladed Weapons': ('Armas Cortantes', 'bladed', 'espada'),
+    'Blunt Weapons': ('Armas de Impacto', 'blunt', 'martelo_guerra'),
+    'Chest Armor': ('Armaduras de Peito', 'armorMedium', 'armadura'),
+    'Cloaks & Capes': ('Capas e Mantos', 'clothing', 'capa'),
+    'Containers': ('Recipientes', 'containerMedium', 'saco'),
+    'Flexible Weapons': ('Armas Flexíveis', 'flexible', 'chicote'),
+    'Food & Drink': ('Comidas e Bebidas', 'consumable', 'comida'),
+    'Footwear': ('Calçados', 'clothing', 'bota'),
+    'Gloves': ('Luvas', 'clothing', 'punho'),
+    'Headwear': ('Chapéus e Elmos', 'clothing', 'chapeu'),
+    'Jewelry': ('Joias', 'trinket', 'joia'),
+    'Legwear': ('Calças e Perneiras', 'clothing', 'roupa'),
+    'Mount Armor': ('Armaduras de Montaria', 'armorMount', 'ferradura'),
+    'Musical Instruments': ('Instrumentos Musicais', 'tool', 'alaude'),
+    'Pets & Personalities': ('Mascotes e Personalidades', 'trinket', 'pata'),
+    'Polearms': ('Armas de Haste', 'polearm', 'lanca'),
+    'Ranged Weapons': ('Armas à Distância', 'ranged', 'arco'),
+    'Robes & Shirts': ('Túnicas e Camisas', 'clothing', 'roupa'),
+    'Shields': ('Escudos', 'armorMediumShield', 'escudo'),
+    'Tools': ('Ferramentas', 'tool', 'chave_inglesa'),
+    'Trinkets': ('Bugigangas', 'trinket', 'objeto_estranho'),
+}
+GRUPO_ARMA = {k: True for k in ('Bladed Weapons', 'Blunt Weapons', 'Flexible Weapons', 'Polearms', 'Ranged Weapons',
+                                'Chest Armor', 'Shields', 'Mount Armor')}
+ICONES_EQUIP = {'espada', 'espadas_cruzadas', 'machado', 'martelo', 'martelo_guerra', 'lanca', 'arco', 'estilingue', 'bacamarte',
+                'chicote', 'corda', 'corrente_quebrada', 'adaga_costas', 'cajado', 'escudo', 'escudo_brasao', 'escudo_espada',
+                'armadura', 'elmo', 'ferradura', 'rede', 'gancho', 'picareta', 'carapaca', 'alvo'}
+ARMADURA_IM = {'Chest Armor (Heavy)': ('armorHeavy', 'Pesada'), 'Chest Armor (Medium)': ('armorMedium', 'Média'),
+               'Chest Armor (Light)': ('armorLight', 'Leve')}
+
+
+def build_itens_magicos(P_im, P_tab, criacao):
+    """Magic Item Compendium: 400 itens (gear), a tabela 1d400 e uma tabela por tipo (1dN)."""
+    itens = json.loads((DADOS / 'itens-magicos.json').read_text(encoding='utf-8'))
+    raiz_t = P_tab.add(folder('tabelas', 'itens-magicos', 'Itens Mágicos', 'RollTable', sort=5))
+    pastas, por_tipo, cliente = {}, {}, []
+    ordem = sorted(CAT_IM, key=lambda k: CAT_IM[k][0])
+    for i, k in enumerate(ordem):
+        pastas[k] = P_im.add(folder('itens-magicos', k, CAT_IM[k][0], 'Item', sort=i))
+    for o in itens:
+        k = o['tipo']
+        rot, trait, ic = CAT_IM[k]
+        sub = o.get('subtipo')
+        if sub in ARMADURA_IM:
+            trait = ARMADURA_IM[sub][0]
+        prop = o['propriedades']
+        if k == 'Shields':
+            m = re.match(r'Escudo (pequeno|médio|grande)', prop, re.I)
+            trait = {'pequeno': 'armorSmallShield', 'grande': 'armorLargeShield'}.get(m.group(1).lower() if m else '', trait)
+        if prop.startswith('Armadura de Peças'):
+            trait = 'armorPiecemeal'
+        m = re.search(r'Dado de Uso 1?(d\d+)', prop)
+        usage = m.group(1) if m and m.group(1) in ('d6', 'd8', 'd10', 'd12', 'd20') else ''
+        esp = o['espacos']
+        esp = '' if esp == '-' else (int(esp) if esp.isdigit() else esp)
+        tipo_txt = rot + (f' ({ARMADURA_IM[sub][1]})' if sub in ARMADURA_IM else '')
+        meta = (f'<p class="eem-im-meta"><strong>Item Mágico</strong> · {tipo_txt}'
+                + (' · <strong>Amaldiçoado</strong>' if o['amaldicoado'] else '') + '</p>')
+        desc = meta + cond_links(para(prop)) + f'<blockquote class="eem-im-historia"><p><em>{html.escape(o["historia"])}</em></p></blockquote>'
+        mi, src = motivo_icone([o['nome']], '')
+        if src != 'nome' or (GRUPO_ARMA.get(k) and mi not in ICONES_EQUIP):
+            mi = ic
+        img = f'modules/{MOD}/assets/icones/{mi}.svg'
+        auto = inferir(prop) or None
+        flags = {'nome_en': o['nome'], 'magico': True, 'im': {'n': o['n'], 'tipo': k, 'dx': o['dx'], 'amaldicoado': o['amaldicoado']}}
+        doc = P_im.add(make_item('itens-magicos', f'im/{o["n"]}', 'gear', o['nome'], desc,
+                                 {'slots': esp, 'usage': usage, 'traitType': trait, 'worn': False, 'cost': ''},
+                                 pastas[k]['_id'], flags, auto, img=img, sort=o['n']))
+        u = uuid('itens-magicos', 'Item', doc['_id'])
+        por_tipo.setdefault(k, []).append((o, doc, u))
+        cliente.append({'n': o['n'], 'dx': o['dx'], 'tipo': k, 'sub': ARMADURA_IM.get(sub, (None, None))[1],
+                        'nome': o['nome'], 'uuid': u, 'img': img, 'espacos': o['espacos'], 'uso': usage,
+                        'amaldicoado': o['amaldicoado'], 'prop': prop, 'historia': o['historia']})
+
+    def tabela(key, nome, linhas, formula, desc, sort):
+        tid = gid('tabelas', key)
+        res = []
+        for o, doc, u in linhas:
+            faixa = o['n'] if key == 'im/todos' else o['dx']
+            rid = gid('tabelas', key, 'r', o['n'])
+            res.append({'_id': rid, 'type': 'document', 'name': doc['name'], 'img': doc['img'], 'description': '',
+                        'documentUuid': u, 'weight': 1, 'range': [faixa, faixa], 'drawn': False, 'flags': {},
+                        '_key': f'!tables.results!{tid}.{rid}'})
+        return P_tab.add({'_id': tid, 'name': nome, 'img': 'icons/svg/d20-grey.svg', 'description': para(desc),
+                          'results': res, 'formula': formula, 'replacement': True, 'displayRoll': True,
+                          'folder': raiz_t['_id'], 'sort': sort, 'ownership': {'default': 0}, 'flags': {},
+                          '_stats': STATS, '_key': f'!tables!{tid}'})
+    todos = [x for k in CAT_IM for x in por_tipo[k]]
+    todos.sort(key=lambda x: x[0]['n'])
+    t = tabela('im/todos', 'Itens Mágicos (1d400)', todos, '1d400',
+               'Para rolar 1d400, role 1d4 (1: 1–100, 2: 101–200, 3: 201–300, 4: 301–400) e depois 1d100. '
+               'Para um item de um tipo específico, use a tabela do tipo.', 0)
+    cats = {}
+    for i, k in enumerate(ordem):
+        n = len(por_tipo[k])
+        tb = tabela(f'im/{k}', f'Itens Mágicos: {CAT_IM[k][0]} (1d{n})', por_tipo[k], f'1d{n}', '', i + 1)
+        cats[k] = {'nome': CAT_IM[k][0], 'dado': n, 'tabela': uuid('tabelas', 'RollTable', tb['_id']),
+                   'icone': f'modules/{MOD}/assets/icones/{CAT_IM[k][2]}.svg'}
+    criacao['tabelas']['itens-magicos'] = uuid('tabelas', 'RollTable', t['_id'])
+    criacao['itens_magicos'] = {'tabela': criacao['tabelas']['itens-magicos'], 'categorias': cats}
+    (ROOT / 'data').mkdir(exist_ok=True)
+    (ROOT / 'data' / 'itens-magicos.json').write_text(json.dumps({'categorias': cats, 'itens': cliente}, ensure_ascii=False,
+                                                                  separators=(',', ':')), encoding='utf-8')
+
+
 def dev_bundle(packs):
     out = {}
-    for name in ('classes', 'povos', 'profissoes'):
+    for name in ('classes', 'povos', 'profissoes', 'itens-magicos'):
         for d in packs[name].docs:
             if 'type' in d and d.get('system') is not None and d['_key'].startswith('!items!'):
                 x = {k: v for k, v in d.items() if k not in ('_key', 'folder', 'sort', 'ownership')}
@@ -949,10 +1059,11 @@ def dev_bundle(packs):
 
 def main():
     criacao = {'classes': [], 'povos': [], 'terras': [], 'profissoes': [], 'tabelas': {}}
-    P = {n: Pack(n) for n in ('classes', 'povos', 'profissoes', 'tabelas', 'diarios', 'macros', 'adversarios', 'cenas')}
+    P = {n: Pack(n) for n in ('classes', 'povos', 'profissoes', 'tabelas', 'diarios', 'macros', 'adversarios', 'cenas', 'itens-magicos')}
     load(DADOS / 'terras-natais-basico.yaml')  # preenche TERRA_PT antes dos povos
     build_macros(P['macros'])
     build_tabelas(P['tabelas'], criacao)
+    build_itens_magicos(P['itens-magicos'], P['tabelas'], criacao)
     build_classes(P['classes'], P['tabelas'], P['diarios'], criacao)
     build_povos(P['povos'], P['diarios'], criacao)
     P['diarios'].add(build_terras(P['diarios'], criacao))
