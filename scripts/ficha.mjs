@@ -261,8 +261,9 @@ let registrada = null
 /** Registra a ficha ilustrada como opção de ficha para personagens (não vira padrão sozinha). */
 export function registrarFicha() {
   if (registrada) return registrada
-  const Base = CONFIG.Actor.sheetClasses?.player?.['land-of-eem-rpg.LandOfEemPlayerSheetV2']?.cls
-  if (!Base) { console.warn(`${ID} | ficha do sistema não encontrada; ficha ilustrada não registrada.`); return null }
+  const lista = CONFIG.Actor.sheetClasses?.player ?? {}
+  const Base = lista['land-of-eem-rpg.LandOfEemPlayerSheetV2']?.cls ?? Object.values(lista).find((e) => e?.cls?.name === 'LandOfEemPlayerSheetV2')?.cls
+  if (!Base) return null // na v14 as fichas registradas no init só entram em CONFIG depois; tentamos de novo no setup/ready
   registrada = criarClasse(Base)
   foundry.applications.apps.DocumentSheetConfig.registerSheet(Actor, ID, registrada, {
     types: ['player'], makeDefault: false, label: 'Ficha ilustrada (Eem)',
