@@ -1,4 +1,4 @@
-"""Liga todos os itens (deste módulo e do sistema) a um ícone e grava data/icones.json."""
+"""Liga todos os itens (deste módulo e do sistema) a um ícone e grava o mapa em ../eem-ficha-personalizada/data/icones.json."""
 import json, glob, os, sys, collections
 AQUI = os.path.dirname(os.path.abspath(__file__)); RAIZ = os.path.dirname(os.path.dirname(AQUI)); HOME = os.path.dirname(RAIZ)
 sys.path.insert(0, AQUI)
@@ -68,7 +68,9 @@ if __name__ == '__main__':
         m, onde = motivo([n], t)
         est[('bestiario', onde or 'padrao')] += 1
         mapa.setdefault(chave(n), m or 'pata')
-    json.dump(dict(sorted(mapa.items())), open(os.path.join(RAIZ, 'data/icones.json'), 'w'), ensure_ascii=False, indent=0)
+    # O mapa nome -> ícone é usado pela ficha ilustrada, que mora no módulo eem-ficha-personalizada (repositório vizinho).
+    destino = os.path.join(RAIZ, '..', 'eem-ficha-personalizada', 'data', 'icones.json')
+    json.dump(dict(sorted(mapa.items())), open(destino, 'w'), ensure_ascii=False, indent=0)
     print(est); print('motivos usados', len(uso), 'de', len(gerar.M)); print('nunca usados', [m for m in gerar.M if m not in uso])
     open('/tmp/claude-0/-home-user/b71de18b-b531-5709-86ee-9552fa5c841d/scratchpad/sem_icone.txt', 'w').write('\n'.join(sem))
     print('mais usados', uso.most_common(15))

@@ -4,8 +4,6 @@ import { usarItem, aoClicarBotao, autoDe, usosRestantes, LIMITE, ROTULO_USO, zer
 import { CriacaoPersonagem } from './criacao.mjs'
 import { SubirNivel, classeDoAtor } from './nivel.mjs'
 import { PainelMestre, novaSessao, rolarRunas } from './mestre.mjs'
-import { registrarFicha, CLASSE_FICHA } from './ficha.mjs'
-import { registrarFichaAdversario } from './ficha-adversario.mjs'
 import { gerarCovil, pungeonSala, pungeonChave, registrarConfigGeradores } from './geradores.mjs'
 import { abrirItensMagicos, sortearItemMagico, itemMagicoNoChat, darItemMagico } from './itens-magicos.mjs'
 
@@ -32,8 +30,12 @@ const api = {
   /** Personagem sem classe está no nível 0: subir de nível abre a criação; depois, o Subir de Nível normal. */
   subirNivel: (actor) => (classeDoAtor(actor) ? new SubirNivel({ actor }) : new CriacaoPersonagem({ actor })).render(true),
   abrirPainelMestre: () => new PainelMestre().render(true),
-  registrarFicha,
-  registrarFichaAdversario,
+  // Usados pela ficha ilustrada (módulo eem-ficha-personalizada)
+  autoDe,
+  usosRestantes,
+  LIMITE,
+  ROTULO_USO,
+  classeDoAtor: (actor) => (api.dados ? classeDoAtor(actor) : null),
   _hooks: hooks,
 }
 
@@ -42,7 +44,6 @@ async function carregarDados() {
   let txt = await r.text()
   if (estado.dev) txt = txt.replaceAll(`modules/${ID}/assets`, `${estado.base}/assets`)
   api.dados = JSON.parse(txt)
-  try { api.icones = await (await fetch(`${estado.base}/data/icones.json`)).json() } catch (err) { api.icones = {}; console.warn(ID, err) }
 }
 
 estado.api = api
@@ -60,19 +61,9 @@ Hooks.once('init', () => {
   })
   registrarConfigGeradores()
   patchAtor()
-  registrarFicha()
-  registrarFichaAdversario()
 })
 
-// A v14 só preenche CONFIG.Actor.sheetClasses depois do init: a ficha ilustrada é registrada quando a do sistema aparece.
-function registrarFichas(ultimaTentativa = false) {
-  const ok = [registrarFicha(), registrarFichaAdversario()]
-  if (ultimaTentativa && ok.some((x) => !x)) console.warn(`${ID} | ficha do sistema não encontrada; ficha ilustrada não registrada.`)
-}
-Hooks.once('setup', () => registrarFichas())
-
 Hooks.once('ready', async () => {
-  registrarFichas(true)
   await carregarDados()
   registrarSocket()
   registrarHooks()
@@ -175,7 +166,7 @@ function decorarFicha(app, element) {
   const root = element instanceof HTMLElement ? element : element[0]
   if (!root || !actor?.isOwner) return
   // Cabeçalho: Criação e Subir de Nível
-  const ilustrada = root.classList.contains(CLASSE_FICHA)
+  const ilustrada = root.classList.contains('eem-ilustrada') // ficha do módulo eem-ficha-personalizada
   const header = root.querySelector('.window-header')
   if (header && !ilustrada && !header.querySelector('.eem-hdr')) {
     const mk = (icone, titulo, fn) => {
@@ -229,14 +220,12 @@ export async function devBoot(base) {
   estado.dev = true
   if (game.modules.get(ID)) game.modules.get(ID).api = api
   try { registrarConfigGeradores() } catch (err) { console.warn(ID, err) }
-  try { registrarFicha() } catch (err) { console.warn(ID, err) }
-  try { registrarFichaAdversario() } catch (err) { console.warn(ID, err) }
   patchAtor()
   for (const n of TEMPLATES) {
     const txt = await (await fetch(`${base}/templates/${n}`)).text()
     Handlebars.registerPartial(tpl(n), Handlebars.compile(txt))
   }
-  for (const css of ['eem-patreon', 'ficha']) {
+  for (const css of ['eem-patreon']) {
     if (document.querySelector(`#eem-patreon-css-${css}`)) continue
     const l = document.createElement('link'); l.id = `eem-patreon-css-${css}`; l.rel = 'stylesheet'; l.href = `${base}/styles/${css}.css`
     document.head.append(l)
