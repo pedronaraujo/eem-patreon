@@ -52,7 +52,7 @@
   pericias: {bonus: [nimbleness, perception, vitality], penalidade: [charm, trickery, mettle]}
   terras_natais: [Grimly Wood, As Colinas Pingantes, O Lamaçal]
   beneficios:
-    - {id: double-strike, nome: Double Strike, tipo: Ancestral, texto: Uma vez por Combate, o PJ pode atacar duas vezes numa rodada., auto: {uso: combate}}
+    - {id: double-strike, nome: Double Strike, tipo: Ancestral, texto: "Uma vez por Combate, o PJ pode atacar duas vezes numa rodada.", auto: {uso: combate}}
     - {id: drowsy-dust, nome: Drowsy Dust, tipo: Ancestral, texto: "Teste de Vitalidade: Uma vez por sessão, fora de Conflito, faça um Capanga dormir Inconsciente.", auto: {uso: sessao, teste: vitality, condicao_alvo: {6: unconscious, 9: unconscious, 12: unconscious}}}
     - {id: wing-cloak, nome: Wing Cloak, tipo: Ancestral, texto: "Uma vez por sessão, ganhe +1 num Teste de Furtividade, ou –1 de Defesa por uma rodada.", auto: {uso: sessao, efeito_proprio: {rotulo: "–1 Defesa (1 rodada)", changes: [{key: system.defense, type: add, value: -1}], duracao: {rounds: 1}}}}
   peculiaridades:
@@ -72,7 +72,7 @@
   pericias: {bonus: [nimbleness, intimidate, wilderness], penalidade: [charm, might, lore]}
   terras_natais: [Grimly Wood]
   beneficios:
-    - {id: beetle-steed, nome: Beetle Steed, tipo: Ancestral, texto: Uma vez por sessão, o PJ pode voar por 5 minutos., auto: {uso: sessao}}
+    - {id: beetle-steed, nome: Beetle Steed, tipo: Ancestral, texto: "Uma vez por sessão, o PJ pode voar por 5 minutos.", auto: {uso: sessao}}
     - {id: dung-architect, nome: Dung Architect, tipo: Ancestral, texto: "Boblins são mestres arquitetos de esterco. Ao acampar numa floresta ou área arborizada, o PJ pode curar 2d6 de Coragem após uma noite de descanso.", auto: {rolar: [{rotulo: Cura no acampamento, formula: 2d6, tipo: cura_propria}]}}
     - {id: mischievous, nome: Mischievous, tipo: Cultural, texto: "Após um Teste de Trapaça 9+, a critério do Mestre, cure 1 de Coragem."}
   peculiaridades:

@@ -8,7 +8,7 @@ const TextEditor = foundry.applications.ux.TextEditor.implementation
 export const LIMITE = { sessao: 1, sessao2: 2, combate: 1, combate2: 2, cada_sessao: 1 }
 export const ROTULO_USO = {
   sessao: 'Uma vez por sessão', sessao2: 'Duas vezes por sessão', combate: 'Uma vez por Combate',
-  combate2: 'Duas vezes por Combate', cada_sessao: 'A cada sessão',
+  combate2: 'Duas vezes por Combate', cada_sessao: 'A cada sessão', inicio_sessao: 'No início da sessão',
 }
 const FAIXAS = [12, 9, 6, 3, 1]
 const RESULTADO = {

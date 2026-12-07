@@ -15,6 +15,8 @@ const PASSOS = [
 ]
 const VALORES_ATRIB = [2, 1, 0, -1]
 const MUNDANO = 'Compendium.land-of-eem-rpg.tables.RollTable.O2keMTCY0OoSvvOb'
+/** Compara nomes de Terras sem diferenciar maiúsculas ("Costa dos Velhacos" = "Costa Dos Velhacos"). */
+const mesmoNome = (a, b) => (a ?? '').trim().toLowerCase() === (b ?? '').trim().toLowerCase()
 const sinal = (v) => (v > 0 ? `+${v}` : v < 0 ? `–${Math.abs(v)}` : '0')
 
 export class CriacaoPersonagem extends HandlebarsApplicationMixin(ApplicationV2) {
@@ -245,8 +247,8 @@ export class CriacaoPersonagem extends HandlebarsApplicationMixin(ApplicationV2)
     }
     if (this.passo === 'terra') {
       const nomes = p?.terras_natais ?? []
-      ctx.terras = this.dados.terras.filter((x) => !nomes.length || nomes.includes(x.nome)).map((x) => ({ ...x, sel: x.id === s.terra }))
-      ctx.outras = this.dados.terras.filter((x) => nomes.length && !nomes.includes(x.nome) && x.id !== 'thalatos').map((x) => ({ ...x, sel: x.id === s.terra }))
+      ctx.terras = this.dados.terras.filter((x) => !nomes.length || nomes.some((n) => mesmoNome(n, x.nome))).map((x) => ({ ...x, sel: x.id === s.terra }))
+      ctx.outras = this.dados.terras.filter((x) => nomes.length && !nomes.some((n) => mesmoNome(n, x.nome)) && x.id !== 'thalatos').map((x) => ({ ...x, sel: x.id === s.terra }))
       if (t) {
         ctx.profs = (t.proficiencias ?? []).map((x) => ({ x, sel: s.profs.includes(x) }))
         ctx.nProfs = this.nProfsTerra()
@@ -425,7 +427,7 @@ export class CriacaoPersonagem extends HandlebarsApplicationMixin(ApplicationV2)
     s.tamanho = p?.tamanho?.length === 1 ? p.tamanho[0] : null
     s.terra = null; s.profs = []
     if (p?.terras_natais?.length === 1) {
-      const t = this.dados.terras.find((x) => x.nome === p.terras_natais[0])
+      const t = this.dados.terras.find((x) => mesmoNome(x.nome, p.terras_natais[0]))
       if (t) s.terra = t.id
     }
   }
@@ -486,6 +488,7 @@ export class CriacaoPersonagem extends HandlebarsApplicationMixin(ApplicationV2)
       'system.qp': { max: est.pm, value: est.pm },
       'system.inventory.max': est.inventario,
       'system.proficiencies': [...new Set([...(actor.system.proficiencies ?? []), ...this.todasProfs()])],
+      'system.deficiencies': [...new Set([...(actor.system.deficiencies ?? []), ...[].concat(p.extra?.deficiencia ?? [])])],
       'system.backstory': [html(s.biografia), ...bio.aliados.map((x) => html(`${x.rotulo}: ${x.valor}`)), ...bio.rivais.map((x) => html(`${x.rotulo}: ${x.valor}`))].join(''),
       'system.ideals': html(s.ideal), 'system.flaws': bio.defeitos.map(html).join(''), 'system.personalQuest': bio.missoes.map(html).join(''),
       'system.relationships': html(s.relacionamento),
@@ -532,6 +535,9 @@ export class CriacaoPersonagem extends HandlebarsApplicationMixin(ApplicationV2)
       }
     }
     if (docs.length) await actor.createEmbeddedDocuments('Item', docs)
+    // Coragem começa cheia já com os bônus e penalidades dos itens (ex.: Pure Heart +1 por Nível, Fragile –3)
+    const max = actor.system.courage?.max
+    if (Number.isFinite(max) && actor.system.courage.value !== max) await actor.update({ 'system.courage.value': max })
     await ChatMessage.create({
       speaker: ChatMessage.getSpeaker({ actor }),
       content: `<div class="eem-cartao"><h3><i class="fas fa-wand-magic-sparkles"></i> ${actor.name} está pronto!</h3><p>${c.nome} · ${p.nome} · ${t.nome}</p>${sorteados.length ? `<p>Itens Mundanos sorteados: ${sorteados.join(', ')}.</p>` : ''}${p.xp_inicial ? `<p>Ganhou ${p.xp_inicial} XP para gastar em Perícias antes de jogar.</p>` : ''}</div>`,
