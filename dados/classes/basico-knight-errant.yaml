@@ -22,6 +22,7 @@ beneficios:
     nome: Peitoral Magnífico
     nome_pt: 'Peitoral Magnífico'
     texto: +1 de Bloqueio e [resistente].
+    auto: {efeitos: [{key: system.block, type: add, value: 1}]}
   - id: estandarte-magn-fico
     nome: Estandarte Magnífico
     nome_pt: 'Estandarte Magnífico'

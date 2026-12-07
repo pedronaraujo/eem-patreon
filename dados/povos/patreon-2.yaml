@@ -104,7 +104,7 @@
     - {id: wizard-wards, nome: Wizard Wards, tipo: Ancestral, texto: "Feitiços lançados contra o PJ sofrem Desvantagem, e o PJ ganha Vantagem para resistir a eles."}
   peculiaridades:
     - {id: luddite, nome: Luddite, tipo: Ancestral, texto: O PJ não consegue usar nem entender sputter-tech.}
-    - {id: amnesia, nome: Amnesia, tipo: Ancestral, texto: O PJ não se lembra do passado com clareza e tem –1 em todos os Testes de Conhecimento e Terras.}
+    - {id: amnesia, nome: Amnesia, tipo: Ancestral, texto: O PJ não se lembra do passado com clareza e tem –1 em todos os Testes de Conhecimento e Terras., auto: {efeitos: [{key: system.skills.lore, type: add, value: -1}, {key: system.skills.realms, type: add, value: -1}]}}
 
 - id: gremlin
   nome: Gremlin

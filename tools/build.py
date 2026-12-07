@@ -206,6 +206,20 @@ def inferir(txt):
     m = re.search(r'tem ([–-]|\+)(\d+) de Coragem', txt)
     if m:
         efs.append({'key': 'system.courage.max', 'type': 'add', 'value': int(m.group(2)) * (-1 if m.group(1) != '+' else 1)})
+    # bônus passivos incondicionais: a frase inteira é só o bônus ("O PJ ganha +1 em Bloqueio.", "Garante +1 de Pavor.")
+    ini = r'(?:^|[.!]\s+)(?:Ganhe|Garante|(?:O PJ )?(?:ganha|tem))\s+'
+    for rx, key in [
+        (r'(?:em|de) Bloqueio', 'system.block'),
+        (r'de Coragem', 'system.courage.max'),
+        (r'de Pavor', 'system.dreadMod'),
+        (r'(?:de|no|em) Ataque', 'system.attack'),
+        (r'em Caça ao Tesouro', 'system.treasureHunting'),
+    ] + [(rf'em {pt}', f'system.skills.{en}') for en, pt in SKILLS.items() if en != 'treasurehunting']:
+        if any(e['key'] == key for e in efs):
+            continue
+        m = re.search(ini + rf'([–-]|\+)(\d+) {rx}\.', txt)
+        if m:
+            efs.append({'key': key, 'type': 'add', 'value': int(m.group(2)) * (-1 if m.group(1) != '+' else 1)})
     if efs:
         a['efeitos'] = efs
     return a
