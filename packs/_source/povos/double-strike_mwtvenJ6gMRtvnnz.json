@@ -5,7 +5,7 @@
  "img": "modules/eem-patreon/assets/icones/espada.svg",
  "folder": "DcoSa30BMPCzB8L1",
  "system": {
-  "description": "<p>Uma vez por Combate</p>",
+  "description": "<p>Uma vez por Combate, o PJ pode atacar duas vezes numa rodada.</p>",
   "collapsed": true,
   "source": "Ancestral"
  },

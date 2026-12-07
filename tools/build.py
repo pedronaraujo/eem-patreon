@@ -160,7 +160,8 @@ USO_RE = [
 ]
 
 
-def inferir(txt):
+def inferir(txt, novo=True):
+    # novo=False mantém só as regras antigas (Itens Mágicos)
     """Gera uma especificação de automação a partir do texto em português."""
     a = {}
     if not txt:
@@ -199,13 +200,31 @@ def inferir(txt):
     m = re.search(r'Profici[êe]ncia em ([A-ZÀ-Ý][\wÀ-ÿ ]+?)(?:[.,;]| e )', txt)
     if m:
         a['proficiencia'] = m.group(1).strip()
+    m = novo and re.search(r'Defici[êe]ncia (?:em|para) ([A-ZÀ-Ý][\wÀ-ÿ ]+?)(?:[.,;]| quando)', txt)
+    if m:
+        a['deficiencia'] = m.group(1).strip()
     efs = []
-    m = re.search(r'([–-]|\+)(\d+) Espaços de Inventário', txt)
+    m = re.search(r'([–-]|\+)(\d+) (?:Espaços de|de) Inventário(?! adicional)' if novo else r'([–-]|\+)(\d+) Espaços de Inventário', txt)
     if m:
         efs.append({'key': 'system.inventory.max', 'type': 'add', 'value': int(m.group(2)) * (-1 if m.group(1) != '+' else 1)})
-    m = re.search(r'tem ([–-]|\+)(\d+) de Coragem', txt)
+    m = re.search(r'(?:tem|ganha) ([–-]|\+)(\d+) de Coragem(?! Temporária)(?! por)' if novo else r'tem ([–-]|\+)(\d+) de Coragem', txt)
     if m:
         efs.append({'key': 'system.courage.max', 'type': 'add', 'value': int(m.group(2)) * (-1 if m.group(1) != '+' else 1)})
+    if novo:
+        # bônus passivos incondicionais: a frase inteira é só o bônus ("O PJ ganha +1 em Bloqueio.", "Garante +1 de Pavor.")
+        ini = r'(?:^|[.!]\s+)(?:Ganhe|Garante|(?:O PJ )?(?:ganha|tem))\s+'
+        for rx, key in [
+            (r'(?:em|de) Bloqueio', 'system.block'),
+            (r'de Coragem', 'system.courage.max'),
+            (r'de Pavor', 'system.dreadMod'),
+            (r'(?:de|no|em) Ataque', 'system.attack'),
+            (r'em Caça ao Tesouro', 'system.treasureHunting'),
+        ] + [(rf'em {pt}', f'system.skills.{en}') for en, pt in SKILLS.items() if en != 'treasurehunting']:
+            if any(e['key'] == key for e in efs):
+                continue
+            m = re.search(ini + rf'([–-]|\+)(\d+) {rx}\.', txt)
+            if m:
+                efs.append({'key': key, 'type': 'add', 'value': int(m.group(2)) * (-1 if m.group(1) != '+' else 1)})
     if efs:
         a['efeitos'] = efs
     return a
@@ -289,6 +308,19 @@ class Pack:
             (out / fn).write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding='utf-8')
 
 
+def criacao_de(d):
+    """Ajustes que a característica faz na Criação de Personagem (Biografia, Defeitos, Proficiências...)."""
+    c = dict(d.get('criacao') or {})
+    txt = d.get('texto') or ''
+    m = re.search(r'Defeito(?::\s*|\s+[“"])(.+?)\.?[”"]?(?:\.|$)', txt)
+    if m and 'defeito' not in c:
+        c['defeito'] = m.group(1).strip().rstrip('.')
+    a = d.get('auto') or {}
+    if a.get('proficiencia_extra') and 'proficiencias_terra_extra' not in c:
+        c['proficiencias_terra_extra'] = a['proficiencia_extra']
+    return c or None
+
+
 def auto_de(d):
     a = d.get('auto')
     if a is None:
@@ -327,7 +359,7 @@ def build_classes(P_cls, P_tab, P_jr, criacao):
                 s += 1
                 grp['escolha'] = 'todos'
                 grp['itens'].append({'id': slug(g['grupo']), 'nome': g['grupo'], 'texto': g.get('intro', ''),
-                                     'uuid': uuid('classes', 'Item', it['_id']), 'livre': True})
+                                     'uuid': uuid('classes', 'Item', it['_id']), 'livre': True, **({'criacao': g['criacao']} if g.get('criacao') else {})})
             for b in g.get('itens', []):
                 a = auto_de(b)
                 desc = (f'<p><em>{html.escape(g["grupo"])}</em></p>' if g['grupo'] else '') + item_html(b)
@@ -336,7 +368,7 @@ def build_classes(P_cls, P_tab, P_jr, criacao):
                 P_cls.add(it)
                 s += 1
                 grp['itens'].append({'id': b['id'], 'nome': b['nome'], 'texto': b.get('texto', ''),
-                                     'opcoes': b.get('opcoes'), 'uuid': uuid('classes', 'Item', it['_id'])})
+                                     'opcoes': b.get('opcoes'), 'uuid': uuid('classes', 'Item', it['_id']), **({'criacao': criacao_de(b)} if criacao_de(b) else {})})
             entry['beneficios'].append(grp)
         # habilidades
         for lv in sorted(int(x) for x in c['habilidades']):
@@ -349,7 +381,7 @@ def build_classes(P_cls, P_tab, P_jr, criacao):
                                sort=100 + lv * 10 + len(entry['habilidades'][lv]))
                 P_cls.add(it)
                 entry['habilidades'][lv].append({'id': h['id'], 'nome': h['nome'], 'nome_pt': h.get('nome_pt'),
-                                                 'texto': h.get('texto', ''), 'uuid': uuid('classes', 'Item', it['_id'])})
+                                                 'texto': h.get('texto', ''), 'uuid': uuid('classes', 'Item', it['_id']), **({'criacao': criacao_de(h)} if criacao_de(h) else {})})
         # tabelas de história
         hist = c.get('historia') or {}
         tf = P_tab.add(folder('tabelas', f'hist/{cid}', c['nome'], 'RollTable', parent=tbase['_id'], sort=ci))
@@ -503,7 +535,7 @@ def povo_entry(P_pov, p, parent, sort, grupo):
                                          'nome_pt': b.get('nome_pt')}, a, sort=i)
             P_pov.add(it)
             e[kind].append({'id': b['id'], 'nome': b['nome'], 'nome_pt': b.get('nome_pt'), 'tipo': tipo,
-                            'texto': b.get('texto', ''), 'uuid': uuid('povos', 'Item', it['_id'])})
+                            'texto': b.get('texto', ''), 'uuid': uuid('povos', 'Item', it['_id']), **({'criacao': criacao_de(b)} if criacao_de(b) else {})})
     return e
 
 
@@ -1013,7 +1045,7 @@ def build_itens_magicos(P_im, P_tab, criacao):
         if src != 'nome' or (GRUPO_ARMA.get(k) and mi not in ICONES_EQUIP):
             mi = ic
         img = f'modules/{MOD}/assets/icones/{mi}.svg'
-        auto = inferir(prop) or None
+        auto = inferir(prop, novo=False) or None
         flags = {'nome_en': o['nome'], 'magico': True, 'im': {'n': o['n'], 'tipo': k, 'dx': o['dx'], 'amaldicoado': o['amaldicoado']}}
         doc = P_im.add(make_item('itens-magicos', f'im/{o["n"]}', 'gear', o['nome'], desc,
                                  {'slots': esp, 'usage': usage, 'traitType': trait, 'worn': False, 'cost': ''},

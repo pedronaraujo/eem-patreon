@@ -5,7 +5,7 @@
  "img": "modules/eem-patreon/assets/icones/mente.svg",
  "folder": "0yxRtP7naZDELFu6",
  "system": {
-  "description": "<p><em>Escolha um Subordinado</em></p><p>+1 Saber</p>",
+  "description": "<p><em>Escolha um Subordinado</em></p><p>O subordinado tem +1 em Saber e nas Perícias de Saber (e –3 em todo o resto). O bônus é do PNJ, não altera os Atributos do Masmorreiro.</p>",
   "collapsed": true,
   "source": "Masmorreiro"
  },

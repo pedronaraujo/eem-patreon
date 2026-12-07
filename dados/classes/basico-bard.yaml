@@ -56,6 +56,7 @@ beneficios:
     nome: Performer
     nome_pt: 'Artista'
     texto: Escolha duas Proficiências entre Atuação, Imitação, Dança e Acrobacia.
+    criacao: {proficiencias_escolha: {n: 2, opcoes: [Atuação, Imitação, Dança, Acrobacia]}}
 habilidades:
   1:
   - id: narrator

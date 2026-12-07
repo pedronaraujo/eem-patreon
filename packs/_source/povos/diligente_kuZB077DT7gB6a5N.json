@@ -23,6 +23,13 @@
       "value": "Construção",
       "priority": null,
       "phase": "initial"
+     },
+     {
+      "key": "system.proficiencies",
+      "type": "add",
+      "value": "Reparar Estruturas",
+      "priority": null,
+      "phase": "initial"
      }
     ]
    },
@@ -62,7 +69,10 @@
    "povo": "goblins",
    "nome_pt": null,
    "auto": {
-    "proficiencia": "Construção"
+    "proficiencia": [
+     "Construção",
+     "Reparar Estruturas"
+    ]
    }
   }
  },

@@ -7,6 +7,12 @@ export const TEMPLATES = ['dialogo-rolagem.hbs', 'cartao-habilidade.hbs', 'carta
 
 /** Documento de item do compêndio (ou do pacote de teste, no modo de teste). */
 export async function dadosItem(uuid) {
+  // No modo de teste, os itens do commit testado valem mais que os do compêndio instalado (que pode estar desatualizado).
+  if (estado.dev) {
+    if (!estado.devItens) estado.devItens = await (await fetch(`${estado.base}/data/dev-itens.json`)).json()
+    const d = estado.devItens[uuid]
+    if (d) return foundry.utils.deepClone(d)
+  }
   const doc = await fromUuid(uuid).catch(() => null)
   if (doc) return doc.toObject()
   if (!estado.devItens) estado.devItens = await (await fetch(`${estado.base}/data/dev-itens.json`)).json()

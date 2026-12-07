@@ -35,6 +35,7 @@ beneficios:
     com um Rival de Praga adicional de sua Biografia (pág. 74). Escolha uma criatura ou bicho entre os Adversários (pág. 144) ou do Bestiário
     Vol. 1 para ser a Praga do Gnomo.
   itens: []
+  criacao: {rivais_extra: [{rotulo: Rival de Praga, dica: "Da espécie da sua Praga (a criatura ou bicho escolhido)"}]}
 habilidades:
   1:
   - id: chronicler

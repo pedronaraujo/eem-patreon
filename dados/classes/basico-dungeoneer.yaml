@@ -20,15 +20,15 @@ beneficios:
   - id: brawny
     nome: Brawny
     nome_pt: 'Fortão'
-    texto: +1 Vigor
+    texto: O subordinado tem +1 em Vigor e nas Perícias de Vigor (e –3 em todo o resto). O bônus é do PNJ, não altera os Atributos do Masmorreiro.
   - id: sneaky
     nome: Sneaky
     nome_pt: 'Furtivo'
-    texto: +1 Pujança
+    texto: O subordinado tem +1 em Pujança e nas Perícias de Pujança (e –3 em todo o resto). O bônus é do PNJ, não altera os Atributos do Masmorreiro.
   - id: brainy
     nome: Brainy
     nome_pt: 'Cerebral'
-    texto: +1 Saber
+    texto: O subordinado tem +1 em Saber e nas Perícias de Saber (e –3 em todo o resto). O bônus é do PNJ, não altera os Atributos do Masmorreiro.
 - grupo: 'Escolha um Equipamento'
   escolha: 1
   intro: Todo Masmorreiro leva o equipamento adequado para aventura e exploração.
