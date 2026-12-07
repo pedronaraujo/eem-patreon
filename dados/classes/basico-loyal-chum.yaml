@@ -85,7 +85,7 @@ habilidades:
     texto: Experiência duramente conquistada levou a horizontes ampliados. Escolha uma Habilidade de Classe de Nível 3 de outra classe.
   - id: improvise
     nome: Improvise
-    nome_pt: 'Improvisar:'
+    nome_pt: Improvisar
     texto: 'Conte com o Parça Leal para improvisar algo útil na hora do aperto. Teste de Gambiarra: Uma vez por sessão, rapidamente crie, engenhe
       ou conserte algo, utilizando quaisquer recursos disponíveis. Pelo menos um item deve ser sacrificado para funcionar — às vezes mais (a critério
       do Mestre), dependendo da complexidade. O item criado dura apenas até o final do encontro.'
