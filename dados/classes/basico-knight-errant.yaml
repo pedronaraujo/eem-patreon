@@ -42,6 +42,7 @@ beneficios:
     nome_pt: 'Tartaruga Bogrília'
     texto: Besta lenta com pele grossa e casco resistente. Pode flutuar confortavelmente na água. Enquanto montado, o Cavaleiro Errante ganha
       +1 de Bloqueio. 12 Espaços de Inventário
+    auto: {}
   - id: zozo-bird
     nome: Zozo Bird
     nome_pt: 'Pássaro Zozo'

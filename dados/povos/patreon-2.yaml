@@ -141,7 +141,7 @@
     - {id: horticulture, nome: Horticulture, tipo: Cultural, texto: "Ao Colher Ervas, o PJ sempre pode escolher as Ervas em vez de rolar aleatoriamente."}
     - {id: woodlander, nome: Woodlander, tipo: Cultural, texto: Florestas contam como terreno normal para o PJ e seu grupo.}
   peculiaridades:
-    - {id: old-rivalry, nome: Old Rivalry, tipo: Cultural, texto: O PJ tem um Rival adicional que é um gnomo.}
+    - {id: old-rivalry, nome: Old Rivalry, tipo: Cultural, texto: O PJ tem um Rival adicional que é um gnomo., criacao: {rivais_extra: [{rotulo: Rival gnomo, dica: "Um gnomo (Old Rivalry)"}]}}
     - {id: sour-reputation, nome: Sour Reputation, tipo: Cultural, texto: O PJ sofre –1 em Testes Sociais com o povo das fadas e outros habitantes dos bosques.}
 
 - id: krabrak

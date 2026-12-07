@@ -154,7 +154,7 @@
       {{#if terra}}
         <h2>{{terra.nome}}</h2>
         {{{terraDesc}}}
-        <h4>Escolha 2 Proficiências</h4>
+        <h4>Escolha {{nProfs}} Proficiências</h4>
         <div class="eem-opcoes coluna">{{#each profs}}<label><input type="checkbox" data-campo="profs" value="{{x}}" {{#if sel}}checked{{/if}}> {{x}}</label>{{/each}}</div>
         {{#if terra.equipamento.length}}
         <h4>Equipamento inicial</h4>
@@ -194,6 +194,10 @@
       {{/if}}
     </div>
     {{#if profSel}}<p class="eem-aviso"><strong>{{profSel.graus.0.nome}}</strong> ({{profSel.nome}}, Grau 1): {{profSel.graus.0.texto}}</p>{{/if}}
+    {{#each escolhasProf}}
+      <h3>{{fonte}}: escolha {{n}} Proficiências</h3>
+      <div class="eem-opcoes">{{#each opcoes}}<label><input type="checkbox" data-campo="profEscolha.{{../chave}}" value="{{o}}" {{#if sel}}checked{{/if}}> {{o}}</label>{{/each}}</div>
+    {{/each}}
   </div>
 {{/if}}
 
@@ -208,9 +212,14 @@
     <p class="hint">{{h.biografia_pergunta}}</p>
     <select data-campo="biografia"><option value="">Escolha ou escreva abaixo</option>{{#each opts.biografia}}<option value="{{x}}" {{#if sel}}selected{{/if}}>{{i}}. {{x}}</option>{{/each}}</select>
     <textarea data-campo="biografia" rows="2">{{s.biografia}}</textarea>
+    {{#if aj.notas.length}}
+    <div class="eem-aviso"><i class="fas fa-wand-magic-sparkles"></i> Ajustado pelas suas escolhas:
+      <ul>{{#each aj.notas}}<li><strong>{{fonte}}</strong>: {{texto}}</li>{{/each}}</ul>
+    </div>
+    {{/if}}
     <div class="eem-linha-form">
-      <label>Aliado</label><input type="text" data-campo="aliado" value="{{s.aliado}}" placeholder="{{h.aliado}}">
-      <label>Rival</label><input type="text" data-campo="rival" value="{{s.rival}}" placeholder="{{h.rival}}">
+      {{#each aliados}}<label>{{rotulo}}</label><input type="text" data-campo="aliados.{{i}}" value="{{valor}}" placeholder="{{dica}}">{{/each}}
+      {{#each rivais}}<label>{{rotulo}}</label><input type="text" data-campo="rivais.{{i}}" value="{{valor}}" placeholder="{{dica}}">{{/each}}
     </div>
     {{/if}}
     <h3>Ideal <button type="button" class="eem-mini" data-action="rolarHistoria" data-campo="ideal"><i class="fas fa-dice"></i> Rolar</button></h3>
@@ -219,9 +228,14 @@
     <h3>Defeito <button type="button" class="eem-mini" data-action="rolarHistoria" data-campo="defeito"><i class="fas fa-dice"></i> Rolar</button></h3>
     <select data-campo="defeito"><option value="">Escolha ou escreva abaixo</option>{{#each opts.defeito}}<option value="{{x}}" {{#if sel}}selected{{/if}}>{{i}}. {{x}}</option>{{/each}}</select>
     <textarea data-campo="defeito" rows="1">{{s.defeito}}</textarea>
+    {{#each aj.defeitos}}<p class="eem-aviso"><strong>Defeito de {{fonte}}:</strong> {{texto}}</p>{{/each}}
     <h3>Missão Pessoal <button type="button" class="eem-mini" data-action="rolarHistoria" data-campo="missao"><i class="fas fa-dice"></i> Rolar</button></h3>
     <select data-campo="missao"><option value="">Escolha ou escreva abaixo</option>{{#each opts.missao}}<option value="{{x}}" {{#if sel}}selected{{/if}}>{{i}}. {{x}}</option>{{/each}}</select>
     <textarea data-campo="missao" rows="2" placeholder="Preencha as lacunas">{{s.missao}}</textarea>
+    {{#each missoesExtra}}
+    <label>{{rotulo}} <small>({{fonte}})</small></label>
+    <textarea data-campo="missoesExtra.{{i}}" rows="2" placeholder="{{dica}}">{{valor}}</textarea>
+    {{/each}}
     <h3>Relacionamento <button type="button" class="eem-mini" data-action="rolarHistoria" data-campo="relacionamento"><i class="fas fa-dice"></i> Rolar</button></h3>
     <select data-campo="relacionamento"><option value="">Escolha ou escreva abaixo</option>{{#each opts.relacionamento}}<option value="{{x}}" {{#if sel}}selected{{/if}}>{{i}}. {{x}}</option>{{/each}}</select>
     <textarea data-campo="relacionamento" rows="2" placeholder="Coloque o nome de outro PJ na lacuna">{{s.relacionamento}}</textarea>
@@ -245,6 +259,12 @@
     <ul>{{#each resumo.atributos}}<li><strong>{{nome}} {{valor}}</strong>: {{pericias}}</li>{{/each}}</ul>
     <h3>Benefícios, Peculiaridades e Habilidades</h3>
     <p>{{#each resumo.itens}}<span class="eem-tag">{{this}}</span> {{/each}}</p>
+    {{#if (or resumo.bio.aliados.length resumo.bio.rivais.length)}}
+    <h3>Biografia</h3>
+    <ul>{{#each resumo.bio.aliados}}<li><strong>{{rotulo}}:</strong> {{valor}}</li>{{/each}}{{#each resumo.bio.rivais}}<li><strong>{{rotulo}}:</strong> {{valor}}</li>{{/each}}</ul>
+    {{/if}}
+    {{#if resumo.bio.defeitos.length}}<h3>Defeitos</h3><ul>{{#each resumo.bio.defeitos}}<li>{{this}}</li>{{/each}}</ul>{{/if}}
+    {{#if resumo.bio.missoes.length}}<h3>Missão Pessoal</h3><ul>{{#each resumo.bio.missoes}}<li>{{this}}</li>{{/each}}</ul>{{/if}}
     <h3>Proficiências</h3>
     <p>{{#each resumo.profs}}<span class="eem-tag">{{this}}</span> {{/each}}</p>
     <h3>Equipamento</h3>

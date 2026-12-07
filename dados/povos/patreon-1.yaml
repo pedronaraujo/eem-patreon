@@ -130,7 +130,7 @@
   beneficios:
     - {id: hoot-and-holler, nome: Hoot and Holler, tipo: Cultural, texto: "A cada sessão, ganhe Vantagem para Amansar um bicho.", auto: {uso: cada_sessao}}
     - {id: nomad, nome: Nomad, tipo: Cultural, texto: Uma vez por sessão, ganhe +2 num Teste de Viagem., auto: {uso: sessao}}
-    - {id: beast-of-burden, nome: Beast of Burden, tipo: Cultural, texto: "O PJ começa com um quob ou rootersnoop de estimação com +10 de Inventário. O bicho deve ser alimentado com Ração Animal."}
+    - {id: beast-of-burden, nome: Beast of Burden, tipo: Cultural, texto: "O PJ começa com um quob ou rootersnoop de estimação com +10 de Inventário. O bicho deve ser alimentado com Ração Animal.", criacao: {equipamento: [{nome: Quob ou Rootersnoop de Estimação, espacos: 0, texto: "Bicho de estimação (Beast of Burden) que carrega +10 de Inventário. Deve ser alimentado com Ração Animal."}]}}
   peculiaridades:
     - {id: unintelligible-dweorg, nome: Unintelligible, tipo: Cultural, texto: O PJ sofre –1 em Testes Sociais em Povoados.}
     - {id: restless, nome: Restless, tipo: Cultural, texto: "Se o PJ não viajar pelo menos 5 Hexágonos numa sessão, começa a próxima sessão com –1 Ponto de Missão."}
