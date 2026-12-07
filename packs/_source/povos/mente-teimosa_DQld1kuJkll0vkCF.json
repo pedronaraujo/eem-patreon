@@ -23,6 +23,13 @@
       "value": "Resistir a Charme",
       "priority": null,
       "phase": "initial"
+     },
+     {
+      "key": "system.proficiencies",
+      "type": "add",
+      "value": "Resistir a Trapaça",
+      "priority": null,
+      "phase": "initial"
      }
     ]
    },
@@ -62,7 +69,10 @@
    "povo": "wugs",
    "nome_pt": null,
    "auto": {
-    "proficiencia": "Resistir a Charme"
+    "proficiencia": [
+     "Resistir a Charme",
+     "Resistir a Trapaça"
+    ]
    }
   }
  },

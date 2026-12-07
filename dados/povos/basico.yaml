@@ -147,6 +147,7 @@
     nome_pt: Artista da Fuga
     tipo: Ancestral
     texto: Boblins costumam ser rápidos e escorregadios. O PJ tem Proficiência em Fugir e Escapar de Amarras.
+    auto: {proficiencia: [Fugir, Escapar de Amarras]}
   - id: tiny-boggles
     nome: Tiny
     nome_pt: Minúsculo
@@ -257,6 +258,7 @@
     nome_pt: Luta Corporal
     tipo: Cultural
     texto: Esporte favorito entre os bugbears. O PJ tem Proficiência em todas as formas de Luta Corporal.
+    auto: {proficiencia: Luta Corporal}
   - id: tanky-bugbears
     nome: Tanky
     nome_pt: Parrudo
@@ -362,6 +364,7 @@
     tipo: Ancestral
     texto: Esqueletos frequentemente anseiam por amarrar as pontas soltas de seu passado. O PJ tem uma Missão Pessoal adicional relacionada ao
       seu passado misterioso.
+    criacao: {missoes_extra: [{rotulo: Missão Pessoal adicional, dica: "Relacionada ao seu passado misterioso"}]}
   - id: never-hungry-skeletons
     nome: Never Hungry
     nome_pt: Nunca com Fome
@@ -475,12 +478,14 @@
     nome_pt: Diligente
     tipo: Cultural
     texto: Goblins frequentemente estudam arquitetura e construção. O PJ tem Proficiência em Construção e Reparar Estruturas.
+    auto: {proficiencia: [Construção, Reparar Estruturas]}
   - id: trade-school-goblins
     nome: Trade School
     nome_pt: Escola Técnica
     tipo: Cultural
     texto: A maioria dos goblins se matricula numa escola técnica desde jovem. O PJ pode escolher 3 Proficiências de sua Terra Natal em vez de
       2.
+    criacao: {proficiencias_terra: 3}
   - id: undersight-goblins
     nome: Undersight
     nome_pt: Visão Subterrânea
@@ -498,6 +503,7 @@
     nome_pt: Velhas Rixas
     tipo: Cultural
     texto: O caminho para uma boa escola e um bom trabalho é implacável na Era das Masmorras. O PJ tem dois Rivais em sua Biografia e nenhum Aliado.
+    criacao: {aliados: 0, rivais: 2}
 - id: mushrums
   nome: Mushrums
   nome_pt: Gogomelos
@@ -664,6 +670,7 @@
     nome_pt: Chamativo
     tipo: Ancestral
     texto: Humanos são uma visão relativamente rara hoje em dia. O PJ tem Deficiência em Furtividade quando está em Povoados.
+    auto: {deficiencia: Furtividade em Povoados}
   - id: lost-history-humans
     nome: Lost History
     nome_pt: História Perdida
@@ -710,6 +717,7 @@
     tipo: Cultural
     texto: É comum que muçaros tenham um certo equipamento muito querido. O PJ possui um item ferramenta de 0 a 3 Espaços à sua escolha com um
       traço Magnífico aleatório.
+    criacao: {equipamento: [{nome: Ferramenta Querida, espacos: 0, texto: "Item ferramenta de 0 a 3 Espaços à escolha do jogador, com um traço Magnífico aleatório (Bugigangueiro). Ajuste nome e Espaços."}]}
   - id: antidotal-blood-shryms
     nome: Antidotal Blood
     nome_pt: Sangue Antídoto
@@ -762,6 +770,7 @@
     nome_pt: Mente Teimosa
     tipo: Cultural
     texto: Muitos pantalões enxergam através de palavras bonitas e são difíceis de enganar. O PJ tem Proficiência em Resistir a Charme e Trapaça.
+    auto: {proficiencia: [Resistir a Charme, Resistir a Trapaça]}
   - id: buff-wugs
     nome: Buff
     nome_pt: Maromba

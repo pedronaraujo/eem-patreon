@@ -22,6 +22,7 @@ beneficios:
     nome: Peitoral Magnífico
     nome_pt: 'Peitoral Magnífico'
     texto: +1 de Bloqueio e [resistente].
+    auto: {efeitos: [{key: system.block, type: add, value: 1}]}
   - id: estandarte-magn-fico
     nome: Estandarte Magnífico
     nome_pt: 'Estandarte Magnífico'
@@ -42,6 +43,7 @@ beneficios:
     nome_pt: 'Tartaruga Bogrília'
     texto: Besta lenta com pele grossa e casco resistente. Pode flutuar confortavelmente na água. Enquanto montado, o Cavaleiro Errante ganha
       +1 de Bloqueio. 12 Espaços de Inventário
+    auto: {}
   - id: zozo-bird
     nome: Zozo Bird
     nome_pt: 'Pássaro Zozo'

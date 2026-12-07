@@ -11,7 +11,53 @@
   "source": "Masmorreiro",
   "class": ""
  },
- "effects": [],
+ "effects": [
+  {
+   "_id": "8vjnjXmzKrD3ZxxJ",
+   "name": "Saqueador",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.treasureHunting",
+      "type": "add",
+      "value": "1",
+      "priority": null,
+      "phase": "initial"
+     }
+    ]
+   },
+   "disabled": false,
+   "start": null,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "transfer": true,
+   "statuses": [],
+   "showIcon": 1,
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!items.effects!QRWPYXdVwNLJIMoH.8vjnjXmzKrD3ZxxJ"
+  }
+ ],
  "flags": {
   "eem-patreon": {
    "tipo": "habilidade",
@@ -20,7 +66,14 @@
    "nome_pt": null,
    "auto": {
     "uso": "cada_sessao",
-    "teste": "treasurehunting"
+    "teste": "treasurehunting",
+    "efeitos": [
+     {
+      "key": "system.treasureHunting",
+      "type": "add",
+      "value": 1
+     }
+    ]
    }
   }
  },

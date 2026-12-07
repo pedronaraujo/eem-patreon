@@ -9,12 +9,61 @@
   "collapsed": true,
   "source": "Ancestral"
  },
- "effects": [],
+ "effects": [
+  {
+   "_id": "gEIGuDKsuRkKIYBJ",
+   "name": "Míope: Deficiência",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.deficiencies",
+      "type": "add",
+      "value": "Ver Objetos Distantes",
+      "priority": null,
+      "phase": "initial"
+     }
+    ]
+   },
+   "disabled": false,
+   "start": null,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "transfer": true,
+   "statuses": [],
+   "showIcon": 1,
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!items.effects!UgLFVA4nbz2E6tiM.gEIGuDKsuRkKIYBJ"
+  }
+ ],
  "flags": {
   "eem-patreon": {
    "tipo": "peculiaridade",
    "povo": "shryms",
-   "nome_pt": null
+   "nome_pt": null,
+   "auto": {
+    "deficiencia": "Ver Objetos Distantes"
+   }
   }
  },
  "sort": 1,

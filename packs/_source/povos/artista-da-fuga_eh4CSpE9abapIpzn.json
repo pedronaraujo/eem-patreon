@@ -23,6 +23,13 @@
       "value": "Fugir",
       "priority": null,
       "phase": "initial"
+     },
+     {
+      "key": "system.proficiencies",
+      "type": "add",
+      "value": "Escapar de Amarras",
+      "priority": null,
+      "phase": "initial"
      }
     ]
    },
@@ -62,7 +69,10 @@
    "povo": "boggles",
    "nome_pt": null,
    "auto": {
-    "proficiencia": "Fugir"
+    "proficiencia": [
+     "Fugir",
+     "Escapar de Amarras"
+    ]
    }
   }
  },

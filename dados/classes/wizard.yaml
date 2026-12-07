@@ -53,6 +53,7 @@ beneficios:
           O Wizard tem um Aliado mentor adicional que vive num lugar remoto. Escolha uma palavra rúnica Inicial.
           Teste de Conhecimento: Uma vez por sessão, o Wizard pode se lembrar de um ensinamento do mentor para ajudá-lo no presente.
         auto: {uso: sessao, teste: lore}
+        criacao: {aliados_extra: [{rotulo: Aliado mentor, dica: "Um mentor que vive num lugar remoto"}]}
   - grupo: 'Escolha uma Virtude'
     escolha: 1
     intro: O poder de um Wizard de manejar magia vem de uma forte conexão com seu eu interior.

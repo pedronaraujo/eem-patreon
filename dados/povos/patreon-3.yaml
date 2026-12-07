@@ -120,10 +120,10 @@
   tamanho: [medium, big]
   pericias: {bonus: [lore, vitality, might], penalidade: [inspire, sneak, trickery]}
   terras_natais: [Condado Pulguento, Shrym]
-  equipamento_extra: Em vez de cantil e rações, o PJ começa com 4 Materiais.
+  equipamento_extra: {remover: [Cantil, Rações], adicionar: [{nome: Materiais, quantidade: 4, espacos: 0}], texto: "Em vez de cantil e rações, o PJ começa com 4 Materiais."}
   beneficios:
     - {id: servo-power, nome: Servo Power, tipo: Ancestral, texto: "Ganhe a Proficiência Resistência. O PJ não fica Cansado ao viajar um 3º Turno de Viagem no dia.", auto: {proficiencia: Resistência}}
-    - {id: encyclopedic-databanks, nome: Encyclopedic Databanks, tipo: Ancestral, texto: Uma vez por sessão, rerrole um Teste de Conhecimento., auto: {uso: sessao, rerrolar: true}}
+    - {id: encyclopedic-databanks, nome: Encyclopedic Databanks, tipo: Ancestral, texto: "Uma vez por sessão, rerrole um Teste de Conhecimento.", auto: {uso: sessao, rerrolar: true}}
     - {id: universal-parts, nome: Universal Parts, tipo: Ancestral, texto: O PJ pode ser consertado com 1 Material em vez de 2.}
   peculiaridades:
     - {id: rigid-programming, nome: Rigid Programming, tipo: Ancestral, texto: "Se o PJ não demonstrar seus Defeitos e Ideais numa sessão, começa a próxima sessão com –1 Ponto de Missão."}

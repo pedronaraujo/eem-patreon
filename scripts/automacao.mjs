@@ -8,7 +8,7 @@ const TextEditor = foundry.applications.ux.TextEditor.implementation
 export const LIMITE = { sessao: 1, sessao2: 2, combate: 1, combate2: 2, cada_sessao: 1 }
 export const ROTULO_USO = {
   sessao: 'Uma vez por sessão', sessao2: 'Duas vezes por sessão', combate: 'Uma vez por Combate',
-  combate2: 'Duas vezes por Combate', cada_sessao: 'A cada sessão',
+  combate2: 'Duas vezes por Combate', cada_sessao: 'A cada sessão', inicio_sessao: 'No início da sessão',
 }
 const FAIXAS = [12, 9, 6, 3, 1]
 const RESULTADO = {
@@ -166,6 +166,12 @@ export async function usarItem(item, { event = null, semDialogo = false } = {}) 
   await postarCartao(item, a, teste, { gastouPM })
 }
 
+/** "Cura (1d6)"; sem repetir a fórmula quando o rótulo já a traz ("Business Forecasting (2d12)") ou é um número fixo ("Gastar 5 de Coragem"). */
+function rotuloRolagem(rotulo, f) {
+  if (String(rotulo).includes(f) || (/^\d+$/.test(f) && String(rotulo).includes(` ${f} `))) return rotulo
+  return `${rotulo} (${f})`
+}
+
 function botoes(item, a, teste) {
   const actor = item.actor
   const nivel = actor?.system?.level ?? 1
@@ -181,7 +187,7 @@ function botoes(item, a, teste) {
     add('rolar', graze ? 'Pavor do Tiro de Raspão (1)' : `Rolar Pavor (${pav})`, { formula: graze ? '1' : pav, tipo: 'pavor', vantagem: !!a.vantagem_pavor }, 'fa-skull')
   }
   if (ok) {
-    for (const r of a.rolar ?? []) add('rolar', `${r.rotulo} (${formula(r.formula)})`, { formula: formula(r.formula), tipo: r.tipo }, r.tipo?.startsWith('cura') ? 'fa-heart' : r.tipo?.startsWith('pavor') ? 'fa-skull' : 'fa-dice')
+    for (const r of a.rolar ?? []) add('rolar', rotuloRolagem(r.rotulo, formula(r.formula)), { formula: formula(r.formula), tipo: r.tipo }, r.tipo?.startsWith('cura') ? 'fa-heart' : r.tipo?.startsWith('pavor') ? 'fa-skull' : 'fa-dice')
     if (a.cura_resultado && teste) add('aplicar', `Curar ${teste.total} de Coragem`, { tipo: 'cura', valor: teste.total }, 'fa-heart')
   }
   const porFaixa = (obj) => {
@@ -332,6 +338,13 @@ export async function aplicarRecurso(actor, tipo, valor) {
 }
 
 export async function rolarTabela(chave, qtd = 1) {
+  if (chave === 'pnj') {
+    const partes = await tabelasPNJ()
+    if (partes.length) {
+      for (let i = 0; i < qtd; i++) await rolarPNJ(partes)
+      return
+    }
+  }
   const tabela = await tabelaPorChave(chave)
   if (!tabela) return ui.notifications.warn(`Tabela não encontrada: ${t(`tabela.${chave}`)}.`)
   for (let i = 0; i < qtd; i++) await tabela.draw({ displayChat: true })
@@ -345,4 +358,30 @@ async function invocar(inv, msg) {
     prototypeToken: { disposition: CONST.TOKEN_DISPOSITIONS.FRIENDLY, actorLink: true },
   })
   ui.notifications.info(`${actor.name} criado na aba de Atores. Arraste para a cena.`)
+}
+
+/**
+ * PNJ Aleatório: o sistema (2.2.6+) divide a tabela em partes ("PNJs Aleatórios - Primeiro Nome", "- Sobrenome",
+ * "- Povo", "- Profissão", "- Motivação", "- Detalhe do Personagem"; em inglês "Random NPC - ..."). Rola todas e junta num cartão.
+ */
+const ORDEM_PNJ = ['primeiro nome', 'first name', 'sobrenome', 'last name', 'povo', 'folk', 'profissão', 'profession', 'motivação', 'motivation', 'detalhe', 'detail']
+async function tabelasPNJ() {
+  const pack = game.packs.get('land-of-eem-rpg.tables')
+  if (!pack) return []
+  const idx = await pack.getIndex()
+  const ehPNJ = (n) => /^(PNJs? Aleat[óo]rios?|Random NPCs?)\s*[-–:]/i.test(n)
+  const parte = (n) => n.replace(/^[^-–:]+[-–:]\s*/, '')
+  const pos = (n) => { const p = parte(n).toLowerCase(); const i = ORDEM_PNJ.findIndex((k) => p.startsWith(k)); return i < 0 ? 99 : i }
+  const entradas = idx.filter((e) => ehPNJ(e.name)).sort((a, b) => pos(a.name) - pos(b.name))
+  return Promise.all(entradas.map(async (e) => ({ rotulo: parte(e.name), tabela: await pack.getDocument(e._id) })))
+}
+async function rolarPNJ(partes) {
+  const linhas = []
+  for (const { rotulo, tabela } of partes) {
+    if (!tabela) continue
+    const { results } = await tabela.draw({ displayChat: false })
+    const txt = results.map((r) => r.name || r.description || r.text).filter(Boolean).join(', ')
+    linhas.push(`<li><strong>${rotulo}:</strong> ${txt}</li>`)
+  }
+  return ChatMessage.create({ content: `<div class="eem-cartao"><h3><i class="fas fa-user"></i> PNJ Aleatório</h3><ul>${linhas.join('')}</ul></div>` })
 }
