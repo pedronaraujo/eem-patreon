@@ -503,6 +503,8 @@ def build_povos(P_pov, P_jr, criacao):
             p.setdefault('nome', 'Unicorns')
             fpar = gid('povos', 'folder', 'patreon')
             e = povo_entry(P_pov, p, fpar, 99, 'patreon')
+            if not (ROOT / 'assets' / 'art' / f'povo-{e["id"]}.webp').exists():
+                e['arte'] = c['arte']  # sem arte própria de povo: usa a da classe (não a do boggle)
             e['so_classe'] = c['id']
             criacao['povos'].append(e)
             c['classe_e_povo'] = e['id']
