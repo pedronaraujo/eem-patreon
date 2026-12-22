@@ -3,7 +3,7 @@ export const ID = 'eem-patreon'
 /** Estado global: caminho base (muda no modo de teste) e a API pública. */
 export const estado = { base: `modules/${'eem-patreon'}`, api: null, dev: false, devItens: null }
 export const tpl = (nome) => `modules/eem-patreon/templates/${nome}`
-export const TEMPLATES = ['dialogo-rolagem.hbs', 'cartao-habilidade.hbs', 'cartao-rolagem.hbs', 'dialogo-runas.hbs', 'painel-mestre.hbs', 'nivel.hbs', 'criacao/nav.hbs', 'criacao/corpo.hbs', 'criacao/rodape.hbs', 'itens-magicos.hbs']
+export const TEMPLATES = ['dialogo-rolagem.hbs', 'cartao-habilidade.hbs', 'cartao-rolagem.hbs', 'dialogo-runas.hbs', 'painel-mestre.hbs', 'nivel.hbs', 'criacao/nav.hbs', 'criacao/corpo.hbs', 'criacao/rodape.hbs', 'criacao/numeros.hbs', 'itens-magicos.hbs']
 
 /** Documento de item do compêndio (ou do pacote de teste, no modo de teste). */
 export async function dadosItem(uuid) {
@@ -121,3 +121,27 @@ export async function limparEfeitos(actors, duracao) {
 /** Flags deste módulo sem exigir que o módulo esteja ativo (modo de teste). */
 export const lerFlag = (doc, k) => doc?.flags?.[ID]?.[k]
 export const gravarFlag = (doc, k, v) => doc.update({ [`flags.${ID}.${k}`]: v })
+
+// ---------------------------------------------------------------- aparência comum
+export const icone = (nome) => `${estado.base}/assets/icones/${nome}.svg`
+/** Imagem do item pelo índice do compêndio (já carregado quando a janela abre). */
+export const imagemDe = (uuid) => {
+  if (estado.dev) return estado.devItens?.[uuid]?.img ?? null
+  try { return fromUuidSync(uuid)?.img ?? null } catch { return null }
+}
+export const carregarImagens = async () => {
+  if (estado.dev) { estado.devItens ??= await (await fetch(`${estado.base}/data/dev-itens.json`)).json(); return }
+  await Promise.all(['classes', 'povos', 'profissoes'].map((n) => game.packs.get(`${ID}.${n}`)?.getIndex()))
+}
+
+/** Cartão do chat: faixa de cor com medalhão, título e subtítulo, e o corpo na página. */
+export const cartaoChat = ({ img, titulo, sub = '', cor = '', corpo = '' }) => `<div class="eem-pagina eem-cartao" ${cor ? `data-cor="${cor}"` : ''}><header>${img ? `<img src="${img}" alt="">` : ''}<div><h3>${titulo}</h3>${sub ? `<small>${sub}</small>` : ''}</div></header><div class="corpo">${corpo}</div></div>`
+
+/** Aplica ao cartão a visibilidade escolhida no chat (público, só Mestre, cego...). */
+export function comModoDoChat(dados) {
+  for (const [k, f] of [['messageMode', 'applyMode'], ['rollMode', 'applyRollMode']]) {
+    if (typeof ChatMessage[f] !== 'function') continue
+    try { ChatMessage[f](dados, game.settings.get('core', k)); break } catch { /* outro nome nesta versão */ }
+  }
+  return dados
+}

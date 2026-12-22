@@ -1,14 +1,6 @@
-<div class="eem-dialogo">
-  <div class="form-group">
-    <label>Método</label>
-    <select name="metodo">
-      <option value="rolar4">Rolar 4 palavras</option>
-      <option value="escolher2">Escolher 2 palavras</option>
-      <option value="escolher1">Escolher 1 e rolar 2</option>
-    </select>
-  </div>
-  <p class="hint">Para escolher, marque as palavras abaixo.</p>
-  <div class="eem-grade-runas">
-    {{#each palavras}}<label><input type="checkbox" name="p{{@index}}"> {{this}}</label>{{/each}}
-  </div>
+<div class="eem-col">
+  <div><span class="eem-rot">Como tirar as palavras</span>
+    <div class="eem-seg"><label><input type="radio" name="metodo" value="rolar4" checked>Sortear 4</label><label><input type="radio" name="metodo" value="escolher2">Escolher 2</label><label><input type="radio" name="metodo" value="escolher1">Escolher 1, sortear 2</label></div></div>
+  <span class="eem-rot">Se for escolher, marque aqui</span>
+  <div class="eem-grade-runas eem-rola">{{#each palavras}}<label class="eem-marca"><input type="checkbox" name="p{{@index}}"> {{this}}</label>{{/each}}</div>
 </div>

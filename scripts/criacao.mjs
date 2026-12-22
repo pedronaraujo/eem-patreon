@@ -1,17 +1,18 @@
 // Menu de Criação de Personagem (no estilo do Daggerheart da Foundryborne).
-import { ID, SKILLS, ATRIBUTOS, TAMANHOS, tpl, estado, dadosItem } from './util.mjs'
+import { ID, SKILLS, ATRIBUTOS, TAMANHOS, tpl, estado, dadosItem, imagemDe, carregarImagens, cartaoChat, icone } from './util.mjs'
+import { comJanela } from './janela.mjs'
 
 const { ApplicationV2, HandlebarsApplicationMixin, DialogV2 } = foundry.applications.api
 const TextEditor = foundry.applications.ux.TextEditor.implementation
 
 const PASSOS = [
-  { id: 'classe', nome: 'Classe', icone: 'fa-hat-wizard' },
-  { id: 'povo', nome: 'Povo', icone: 'fa-people-group' },
-  { id: 'atributos', nome: 'Atributos', icone: 'fa-dice-d20' },
-  { id: 'terra', nome: 'Terra Natal', icone: 'fa-map-location-dot' },
-  { id: 'beneficios', nome: 'Benefícios', icone: 'fa-star' },
-  { id: 'historia', nome: 'História', icone: 'fa-book-open' },
-  { id: 'resumo', nome: 'Resumo', icone: 'fa-check-double' },
+  { id: 'classe', nome: 'Classe', adiante: 'Escolher o Povo', falta: 'Escolha uma Classe para seguir.' },
+  { id: 'povo', nome: 'Povo', adiante: 'Distribuir Atributos', falta: 'Escolha o Povo, as duas Perícias e os Benefícios.' },
+  { id: 'atributos', nome: 'Atributos', adiante: 'Escolher a Terra Natal', falta: 'Distribua os quatro valores e faça os quatro ajustes.' },
+  { id: 'terra', nome: 'Terra Natal', adiante: 'Ver os Benefícios', falta: 'Escolha a Terra Natal e as Proficiências.' },
+  { id: 'beneficios', nome: 'Benefícios', adiante: 'Contar a história', falta: 'Ainda há Benefícios para escolher.' },
+  { id: 'historia', nome: 'História', adiante: 'Conferir tudo', falta: 'Dê um nome ao personagem.' },
+  { id: 'resumo', nome: 'Resumo', falta: 'Complete os passos que faltam.' },
 ]
 const VALORES_ATRIB = [2, 1, 0, -1]
 const MUNDANO = 'Compendium.land-of-eem-rpg.tables.RollTable.O2keMTCY0OoSvvOb'
@@ -19,12 +20,14 @@ const MUNDANO = 'Compendium.land-of-eem-rpg.tables.RollTable.O2keMTCY0OoSvvOb'
 const mesmoNome = (a, b) => (a ?? '').trim().toLowerCase() === (b ?? '').trim().toLowerCase()
 const sinal = (v) => (v > 0 ? `+${v}` : v < 0 ? `–${Math.abs(v)}` : '0')
 
-export class CriacaoPersonagem extends HandlebarsApplicationMixin(ApplicationV2) {
+export class CriacaoPersonagem extends comJanela(HandlebarsApplicationMixin(ApplicationV2)) {
   constructor({ actor, ...opts } = {}) {
     super({ id: `eem-criacao-${actor.id}`, ...opts })
     this.actor = actor
     this.passo = 'classe'
     this.filtroPovo = 'todos'
+    this.filtroClasse = 'todos'
+    this.buscaPovo = ''
     this.s = {
       classe: null, povo: null, tamanho: null, bonus: null, penalidade: null, modoPovo: 'um', benPovo: [], pecPovo: [],
       atrib: { vim: null, vigor: null, knack: null, knowhow: null }, ajuste: { m2: null, m1: null, p0: null, pm1: null },
@@ -37,10 +40,10 @@ export class CriacaoPersonagem extends HandlebarsApplicationMixin(ApplicationV2)
   }
 
   static DEFAULT_OPTIONS = {
-    classes: ['eem-patreon', 'eem-criacao'],
+    classes: ['eem-patreon', 'eem-livro', 'eem-criacao'],
     tag: 'form',
-    window: { title: 'Criação de Personagem', icon: 'fas fa-wand-magic-sparkles', resizable: true },
-    position: { width: 1000, height: 760 },
+    window: { title: 'Criar personagem', icon: 'fas fa-wand-magic-sparkles', resizable: true },
+    position: { width: 1228, height: 860 },
     form: { submitOnChange: false, closeOnSubmit: false },
     actions: {
       irPasso: CriacaoPersonagem.#irPasso,
@@ -49,6 +52,8 @@ export class CriacaoPersonagem extends HandlebarsApplicationMixin(ApplicationV2)
       escolherClasse: CriacaoPersonagem.#escolherClasse,
       escolherPovo: CriacaoPersonagem.#escolherPovo,
       filtrarPovo: CriacaoPersonagem.#filtrarPovo,
+      filtrarClasse: function (_e, el) { this.filtroClasse = el.dataset.filtro; this.render() },
+      trocarHab: function (_e, el) { this.s.trocarHab = this.s.trocarHab === el.dataset.id ? '' : el.dataset.id; if (!this.s.trocarHab) this.s.profissao = ''; this.render() },
       escolherTerra: CriacaoPersonagem.#escolherTerra,
       rolarHistoria: CriacaoPersonagem.#rolarHistoria,
       rolarAtributos: CriacaoPersonagem.#rolarAtributos,
@@ -60,12 +65,12 @@ export class CriacaoPersonagem extends HandlebarsApplicationMixin(ApplicationV2)
   static get PARTS() {
     return {
       nav: { template: tpl('criacao/nav.hbs') },
-      corpo: { template: tpl('criacao/corpo.hbs'), scrollable: ['.eem-scroll'] },
+      corpo: { template: tpl('criacao/corpo.hbs'), templates: [tpl('criacao/numeros.hbs')], scrollable: ['.eem-lado', '.eem-lado.escolhido'] },
       rodape: { template: tpl('criacao/rodape.hbs') },
     }
   }
 
-  get title() { return `Criação de Personagem: ${this.actor.name}` }
+  get title() { return this.actor.name === 'Novo Personagem' ? 'Criar personagem' : `Criar personagem: ${this.actor.name}` }
   get dados() { return estado.api.dados }
   get classe() { return this.dados.classes.find((c) => c.id === this.s.classe) }
   get povo() { return this.dados.povos.find((p) => p.id === this.s.povo) }
@@ -193,6 +198,8 @@ export class CriacaoPersonagem extends HandlebarsApplicationMixin(ApplicationV2)
 
   // ------------------------------------------------------------- contexto
   async _prepareContext() {
+    await carregarImagens()
+    const comImg = (h) => ({ ...h, img: imagemDe(h.uuid) })
     const s = this.s
     const c = this.classe
     const p = this.povo
@@ -205,14 +212,17 @@ export class CriacaoPersonagem extends HandlebarsApplicationMixin(ApplicationV2)
     for (const k in s.profsEscolha) if (!chaves.includes(k)) delete s.profsEscolha[k]
     const ctx = {
       passo: this.passo, s,
-      passos: PASSOS.map((x, i) => ({ ...x, ativo: x.id === this.passo, feito: this.feito(x.id), num: i + 1 })),
+      passos: PASSOS.map((x, i) => ({ ...x, ativo: x.id === this.passo, feito: this.feito(x.id), marcado: x.id !== this.passo && this.feito(x.id), num: i + 1 })),
       primeiro: idx === 0, ultimo: idx === PASSOS.length - 1, podeAvancar: this.feito(this.passo),
       [`p_${this.passo}`]: true,
-      classe: c, povo: p, terra: t, filtroPovo: this.filtroPovo,
+      falta: this.feito(this.passo) ? '' : PASSOS[idx].falta, adiante: PASSOS[idx].adiante,
+      escolhas: [c?.nome, p?.nome !== c?.nome && p?.nome, t?.nome].filter(Boolean).join(', '),
+      classe: c, povo: p, terra: t, filtroPovo: this.filtroPovo, filtroClasse: this.filtroClasse, buscaPovo: this.buscaPovo,
     }
     if (this.passo === 'classe') {
       ctx.classes = this.dados.classes.map((x) => ({ ...x, sel: x.id === s.classe, basico: x.fonte === 'Livro Básico' }))
-      if (c) ctx.nv1 = c.habilidades[1] ?? c.habilidades['1']
+        .filter((x) => this.filtroClasse === 'todos' || x.basico === (this.filtroClasse === 'basico'))
+      if (c) ctx.nv1 = (c.habilidades[1] ?? c.habilidades['1']).map(comImg)
     }
     if (this.passo === 'povo') {
       let povos = this.dados.povos.filter((x) => !x.so_classe || x.so_classe === s.classe)
@@ -231,17 +241,15 @@ export class CriacaoPersonagem extends HandlebarsApplicationMixin(ApplicationV2)
       }
     }
     if (this.passo === 'atributos') {
+      const fin = this.periciasFinais()
       ctx.atributos = Object.entries(ATRIBUTOS).map(([k, d]) => ({
-        k, nome: d.nome, valor: s.atrib[k], pericias: d.pericias.map((x) => SKILLS[x]).join(', '),
-        opcoes: VALORES_ATRIB.map((v) => ({ v, rot: sinal(v), sel: String(s.atrib[k]) === String(v), usado: Object.entries(s.atrib).some(([k2, v2]) => k2 !== k && String(v2) === String(v)) })),
+        k, nome: d.nome,
+        opcoes: VALORES_ATRIB.map((v) => ({ v, rot: sinal(v), sel: s.atrib[k] !== null && Number(s.atrib[k]) === v })),
+        lista: d.pericias.map((x) => ({ nome: SKILLS[x], valor: fin[x] === null ? '—' : sinal(fin[x]), cor: fin[x] > 0 ? 'mais' : fin[x] < 0 ? 'menos' : 'zero', povo: x === s.bonus ? '+1' : x === s.penalidade ? '–1' : '' })),
       }))
       const aj = this.ajustesValidos()
-      const rot = { m2: '–1 numa Perícia +2', m1: '–1 numa Perícia +1', p0: '+1 numa Perícia +0', pm1: '+1 numa Perícia –1' }
+      const rot = { m2: 'Uma Perícia +2 perde 1', m1: 'Uma Perícia +1 perde 1', p0: 'Uma Perícia 0 ganha 1', pm1: 'Uma Perícia –1 ganha 1' }
       ctx.ajustes = Object.entries(aj).map(([k, ops]) => ({ k, rot: rot[k], ops: ops.map((o) => ({ o, nome: SKILLS[o], sel: s.ajuste[k] === o })) }))
-      const fin = this.periciasFinais()
-      ctx.pericias = Object.entries(ATRIBUTOS).map(([k, d]) => ({
-        nome: d.nome, lista: d.pericias.map((x) => ({ nome: SKILLS[x], valor: fin[x] === null ? '—' : sinal(fin[x]), povo: x === s.bonus ? '+1' : x === s.penalidade ? '–1' : '' })),
-      }))
       ctx.est = this.estatisticas()
       ctx.xpInicial = p?.xp_inicial
     }
@@ -249,6 +257,7 @@ export class CriacaoPersonagem extends HandlebarsApplicationMixin(ApplicationV2)
       const nomes = p?.terras_natais ?? []
       ctx.terras = this.dados.terras.filter((x) => !nomes.length || nomes.some((n) => mesmoNome(n, x.nome))).map((x) => ({ ...x, sel: x.id === s.terra }))
       ctx.outras = this.dados.terras.filter((x) => nomes.length && !nomes.some((n) => mesmoNome(n, x.nome)) && x.id !== 'thalatos').map((x) => ({ ...x, sel: x.id === s.terra }))
+      ctx.outraSel = ctx.outras.some((x) => x.sel)
       if (t) {
         ctx.profs = (t.proficiencias ?? []).map((x) => ({ x, sel: s.profs.includes(x) }))
         ctx.nProfs = this.nProfsTerra()
@@ -258,9 +267,9 @@ export class CriacaoPersonagem extends HandlebarsApplicationMixin(ApplicationV2)
     if (this.passo === 'beneficios' && c) {
       ctx.grupos = c.beneficios.map((g, i) => ({
         ...g, i, todos: g.escolha === 'todos',
-        itens: g.itens.map((b) => ({ ...b, sel: g.escolha === 'todos' || s.escolhas[i] === b.id })),
+        itens: g.itens.map((b) => ({ ...comImg(b), sel: g.escolha === 'todos' || s.escolhas[i] === b.id })),
       }))
-      ctx.nv1 = (c.habilidades[1] ?? c.habilidades['1']).map((h) => ({ ...h, troca: s.trocarHab === h.id }))
+      ctx.nv1 = (c.habilidades[1] ?? c.habilidades['1']).map((h) => ({ ...comImg(h), troca: s.trocarHab === h.id }))
       ctx.profissoes = this.dados.profissoes.map((x) => ({ id: x.id, nome: x.nome, grau1: x.graus[0], sel: s.profissao === x.id }))
       ctx.profSel = this.dados.profissoes.find((x) => x.id === s.profissao)
       ctx.escolhasProf = this.ajustes().profsEscolha.map((e) => ({
@@ -271,10 +280,13 @@ export class CriacaoPersonagem extends HandlebarsApplicationMixin(ApplicationV2)
       const h = c.historia ?? {}
       ctx.h = h
       const op = (lista, campo) => (lista ?? []).map((x, i) => ({ x, i: i + 1, sel: s[campo] === x }))
-      ctx.opts = {
-        biografia: op(h.biografia, 'biografia'), ideal: op(h.ideais, 'ideal'), defeito: op(h.defeitos, 'defeito'),
-        missao: op(h.missoes, 'missao'), relacionamento: op(h.relacionamentos, 'relacionamento'),
-      }
+      ctx.perguntas = [
+        { campo: 'biografia', nome: 'Biografia', pergunta: h.biografia_pergunta, opcoes: op(h.biografia, 'biografia') },
+        { campo: 'ideal', nome: 'Ideal', opcoes: op(h.ideais, 'ideal') },
+        { campo: 'defeito', nome: 'Defeito', opcoes: op(h.defeitos, 'defeito') },
+        { campo: 'missao', nome: 'Missão Pessoal', opcoes: op(h.missoes, 'missao'), dica: 'Preencha as lacunas' },
+        { campo: 'relacionamento', nome: 'Relacionamento', opcoes: op(h.relacionamentos, 'relacionamento'), dica: 'Coloque o nome de outro PJ na lacuna' },
+      ].filter((x) => x.campo !== 'biografia' || x.pergunta).map((x) => ({ ...x, valor: s[x.campo] }))
       const aj = this.ajustes()
       ctx.aj = aj
       ctx.aliados = aj.vagasAliado.map((v, i) => ({ ...v, i, valor: s.aliados[i] ?? '' }))
@@ -292,7 +304,7 @@ export class CriacaoPersonagem extends HandlebarsApplicationMixin(ApplicationV2)
     const t = this.terra
     const fin = this.periciasFinais()
     return {
-      faltando: PASSOS.slice(0, -1).filter((x) => !this.feito(x.id)).map((x) => x.nome),
+      faltando: PASSOS.slice(0, -1).filter((x) => !this.feito(x.id)).map((x) => ({ id: x.id, nome: x.nome })),
       est: this.estatisticas(),
       atributos: Object.entries(ATRIBUTOS).map(([k, d]) => ({ nome: d.nome, valor: sinal(Number(s.atrib[k] ?? 0)), pericias: d.pericias.map((x) => `${SKILLS[x]} ${fin[x] === null ? '—' : sinal(fin[x])}`).join(', ') })),
       itens: this.itensEscolhidos().map((x) => x.nome),
@@ -358,8 +370,18 @@ export class CriacaoPersonagem extends HandlebarsApplicationMixin(ApplicationV2)
   }
 
   // ---------------------------------------------------------- renderização
-  _onRender(context, options) {
-    super._onRender(context, options)
+  async _onRender(context, options) {
+    await super._onRender(context, options)
+    const busca = this.element.querySelector('[name=buscaPovo]')
+    if (busca) {
+      const limpo = (t) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
+      const filtrar = () => {
+        this.buscaPovo = busca.value
+        this.element.querySelectorAll('.eem-retrato').forEach((el) => { el.hidden = !limpo(el.dataset.nome).includes(limpo(busca.value.trim())) })
+      }
+      busca.addEventListener('input', filtrar)
+      if (busca.value) filtrar()
+    }
     this.element.querySelectorAll('[data-campo]').forEach((el) => {
       el.addEventListener('change', (ev) => this.#mudarCampo(ev.currentTarget))
     })
@@ -375,7 +397,13 @@ export class CriacaoPersonagem extends HandlebarsApplicationMixin(ApplicationV2)
       while (a.length > max) a.shift()
       return a
     }
-    if (campo.startsWith('atrib.')) s.atrib[campo.slice(6)] = valor === '' ? null : Number(valor)
+    if (campo.startsWith('atrib.')) {
+      // cada valor só cabe em um Atributo: quem já o tinha fica com o valor antigo deste
+      const k = campo.slice(6)
+      const dono = Object.keys(s.atrib).find((x) => x !== k && s.atrib[x] !== null && Number(s.atrib[x]) === Number(valor))
+      if (dono) s.atrib[dono] = s.atrib[k]
+      s.atrib[k] = Number(valor)
+    }
     else if (campo.startsWith('ajuste.')) s.ajuste[campo.slice(7)] = valor || null
     else if (campo === 'benPovo') s.benPovo = lista(s.benPovo, el.value, el.checked, s.modoPovo === 'dois' ? 2 : 1)
     else if (campo === 'pecPovo') s.pecPovo = lista(s.pecPovo, el.value, el.checked, 1)
@@ -462,7 +490,8 @@ export class CriacaoPersonagem extends HandlebarsApplicationMixin(ApplicationV2)
     const antigos = actor.items.filter((i) => ['ability', 'perk', 'quirk'].includes(i.type))
     if (antigos.length) {
       const ok = await DialogV2.confirm({
-        window: { title: 'Criação de Personagem' },
+        classes: ['eem-livro'],
+        window: { title: 'Criar personagem' },
         content: `<p>${actor.name} já tem ${antigos.length} Habilidades, Benefícios ou Peculiaridades. Substituir por estas escolhas? (O equipamento é mantido.)</p>`,
         rejectClose: false,
       })
@@ -540,9 +569,12 @@ export class CriacaoPersonagem extends HandlebarsApplicationMixin(ApplicationV2)
     if (Number.isFinite(max) && actor.system.courage.value !== max) await actor.update({ 'system.courage.value': max })
     await ChatMessage.create({
       speaker: ChatMessage.getSpeaker({ actor }),
-      content: `<div class="eem-cartao"><h3><i class="fas fa-wand-magic-sparkles"></i> ${actor.name} está pronto!</h3><p>${c.nome} · ${p.nome} · ${t.nome}</p>${sorteados.length ? `<p>Itens Mundanos sorteados: ${sorteados.join(', ')}.</p>` : ''}${p.xp_inicial ? `<p>Ganhou ${p.xp_inicial} XP para gastar em Perícias antes de jogar.</p>` : ''}</div>`,
+      content: cartaoChat({
+        img: icone('estrela_magica'), titulo: `${esc(actor.name)} entra na história`, sub: [c.nome, p.nome !== c.nome && p.nome, t.nome].filter(Boolean).join(', '),
+        corpo: `<p>A ficha está pronta para jogar.</p>${sorteados.length ? `<p>Na mochila, sorteados: ${sorteados.join(', ')}.</p>` : ''}${p.xp_inicial ? `<p>Ganhou ${p.xp_inicial} XP para gastar em Perícias antes de jogar.</p>` : ''}`,
+      }),
     })
-    ui.notifications.info(`${actor.name} foi criado.`)
+    ui.notifications.info(`${actor.name} está pronto para jogar.`)
     this.close()
     actor.sheet.render(true)
   }

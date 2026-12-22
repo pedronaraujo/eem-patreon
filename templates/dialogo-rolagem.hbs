@@ -1,36 +1,17 @@
-<div class="eem-dialogo">
-  {{#if pericias.length}}
-  <div class="form-group">
-    <label>Perícia</label>
-    <select name="pericia">
-      {{#each pericias}}<option value="{{id}}">{{nome}} ({{valor}})</option>{{/each}}
-    </select>
+<div class="eem-col">
+  {{#if pericias.length}}<label class="eem-campo"><span class="eem-rot">Perícia</span><select name="pericia">{{#each pericias}}<option value="{{id}}">{{nome}} ({{valor}})</option>{{/each}}</select></label>{{/if}}
+  <div><span class="eem-rot">Como rolar</span>
+    <div class="eem-seg">
+      <label><input type="radio" name="modo" value="desvantagem" {{#if desvantagem}}checked{{/if}}>Desvantagem</label>
+      <label><input type="radio" name="modo" value="normal" {{#unless desvantagem}}checked{{/unless}}>Normal</label>
+      <label><input type="radio" name="modo" value="vantagem">Vantagem</label>
+      <label data-tooltip="Perícia Superior: 3 dados, fica o maior"><input type="radio" name="modo" value="superior">Superior</label>
+    </div>
   </div>
-  {{/if}}
-  {{#if ataque}}
-  <div class="form-group">
-    <label>Defesa do alvo{{#if alvoNome}} ({{alvoNome}}){{/if}}</label>
-    <input type="number" name="defesa" value="{{defesaAlvo}}">
+  {{#each modificadores}}<label class="eem-marca"><input type="checkbox" name="mod{{@index}}"> {{rotulo}} ({{#if (gt valor 0)}}+{{/if}}{{valor}})</label>{{/each}}
+  <div class="eem-par">
+    {{#if ataque}}<label class="eem-campo"><span class="eem-rot">Defesa {{#if alvoNome}}de {{alvoNome}}{{else}}do alvo{{/if}}</span><input type="number" name="defesa" value="{{defesaAlvo}}"></label>{{/if}}
+    <label class="eem-campo"><span class="eem-rot">Modificador</span><input type="number" name="modificador" value="0"></label>
   </div>
-  {{#if bonusAtaque}}<p class="hint">Bônus da habilidade: +{{bonusAtaque}}</p>{{/if}}
-  {{/if}}
-  <div class="form-group">
-    <label>Rolagem</label>
-    <select name="modo">
-      <option value="normal" {{#unless desvantagem}}selected{{/unless}}>Normal</option>
-      <option value="vantagem">Vantagem</option>
-      <option value="desvantagem" {{#if desvantagem}}selected{{/if}}>Desvantagem</option>
-      <option value="superior">Perícia Superior (3 dados)</option>
-    </select>
-  </div>
-  {{#each modificadores}}
-  <div class="form-group">
-    <label><input type="checkbox" name="mod{{@index}}"> {{rotulo}} ({{#if (gt valor 0)}}+{{/if}}{{valor}})</label>
-  </div>
-  {{/each}}
-  <div class="form-group">
-    <label>Modificador</label>
-    <input type="number" name="modificador" value="0">
-  </div>
-  <p class="hint">O bônus total fica entre –3 e +3.</p>
+  <p class="eem-sub eem-peq">{{#if ataque}}{{#if bonusAtaque}}A Habilidade já dá +{{bonusAtaque}}. {{/if}}{{/if}}O bônus total fica entre –3 e +3.</p>
 </div>

@@ -1,5 +1,6 @@
 // Automação das Habilidades, Benefícios e Profissões: usos, testes, cartões de chat e botões.
-import { ID, SKILLS, CONDICOES, tabelaPorChave, aplicarComoGM, t, tpl, estado, lerFlag, gravarFlag } from './util.mjs'
+import { dadosItensMagicos, itemMagicoNoChat } from './itens-magicos.mjs'
+import { ID, SKILLS, CONDICOES, tabelaPorChave, aplicarComoGM, t, tpl, estado, lerFlag, gravarFlag, icone, cartaoChat, comModoDoChat } from './util.mjs'
 
 const { DialogV2 } = foundry.applications.api
 const { renderTemplate } = foundry.applications.handlebars
@@ -17,6 +18,12 @@ const RESULTADO = {
 const RESULTADO_ATAQUE = {
   1: 'Erro Total', 3: 'Erro com um A Mais', 6: 'Acerto com Contra-ataque', 9: 'Acerto', 12: 'Acerto Crítico',
 }
+
+const VOLTA = { sessao: 'Volta na próxima sessão.', combate: 'Volta no próximo Combate.' }
+const FAIXA_NUM = [[1, '1–2'], [3, '3–5'], [6, '6–8'], [9, '9–11'], [12, '12+']]
+const FAIXA_ROTULO = { teste: ['Falha', 'A Mais', 'Revés', 'Sucesso', 'Total'], ataque: ['Erro', 'A Mais', 'Contra', 'Acerto', 'Crítico'] }
+/** Régua do d12 com a faixa que saiu em destaque. */
+export const regua = (f, ataque = false) => `<div class="eem-regua" aria-hidden="true">${FAIXA_NUM.map(([n, t], i) => `<span class="${n === f ? 'aqui' : ''}">${t}${n === f ? `<small>${FAIXA_ROTULO[ataque ? 'ataque' : 'teste'][i]}</small>` : ''}</span>`).join('')}</div>`
 
 export const autoDe = (item) => lerFlag(item, 'auto') ?? null
 const escopo = (uso) => (uso?.startsWith('combate') ? 'combate' : 'sessao')
@@ -68,7 +75,9 @@ async function perguntarRolagem(actor, a, { ataque = false } = {}) {
     bonusAtaque: a.bonus_ataque ?? 0,
   })
   return DialogV2.prompt({
-    window: { title: ataque ? 'Ataque' : 'Teste de Perícia' },
+    classes: ['eem-livro'],
+    position: { width: 480 },
+    window: { title: ataque ? 'Ataque' : 'Teste de Perícia', icon: 'fas fa-dice-d20' },
     content,
     ok: {
       label: 'Rolar',
@@ -130,8 +139,9 @@ export async function usarItem(item, { event = null, semDialogo = false } = {}) 
     const podePM = ['sessao', 'sessao2'].includes(a.uso) && (actor.system.qp?.value ?? 0) > 0
     if (podePM) {
       const ok = await DialogV2.confirm({
+        classes: ['eem-livro'],
         window: { title: item.name },
-        content: `<p>${item.name} já foi usada (${ROTULO_USO[a.uso]}). Gastar 1 Ponto de Missão para usar de novo?</p>`,
+        content: `<p>${item.name} já foi usada. Gastar 1 Ponto de Missão para usar de novo?</p>`,
         rejectClose: false,
       })
       if (!ok) return
@@ -141,6 +151,7 @@ export async function usarItem(item, { event = null, semDialogo = false } = {}) 
       return ui.notifications.warn(`${item.name}: sem usos restantes (${ROTULO_USO[a.uso]}).`)
     } else {
       const ok = await DialogV2.confirm({
+        classes: ['eem-livro'],
         window: { title: item.name },
         content: `<p>${item.name} não tem usos restantes. Usar mesmo assim (Mestre)?</p>`,
         rejectClose: false,
@@ -172,6 +183,8 @@ function rotuloRolagem(rotulo, f) {
   return `${rotulo} (${f})`
 }
 
+const COR_ICONE = { 'fa-heart': 'v', 'fa-skull': 'r', 'fa-hand-holding-medical': 'v', 'fa-shield-heart': 'v' }
+
 function botoes(item, a, teste) {
   const actor = item.actor
   const nivel = actor?.system?.level ?? 1
@@ -179,7 +192,7 @@ function botoes(item, a, teste) {
   const f = teste?.faixa ?? 12
   const ok = !teste || !a.alvo_min || teste.total >= a.alvo_min
   const formula = (s) => String(s).replace(/@level|Nível/gi, nivel).replace(/–/g, '-')
-  const add = (acao, rotulo, dados = {}, icone = 'fa-dice') => out.push({ acao, rotulo, icone, dados: JSON.stringify(dados) })
+  const add = (acao, rotulo, dados = {}, icone = 'fa-dice') => out.push({ acao, rotulo, icone, cor: COR_ICONE[icone] ?? '', dados: JSON.stringify(dados) })
 
   if (a.ataque && teste && f >= 6) {
     const pav = `1${actor.system.dreadDie || 'd6'}${actor.system.dreadMod ? (actor.system.dreadMod > 0 ? '+' : '') + actor.system.dreadMod : ''}`
@@ -227,6 +240,15 @@ function botoes(item, a, teste) {
   return out
 }
 
+/** "9 no d12, +1 de Intimidação": como o total saiu. */
+function contaDoTeste({ roll, linhas, mod, modo }) {
+  const dados = roll.dice[0]?.results.map((r) => r.result) ?? []
+  const soma = linhas.reduce((n, l) => n + l.valor, 0)
+  const s = (v) => (v >= 0 ? `+${v}` : `–${Math.abs(v)}`)
+  const tirou = dados.length > 1 ? `${dados.join(' e ')} nos d12 (${{ vantagem: 'Vantagem', desvantagem: 'Desvantagem', superior: 'Perícia Superior' }[modo]})` : `${dados[0]} no d12`
+  return [tirou, ...linhas.map((l) => `${s(l.valor)} de ${l.rotulo}`)].join(', ') + (soma !== mod ? `. O bônus para em ${s(mod)}` : '')
+}
+
 async function postarCartao(item, a, teste, { gastouPM = false } = {}) {
   const actor = item.actor
   const resultados = a.resultados ?? a.resultados_d12
@@ -238,14 +260,12 @@ async function postarCartao(item, a, teste, { gastouPM = false } = {}) {
   }
   const descricao = await TextEditor.enrichHTML(item.system.description ?? '', { relativeTo: item, rollData: actor?.getRollData?.() })
   const ctx = {
-    item, actor, uso: a.uso ? ROTULO_USO[a.uso] : null, gastouPM, descricaoHTML: descricao,
+    item, actor, gastouPM, descricaoHTML: descricao, volta: VOLTA[escopo(a.uso)],
+    sub: [actor?.name, a.uso ? ROTULO_USO[a.uso] : null, a.instantanea ? 'Ação Instantânea' : null].filter(Boolean).join(', '),
     restantes: usosRestantes(item), limite: LIMITE[a.uso],
-    instantanea: a.instantanea,
     teste: teste ? {
       ...teste, rotuloFaixa: (a.ataque ? RESULTADO_ATAQUE : RESULTADO)[teste.faixa],
-      linhas: teste.linhas.map((l) => ({ ...l, sinal: l.valor >= 0 ? '+' : '–', abs: Math.abs(l.valor) })),
-      modSinal: teste.mod >= 0 ? '+' : '–', modAbs: Math.abs(teste.mod),
-      html: await teste.roll.render(), modoRotulo: { vantagem: 'Vantagem', desvantagem: 'Desvantagem', superior: 'Perícia Superior' }[teste.modo],
+      conta: contaDoTeste(teste), regua: regua(teste.faixa, !!a.ataque),
       alvoMin: a.alvo_min, sucessoAlvo: a.alvo_min ? teste.total >= a.alvo_min : null,
     } : null,
     textoFaixa: textoFaixa ? await TextEditor.enrichHTML(textoFaixa) : null,
@@ -291,9 +311,13 @@ export async function aoClicarBotao(ev, msg) {
       const quem = { cura_propria: 'proprio', pavor_proprio: 'proprio', cura_grupo: 'grupo', bloqueio: 'proprio', gasto_coragem: 'proprio' }[tipo] ?? 'alvo'
       const aplicar = ['cura', 'cura_propria', 'cura_grupo', 'pavor', 'pavor_proprio'].includes(tipo)
       const tipoAplicar = tipo.startsWith('cura') ? 'cura' : 'pavor'
+      const dados = roll.dice.flatMap((x) => x.results.map((r) => r.result))
+      const sobre = { proprio: 'Vale para quem usou.', grupo: 'Vale para o grupo todo.', alvo: tipoAplicar === 'cura' ? 'Marque como alvo quem vai receber.' : 'Marque o alvo antes. O Bloqueio dele é descontado.' }[quem]
+      const cura = tipo.startsWith('cura')
       const content = await renderTemplate(tpl('cartao-rolagem.hbs'), {
-        rot, html: await roll.render(), total: roll.total,
-        botao: aplicar ? { acao: 'aplicar', rotulo: `Aplicar ${roll.total} (${tipoAplicar === 'cura' ? 'curar' : 'Pavor'})`, dados: JSON.stringify({ tipo: tipoAplicar, valor: roll.total, quem }) } : null,
+        rot, total: roll.total, formula: roll.formula, conta: dados.length > 1 || String(roll.total) !== String(dados[0]) ? dados.map((x) => `${x}`).join(' + ') + ' nos dados' : '',
+        img: icone(cura ? 'mao_cura' : tipo.startsWith('pavor') ? 'medo' : 'dados'), cor: cura ? 'creature' : tipo.startsWith('pavor') ? 'brasa' : 'pergaminho',
+        botao: aplicar ? { acao: 'aplicar', cor: cura ? 'v' : 'r', icone: cura ? 'fa-heart' : 'fa-skull', dica: sobre, rotulo: cura ? `Curar ${roll.total}` : `Causar ${roll.total} de Pavor`, dados: JSON.stringify({ tipo: tipoAplicar, valor: roll.total, quem }) } : null,
       })
       return ChatMessage.create({ speaker: msg.speaker, content, rolls: [roll], flags: { [ID]: { item: lerFlag(msg, 'item') } } })
     }
@@ -314,6 +338,8 @@ export async function aoClicarBotao(ev, msg) {
       return rolarTabela(d.tabela, d.qtd ?? 1)
     case 'runas':
       return estado.api.rolarRunas(d.runas, msg)
+    case 'pegarItem':
+      return estado.api.pegarItemMagico(d.n)
     case 'invocar':
       return invocar(d.invocar, msg)
   }
@@ -347,7 +373,29 @@ export async function rolarTabela(chave, qtd = 1) {
   }
   const tabela = await tabelaPorChave(chave)
   if (!tabela) return ui.notifications.warn(`Tabela não encontrada: ${t(`tabela.${chave}`)}.`)
-  for (let i = 0; i < qtd; i++) await tabela.draw({ displayChat: true })
+  for (let i = 0; i < qtd; i++) await rolarNaTabela(chave, tabela)
+}
+
+const ICONE_TABELA = { bencaos: 'protecao', maldicoes: 'maldicao', mutacoes: 'metamorfose', feiticos: 'varinha', alquimia: 'pocao', mundano: 'mochila', 'itens-magicos': 'gema', intruso: 'pegadas' }
+async function rolarNaTabela(chave, tabela) {
+  const { roll, results } = await tabela.draw({ displayChat: false })
+  if (chave === 'itens-magicos') {
+    const n = results.length ? roll?.total : null
+    const item = n && (await dadosItensMagicos()).porN.get(n)
+    if (item) return itemMagicoNoChat(item)
+  }
+  const textos = await Promise.all(results.map(async (r) => {
+    if (r.documentUuid) return TextEditor.enrichHTML(`<p>@UUID[${r.documentUuid}]{${r.name}}</p>`)
+    return TextEditor.enrichHTML(r.description || `<p>${foundry.utils.escapeHTML(r.name ?? '')}</p>`)
+  }))
+  const dados = {
+    content: cartaoChat({
+      img: icone(ICONE_TABELA[chave] ?? 'dados'), titulo: tabela.name, sub: `Tabela, ${roll?.formula ?? tabela.formula}`, cor: 'pedra',
+      corpo: `<div class="eem-resultado"><b>${roll?.total ?? ''}</b><div>${textos.join('')}</div></div>`,
+    }),
+    rolls: roll ? [roll] : [],
+  }
+  return ChatMessage.create(comModoDoChat(dados))
 }
 
 async function invocar(inv, msg) {
@@ -383,5 +431,5 @@ async function rolarPNJ(partes) {
     const txt = results.map((r) => r.name || r.description || r.text).filter(Boolean).join(', ')
     linhas.push(`<li><strong>${rotulo}:</strong> ${txt}</li>`)
   }
-  return ChatMessage.create({ content: `<div class="eem-cartao"><h3><i class="fas fa-user"></i> PNJ Aleatório</h3><ul>${linhas.join('')}</ul></div>` })
+  return ChatMessage.create({ content: cartaoChat({ img: icone('mascara'), titulo: 'PNJ Aleatório', sub: 'Tabela', cor: 'pedra', corpo: `<ul>${linhas.join('')}</ul>` }) })
 }

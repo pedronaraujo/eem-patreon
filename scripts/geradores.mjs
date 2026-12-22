@@ -1,5 +1,5 @@
 // Geradores do Mestre: covil aleatório (Random Lair Generator) e a mecânica de Chaves da Pungeon Quest.
-import { ID, estado } from './util.mjs'
+import { ID, estado, cartaoChat, icone } from './util.mjs'
 
 const { DialogV2 } = foundry.applications.api
 const { TextEditor } = foundry.applications.ux
@@ -21,8 +21,8 @@ const umaDe = (txt) => {
   return op[Math.floor(Math.random() * op.length)]
 }
 
-async function cartao(titulo, icone, corpo) {
-  const content = await TextEditor.implementation.enrichHTML(`<div class="eem-cartao"><h3><i class="fas ${icone}"></i> ${titulo}</h3>${corpo}</div>`)
+async function cartao(titulo, img, corpo, sub = 'Só o Mestre vê') {
+  const content = await TextEditor.implementation.enrichHTML(cartaoChat({ img: icone(img), titulo, sub, cor: 'pedra', corpo }))
   return ChatMessage.create({ content, whisper: ChatMessage.getWhisperRecipients('GM').map((u) => u.id), speaker: { alias: 'Mestre' } })
 }
 
@@ -31,8 +31,10 @@ export async function gerarCovil({ salas } = {}) {
   if (!game.user.isGM) return ui.notifications.warn('Só o Mestre pode gerar covis.')
   if (!salas) {
     salas = await DialogV2.prompt({
-      window: { title: 'Gerar Covil' },
-      content: '<div class="form-group"><label>Número de salas</label><input type="number" name="n" value="5" min="1" max="20"></div>',
+      classes: ['eem-livro'],
+      window: { title: 'Gerar Covil', icon: 'fas fa-dungeon' },
+      position: { width: 420 },
+      content: '<div class="form-group"><label>Quantas salas</label><input type="number" name="n" value="5" min="1" max="20"></div>',
       ok: { label: 'Gerar', callback: (_e, b) => Number(b.form.elements.n.value) || 5 },
       rejectClose: false,
     })
@@ -55,11 +57,11 @@ export async function gerarCovil({ salas } = {}) {
     const b = []
     for (const k of ['Início do Nome', 'Fim do Nome', 'Início da Alcunha', 'Fim da Alcunha', 'Criatura']) b.push(await rolar(`${COVIL}Chefe, ${k}`))
     const chefe = `${b[0].texto}${b[1].texto} the ${b[2].texto}${b[3].texto.toLowerCase()}`
-    await cartao(nome, 'fa-dungeon', `<p><strong>Motivo:</strong> ${motivo.html}</p>`
+    await cartao(nome, 'porta_masmorra', `<p><strong>Motivo:</strong> ${motivo.html}</p>`
       + '<p><strong>Aspectos do Local:</strong> role 4 conforme o terreno (Livro Básico).</p>'
       + `<ol>${lista.join('')}</ol>`
       + `<p><strong>Chefe:</strong> ${chefe}, ${b[4].html}</p>`
-      + '<p class="hint">Amarre tudo numa pequena história. As tabelas estão no diário Gerador de Covis.</p>')
+      + '<p class="eem-sub">Amarre tudo numa pequena história. As tabelas estão no diário Gerador de Covis.</p>')
   } catch (err) {
     ui.notifications.error(err.message)
   }
@@ -100,9 +102,9 @@ export async function pungeonSala() {
         if (!vistos.includes(`${tabela}:${enc.total}`)) break
       }
       await game.settings.set(ID, 'pungeonUsados', [...vistos, `${tabela}:${enc.total}`])
-      corpo += `<p><strong>${tabela === 'Criaturas' ? 'Criatura' : 'Enigma'} ${enc.total}:</strong> ${enc.html}</p><p class="hint">Detalhes na página ${tabela} do diário Pungeon Quest.</p>`
+      corpo += `<p><strong>${tabela === 'Criaturas' ? 'Criatura' : 'Enigma'} ${enc.total}:</strong> ${enc.html}</p><p class="eem-sub">Detalhes na página ${tabela} do diário Pungeon Quest.</p>`
     }
-    await cartao('Pungeon: Nova Sala', 'fa-door-open', corpo + estadoChaves(n))
+    await cartao('Pungeon: Nova Sala', 'portal', corpo + estadoChaves(n))
   } catch (err) {
     ui.notifications.error(err.message)
   }
@@ -113,8 +115,10 @@ export async function pungeonChave() {
   if (!game.user.isGM) return ui.notifications.warn('Só o Mestre controla as Chaves da Pungeon.')
   const n = chaves()
   const escolha = await DialogV2.wait({
-    window: { title: `Chaves da Pungeon: ${n}` },
-    content: `<p>O grupo tem <strong>${n}</strong> Chaves. O Punderlord custa ${meta()}.</p>`,
+    classes: ['eem-livro'],
+    window: { title: `Chaves da Pungeon: ${n}`, icon: 'fas fa-key' },
+    position: { width: 560 },
+    content: `<p>O grupo tem <strong>${n}</strong> Chaves. O que elas abrem?</p>`,
     buttons: [
       { action: 'pnj', label: 'PNJ (1)', icon: 'fas fa-user' },
       { action: 'item', label: 'Item Mágico (1)', icon: 'fas fa-gem' },
@@ -126,11 +130,11 @@ export async function pungeonChave() {
     rejectClose: false,
   })
   if (!escolha) return
-  if (escolha === 'mais') return cartao('Pungeon', 'fa-key', '<p>+1 Chave.</p>' + estadoChaves(await mudarChaves(1)))
+  if (escolha === 'mais') return cartao('Pungeon', 'chave', '<p>+1 Chave.</p>' + estadoChaves(await mudarChaves(1)))
   if (escolha === 'zerar') {
     await game.settings.set(ID, 'pungeonChaves', 0)
     await game.settings.set(ID, 'pungeonUsados', [])
-    return cartao('Pungeon', 'fa-rotate', '<p>Chaves zeradas e encontros liberados para uma nova Pungeon.</p>')
+    return cartao('Pungeon', 'portal', '<p>Chaves zeradas e encontros liberados para uma nova Pungeon.</p>')
   }
   const custo = escolha === 'punderlord' ? meta() : 1
   if (n < custo) return ui.notifications.warn(`O grupo precisa de ${custo} Chave(s).`)
@@ -138,14 +142,14 @@ export async function pungeonChave() {
   try {
     if (escolha === 'pnj') {
       const r = await rolar(PUNG + 'PNJs Prisioneiros')
-      return cartao('Pungeon: PNJ libertado', 'fa-user', `<p>${r.html}</p>` + estadoChaves(resto))
+      return cartao('Pungeon: PNJ libertado', 'mascara', `<p>${r.html}</p>` + estadoChaves(resto))
     }
     if (escolha === 'item') {
       const r = await rolar(PUNG + 'Itens Mágicos')
-      return cartao('Pungeon: Item Mágico', 'fa-gem', `<p>${r.html}</p>` + estadoChaves(resto))
+      return cartao('Pungeon: Item Mágico', 'gema', `<p>${r.html}</p>` + estadoChaves(resto))
     }
-    if (escolha === 'avancar') return cartao('Pungeon', 'fa-forward', '<p>O grupo gasta uma Chave e avança para a próxima sala.</p>' + estadoChaves(resto))
-    return cartao('Pungeon: o Punderlord', 'fa-crown', '<p>As Chaves destrancam o santuário interno. Abra a página O Confronto Final do diário Pungeon Quest.</p>' + estadoChaves(resto))
+    if (escolha === 'avancar') return cartao('Pungeon', 'pegadas', '<p>O grupo gasta uma Chave e avança para a próxima sala.</p>' + estadoChaves(resto))
+    return cartao('Pungeon: o Punderlord', 'coroa', '<p>As Chaves destrancam o santuário interno. Abra a página O Confronto Final do diário Pungeon Quest.</p>' + estadoChaves(resto))
   } catch (err) {
     ui.notifications.error(err.message)
   }
