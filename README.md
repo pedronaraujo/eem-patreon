@@ -22,7 +22,7 @@ O que vem do Livro Básico usa a tradução oficial em português (classes, povo
 
 ## Ficha ilustrada
 
-A ficha em pergaminho de personagens e adversários agora é um módulo separado, [eem-ficha-personalizada](https://github.com/pedronaraujo/eem-ficha-personalizada). Com os dois ativos, as cartas da ficha ganham o botão **Usar**, os marcadores de uso e o botão Subir de Nível deste módulo. Os ícones desenhados ficam em `assets/icones` (gerados por `tools/icones/gerar.py`; `tools/icones/aplicar.py` grava o mapa nome → ícone no módulo da ficha).
+A ficha ilustrada de personagens e adversários é um módulo separado, [eem-ficha-personalizada](https://github.com/pedronaraujo/eem-ficha-personalizada). Com os dois ativos, as cartas da ficha ganham o botão **Usar**, os marcadores de uso e o botão Subir de Nível deste módulo. Os ícones desenhados ficam em `assets/icones` (gerados por `tools/icones/gerar.py`; `tools/icones/aplicar.py` grava o mapa nome → ícone no módulo da ficha).
 
 
 ## Ferramentas
@@ -34,6 +34,10 @@ A ficha em pergaminho de personagens e adversários agora é um módulo separado
 - **Gerar Covil** (no painel do Mestre): pergunta o número de salas e manda para o Mestre, no chat, um covil completo com nome, motivo, o conteúdo de cada sala, armadilhas e o Chefe.
 - **Pungeon: Nova Sala** e **Pungeon: Chaves** (no painel do Mestre): rolam cada sala, contam as Chaves do grupo, sorteiam Criaturas e Enigmas sem repetir e gastam Chaves em PNJs, itens mágicos, avanço ou no Punderlord. O Nível de Punição (5, 7 ou 10 Chaves) fica nas configurações do módulo.
 - Usos de Combate voltam ao começar e ao terminar um Combate. Efeitos temporários de Combate somem no fim.
+
+## Aparência
+
+As janelas e os cartões do chat seguem o mesmo desenho dos outros módulos de Eem: capa de tecido costurada, fitas marcadoras como abas e páginas de papel. O que tem contorno escuro com base grossa é clicável. No chat, cada Teste mostra a régua do d12 com a faixa que saiu. A base fica em `styles/eem-livro.css`, igual em todos os módulos; o que é só deste fica em `styles/eem-patreon.css`.
 
 ## Instalação
 
@@ -57,4 +61,4 @@ Os textos ficam em `dados/` (YAML). Cada item tem um bloco `auto` que descreve a
 
 O compêndio **Patreon: Itens Mágicos** traz os 400 itens do Magic Item Compendium (nomes no original, propriedades e histórias em português), em pastas por tipo, com Espaços, Dado de Uso e tipo de traço do sistema. Na pasta de tabelas **Itens Mágicos** estão a tabela 1d400 e uma tabela por tipo (1dN).
 
-No Painel do Mestre, **Sortear Item Mágico** abre a interface de sorteio: escolha qualquer tipo (1d4 para a centena e 1d100 para o item) ou um tipo específico, inclua ou não os amaldiçoados e a quantidade. Cada resultado pode ir para o chat, ser entregue a um PJ, ser aberto ou rolado de novo. A aba Catálogo permite procurar por nome ou efeito. Pela API: `EemPatreon.abrirItensMagicos()` e `EemPatreon.sortearItemMagico({ tipo, amaldicoados })`.
+No Painel do Mestre, **Itens Mágicos** abre a janela de sorteio e catálogo: escolha qualquer tipo (1d4 para a centena e 1d100 para o item) ou um tipo específico, inclua ou não os amaldiçoados e a quantidade. Cada resultado pode ir para o chat, ser entregue a um PJ, ser aberto ou rolado de novo. A aba Catálogo permite procurar por nome ou efeito. Pela API: `EemPatreon.abrirItensMagicos()` e `EemPatreon.sortearItemMagico({ tipo, amaldicoados })`.

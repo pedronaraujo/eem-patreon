@@ -1,20 +1,20 @@
-<section class="eem-painel-corpo">
-  <h3><i class="fas fa-sun"></i> Sessão</h3>
-  <button type="button" data-action="novaSessao"><i class="fas fa-rotate"></i> Iniciar nova sessão</button>
-  <p class="hint">Zera os usos "por sessão" e "por Combate" de todos os PJs e lista as habilidades de início de sessão.</p>
-  <h3><i class="fas fa-table-list"></i> Tabelas rápidas</h3>
-  <div class="eem-grade-botoes">
-    {{#each rapidas}}<button type="button" data-action="rolarRapida" data-chave="{{chave}}"><i class="fas {{icone}}"></i> {{nome}}</button>{{/each}}
+<section class="eem-painel-corpo eem-rola">
+  <div class="eem-sessao"><img class="eem-med" src="{{sol}}" alt=""><div class="eem-esp"><h2>Nova sessão</h2><p>Devolve os usos por sessão e por Combate de todos os personagens.</p></div><button type="button" class="eem-bt v gr" data-action="novaSessao">Começar</button></div>
+  {{#each grupos}}
+  <div>
+    <h3>{{nome}}</h3>
+    <div class="eem-ferramentas c{{colunas}}">
+      {{#each itens}}<button type="button" class="eem-bt eem-ferramenta" data-action="{{acao}}" {{#if chave}}data-chave="{{chave}}"{{/if}} {{#if uuid}}data-uuid="{{uuid}}"{{/if}}><img class="eem-med m" src="{{img}}" alt=""><span>{{nome}}{{#if sub}}<small>{{sub}}</small>{{/if}}</span></button>{{/each}}
+    </div>
   </div>
-  {{#if extras.length}}
-  <h3><i class="fas fa-map"></i> Geradores</h3>
-  <div class="eem-grade-botoes">
-    {{#each extras}}<button type="button" data-action="{{acao}}" data-chave="{{chave}}" data-uuid="{{uuid}}"><i class="fas {{icone}}"></i> {{nome}}</button>{{/each}}
-  </div>
-  {{/if}}
-  <h3><i class="fas fa-wand-magic-sparkles"></i> Personagens</h3>
-  <div class="form-group" data-actor>
-    <select>{{#each pjs}}<option value="{{id}}">{{nome}}</option>{{/each}}<option value="">(criar novo)</option></select>
-    <button type="button" data-action="criacao">Abrir criação</button>
+  {{/each}}
+  <div data-actor>
+    <h3>Personagens</h3>
+    <div class="eem-lin">
+      <select class="eem-esp" aria-label="Personagem">{{#each pjs}}<option value="{{id}}">{{nome}}, Nível {{nivel}}</option>{{else}}<option value="">Nenhum personagem ainda</option>{{/each}}</select>
+      <button type="button" class="eem-bt" data-action="subir" {{#unless pjs.length}}disabled{{/unless}}><i class="fas fa-arrow-up"></i> Subir de Nível</button>
+      <button type="button" class="eem-bt" data-action="refazer" {{#unless pjs.length}}disabled{{/unless}}>Refazer</button>
+      <button type="button" class="eem-bt g" data-action="criarNovo"><i class="fas fa-plus"></i> Criar novo</button>
+    </div>
   </div>
 </section>

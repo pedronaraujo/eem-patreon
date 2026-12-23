@@ -1,9 +1,9 @@
-<footer class="eem-rodape">
-  <button type="button" data-action="voltar" {{#if primeiro}}disabled{{/if}}><i class="fas fa-arrow-left"></i> Voltar</button>
-  <span class="eem-rodape-meio">{{#if classe}}{{classe.nome}}{{/if}}{{#if povo}} · {{povo.nome}}{{/if}}{{#if terra}} · {{terra.nome}}{{/if}}</span>
+<footer class="eem-pe">
+  <button type="button" class="eem-bt" data-action="voltar" {{#if primeiro}}disabled{{/if}}><i class="fas fa-arrow-left"></i> Voltar</button>
+  <span class="eem-esp eem-pe-meio">{{#if falta}}{{falta}}{{else}}{{escolhas}}{{/if}}</span>
   {{#if ultimo}}
-  <button type="button" class="eem-primario" data-action="finalizar" {{#unless podeAvancar}}disabled{{/unless}}><i class="fas fa-check"></i> Finalizar personagem</button>
+  <button type="button" class="eem-bt g gr" data-action="finalizar" {{#unless podeAvancar}}disabled{{/unless}}><i class="fas fa-wand-magic-sparkles"></i> Criar personagem</button>
   {{else}}
-  <button type="button" class="eem-primario" data-action="proximo" {{#unless podeAvancar}}disabled{{/unless}}>Próximo <i class="fas fa-arrow-right"></i></button>
+  <button type="button" class="eem-bt v gr" data-action="proximo" {{#unless podeAvancar}}disabled{{/unless}}>{{adiante}}</button>
   {{/if}}
 </footer>

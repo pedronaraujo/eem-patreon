@@ -1,19 +1,9 @@
 // Itens Mágicos (Magic Item Compendium): sorteio 1d400 ou por tipo, catálogo, chat e entrega ao PJ.
-import { ID, tpl, estado, dadosItem } from './util.mjs'
+import { ID, tpl, estado, dadosItem, icone, comModoDoChat } from './util.mjs'
+import { comJanela } from './janela.mjs'
 
 const { ApplicationV2, HandlebarsApplicationMixin } = foundry.applications.api
 const { TextEditor } = foundry.applications.ux
-
-/** Grupo de cor de cada tipo (a cor do cartão). */
-const GRUPO = {
-  'Bladed Weapons': 'arma', 'Blunt Weapons': 'arma', 'Flexible Weapons': 'arma', 'Polearms': 'arma', 'Ranged Weapons': 'arma',
-  'Chest Armor': 'armadura', 'Shields': 'armadura', 'Mount Armor': 'armadura',
-  'Belts': 'roupa', 'Cloaks & Capes': 'roupa', 'Footwear': 'roupa', 'Gloves': 'roupa', 'Headwear': 'roupa', 'Legwear': 'roupa', 'Robes & Shirts': 'roupa',
-  'Alchemicals': 'consumo', 'Food & Drink': 'consumo',
-  'Jewelry': 'joia', 'Trinkets': 'joia',
-  'Tools': 'ferramenta', 'Containers': 'ferramenta', 'Musical Instruments': 'ferramenta',
-  'Pets & Personalities': 'mascote',
-}
 
 let cache = null
 export async function dadosItensMagicos() {
@@ -25,7 +15,7 @@ export async function dadosItensMagicos() {
   return cache
 }
 
-const espacos = (e) => (e === '-' || e === '' ? '' : `${e} Espaço${e === '1' || e === '0' ? '' : 's'}`)
+const espacos = (e) => (e === '-' || e === '' || e === '0' ? 'sem espaço' : `${e} espaço${e === '1' ? '' : 's'}`)
 
 /**
  * Sorteia um item mágico. Sem tipo: 1d4 escolhe a centena e 1d100 o item (1d400 do livro).
@@ -39,13 +29,12 @@ export async function sortearItemMagico({ tipo = '', amaldicoados = true, mostra
     let roll, item, texto
     if (!tipo) {
       roll = await new Roll('(1d4 - 1) * 100 + 1d100').evaluate()
-      const [a, b] = roll.dice.map((x) => x.total)
       item = d.porN.get(roll.total)
-      texto = `1d4: ${a} · 1d100: ${b} → ${roll.total}`
+      texto = String(roll.total).padStart(3, '0')
     } else {
       roll = await new Roll(`1d${pool.length}`).evaluate()
       item = pool.find((i) => i.dx === roll.total)
-      texto = `1d${pool.length}: ${roll.total}`
+      texto = `${roll.total} no 1d${pool.length}`
     }
     if (mostrarDados && game.dice3d) game.dice3d.showForRoll(roll, game.user, true).catch(() => null)
     if (!item) continue
@@ -67,19 +56,23 @@ function rotuloTipo(item, cats) {
 }
 
 /** Cartão no chat, respeitando o modo de rolagem atual. */
-export async function itemMagicoNoChat(item, texto = '') {
+export async function itemMagicoNoChat(item) {
   const d = await dadosItensMagicos()
-  const meta = [rotuloTipo(item, d.categorias), espacos(item.espacos), item.amaldicoado ? '<strong>Amaldiçoado</strong>' : '', texto].filter(Boolean).join(' · ')
+  const meta = [rotuloTipo(item, d.categorias), espacos(item.espacos), item.amaldicoado ? 'Amaldiçoado' : ''].filter(Boolean).join(', ')
   const corpo = await descricao(item)
-  const link = await TextEditor.implementation.enrichHTML(`@UUID[${item.uuid}]{${item.nome}}`)
-  const content = `<div class="eem-cartao eem-im-chat" data-grupo="${GRUPO[item.tipo]}"><h3><img src="${item.img}" alt=""> ${link}</h3><p class="eem-im-meta">${meta}</p>${corpo}</div>`
+  const link = await TextEditor.implementation.enrichHTML(`@UUID[${item.uuid}]{Abrir o item}`)
+  const content = `<div class="eem-pagina eem-cartao eem-im-chat" data-cor="amora"><header><img src="${item.img}" alt=""><div><h3>${foundry.utils.escapeHTML(item.nome)}</h3><small>${meta}</small></div></header><div class="corpo">${corpo}<div class="eem-botoes"><button type="button" class="eem-bt a" data-eem-acao="pegarItem" data-eem-dados="${foundry.utils.escapeHTML(JSON.stringify({ n: item.n }))}"><i class="fas fa-hand-holding"></i> Pegar</button>${link}</div></div></div>`
   const data = { content, speaker: { alias: 'Item Mágico' } }
-  try {
-    const modo = game.settings.get('core', 'rollMode')
-    if (ChatMessage.applyMode) ChatMessage.applyMode(data, modo)
-    else ChatMessage.applyRollMode(data, modo)
-  } catch (err) { console.warn(ID, err) }
-  return ChatMessage.create(data)
+  return ChatMessage.create(comModoDoChat(data))
+}
+
+/** Botão Pegar do cartão: vai para o personagem de quem clicou (ou para o token selecionado). */
+export async function pegarItemMagico(n) {
+  const item = (await dadosItensMagicos()).porN.get(Number(n))
+  const actor = [...(canvas.tokens?.controlled ?? []).map((t) => t.actor), game.user.character].find((a) => a?.type === 'player')
+  if (!item) return
+  if (!actor) return ui.notifications.warn('Selecione o token do personagem que vai ficar com o item.')
+  return darItemMagico(item, actor)
 }
 
 /** Cria o item na ficha do personagem (a partir do compêndio). */
@@ -92,17 +85,20 @@ export async function darItemMagico(item, actor) {
   obj.folder = null
   obj._stats = { ...(obj._stats ?? {}), compendiumSource: item.uuid }
   await actor.createEmbeddedDocuments('Item', [obj])
-  ui.notifications.info(`${item.nome} foi para o inventário de ${actor.name}.`)
+  ui.notifications.info(`${item.nome} está na mochila de ${actor.name}.`)
 }
 
-export class SorteioItemMagico extends HandlebarsApplicationMixin(ApplicationV2) {
+export class SorteioItemMagico extends comJanela(HandlebarsApplicationMixin(ApplicationV2)) {
   static DEFAULT_OPTIONS = {
     id: 'eem-itens-magicos',
-    classes: ['eem-patreon', 'eem-im'],
+    classes: ['eem-patreon', 'eem-livro', 'eem-im'],
     window: { title: 'Itens Mágicos', icon: 'fas fa-gem', resizable: true },
-    position: { width: 820, height: 680 },
+    position: { width: 1130, height: 798 },
     actions: {
       sortear: SorteioItemMagico.#sortear,
+      mais: function () { this.opcoes.quantidade = Math.min(6, this.opcoes.quantidade + 1); this.render() },
+      menos: function () { this.opcoes.quantidade = Math.max(1, this.opcoes.quantidade - 1); this.render() },
+      chatTodos: async function () { for (const r of this.resultados) await itemMagicoNoChat(r.item) },
       aba: SorteioItemMagico.#aba,
       chat: SorteioItemMagico.#chat,
       dar: SorteioItemMagico.#dar,
@@ -115,7 +111,7 @@ export class SorteioItemMagico extends HandlebarsApplicationMixin(ApplicationV2)
   }
 
   static get PARTS() {
-    return { corpo: { template: tpl('itens-magicos.hbs'), scrollable: ['.eem-im-resultados', '.eem-im-catalogo'] } }
+    return { corpo: { template: tpl('itens-magicos.hbs'), scrollable: ['.eem-im-resultados', '.eem-im-catalogo', '.eem-im-lateral'] } }
   }
 
   opcoes = { tipo: '', amaldicoados: true, quantidade: 1, ator: '', aba: 'sorteio', busca: '', filtro: '' }
@@ -132,24 +128,25 @@ export class SorteioItemMagico extends HandlebarsApplicationMixin(ApplicationV2)
     for (const [i, r] of this.resultados.entries()) {
       r.html ??= await descricao(r.item)
       resultados.push({
-        i, ...r.item, tipoNome: rotuloTipo(r.item, d.categorias), grupo: GRUPO[r.item.tipo], esp: espacos(r.item.espacos),
+        i, ...r.item, tipoNome: rotuloTipo(r.item, d.categorias), esp: espacos(r.item.espacos),
         texto: r.texto, html: r.html, descartados: r.descartados?.join(', '),
       })
     }
     const busca = o.busca.trim().toLowerCase()
     const catalogo = o.aba === 'catalogo'
       ? d.itens.filter((i) => (!o.filtro || i.tipo === o.filtro) && (!busca || `${i.nome} ${i.prop}`.toLowerCase().includes(busca)))
-        .map((i) => ({ ...i, tipoNome: rotuloTipo(i, d.categorias), grupo: GRUPO[i.tipo], faixa: o.filtro ? i.dx : i.n }))
+        .map((i) => ({ ...i, tipoNome: rotuloTipo(i, d.categorias), faixa: o.filtro ? i.dx : i.n }))
       : []
     return {
+      icDados: icone('dados'), icLivro: icone('livro'), icGema: icone('gema'), nomeAtor: pjs.find((x) => x.sel)?.nome.split(' ')[0],
       o, cats, pjs, resultados, catalogo, total: d.itens.length,
       dado: o.tipo ? `1d${d.categorias[o.tipo].dado}` : '1d400',
       sorteio: o.aba === 'sorteio', isGM: game.user.isGM,
     }
   }
 
-  _onRender(ctx, opts) {
-    super._onRender?.(ctx, opts)
+  async _onRender(ctx, opts) {
+    await super._onRender(ctx, opts)
     const el = this.element
     const ler = (sel, k, conv = (v) => v, rerender = true) => el.querySelector(sel)?.addEventListener('change', (ev) => {
       this.opcoes[k] = conv(ev.currentTarget.type === 'checkbox' ? ev.currentTarget.checked : ev.currentTarget.value)
@@ -157,8 +154,7 @@ export class SorteioItemMagico extends HandlebarsApplicationMixin(ApplicationV2)
     })
     ler('[name=tipo]', 'tipo')
     ler('[name=amaldicoados]', 'amaldicoados', Boolean, false)
-    ler('[name=quantidade]', 'quantidade', (v) => Math.clamp(Number(v) || 1, 1, 6), false)
-    ler('[name=ator]', 'ator', String, false)
+    ler('[name=ator]', 'ator', String)
     ler('[name=filtro]', 'filtro')
     const busca = el.querySelector('[name=busca]')
     if (busca) {
@@ -188,7 +184,7 @@ export class SorteioItemMagico extends HandlebarsApplicationMixin(ApplicationV2)
 
   static #aba(_e, el) { this.opcoes.aba = el.dataset.aba; this.render() }
   static #r(el) { return this.resultados[Number(el.closest('[data-i]')?.dataset.i)] }
-  static #chat(_e, el) { const r = SorteioItemMagico.#r.call(this, el); if (r) itemMagicoNoChat(r.item, r.texto) }
+  static #chat(_e, el) { const r = SorteioItemMagico.#r.call(this, el); if (r) itemMagicoNoChat(r.item) }
   static #dar(_e, el) {
     const r = SorteioItemMagico.#r.call(this, el)
     if (r) darItemMagico(r.item, game.actors.get(this.element.querySelector('[name=ator]')?.value || this.opcoes.ator))
@@ -217,7 +213,7 @@ export class SorteioItemMagico extends HandlebarsApplicationMixin(ApplicationV2)
     const d = await dadosItensMagicos()
     const item = d.porN.get(Number(el.dataset.n))
     if (!item) return
-    this.resultados.unshift({ item, texto: 'escolhido no catálogo' })
+    this.resultados.unshift({ item, texto: 'do catálogo' })
     this.opcoes.aba = 'sorteio'
     this.render()
   }

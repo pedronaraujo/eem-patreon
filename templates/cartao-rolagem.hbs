@@ -1,6 +1,8 @@
-<div class="eem-cartao land-of-eem">
-  <h4>{{rot}}</h4>
-  {{{html}}}
-  {{#if botao}}<div class="eem-botoes"><button type="button" data-eem-acao="{{botao.acao}}" data-eem-dados="{{botao.dados}}"><i class="fas fa-check"></i> {{botao.rotulo}}</button></div>
-  <p class="hint">Mire (alvo) os tokens antes de aplicar. O Pavor desconta o Bloqueio do alvo.</p>{{/if}}
+<div class="eem-pagina eem-cartao" data-cor="{{cor}}">
+  <header><img src="{{img}}" alt=""><div><h3>{{rot}}</h3><small>{{formula}}</small></div></header>
+  <div class="corpo">
+    <div class="eem-resultado"><b>{{total}}</b><span>{{conta}}</span></div>
+    {{#if botao}}<div class="eem-botoes"><button type="button" class="eem-bt {{botao.cor}}" data-eem-acao="{{botao.acao}}" data-eem-dados="{{botao.dados}}"><i class="fas {{botao.icone}}"></i> {{botao.rotulo}}</button></div>
+    {{#if botao.dica}}<p class="eem-sub">{{botao.dica}}</p>{{/if}}{{/if}}
+  </div>
 </div>

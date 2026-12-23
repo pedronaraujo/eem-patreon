@@ -5,7 +5,7 @@ import { CriacaoPersonagem } from './criacao.mjs'
 import { SubirNivel, classeDoAtor } from './nivel.mjs'
 import { PainelMestre, novaSessao, rolarRunas } from './mestre.mjs'
 import { gerarCovil, pungeonSala, pungeonChave, registrarConfigGeradores } from './geradores.mjs'
-import { abrirItensMagicos, sortearItemMagico, itemMagicoNoChat, darItemMagico } from './itens-magicos.mjs'
+import { abrirItensMagicos, sortearItemMagico, itemMagicoNoChat, darItemMagico, pegarItemMagico } from './itens-magicos.mjs'
 
 const hooks = []
 const cfg = (k, def) => (game.settings.settings.has(`${ID}.${k}`) ? game.settings.get(ID, k) : def)
@@ -25,6 +25,7 @@ const api = {
   sortearItemMagico,
   itemMagicoNoChat,
   darItemMagico,
+  pegarItemMagico,
   abrirCriacao: (actor) => new CriacaoPersonagem({ actor }).render(true),
   abrirSubirNivel: (actor) => new SubirNivel({ actor }).render(true),
   /** Personagem sem classe está no nível 0: subir de nível abre a criação; depois, o Subir de Nível normal. */
@@ -154,7 +155,7 @@ function registrarHooks() {
     if (!game.user.isGM) return
     const tokens = controls.tokens ?? controls.find?.((c) => c.name === 'token')
     if (!tokens) return
-    const tool = { name: 'eem-mestre', title: 'Ferramentas do Mestre (Eem)', icon: 'fas fa-hat-wizard', button: true, onChange: () => api.abrirPainelMestre(), onClick: () => api.abrirPainelMestre(), order: 99 }
+    const tool = { name: 'eem-mestre', title: 'Ferramentas do Mestre', icon: 'fas fa-hat-wizard', button: true, onChange: () => api.abrirPainelMestre(), onClick: () => api.abrirPainelMestre(), order: 99 }
     if (Array.isArray(tokens.tools)) tokens.tools.push(tool)
     else tokens.tools['eem-mestre'] = tool
   })

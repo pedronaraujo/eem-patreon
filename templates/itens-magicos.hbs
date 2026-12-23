@@ -1,64 +1,57 @@
 <div class="eem-im-corpo">
-  <aside class="eem-im-lateral">
-    <div class="eem-im-selo"><i class="fas fa-gem"></i><span>{{total}} itens</span></div>
-    <label class="eem-im-rotulo">Tipo</label>
-    <select name="tipo">
-      <option value="">Qualquer tipo (1d400)</option>
-      {{#each cats}}<option value="{{id}}" {{#if sel}}selected{{/if}}>{{nome}} (1d{{dado}})</option>{{/each}}
-    </select>
-    <label class="eem-im-check"><input type="checkbox" name="amaldicoados" {{#if o.amaldicoados}}checked{{/if}}> Incluir amaldiçoados</label>
-    <label class="eem-im-rotulo">Quantidade</label>
-    <input type="number" name="quantidade" min="1" max="6" value="{{o.quantidade}}">
-    <button type="button" class="eem-im-sortear" data-action="sortear"><i class="fas fa-dice-d20"></i> Sortear <small>{{dado}}</small></button>
-    <p class="hint">{{#if o.tipo}}Rola a coluna do tipo escolhido.{{else}}1d4 escolhe a centena (1: 1–100 … 4: 301–400) e 1d100 o item.{{/if}}</p>
-    {{#if pjs.length}}
-    <label class="eem-im-rotulo">Entregar a</label>
-    <select name="ator">{{#each pjs}}<option value="{{id}}" {{#if sel}}selected{{/if}}>{{nome}}</option>{{/each}}</select>
+  <nav class="eem-fitas" aria-label="Partes da janela">
+    <a class="eem-fita {{#if sorteio}}active{{/if}}" data-action="aba" data-aba="sorteio"><img src="{{icDados}}" alt=""><span>Sorteio</span></a>
+    <a class="eem-fita {{#unless sorteio}}active{{/unless}}" data-action="aba" data-aba="catalogo"><img src="{{icLivro}}" alt=""><span>Catálogo</span></a>
+  </nav>
+  <aside class="eem-im-lateral eem-rola">
+    <img class="eem-im-gema" src="{{icGema}}" alt="">
+    {{#if sorteio}}
+    <h2>O que tem no baú?</h2>
+    <label class="eem-campo"><span class="eem-rot">Tipo de item</span><select name="tipo"><option value="">Qualquer tipo</option>{{#each cats}}<option value="{{id}}" {{#if sel}}selected{{/if}}>{{nome}}</option>{{/each}}</select></label>
+    <div><span class="eem-rot">Quantos</span><div class="eem-conta"><button type="button" class="eem-bt ic" data-action="menos" aria-label="Menos" {{#if (eq o.quantidade 1)}}disabled{{/if}}><i class="fas fa-minus"></i></button><b>{{o.quantidade}}</b><button type="button" class="eem-bt ic" data-action="mais" aria-label="Mais" {{#if (eq o.quantidade 6)}}disabled{{/if}}><i class="fas fa-plus"></i></button></div></div>
+    <label class="eem-marca"><input type="checkbox" name="amaldicoados" {{#if o.amaldicoados}}checked{{/if}}> Incluir amaldiçoados</label>
+    {{else}}
+    <h2>{{total}} itens</h2>
+    <label class="eem-campo"><span class="eem-rot">Procurar</span><input type="search" name="busca" value="{{o.busca}}" placeholder="Nome ou efeito"></label>
+    <label class="eem-campo"><span class="eem-rot">Tipo de item</span><select name="filtro"><option value="">Todos os tipos</option>{{#each cats}}<option value="{{id}}" {{#if selFiltro}}selected{{/if}}>{{nome}}</option>{{/each}}</select></label>
+    {{/if}}
+    {{#if pjs.length}}<label class="eem-campo"><span class="eem-rot">Vai para</span><select name="ator">{{#each pjs}}<option value="{{id}}" {{#if sel}}selected{{/if}}>{{nome}}</option>{{/each}}</select></label>{{/if}}
+    <span class="eem-esp"></span>
+    {{#if sorteio}}
+    <button type="button" class="eem-bt a gr largo" data-action="sortear"><i class="fas fa-dice-d20"></i> Sortear {{#if (eq o.quantidade 1)}}1 item{{else}}{{o.quantidade}} itens{{/if}}</button>
+    <p class="eem-peq eem-meio">{{#if o.tipo}}Rola {{dado}} na lista do tipo.{{else}}Rola 1d4 e 1d100 entre {{total}} itens.{{/if}}</p>
     {{/if}}
   </aside>
   <section class="eem-im-principal">
-    <nav class="eem-im-abas">
-      <a data-action="aba" data-aba="sorteio" class="{{#if sorteio}}ativa{{/if}}"><i class="fas fa-dice"></i> Sorteio{{#if resultados.length}} ({{resultados.length}}){{/if}}</a>
-      <a data-action="aba" data-aba="catalogo" class="{{#unless sorteio}}ativa{{/unless}}"><i class="fas fa-book"></i> Catálogo</a>
-      {{#if sorteio}}{{#if resultados.length}}<a class="eem-im-limpar" data-action="limpar"><i class="fas fa-broom"></i> Limpar</a>{{/if}}{{/if}}
-    </nav>
     {{#if sorteio}}
-    <div class="eem-im-resultados">
+    <div class="eem-lin"><h2 class="eem-esp">Saíram agora</h2>{{#if resultados.length}}<button type="button" class="eem-bt mini" data-action="chatTodos"><i class="fas fa-comments"></i> Mostrar todos no chat</button><button type="button" class="eem-bt mini" data-action="limpar"><i class="fas fa-broom"></i> Limpar</button>{{/if}}</div>
+    <div class="eem-im-resultados eem-rola">
       {{#each resultados}}
-      <article class="eem-im-carta" data-i="{{i}}" data-grupo="{{grupo}}">
-        <header>
-          <img src="{{img}}" alt="">
-          <div class="eem-im-titulo">
-            <h2>{{nome}}</h2>
-            <div class="eem-im-tags"><span class="eem-im-tipo">{{tipoNome}}</span>{{#if esp}}<span>{{esp}}</span>{{/if}}{{#if uso}}<span>Dado de Uso {{uso}}</span>{{/if}}{{#if amaldicoado}}<span class="eem-im-maldito"><i class="fas fa-skull"></i> Amaldiçoado</span>{{/if}}</div>
+      <article class="eem-carta" data-i="{{i}}">
+        <img class="eem-med" src="{{img}}" alt="">
+        <div class="eem-esp">
+          <div class="eem-lin quebra"><h2>{{nome}}</h2>{{#if amaldicoado}}<span class="eem-chip mal"><i class="fas fa-skull"></i> Amaldiçoado</span>{{/if}}<span class="eem-esp"></span><span class="eem-sub eem-peq"><i class="fas fa-dice-d20"></i> {{texto}}</span></div>
+          <p class="eem-sub">{{tipoNome}}{{#if esp}}, {{esp}}{{/if}}{{#if uso}}, Dado de Uso {{uso}}{{/if}}</p>
+          <div class="eem-im-texto">{{{html}}}</div>
+          {{#if descartados}}<p class="eem-sub eem-peq">Ficaram de fora por serem amaldiçoados: {{descartados}}.</p>{{/if}}
+          <div class="eem-lin quebra eem-im-acoes">
+            {{#if ../pjs.length}}<button type="button" class="eem-bt v" data-action="dar"><i class="fas fa-hand-holding"></i> Entregar a {{../nomeAtor}}</button>{{/if}}
+            <button type="button" class="eem-bt" data-action="chat"><i class="fas fa-comment"></i> Mostrar no chat</button>
+            <button type="button" class="eem-bt" data-action="abrir"><i class="fas fa-up-right-from-square"></i> Abrir</button>
+            <span class="eem-esp"></span>
+            <button type="button" class="eem-bt ic" data-action="rerolar" data-tooltip="Sortear outro no lugar" aria-label="Sortear outro no lugar"><i class="fas fa-rotate"></i></button>
+            <button type="button" class="eem-bt ic" data-action="remover" data-tooltip="Tirar da lista" aria-label="Tirar da lista"><i class="fas fa-xmark"></i></button>
           </div>
-          <div class="eem-im-rolagem"><i class="fas fa-dice-d20"></i> {{texto}}</div>
-        </header>
-        <div class="eem-im-texto">{{{html}}}</div>
-        {{#if descartados}}<p class="hint">Amaldiçoados descartados: {{descartados}}</p>{{/if}}
-        <footer>
-          <button type="button" data-action="chat"><i class="fas fa-comment"></i> Chat</button>
-          <button type="button" data-action="dar"><i class="fas fa-hand-holding"></i> Entregar</button>
-          <button type="button" data-action="abrir"><i class="fas fa-up-right-from-square"></i> Abrir</button>
-          <button type="button" data-action="rerolar"><i class="fas fa-rotate"></i> Rolar de novo</button>
-          <button type="button" data-action="remover" class="eem-im-x" data-tooltip="Remover"><i class="fas fa-xmark"></i></button>
-        </footer>
+        </div>
       </article>
-      {{else}}
-      <div class="eem-im-vazio"><i class="fas fa-gem"></i><p>Escolha o tipo e clique em <strong>Sortear</strong>.</p><p class="hint">Ou procure um item no Catálogo.</p></div>
-      {{/each}}
+      {{else}}<div class="eem-vazio"><p>O baú está fechado. Clique em <b>Sortear</b> para abrir, ou procure um item no Catálogo.</p></div>{{/each}}
     </div>
     {{else}}
-    <div class="eem-im-filtros">
-      <input type="search" name="busca" value="{{o.busca}}" placeholder="Procurar por nome ou efeito…">
-      <select name="filtro"><option value="">Todos os tipos</option>{{#each cats}}<option value="{{id}}" {{#if selFiltro}}selected{{/if}}>{{nome}}</option>{{/each}}</select>
-    </div>
-    <div class="eem-im-catalogo">
+    <h2>{{#if o.busca}}{{catalogo.length}} encontrados{{else}}Catálogo{{/if}}</h2>
+    <div class="eem-im-catalogo eem-rola">
       {{#each catalogo}}
-      <a class="eem-im-linha" data-action="ver" data-n="{{n}}" data-grupo="{{grupo}}">
-        <span class="eem-im-num">{{faixa}}</span><img src="{{img}}" alt=""><span class="eem-im-nome">{{nome}}{{#if amaldicoado}} <i class="fas fa-skull" data-tooltip="Amaldiçoado"></i>{{/if}}</span><span class="eem-im-tipo">{{tipoNome}}</span>
-      </a>
-      {{else}}<p class="eem-im-vazio">Nada encontrado.</p>{{/each}}
+      <button type="button" class="eem-im-linha" data-action="ver" data-n="{{n}}"><img class="eem-med m" src="{{img}}" alt="" loading="lazy"><span class="eem-esp"><b>{{nome}}</b><small>{{tipoNome}}</small></span>{{#if amaldicoado}}<i class="fas fa-skull" data-tooltip="Amaldiçoado"></i>{{/if}}<span class="eem-sub eem-peq">{{faixa}}</span></button>
+      {{else}}<div class="eem-vazio"><p>Nenhum item com esse nome ou efeito.</p></div>{{/each}}
     </div>
     {{/if}}
   </section>

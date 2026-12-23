@@ -1,5 +1,6 @@
 // Subir de Nível: novas Habilidades, Aprimorar uma Habilidade anterior, Profissões e custo de XP.
-import { ID, tpl, estado, dadosItem, lerFlag, gravarFlag } from './util.mjs'
+import { ID, tpl, estado, dadosItem, lerFlag, gravarFlag, imagemDe, carregarImagens, cartaoChat, icone } from './util.mjs'
+import { comJanela } from './janela.mjs'
 
 const { ApplicationV2, HandlebarsApplicationMixin } = foundry.applications.api
 export const CUSTO_XP = { 2: 4, 3: 8, 4: 12, 5: 16, 6: 20, 7: 25, 8: 35, 9: 45, 10: 60 }
@@ -13,7 +14,7 @@ export function classeDoAtor(actor) {
 
 const habsDe = (c, lv) => c.habilidades[lv] ?? c.habilidades[String(lv)] ?? []
 
-export class SubirNivel extends HandlebarsApplicationMixin(ApplicationV2) {
+export class SubirNivel extends comJanela(HandlebarsApplicationMixin(ApplicationV2)) {
   constructor({ actor, ...opts } = {}) {
     super({ id: `eem-nivel-${actor.id}`, ...opts })
     this.actor = actor
@@ -21,16 +22,20 @@ export class SubirNivel extends HandlebarsApplicationMixin(ApplicationV2) {
   }
 
   static DEFAULT_OPTIONS = {
-    classes: ['eem-patreon', 'eem-nivel'],
+    classes: ['eem-patreon', 'eem-livro', 'eem-nivel'],
     tag: 'form',
-    window: { title: 'Subir de Nível', icon: 'fas fa-arrow-up-right-dots', resizable: true },
-    position: { width: 720, height: 720 },
-    actions: { confirmar: SubirNivel.#confirmar, comprar10: SubirNivel.#comprar10 },
+    window: { title: 'Subir de Nível', icon: 'fas fa-arrow-up', resizable: true },
+    position: { width: 888, height: 782 },
+    actions: {
+      confirmar: SubirNivel.#confirmar,
+      comprar10: SubirNivel.#comprar10,
+      trocar: function (_e, el) { this.s.trocar = this.s.trocar === el.dataset.id ? '' : el.dataset.id; if (!this.s.trocar) this.s.profissao = ''; this.render() },
+    },
   }
 
-  static get PARTS() { return { corpo: { template: tpl('nivel.hbs'), scrollable: ['.eem-scroll'] } } }
+  static get PARTS() { return { corpo: { template: tpl('nivel.hbs'), scrollable: ['.eem-lado'] } } }
 
-  get title() { return `Subir de Nível: ${this.actor.name}` }
+  get title() { return 'Subir de Nível' }
 
   profissoesDoAtor() {
     const hist = lerFlag(this.actor, 'profissoes') ?? {}
@@ -77,12 +82,13 @@ export class SubirNivel extends HandlebarsApplicationMixin(ApplicationV2) {
   }
 
   async _prepareContext() {
+    await carregarImagens()
     const actor = this.actor
     const c = classeDoAtor(actor)
     const nivel = actor.system.level ?? 1
     const novo = nivel + 1
     const custo = CUSTO_XP[novo]
-    const ctx = { actor, c, nivel, novo, custo, xp: actor.system.xp ?? 0, s: this.s, max: nivel >= 10 }
+    const ctx = { actor, c, nivel, novo, custo, xp: actor.system.xp ?? 0, s: this.s, max: nivel >= 10, sobra: (actor.system.xp ?? 0) - (custo ?? 0), arte: c?.arte ?? actor.img }
     if (!c) return { ...ctx, semClasse: true }
     if (ctx.max) {
       ctx.extra = this.candidatosAprimorar(c, 10).filter((h) => !h.naFicha).map((h) => ({ ...h, sel: this.s.extra10 === h.uuid }))
@@ -90,17 +96,18 @@ export class SubirNivel extends HandlebarsApplicationMixin(ApplicationV2) {
       ctx.podePagar40 = ctx.xp >= 40
       return ctx
     }
-    ctx.novas = habsDe(c, novo).map((h) => ({ ...h, troca: this.s.trocar === h.id }))
+    ctx.novas = habsDe(c, novo).map((h) => ({ ...h, img: imagemDe(h.uuid), troca: this.s.trocar === h.id }))
     ctx.candidatos = this.candidatosAprimorar(c, nivel)
     ctx.profs = this.opcoesProfissao()
+    ctx.prof = ctx.profs.find((x) => x.sel)
     ctx.podePagar = ctx.xp >= custo
     ctx.nivel5 = novo === 5
     ctx.ok = !!this.s.aprimorar && (!this.s.trocar || !!this.s.profissao)
     return ctx
   }
 
-  _onRender(ctx, opts) {
-    super._onRender(ctx, opts)
+  async _onRender(ctx, opts) {
+    await super._onRender(ctx, opts)
     this.element.querySelectorAll('[data-campo]').forEach((el) => el.addEventListener('change', (ev) => {
       const e = ev.currentTarget
       this.s[e.dataset.campo] = e.type === 'checkbox' ? e.checked : e.value
@@ -160,7 +167,10 @@ export class SubirNivel extends HandlebarsApplicationMixin(ApplicationV2) {
     await actor.update(upd)
     await ChatMessage.create({
       speaker: ChatMessage.getSpeaker({ actor }),
-      content: `<div class="eem-cartao"><h3><i class="fas fa-arrow-up-right-dots"></i> ${actor.name} chegou ao Nível ${novo}!</h3><p>Novas Habilidades: ${criar.filter((d) => !d.flags[ID].aprimorada).map((d) => d.name).join(', ')}.</p><p>Aprimorou: ${aprNaFicha?.name ?? criar.find((d) => d.flags[ID].aprimorada)?.name}.</p>${novo === 5 ? '<p>No Nível 5, ganhe um Ideal e um Defeito adicionais.</p>' : ''}</div>`,
+      content: cartaoChat({
+        img: icone('estrela_magica'), titulo: `${foundry.utils.escapeHTML(actor.name)} chegou ao Nível ${novo}!`, sub: c.nome, cor: 'gema',
+        corpo: `<p><b>Novas Habilidades:</b> ${criar.filter((d) => !d.flags[ID].aprimorada).map((d) => d.name).join(', ')}.</p><p><b>Guardou para sempre:</b> ${aprNaFicha?.name ?? criar.find((d) => d.flags[ID].aprimorada)?.name}.</p>${novo === 5 ? '<p>No Nível 5, escolha também um Ideal e um Defeito novos.</p>' : ''}`,
+      }),
     })
     this.close()
   }

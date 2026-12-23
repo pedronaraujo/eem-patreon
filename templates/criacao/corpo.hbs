@@ -1,31 +1,38 @@
 <section class="eem-corpo">
 {{#if p_classe}}
   <div class="eem-duas">
-    <div class="eem-scroll eem-grade-cartas">
-      {{#each classes}}
-      <a class="eem-carta {{#if sel}}sel{{/if}}" data-action="escolherClasse" data-id="{{id}}">
-        <img src="{{arte}}" alt="">
-        <div class="eem-carta-nome">{{nome}}</div>
-        <div class="eem-carta-sub">{{#if basico}}Livro Básico{{else}}Patreon{{/if}}{{#if (ne nome_pt nome)}} · {{nome_pt}}{{/if}}</div>
-      </a>
-      {{/each}}
-    </div>
-    <div class="eem-scroll eem-detalhe">
-      {{#if classe}}
-        <h2>{{classe.nome}}</h2>
-        <p class="eem-stats"><span>Coragem {{classe.coragem.base}}+Tino</span><span>Pavor 1{{classe.pavor}}</span></p>
-        <p>{{classe.descricao}}</p>
-        {{#if classe.jogue}}<p><em>{{classe.jogue}}</em></p>{{/if}}
-        <h3>Benefícios</h3>
-        {{#each classe.beneficios}}
-          <h4>{{grupo}}{{#if (eq escolha 'todos')}} <small>(todos)</small>{{else}} <small>(escolha 1)</small>{{/if}}</h4>
-          <ul>{{#each itens}}<li><strong>{{nome}}</strong>{{#if texto}}: {{texto}}{{/if}}</li>{{/each}}</ul>
+    <div class="eem-lado eem-rola">
+      <div class="eem-lin eem-topo"><h2 class="eem-esp">Quem você vai ser?</h2>
+        <div class="eem-seg">
+          <button type="button" data-action="filtrarClasse" data-filtro="todos" class="{{#if (eq filtroClasse 'todos')}}sel{{/if}}">Todas</button>
+          <button type="button" data-action="filtrarClasse" data-filtro="basico" class="{{#if (eq filtroClasse 'basico')}}sel{{/if}}">Livro Básico</button>
+          <button type="button" data-action="filtrarClasse" data-filtro="patreon" class="{{#if (eq filtroClasse 'patreon')}}sel{{/if}}">Patreon</button>
+        </div>
+      </div>
+      <div class="eem-retratos grandes">
+        {{#each classes}}
+        <button type="button" class="eem-retrato {{#if sel}}sel{{/if}}" data-action="escolherClasse" data-id="{{id}}" aria-pressed="{{#if sel}}true{{else}}false{{/if}}">
+          <img src="{{arte}}" alt=""><b>{{nome}}</b><span>{{coragem.base}} de Coragem, Pavor {{pavor}}</span>
+        </button>
         {{/each}}
-        <h3>Habilidades de Nível 1</h3>
-        <ul>{{#each nv1}}<li><strong>{{nome}}</strong>{{#if nome_pt}} <small>({{nome_pt}})</small>{{/if}}: {{texto}}</li>{{/each}}</ul>
-        <p><a data-action="abrirDiario" data-uuid="{{classe.diario}}"><i class="fas fa-book"></i> Abrir o diário da classe (Níveis 1 a 10)</a></p>
+      </div>
+    </div>
+    <div class="eem-lado escolhido eem-rola">
+      {{#if classe}}
+        <img class="eem-arte" src="{{classe.arte}}" alt="">
+        <h1>{{classe.nome}}</h1>
+        <p>{{classe.descricao}}</p>
+        {{#if classe.jogue}}<p><b>{{classe.jogue}}</b></p>{{/if}}
+        <div class="eem-lin eem-dois-numeros"><i class="fas fa-heart eem-coracao"></i><span><b class="eem-tit">{{classe.coragem.base}}</b> de Coragem, mais o Tino</span><span class="eem-dado">{{classe.pavor}}</span><span>de Pavor</span></div>
+        <h3>Você começa com</h3>
+        {{#each nv1}}<article class="eem-carta">{{#if img}}<img class="eem-med" src="{{img}}" alt="">{{/if}}<div><h4>{{nome}}{{#if nome_pt}} <small>({{nome_pt}})</small>{{/if}}</h4><p>{{texto}}</p></div></article>{{/each}}
+        {{#each classe.beneficios}}
+          <h3>{{grupo}}{{#unless (eq escolha 'todos')}} <small>(você escolhe 1)</small>{{/unless}}</h3>
+          <ul class="eem-lista">{{#each itens}}<li><b>{{nome}}.</b> {{texto}}</li>{{/each}}</ul>
+        {{/each}}
+        {{#if classe.diario}}<p><a class="eem-ligar" data-action="abrirDiario" data-uuid="{{classe.diario}}"><i class="fas fa-book"></i> Ver a classe completa, do Nível 1 ao 10</a></p>{{/if}}
       {{else}}
-        <div class="eem-vazio"><i class="fas fa-hand-pointer"></i><p>Escolha uma Classe para ver os detalhes.</p></div>
+        <div class="eem-vazio"><p>Escolha uma Classe ao lado para ver o que ela faz.</p></div>
       {{/if}}
     </div>
   </div>
@@ -33,242 +40,196 @@
 
 {{#if p_povo}}
   <div class="eem-duas">
-    <div class="eem-scroll">
-      {{#if travado}}
-        <p class="eem-aviso"><i class="fas fa-lock"></i> A Classe {{classe.nome}} também define o Povo.</p>
-      {{else}}
-        <div class="eem-filtros">
-          <a data-action="filtrarPovo" data-filtro="todos" class="{{#if (eq filtroPovo 'todos')}}sel{{/if}}">Todos</a>
-          <a data-action="filtrarPovo" data-filtro="basico" class="{{#if (eq filtroPovo 'basico')}}sel{{/if}}">Livro Básico</a>
-          <a data-action="filtrarPovo" data-filtro="patreon" class="{{#if (eq filtroPovo 'patreon')}}sel{{/if}}">Patreon</a>
+    <div class="eem-lado eem-rola">
+      <div class="eem-lin quebra eem-topo"><h2 class="eem-esp">De que Povo?</h2>
+        {{#unless travado}}
+        <div class="eem-seg">
+          <button type="button" data-action="filtrarPovo" data-filtro="todos" class="{{#if (eq filtroPovo 'todos')}}sel{{/if}}">Todos</button>
+          <button type="button" data-action="filtrarPovo" data-filtro="basico" class="{{#if (eq filtroPovo 'basico')}}sel{{/if}}">Livro Básico</button>
+          <button type="button" data-action="filtrarPovo" data-filtro="patreon" class="{{#if (eq filtroPovo 'patreon')}}sel{{/if}}">Patreon</button>
         </div>
-      {{/if}}
-      <div class="eem-grade-cartas pequenas">
+        <input type="search" name="buscaPovo" value="{{buscaPovo}}" placeholder="Procurar entre {{povos.length}}" aria-label="Procurar Povo">
+        {{/unless}}
+      </div>
+      {{#if travado}}<p class="eem-aviso">A Classe {{classe.nome}} também é o Povo do personagem.</p>{{/if}}
+      <div class="eem-retratos">
         {{#each povos}}
-        <a class="eem-carta {{#if sel}}sel{{/if}}" data-action="escolherPovo" data-id="{{id}}">
-          <img src="{{arte}}" alt="">
-          <div class="eem-carta-nome">{{nome}}</div>
-          {{#if (ne nome_pt nome)}}<div class="eem-carta-sub">{{nome_pt}}</div>{{/if}}
-        </a>
+        <button type="button" class="eem-retrato {{#if sel}}sel{{/if}}" data-action="escolherPovo" data-id="{{id}}" data-nome="{{nome}} {{nome_pt}}" aria-pressed="{{#if sel}}true{{else}}false{{/if}}"><img src="{{arte}}" alt="" loading="lazy"><b>{{nome}}</b></button>
         {{/each}}
       </div>
     </div>
-    <div class="eem-scroll eem-detalhe">
+    <div class="eem-lado escolhido eem-rola">
       {{#if povo}}
-        <h2>{{povo.nome}}</h2>
+        <img class="eem-arte" src="{{povo.arte}}" alt="">
+        <h1>{{povo.nome}}</h1>
         <p>{{povo.descricao}}</p>
-        {{#if povo.nomes}}<p><strong>Exemplos de nomes:</strong> {{povo.nomes}}</p>{{/if}}
+        {{#if povo.nomes}}<p><b>Nomes:</b> {{povo.nomes}}</p>{{/if}}
         {{#if (gt tamanhos.length 1)}}
-          <h4>Tamanho</h4>
-          <div class="eem-opcoes">{{#each tamanhos}}<label><input type="radio" name="tamanho" data-campo="tamanho" value="{{k}}" {{#if sel}}checked{{/if}}> {{nome}}</label>{{/each}}</div>
-        {{else}}<p><strong>Tamanho:</strong> {{tamanhoTexto}}</p>{{/if}}
-        <h4>Bônus de Perícia (+1)</h4>
-        <div class="eem-opcoes">{{#each bonus}}<label><input type="radio" name="bonus" data-campo="bonus" value="{{k}}" {{#if sel}}checked{{/if}}> {{nome}}</label>{{/each}}</div>
-        <h4>Penalidade de Perícia (–1)</h4>
-        <div class="eem-opcoes">{{#each penalidades}}<label><input type="radio" name="penalidade" data-campo="penalidade" value="{{k}}" {{#if sel}}checked{{/if}}> {{nome}}</label>{{/each}}</div>
-        <h4>Benefícios e Peculiaridades</h4>
-        <div class="eem-opcoes">
-          <label><input type="radio" name="modoPovo" data-campo="modoPovo" value="um" {{#if (eq s.modoPovo 'um')}}checked{{/if}}> 1 Benefício</label>
-          <label><input type="radio" name="modoPovo" data-campo="modoPovo" value="dois" {{#if (eq s.modoPovo 'dois')}}checked{{/if}}> 2 Benefícios e 1 Peculiaridade</label>
+          <div><span class="eem-rot">Tamanho</span><div class="eem-seg">{{#each tamanhos}}<label><input type="radio" name="tamanho" data-campo="tamanho" value="{{k}}" {{#if sel}}checked{{/if}}>{{nome}}</label>{{/each}}</div></div>
+        {{else}}<p>Tamanho {{tamanhoTexto}}</p>{{/if}}
+        <div><span class="eem-rot">Uma Perícia ganha +1</span><div class="eem-seg">{{#each bonus}}<label><input type="radio" name="bonus" data-campo="bonus" value="{{k}}" {{#if sel}}checked{{/if}}>{{nome}}</label>{{/each}}</div></div>
+        <div><span class="eem-rot">Uma Perícia perde 1</span><div class="eem-seg">{{#each penalidades}}<label><input type="radio" name="penalidade" data-campo="penalidade" value="{{k}}" {{#if sel}}checked{{/if}}>{{nome}}</label>{{/each}}</div></div>
+        <div class="eem-lin quebra"><h3 class="eem-esp">Benefícios</h3>
+          <div class="eem-seg">
+            <label><input type="radio" name="modoPovo" data-campo="modoPovo" value="um" {{#if (eq s.modoPovo 'um')}}checked{{/if}}>1 Benefício</label>
+            <label><input type="radio" name="modoPovo" data-campo="modoPovo" value="dois" {{#if (eq s.modoPovo 'dois')}}checked{{/if}}>2 e uma Peculiaridade</label>
+          </div>
         </div>
-        <p class="hint">Escolha {{nBen}} Benefício(s){{#if (eq s.modoPovo 'dois')}} e 1 Peculiaridade{{/if}}.</p>
         {{#each ben}}
-          <label class="eem-escolha {{#if sel}}sel{{/if}}"><input type="checkbox" data-campo="benPovo" value="{{id}}" {{#if sel}}checked{{/if}}>
-            <span><strong>{{nome}}</strong> <small>({{tipo}})</small><br>{{texto}}</span></label>
+          <label class="eem-op"><input type="{{#if (eq ../nBen 1)}}radio{{else}}checkbox{{/if}}" name="ben{{#unless (eq ../nBen 1)}}{{@index}}{{/unless}}" data-campo="benPovo" value="{{id}}" {{#if sel}}checked{{/if}}><span><b>{{nome}}.</b> {{texto}} <span class="eem-sub">{{tipo}}</span></span></label>
         {{/each}}
         {{#if (eq s.modoPovo 'dois')}}
-          <h4>Peculiaridade</h4>
+          <h3>Peculiaridade</h3>
           {{#each pec}}
-            <label class="eem-escolha {{#if sel}}sel{{/if}}"><input type="checkbox" data-campo="pecPovo" value="{{id}}" {{#if sel}}checked{{/if}}>
-              <span><strong>{{nome}}</strong> <small>({{tipo}})</small><br>{{texto}}</span></label>
+            <label class="eem-op"><input type="radio" name="pec" data-campo="pecPovo" value="{{id}}" {{#if sel}}checked{{/if}}><span><b>{{nome}}.</b> {{texto}} <span class="eem-sub">{{tipo}}</span></span></label>
           {{/each}}
         {{/if}}
       {{else}}
-        <div class="eem-vazio"><i class="fas fa-hand-pointer"></i><p>Escolha um Povo.</p></div>
+        <div class="eem-vazio"><p>Escolha um Povo ao lado.</p></div>
       {{/if}}
     </div>
   </div>
 {{/if}}
 
 {{#if p_atributos}}
-  <div class="eem-scroll eem-pad">
-    <h2>Atributos <button type="button" class="eem-mini" data-action="rolarAtributos"><i class="fas fa-dice"></i> Distribuir aleatoriamente</button></h2>
-    <p class="hint">Distribua +2, +1, 0 e –1 entre os quatro Atributos. Cada Perícia começa com o valor do seu Atributo.</p>
-    <div class="eem-atributos">
-      {{#each atributos}}
-      <div class="eem-atributo">
-        <label>{{nome}}</label>
-        <select data-campo="atrib.{{k}}">
-          <option value="">—</option>
-          {{#each opcoes}}<option value="{{v}}" {{#if sel}}selected{{/if}} {{#if usado}}disabled{{/if}}>{{rot}}</option>{{/each}}
-        </select>
-        <small>{{pericias}}</small>
+  <div class="eem-duas">
+    <div class="eem-lado eem-rola">
+      <div class="eem-lin eem-topo"><h2 class="eem-esp">No que você é bom?</h2><button type="button" class="eem-bt g" data-action="rolarAtributos"><i class="fas fa-dice"></i> Sortear</button></div>
+      <p>Cada valor vai para um Atributo. Se já estiver em uso, os dois trocam de lugar.</p>
+      <div class="eem-atribs">
+        {{#each atributos}}
+        <article class="eem-atrib">
+          <div class="eem-lin"><h3 class="eem-esp">{{nome}}</h3><div class="eem-seg">{{#each opcoes}}<label><input type="radio" name="atrib{{../k}}" data-campo="atrib.{{../k}}" value="{{v}}" {{#if sel}}checked{{/if}}>{{rot}}</label>{{/each}}</div></div>
+          <div class="eem-per">{{#each lista}}<div><span class="eem-esp">{{nome}}</span>{{#if povo}}<span class="eem-sub eem-peq">{{povo}} do Povo</span>{{/if}}<b class="{{cor}}">{{valor}}</b></div>{{/each}}</div>
+        </article>
+        {{/each}}
       </div>
-      {{/each}}
     </div>
-    <h3>Ajustar Perícias</h3>
-    <p class="hint">Faça os quatro ajustes abaixo.</p>
-    <div class="eem-atributos">
+    <div class="eem-lado escolhido eem-rola">
+      <h2>Quatro ajustes</h2>
+      <p>Mexa em uma Perícia de cada valor.</p>
       {{#each ajustes}}
-      <div class="eem-atributo">
-        <label>{{rot}}</label>
-        <select data-campo="ajuste.{{k}}" {{#unless ops.length}}disabled{{/unless}}>
-          <option value="">—</option>
-          {{#each ops}}<option value="{{o}}" {{#if sel}}selected{{/if}}>{{nome}}</option>{{/each}}
-        </select>
-      </div>
+      <label class="eem-campo"><span class="eem-rot">{{rot}}</span>
+        <select data-campo="ajuste.{{k}}" {{#unless ops.length}}disabled{{/unless}}><option value="">{{#if ops.length}}Escolha a Perícia{{else}}Distribua os Atributos primeiro{{/if}}</option>{{#each ops}}<option value="{{o}}" {{#if sel}}selected{{/if}}>{{nome}}</option>{{/each}}</select></label>
       {{/each}}
+      <h2>Como fica</h2>
+      {{> "modules/eem-patreon/templates/criacao/numeros.hbs" est=est}}
+      {{#if xpInicial}}<p class="eem-aviso">Este Povo começa com {{xpInicial}} XP para gastar em Perícias antes de jogar. O XP vai para a ficha.</p>{{/if}}
+      <p class="eem-sub eem-peq">Benefícios que mudam esses valores entram como efeitos na ficha.</p>
     </div>
-    <h3>Resultado (com o Povo)</h3>
-    <div class="eem-pericias">
-      {{#each pericias}}
-      <div><h4>{{nome}}</h4>{{#each lista}}<div class="eem-linha"><span>{{nome}}</span><span>{{valor}}{{#if povo}} <small class="eem-povo">({{povo}} Povo)</small>{{/if}}</span></div>{{/each}}</div>
-      {{/each}}
-    </div>
-    <h3>Estatísticas</h3>
-    <div class="eem-estatisticas">
-      <div><label>Coragem</label><b>{{est.coragem}}</b></div>
-      <div><label>Pavor</label><b>{{est.pavor}}</b></div>
-      <div><label>Ataque</label><b>{{est.ataque}}</b></div>
-      <div><label>Defesa</label><b>{{est.defesa}}</b></div>
-      <div><label>Pontos de Missão</label><b>{{est.pm}}</b></div>
-      <div><label>Inventário</label><b>{{est.inventario}}</b></div>
-    </div>
-    <p class="hint">Coragem = Classe + Tino; Ataque = Vigor; Defesa = –Pujança; Pontos de Missão = 3 + Saber; Inventário = 20 + Potência + Vitalidade. Benefícios que mudam esses valores entram como efeitos na ficha.</p>
-    {{#if xpInicial}}<p class="eem-aviso"><i class="fas fa-star"></i> Este Povo começa com {{xpInicial}} XP para gastar em Perícias antes de jogar. O XP vai para a ficha.</p>{{/if}}
   </div>
 {{/if}}
 
 {{#if p_terra}}
   <div class="eem-duas">
-    <div class="eem-scroll">
-      <h3>Terras Natais do Povo</h3>
-      {{#each terras}}<a class="eem-lista-item {{#if sel}}sel{{/if}}" data-action="escolherTerra" data-id="{{id}}"><strong>{{nome}}</strong>{{#if (ne nome_pt nome)}} <small>{{nome_pt}}</small>{{/if}}</a>{{/each}}
+    <div class="eem-lado eem-rola">
+      <h2 class="eem-topo">De onde você vem?</h2>
+      <div class="eem-lugares">{{#each terras}}<button type="button" class="eem-lugar {{#if sel}}sel{{/if}}" data-action="escolherTerra" data-id="{{id}}">{{nome}}</button>{{/each}}</div>
       {{#if outras.length}}
-      <details><summary>Outras Terras Natais</summary>
-        {{#each outras}}<a class="eem-lista-item {{#if sel}}sel{{/if}}" data-action="escolherTerra" data-id="{{id}}"><strong>{{nome}}</strong>{{#if (ne nome_pt nome)}} <small>{{nome_pt}}</small>{{/if}}</a>{{/each}}
+      <details {{#if outraSel}}open{{/if}}><summary>Outras Terras, fora do costume deste Povo</summary>
+        <div class="eem-lugares">{{#each outras}}<button type="button" class="eem-lugar {{#if sel}}sel{{/if}}" data-action="escolherTerra" data-id="{{id}}">{{nome}}</button>{{/each}}</div>
       </details>
       {{/if}}
     </div>
-    <div class="eem-scroll eem-detalhe">
+    <div class="eem-lado escolhido eem-rola">
       {{#if terra}}
-        <h2>{{terra.nome}}</h2>
-        {{{terraDesc}}}
-        <h4>Escolha {{nProfs}} Proficiências</h4>
-        <div class="eem-opcoes coluna">{{#each profs}}<label><input type="checkbox" data-campo="profs" value="{{x}}" {{#if sel}}checked{{/if}}> {{x}}</label>{{/each}}</div>
+        <h1>{{terra.nome}}</h1>
+        <div>{{{terraDesc}}}</div>
+        <div class="eem-lin"><h3 class="eem-esp">O que aprendeu lá</h3><b>{{s.profs.length}} de {{nProfs}}</b></div>
+        <div class="eem-tres">{{#each profs}}<label class="eem-op"><input type="checkbox" data-campo="profs" value="{{x}}" {{#if sel}}checked{{/if}}><b>{{x}}</b></label>{{/each}}</div>
         {{#if terra.equipamento.length}}
-        <h4>Equipamento inicial</h4>
-        <ul>{{#each terra.equipamento}}<li>{{nome}}{{#if espacos}} ({{espacos}}){{/if}}</li>{{/each}}</ul>
-        <label class="eem-escolha"><input type="checkbox" data-campo="armado" {{#if s.armado}}checked{{/if}}>
-          <span><strong>Armado e Perigoso</strong> (regra opcional): em vez de rolar 2 itens Mundanos aleatórios, o PJ escolhe uma arma Mundana.</span></label>
+        <h3>O que leva na mochila</h3>
+        <div class="eem-lin quebra">{{#each terra.equipamento}}<span class="eem-chip folha">{{nome}}</span>{{/each}}</div>
+        <label class="eem-op"><input type="checkbox" data-campo="armado" {{#if s.armado}}checked{{/if}}><span><b>Armado e Perigoso.</b> Regra opcional: em vez de 2 itens Mundanos sorteados, leva uma arma Mundana à escolha.</span></label>
         {{/if}}
       {{else}}
-        <div class="eem-vazio"><i class="fas fa-hand-pointer"></i><p>Escolha uma Terra Natal.</p></div>
+        <div class="eem-vazio"><p>Escolha uma Terra Natal ao lado.</p></div>
       {{/if}}
     </div>
   </div>
 {{/if}}
 
 {{#if p_beneficios}}
-  <div class="eem-scroll eem-pad">
-    {{#each grupos}}
-      <h3>{{grupo}}{{#if todos}} <small>(todos)</small>{{/if}}</h3>
-      {{#if intro}}<p class="hint">{{intro}}</p>{{/if}}
-      {{#each itens}}
-        <label class="eem-escolha {{#if sel}}sel{{/if}}">
-          {{#unless ../todos}}<input type="radio" name="escolha{{../i}}" data-campo="escolha.{{../i}}" value="{{id}}" {{#if sel}}checked{{/if}}>{{else}}<i class="fas fa-check"></i>{{/unless}}
-          <span><strong>{{nome}}</strong>{{#if texto}}: {{texto}}{{/if}}</span>
-        </label>
+  <div class="eem-duas">
+    <div class="eem-lado eem-rola">
+      <h2 class="eem-topo">Benefícios de {{classe.nome}}</h2>
+      {{#each grupos}}
+        <h3>{{grupo}}</h3>
+        {{#if intro}}<p>{{intro}}</p>{{/if}}
+        {{#each itens}}
+          {{#if ../todos}}<article class="eem-carta">{{#if img}}<img class="eem-med m" src="{{img}}" alt="">{{/if}}<div><h4>{{nome}}</h4><p>{{texto}}</p></div></article>
+          {{else}}<label class="eem-op"><input type="radio" name="escolha{{../i}}" data-campo="escolha.{{../i}}" value="{{id}}" {{#if sel}}checked{{/if}}><span><b>{{nome}}.</b> {{texto}}</span></label>{{/if}}
+        {{/each}}
       {{/each}}
-    {{/each}}
-    <h3>Habilidades de Nível 1</h3>
-    <p class="hint">O PJ começa com as duas. Pela regra de Profissões, você pode trocar uma delas pelo Grau 1 de uma Profissão.</p>
-    {{#each nv1}}
-      <div class="eem-escolha {{#if troca}}troca{{/if}}"><span><strong>{{nome}}</strong>{{#if nome_pt}} <small>({{nome_pt}})</small>{{/if}}: {{texto}}</span></div>
-    {{/each}}
-    <div class="eem-linha-form">
-      <label>Trocar por Profissão:</label>
-      <select data-campo="trocarHab"><option value="">Não trocar</option>{{#each nv1}}<option value="{{id}}" {{#if troca}}selected{{/if}}>{{nome}}</option>{{/each}}</select>
-      {{#if s.trocarHab}}
-      <select data-campo="profissao"><option value="">Escolha a Profissão</option>{{#each profissoes}}<option value="{{id}}" {{#if sel}}selected{{/if}}>{{nome}}: {{grau1.nome}}</option>{{/each}}</select>
-      {{/if}}
+      {{#each escolhasProf}}
+        <h3>{{fonte}}: escolha {{n}} Proficiências</h3>
+        <div class="eem-tres">{{#each opcoes}}<label class="eem-op"><input type="checkbox" data-campo="profEscolha.{{../chave}}" value="{{o}}" {{#if sel}}checked{{/if}}><b>{{o}}</b></label>{{/each}}</div>
+      {{/each}}
     </div>
-    {{#if profSel}}<p class="eem-aviso"><strong>{{profSel.graus.0.nome}}</strong> ({{profSel.nome}}, Grau 1): {{profSel.graus.0.texto}}</p>{{/if}}
-    {{#each escolhasProf}}
-      <h3>{{fonte}}: escolha {{n}} Proficiências</h3>
-      <div class="eem-opcoes">{{#each opcoes}}<label><input type="checkbox" data-campo="profEscolha.{{../chave}}" value="{{o}}" {{#if sel}}checked{{/if}}> {{o}}</label>{{/each}}</div>
-    {{/each}}
+    <div class="eem-lado escolhido eem-rola">
+      <h2>Habilidades de Nível 1</h2>
+      <p>Você começa com as duas. Se quiser, troque uma pelo primeiro Grau de uma Profissão.</p>
+      {{#each nv1}}
+        <article class="eem-carta {{#if troca}}saiu{{/if}}">{{#if img}}<img class="eem-med" src="{{img}}" alt="">{{/if}}<div class="eem-esp"><h4>{{nome}}{{#if nome_pt}} <small>({{nome_pt}})</small>{{/if}}</h4><p>{{texto}}</p>
+          <button type="button" class="eem-bt mini" data-action="trocarHab" data-id="{{id}}">{{#if troca}}<i class="fas fa-rotate-left"></i> Ficar com ela{{else}}<i class="fas fa-right-left"></i> Trocar por Profissão{{/if}}</button></div></article>
+      {{/each}}
+      {{#if s.trocarHab}}
+      <label class="eem-campo"><span class="eem-rot">Profissão</span><select data-campo="profissao"><option value="">Escolha a Profissão</option>{{#each profissoes}}<option value="{{id}}" {{#if sel}}selected{{/if}}>{{nome}}: {{grau1.nome}}</option>{{/each}}</select></label>
+      {{/if}}
+      {{#if profSel}}<article class="eem-carta"><div><h4>{{profSel.graus.0.nome}}</h4><p>{{profSel.graus.0.texto}}</p><p class="eem-sub eem-peq">{{profSel.nome}}, Grau 1</p></div></article>{{/if}}
+    </div>
   </div>
 {{/if}}
 
 {{#if p_historia}}
-  <div class="eem-scroll eem-pad eem-historia">
-    <div class="eem-linha-form">
-      <label>Nome</label><input type="text" data-campo="nome" value="{{s.nome}}" placeholder="Nome do personagem">
-      <label>Pronomes</label><input type="text" data-campo="pronomes" value="{{s.pronomes}}">
+  <div class="eem-duas eem-historia">
+    <div class="eem-lado eem-rola">
+      <h2 class="eem-topo">Conte a sua história</h2>
+      <div class="eem-par"><label class="eem-campo"><span class="eem-rot">Nome</span><input type="text" data-campo="nome" value="{{s.nome}}" placeholder="Como te chamam?"></label>
+      <label class="eem-campo"><span class="eem-rot">Pronomes</span><input type="text" data-campo="pronomes" value="{{s.pronomes}}"></label></div>
+      {{#each perguntas}}
+      <div class="eem-pergunta">
+        <div class="eem-lin"><h3 class="eem-esp">{{nome}}</h3>{{#if opcoes.length}}<button type="button" class="eem-bt mini g" data-action="rolarHistoria" data-campo="{{campo}}"><i class="fas fa-dice"></i> Sortear</button>{{/if}}</div>
+        {{#if pergunta}}<p>{{pergunta}}</p>{{/if}}
+        {{#if opcoes.length}}<select data-campo="{{campo}}" aria-label="Ideias de {{nome}}"><option value="">Escolha uma ideia ou escreva</option>{{#each opcoes}}<option value="{{x}}" {{#if sel}}selected{{/if}}>{{i}}. {{x}}</option>{{/each}}</select>{{/if}}
+        <textarea data-campo="{{campo}}" rows="2" aria-label="{{nome}}" placeholder="{{dica}}">{{valor}}</textarea>
+      </div>
+      {{/each}}
     </div>
-    {{#if h.biografia_pergunta}}
-    <h3>Biografia <button type="button" class="eem-mini" data-action="rolarHistoria" data-campo="biografia"><i class="fas fa-dice"></i> Rolar</button></h3>
-    <p class="hint">{{h.biografia_pergunta}}</p>
-    <select data-campo="biografia"><option value="">Escolha ou escreva abaixo</option>{{#each opts.biografia}}<option value="{{x}}" {{#if sel}}selected{{/if}}>{{i}}. {{x}}</option>{{/each}}</select>
-    <textarea data-campo="biografia" rows="2">{{s.biografia}}</textarea>
-    {{#if aj.notas.length}}
-    <div class="eem-aviso"><i class="fas fa-wand-magic-sparkles"></i> Ajustado pelas suas escolhas:
-      <ul>{{#each aj.notas}}<li><strong>{{fonte}}</strong>: {{texto}}</li>{{/each}}</ul>
+    <div class="eem-lado escolhido eem-rola">
+      <h2>Quem cruzou o seu caminho</h2>
+      {{#each aliados}}<label class="eem-campo"><span class="eem-rot">{{rotulo}}</span><input type="text" data-campo="aliados.{{i}}" value="{{valor}}" placeholder="{{dica}}"></label>{{/each}}
+      {{#each rivais}}<label class="eem-campo"><span class="eem-rot">{{rotulo}}</span><input type="text" data-campo="rivais.{{i}}" value="{{valor}}" placeholder="{{dica}}"></label>{{/each}}
+      {{#each missoesExtra}}<label class="eem-campo"><span class="eem-rot">{{rotulo}} ({{fonte}})</span><textarea data-campo="missoesExtra.{{i}}" rows="2" placeholder="{{dica}}">{{valor}}</textarea></label>{{/each}}
+      {{#each aj.defeitos}}<p class="eem-aviso"><b>Defeito de {{fonte}}.</b> {{texto}}</p>{{/each}}
+      {{#if aj.notas.length}}<h3>Suas escolhas mudam isto</h3><ul class="eem-lista">{{#each aj.notas}}<li><b>{{fonte}}.</b> {{texto}}</li>{{/each}}</ul>{{/if}}
     </div>
-    {{/if}}
-    <div class="eem-linha-form">
-      {{#each aliados}}<label>{{rotulo}}</label><input type="text" data-campo="aliados.{{i}}" value="{{valor}}" placeholder="{{dica}}">{{/each}}
-      {{#each rivais}}<label>{{rotulo}}</label><input type="text" data-campo="rivais.{{i}}" value="{{valor}}" placeholder="{{dica}}">{{/each}}
-    </div>
-    {{/if}}
-    <h3>Ideal <button type="button" class="eem-mini" data-action="rolarHistoria" data-campo="ideal"><i class="fas fa-dice"></i> Rolar</button></h3>
-    <select data-campo="ideal"><option value="">Escolha ou escreva abaixo</option>{{#each opts.ideal}}<option value="{{x}}" {{#if sel}}selected{{/if}}>{{i}}. {{x}}</option>{{/each}}</select>
-    <textarea data-campo="ideal" rows="1">{{s.ideal}}</textarea>
-    <h3>Defeito <button type="button" class="eem-mini" data-action="rolarHistoria" data-campo="defeito"><i class="fas fa-dice"></i> Rolar</button></h3>
-    <select data-campo="defeito"><option value="">Escolha ou escreva abaixo</option>{{#each opts.defeito}}<option value="{{x}}" {{#if sel}}selected{{/if}}>{{i}}. {{x}}</option>{{/each}}</select>
-    <textarea data-campo="defeito" rows="1">{{s.defeito}}</textarea>
-    {{#each aj.defeitos}}<p class="eem-aviso"><strong>Defeito de {{fonte}}:</strong> {{texto}}</p>{{/each}}
-    <h3>Missão Pessoal <button type="button" class="eem-mini" data-action="rolarHistoria" data-campo="missao"><i class="fas fa-dice"></i> Rolar</button></h3>
-    <select data-campo="missao"><option value="">Escolha ou escreva abaixo</option>{{#each opts.missao}}<option value="{{x}}" {{#if sel}}selected{{/if}}>{{i}}. {{x}}</option>{{/each}}</select>
-    <textarea data-campo="missao" rows="2" placeholder="Preencha as lacunas">{{s.missao}}</textarea>
-    {{#each missoesExtra}}
-    <label>{{rotulo}} <small>({{fonte}})</small></label>
-    <textarea data-campo="missoesExtra.{{i}}" rows="2" placeholder="{{dica}}">{{valor}}</textarea>
-    {{/each}}
-    <h3>Relacionamento <button type="button" class="eem-mini" data-action="rolarHistoria" data-campo="relacionamento"><i class="fas fa-dice"></i> Rolar</button></h3>
-    <select data-campo="relacionamento"><option value="">Escolha ou escreva abaixo</option>{{#each opts.relacionamento}}<option value="{{x}}" {{#if sel}}selected{{/if}}>{{i}}. {{x}}</option>{{/each}}</select>
-    <textarea data-campo="relacionamento" rows="2" placeholder="Coloque o nome de outro PJ na lacuna">{{s.relacionamento}}</textarea>
   </div>
 {{/if}}
 
 {{#if p_resumo}}
-  <div class="eem-scroll eem-pad">
-    {{#if resumo.faltando.length}}<p class="eem-aviso erro"><i class="fas fa-triangle-exclamation"></i> Falta concluir: {{#each resumo.faltando}}{{this}}{{#unless @last}}, {{/unless}}{{/each}}.</p>{{/if}}
-    <h2>{{#if s.nome}}{{s.nome}}{{else}}(sem nome){{/if}}</h2>
-    <p>{{resumo.classe}} · {{resumo.povo}} ({{resumo.tamanho}}) · {{resumo.terra}}</p>
-    <div class="eem-estatisticas">
-      <div><label>Coragem</label><b>{{resumo.est.coragem}}</b></div>
-      <div><label>Pavor</label><b>{{resumo.est.pavor}}</b></div>
-      <div><label>Ataque</label><b>{{resumo.est.ataque}}</b></div>
-      <div><label>Defesa</label><b>{{resumo.est.defesa}}</b></div>
-      <div><label>Pontos de Missão</label><b>{{resumo.est.pm}}</b></div>
-      <div><label>Inventário</label><b>{{resumo.est.inventario}}</b></div>
+  <div class="eem-duas">
+    <div class="eem-lado eem-rola">
+      {{#if resumo.faltando.length}}<div class="eem-aviso eem-topo"><b>Ainda falta:</b> {{#each resumo.faltando}}<a class="eem-ligar" data-action="irPasso" data-passo="{{id}}">{{nome}}</a>{{#unless @last}}, {{/unless}}{{/each}}.</div>{{/if}}
+      <h3>Atributos e Perícias</h3>
+      <ul class="eem-lista">{{#each resumo.atributos}}<li><b>{{nome}} {{valor}}.</b> {{pericias}}</li>{{/each}}</ul>
+      <h3>Benefícios, Peculiaridades e Habilidades</h3>
+      <div class="eem-lin quebra">{{#each resumo.itens}}<span class="eem-chip">{{this}}</span>{{/each}}</div>
+      <h3>Proficiências</h3>
+      <div class="eem-lin quebra">{{#each resumo.profs}}<span class="eem-chip">{{this}}</span>{{/each}}</div>
+      <h3>Equipamento</h3>
+      <div class="eem-lin quebra">{{#each resumo.equipamento}}<span class="eem-chip">{{this}}</span>{{/each}}</div>
     </div>
-    <h3>Atributos e Perícias</h3>
-    <ul>{{#each resumo.atributos}}<li><strong>{{nome}} {{valor}}</strong>: {{pericias}}</li>{{/each}}</ul>
-    <h3>Benefícios, Peculiaridades e Habilidades</h3>
-    <p>{{#each resumo.itens}}<span class="eem-tag">{{this}}</span> {{/each}}</p>
-    {{#if (or resumo.bio.aliados.length resumo.bio.rivais.length)}}
-    <h3>Biografia</h3>
-    <ul>{{#each resumo.bio.aliados}}<li><strong>{{rotulo}}:</strong> {{valor}}</li>{{/each}}{{#each resumo.bio.rivais}}<li><strong>{{rotulo}}:</strong> {{valor}}</li>{{/each}}</ul>
-    {{/if}}
-    {{#if resumo.bio.defeitos.length}}<h3>Defeitos</h3><ul>{{#each resumo.bio.defeitos}}<li>{{this}}</li>{{/each}}</ul>{{/if}}
-    {{#if resumo.bio.missoes.length}}<h3>Missão Pessoal</h3><ul>{{#each resumo.bio.missoes}}<li>{{this}}</li>{{/each}}</ul>{{/if}}
-    <h3>Proficiências</h3>
-    <p>{{#each resumo.profs}}<span class="eem-tag">{{this}}</span> {{/each}}</p>
-    <h3>Equipamento</h3>
-    <p>{{#each resumo.equipamento}}<span class="eem-tag">{{this}}</span> {{/each}}</p>
+    <div class="eem-lado escolhido eem-rola">
+      {{#if classe}}<img class="eem-arte" src="{{classe.arte}}" alt="">{{/if}}
+      <h1>{{#if s.nome}}{{s.nome}}{{else}}Sem nome{{/if}}</h1>
+      <p>{{resumo.classe}}, {{resumo.povo}}<br>{{resumo.terra}}<br>Tamanho {{resumo.tamanho}}</p>
+      {{> "modules/eem-patreon/templates/criacao/numeros.hbs" est=resumo.est}}
+      {{#if resumo.bio.missoes.length}}<h3>Missão Pessoal</h3>{{#each resumo.bio.missoes}}<p>{{this}}</p>{{/each}}{{/if}}
+      {{#if s.ideal}}<h3>Ideal</h3><p>{{s.ideal}}</p>{{/if}}
+      {{#if resumo.bio.defeitos.length}}<h3>Defeitos</h3>{{#each resumo.bio.defeitos}}<p>{{this}}</p>{{/each}}{{/if}}
+      {{#if (or resumo.bio.aliados.length resumo.bio.rivais.length)}}<h3>Aliados e Rivais</h3>{{#each resumo.bio.aliados}}<p><b>{{rotulo}}:</b> {{valor}}</p>{{/each}}{{#each resumo.bio.rivais}}<p><b>{{rotulo}}:</b> {{valor}}</p>{{/each}}{{/if}}
+    </div>
   </div>
 {{/if}}
 </section>

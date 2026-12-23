@@ -1,18 +1,20 @@
 // Ferramentas do Mestre: nova sessão, tabelas rápidas, palavras rúnicas do Wizard.
-import { ID, tpl, estado, tabelaPorChave, lerFlag, gravarFlag } from './util.mjs'
+import { ID, tpl, estado, tabelaPorChave, lerFlag, gravarFlag, icone, cartaoChat } from './util.mjs'
+import { comJanela } from './janela.mjs'
 import { zerarUsos, autoDe, usarItem, rolarTabela } from './automacao.mjs'
 import { gerarCovil, pungeonSala, pungeonChave } from './geradores.mjs'
 import { abrirItensMagicos } from './itens-magicos.mjs'
 
 const { ApplicationV2, HandlebarsApplicationMixin, DialogV2 } = foundry.applications.api
+const esc = (x) => foundry.utils.escapeHTML(String(x ?? ''))
 const { renderTemplate } = foundry.applications.handlebars
 
 const RAPIDAS = [
-  ['bencaos', 'Bênção', 'fa-hand-sparkles'], ['alquimia', 'Receita Alquímica', 'fa-flask'],
-  ['feiticos', 'Feitiço', 'fa-hat-wizard'], ['maldicoes', 'Maldição', 'fa-skull-crossbones'],
-  ['mutacoes', 'Mutação', 'fa-dna'], ['mundano', 'Item Mundano', 'fa-box-open'], ['itens-magicos', 'Item Mágico', 'fa-gem'],
-  ['pnj', 'PNJ Aleatório', 'fa-user'], ['intruso', 'Reação do Intruso', 'fa-person-walking'],
+  ['bencaos', 'Bênção', 'protecao'], ['maldicoes', 'Maldição', 'maldicao'], ['mutacoes', 'Mutação', 'metamorfose'],
+  ['feiticos', 'Feitiço', 'varinha'], ['alquimia', 'Receita Alquímica', 'pocao'], ['mundano', 'Item Mundano', 'mochila'],
+  ['itens-magicos', 'Item Mágico', 'gema'], ['pnj', 'PNJ Aleatório', 'mascara'], ['intruso', 'Reação do Intruso', 'pegadas'],
 ]
+const apiDe = (id) => { const m = game.modules.get(id); return m?.active ? m.api : null }
 
 /** Começo de sessão: zera usos e rola o que as habilidades pedem no início da sessão. */
 export async function novaSessao({ rolarInicio = true } = {}) {
@@ -29,21 +31,30 @@ export async function novaSessao({ rolarInicio = true } = {}) {
     }
   }
   await ChatMessage.create({
-    content: `<div class="eem-cartao"><h3><i class="fas fa-sun"></i> Nova sessão</h3><p>Usos de sessão e de Combate zerados para ${pjs.map((a) => a.name).join(', ') || 'nenhum PJ'}.</p>${inicio.length ? `<p>Habilidades de início de sessão:</p><ul>${inicio.map((i) => `<li><a data-eem-usar="${i.uuid}">${i.actor.name}: ${i.name}</a></li>`).join('')}</ul>` : ''}</div>`,
+    content: cartaoChat({
+      img: icone('sol'), titulo: 'Nova sessão', cor: 'gema', sub: pjs.length ? 'Usos devolvidos a todos' : 'Nenhum personagem no mundo',
+      corpo: inicio.length
+        ? `<p>Habilidades que rolam no começo:</p><div class="eem-botoes coluna">${inicio.map((i) => `<button type="button" class="eem-bt" data-eem-usar="${i.uuid}">${esc(i.actor.name)}: ${esc(i.name)}</button>`).join('')}</div>`
+        : `<p>${pjs.map((a) => esc(a.name)).join(', ') || 'Crie um personagem no painel do Mestre'}.</p>`,
+    }),
   })
 }
 
-export class PainelMestre extends HandlebarsApplicationMixin(ApplicationV2) {
+export class PainelMestre extends comJanela(HandlebarsApplicationMixin(ApplicationV2)) {
   static DEFAULT_OPTIONS = {
     id: 'eem-painel-mestre',
-    classes: ['eem-patreon', 'eem-painel'],
-    window: { title: 'Ferramentas do Mestre (Eem)', icon: 'fas fa-hat-wizard', resizable: true },
-    position: { width: 460, height: 'auto' },
+    classes: ['eem-patreon', 'eem-livro', 'eem-painel'],
+    window: { title: 'Ferramentas do Mestre', icon: 'fas fa-hat-wizard', resizable: true },
+    position: { width: 640, height: 'auto' },
     actions: {
       novaSessao: () => novaSessao(),
       rolarRapida: (_e, el) => rolarTabela(el.dataset.chave),
       abrirTabela: (_e, el) => tabelaPorChave(el.dataset.chave).then((t) => t?.sheet.render(true)),
-      criacao: PainelMestre.#criacao,
+      subir: function () { const a = this.ator; if (a) estado.api.subirNivel(a) },
+      refazer: function () { const a = this.ator; if (a) estado.api.abrirCriacao(a) },
+      criarNovo: async () => estado.api.abrirCriacao(await Actor.create({ name: 'Novo Personagem', type: 'player' })),
+      bestiario: () => apiDe('eem-bestiario-ptbr')?.abrir?.(),
+      mestreClaude: () => apiDe('eem-mestre-claude')?.abrir?.(),
       gerarCovil: () => gerarCovil(),
       pungeonSala: () => pungeonSala(),
       pungeonChave: () => pungeonChave(),
@@ -56,21 +67,29 @@ export class PainelMestre extends HandlebarsApplicationMixin(ApplicationV2) {
     return { corpo: { template: tpl('painel-mestre.hbs') } }
   }
 
-  async _prepareContext() {
-    const extras = (estado.api.dados?.ferramentas ?? [])
-    return {
-      rapidas: RAPIDAS.map(([chave, nome, icone]) => ({ chave, nome, icone })),
-      extras,
-      pjs: game.actors.filter((a) => a.type === 'player').map((a) => ({ id: a.id, nome: a.name })),
-    }
-  }
+  get ator() { return game.actors.get(this.element.querySelector('[data-actor] select')?.value) }
 
-  static async #criacao(_e, el) {
-    const actor = game.actors.get(el.closest('[data-actor]')?.querySelector('select')?.value)
-    if (actor) estado.api.abrirCriacao(actor)
-    else {
-      const novo = await Actor.create({ name: 'Novo Personagem', type: 'player' })
-      estado.api.abrirCriacao(novo)
+  async _prepareContext() {
+    const diario = (nome) => estado.api.dados?.ferramentas?.find((f) => f.acao === 'abrirDiario' && f.nome === nome)?.uuid
+    const abrir = [
+      apiDe('eem-bestiario-ptbr')?.abrir && { acao: 'bestiario', nome: 'Bestiário', sub: 'Adversários por terreno e Nível', icone: 'pata' },
+      { acao: 'itensMagicos', nome: 'Itens Mágicos', sub: 'Sorteio e catálogo', icone: 'gema' },
+      { acao: 'gerarCovil', nome: 'Gerar Covil', sub: 'Salas, chefe e tesouro', icone: 'porta_masmorra' },
+      { acao: 'abrirDiario', nome: 'Tabelas do Covil', sub: 'Diário do gerador', icone: 'pergaminho', uuid: diario('Gerador de Covis') },
+      apiDe('eem-mestre-claude')?.abrir && { acao: 'mestreClaude', nome: 'Mestre Claude', sub: 'Narração da mesa', icone: 'bola_cristal' },
+    ]
+    const grupo = (nome, colunas, itens) => ({ nome, colunas, itens: itens.filter((i) => i && (i.acao !== 'abrirDiario' || i.uuid)).map((i) => ({ ...i, img: icone(i.icone) })) })
+    return {
+      sol: icone('sol'),
+      grupos: [
+        grupo('Abrir', 2, abrir),
+        grupo('Rolar no chat', 3, RAPIDAS.map(([chave, nome, ic]) => ({ acao: 'rolarRapida', chave, nome, icone: ic }))),
+        grupo('Pungeon Quest', 3, [
+          { acao: 'pungeonSala', nome: 'Nova Sala', icone: 'portal' }, { acao: 'pungeonChave', nome: 'Chaves', icone: 'chave' },
+          { acao: 'abrirDiario', nome: 'Regras', icone: 'livro_aberto', uuid: diario('Pungeon Quest') },
+        ]),
+      ],
+      pjs: game.actors.filter((a) => a.type === 'player').map((a) => ({ id: a.id, nome: a.name, nivel: a.system.level ?? 1 })),
     }
   }
 }
@@ -94,8 +113,8 @@ export async function rolarRunas(chave, msg) {
   else {
     const content = await renderTemplate(tpl('dialogo-runas.hbs'), { palavras })
     const r = await DialogV2.prompt({
-      window: { title: `Palavras rúnicas (${tabela.name})` }, content, rejectClose: false,
-      ok: { label: 'Confirmar', callback: (_e, b) => new foundry.applications.ux.FormDataExtended(b.form).object },
+      classes: ['eem-livro'], position: { width: 520 }, window: { title: `Palavras rúnicas: ${tabela.name}`, icon: 'fas fa-scroll' }, content, rejectClose: false,
+      ok: { label: 'Tirar as palavras', callback: (_e, b) => new foundry.applications.ux.FormDataExtended(b.form).object },
     })
     if (!r) return
     const marcadas = palavras.filter((_, i) => r[`p${i}`])
@@ -109,6 +128,9 @@ export async function rolarRunas(chave, msg) {
   }
   return ChatMessage.create({
     speaker: msg?.speaker,
-    content: `<div class="eem-cartao"><h3><i class="fas fa-scroll"></i> Palavras rúnicas</h3><p>${escolhidas.map((p) => `<span class="eem-tag">${p}</span>`).join(' ')}</p>${item ? `<p><small>Anotadas em ${item.name}.</small></p>` : ''}</div>`,
+    content: cartaoChat({
+      img: icone('runa'), titulo: 'Palavras rúnicas', cor: 'amora', sub: item ? `Anotadas em ${esc(item.name)}` : '',
+      corpo: `<div class="eem-tags">${escolhidas.map((p) => `<span>${p}</span>`).join('')}</div>`,
+    }),
   })
 }
