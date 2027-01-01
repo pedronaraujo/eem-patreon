@@ -1,0 +1,39 @@
+{
+ "_id": "zCqhmXd0L4I0Rpnl",
+ "name": "Saber dos Itens",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/livro.svg",
+ "folder": "P4HGtlGOVFkM4aXL",
+ "system": {
+  "description": "<p>O Arqueólogo identifica completamente qualquer item sem fazer Teste. Arqueólogos não precisam gastar XP para aprimorar suas próprias Relíquias.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Arqueólogo (Profissão 1)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "archaeologist",
+   "grau": 1,
+   "nome_en": "Item Lore"
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!zCqhmXd0L4I0Rpnl"
+}

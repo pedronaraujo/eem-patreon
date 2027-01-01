@@ -1,0 +1,40 @@
+{
+ "_id": "VesVsIXr8EkiWAih",
+ "name": "Restrições de Itens",
+ "type": "perk",
+ "img": "modules/eem-patreon/assets/icones/mochila.svg",
+ "folder": "chtIeKLAsfI5UOGu",
+ "system": {
+  "description": "<p><em>Corpo Equino</em></p><p>Unicórnios não usam armas e não podem vestir equipamentos que não poderiam ser usados por um cavalo. Eles não sofrem Desvantagem em rolagens de Pavor por estarem desarmados.</p>",
+  "collapsed": true,
+  "source": "Unicórnio"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio",
+   "classe": "unicorn",
+   "grupo": "Corpo Equino",
+   "nome_en": "Item Restrictions",
+   "auto": {
+    "passivo": true
+   }
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!VesVsIXr8EkiWAih"
+}

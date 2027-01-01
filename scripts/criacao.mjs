@@ -32,7 +32,7 @@ export class CriacaoPersonagem extends comJanela(HandlebarsApplicationMixin(Appl
       classe: null, povo: null, tamanho: null, bonus: null, penalidade: null, modoPovo: 'um', benPovo: [], pecPovo: [],
       atrib: { vim: null, vigor: null, knack: null, knowhow: null }, ajuste: { m2: null, m1: null, p0: null, pm1: null },
       terra: null, profs: [], armado: false,
-      escolhas: {}, trocarHab: '', profissao: '',
+      escolhas: {}, trocarHab: '', profissao: '', dupla: '', circulo: '', duplaTroca: '',
       nome: actor.name === 'Novo Personagem' ? '' : actor.name, pronomes: actor.system.pronouns ?? '',
       biografia: '', aliados: [], rivais: [], ideal: '', defeito: '', missao: '', missoesExtra: [], relacionamento: '',
       profsEscolha: {},
@@ -50,10 +50,22 @@ export class CriacaoPersonagem extends comJanela(HandlebarsApplicationMixin(Appl
       proximo: CriacaoPersonagem.#proximo,
       voltar: CriacaoPersonagem.#voltar,
       escolherClasse: CriacaoPersonagem.#escolherClasse,
+      alternarDupla: function (_e, el) {
+        const s = this.s
+        s.dupla = s.dupla === el.dataset.id ? '' : el.dataset.id
+        s.circulo = s.duplaTroca = ''
+        this.render()
+      },
+      trocarDupla: function (_e, el) {
+        const s = this.s
+        s.duplaTroca = s.duplaTroca === el.dataset.id ? '' : el.dataset.id
+        if (s.trocarHab === s.duplaTroca) s.trocarHab = s.profissao = ''
+        this.render()
+      },
       escolherPovo: CriacaoPersonagem.#escolherPovo,
       filtrarPovo: CriacaoPersonagem.#filtrarPovo,
       filtrarClasse: function (_e, el) { this.filtroClasse = el.dataset.filtro; this.render() },
-      trocarHab: function (_e, el) { this.s.trocarHab = this.s.trocarHab === el.dataset.id ? '' : el.dataset.id; if (!this.s.trocarHab) this.s.profissao = ''; this.render() },
+      trocarHab: function (_e, el) { this.s.trocarHab = this.s.trocarHab === el.dataset.id ? '' : el.dataset.id; if (this.s.duplaTroca === this.s.trocarHab) this.s.duplaTroca = ''; if (!this.s.trocarHab) this.s.profissao = ''; this.render() },
       escolherTerra: CriacaoPersonagem.#escolherTerra,
       rolarHistoria: CriacaoPersonagem.#rolarHistoria,
       rolarAtributos: CriacaoPersonagem.#rolarAtributos,
@@ -73,6 +85,10 @@ export class CriacaoPersonagem extends comJanela(HandlebarsApplicationMixin(Appl
   get title() { return this.actor.name === 'Novo Personagem' ? 'Criar personagem' : `Criar personagem: ${this.actor.name}` }
   get dados() { return estado.api.dados }
   get classe() { return this.dados.classes.find((c) => c.id === this.s.classe) }
+  /** Classe Dupla (ex.: Estudante da Academia de Masmorreiros), que acompanha a Classe principal. */
+  get dupla() { return (this.dados.classes_duplas ?? []).find((c) => c.id === this.s.dupla) }
+  /** Ids marcados num grupo de Benefícios (grupos podem pedir mais de uma escolha). */
+  marcados(i) { return [].concat(this.s.escolhas[i] ?? []) }
   get povo() { return this.dados.povos.find((p) => p.id === this.s.povo) }
   get terra() { return this.dados.terras.find((t) => t.id === this.s.terra) }
 
@@ -103,7 +119,8 @@ export class CriacaoPersonagem extends comJanela(HandlebarsApplicationMixin(Appl
       case 'beneficios': {
         const c = this.classe
         if (!c) return false
-        return c.beneficios.every((g, i) => g.escolha === 'todos' || !!s.escolhas[i]) && (!s.trocarHab || !!s.profissao)
+        return c.beneficios.every((g, i) => g.escolha === 'todos' || this.marcados(i).length === g.escolha) && (!s.trocarHab || !!s.profissao)
+          && (!this.dupla || (!!s.circulo && !!s.duplaTroca))
           && this.ajustes().profsEscolha.every((e) => (s.profsEscolha[e.chave] ?? []).length === e.n)
       }
       case 'historia': return !!s.nome
@@ -223,6 +240,8 @@ export class CriacaoPersonagem extends comJanela(HandlebarsApplicationMixin(Appl
       ctx.classes = this.dados.classes.map((x) => ({ ...x, sel: x.id === s.classe, basico: x.fonte === 'Livro Básico' }))
         .filter((x) => this.filtroClasse === 'todos' || x.basico === (this.filtroClasse === 'basico'))
       if (c) ctx.nv1 = (c.habilidades[1] ?? c.habilidades['1']).map(comImg)
+      ctx.duplas = this.filtroClasse === 'basico' ? [] : (this.dados.classes_duplas ?? []).map((x) => ({ ...x, sel: x.id === s.dupla }))
+      ctx.dupla = this.dupla
     }
     if (this.passo === 'povo') {
       let povos = this.dados.povos.filter((x) => !x.so_classe || x.so_classe === s.classe)
@@ -266,10 +285,12 @@ export class CriacaoPersonagem extends comJanela(HandlebarsApplicationMixin(Appl
     }
     if (this.passo === 'beneficios' && c) {
       ctx.grupos = c.beneficios.map((g, i) => ({
-        ...g, i, todos: g.escolha === 'todos',
-        itens: g.itens.map((b) => ({ ...comImg(b), sel: g.escolha === 'todos' || s.escolhas[i] === b.id })),
+        ...g, i, todos: g.escolha === 'todos', varios: g.escolha > 1, marcados: this.marcados(i).length,
+        itens: g.itens.map((b) => ({ ...comImg(b), sel: g.escolha === 'todos' || this.marcados(i).includes(b.id) })),
       }))
-      ctx.nv1 = (c.habilidades[1] ?? c.habilidades['1']).map((h) => ({ ...comImg(h), troca: s.trocarHab === h.id }))
+      ctx.nv1 = (c.habilidades[1] ?? c.habilidades['1']).map((h) => ({ ...comImg(h), troca: s.trocarHab === h.id, sai: s.trocarHab === h.id || s.duplaTroca === h.id, duplaTroca: s.duplaTroca === h.id }))
+      const d = this.dupla
+      if (d) ctx.dupla = { ...d, hab: comImg((d.habilidades[1] ?? d.habilidades['1'])[0]), circulo: { ...d.beneficios[0], itens: d.beneficios[0].itens.map((b) => ({ ...b, sel: s.circulo === b.id })) } }
       ctx.profissoes = this.dados.profissoes.map((x) => ({ id: x.id, nome: x.nome, grau1: x.graus[0], sel: s.profissao === x.id }))
       ctx.profSel = this.dados.profissoes.find((x) => x.id === s.profissao)
       ctx.escolhasProf = this.ajustes().profsEscolha.map((e) => ({
@@ -312,9 +333,12 @@ export class CriacaoPersonagem extends comJanela(HandlebarsApplicationMixin(Appl
         (s.armado ? '1 arma Mundana (escolha do jogador)' : '2 itens Mundanos aleatórios')],
       profs: this.todasProfs(),
       bio: this.bioFinal(),
-      classe: c?.nome, povo: p?.nome, terra: t?.nome, tamanho: TAMANHOS[s.tamanho ?? p?.tamanho?.[0]],
+      classe: this.nomeClasse(), povo: p?.nome, terra: t?.nome, tamanho: TAMANHOS[s.tamanho ?? p?.tamanho?.[0]],
     }
   }
+
+  /** "Bardo" ou "Bardo (Estudante da Academia de Masmorreiros)". */
+  nomeClasse() { return this.dupla ? `${this.classe?.nome} (${this.dupla.nome})` : this.classe?.nome }
 
   /** Equipamento da Terra Natal, sem o que o Povo troca (ex.: Sputter-Person começa com Materiais em vez de cantil e rações). */
   equipamentoTerra() {
@@ -353,15 +377,17 @@ export class CriacaoPersonagem extends comJanela(HandlebarsApplicationMixin(Appl
     const out = []
     if (c) {
       c.beneficios.forEach((g, i) => g.itens.forEach((b) => {
-        if (g.escolha === 'todos' || s.escolhas[i] === b.id) out.push(b)
+        if (g.escolha === 'todos' || this.marcados(i).includes(b.id)) out.push(b)
       }))
       for (const h of c.habilidades[1] ?? c.habilidades['1']) {
-        if (s.trocarHab === h.id && s.profissao) {
+        if (this.dupla && s.duplaTroca === h.id) out.push({ ...(this.dupla.habilidades[1] ?? this.dupla.habilidades['1'])[0], substitui: h.id })
+        else if (s.trocarHab === h.id && s.profissao) {
           const pr = this.dados.profissoes.find((x) => x.id === s.profissao)
           if (pr) out.push({ ...pr.graus[0], nome: `${pr.graus[0].nome} (${pr.nome})`, profissao: pr.id })
         } else out.push(h)
       }
     }
+    for (const b of this.dupla?.beneficios[0].itens ?? []) if (s.circulo === b.id) out.push(b)
     if (p) {
       for (const b of p.beneficios) if (s.benPovo.includes(b.id)) out.push(b)
       for (const b of p.peculiaridades) if (s.pecPovo.includes(b.id)) out.push(b)
@@ -413,7 +439,11 @@ export class CriacaoPersonagem extends comJanela(HandlebarsApplicationMixin(Appl
       if (e) s.profsEscolha[e.chave] = lista(s.profsEscolha[e.chave] ?? [], el.value, el.checked, e.n)
     }
     else if (/^(aliados|rivais|missoesExtra)\.\d+$/.test(campo)) { const [k, i] = campo.split('.'); s[k][Number(i)] = valor }
-    else if (campo.startsWith('escolha.')) s.escolhas[campo.slice(8)] = valor
+    else if (campo.startsWith('escolha.')) {
+      const i = campo.slice(8)
+      const n = this.classe.beneficios[i].escolha
+      s.escolhas[i] = n > 1 ? lista(this.marcados(i), el.value, el.checked, n) : valor
+    }
     else if (campo === 'modoPovo') { s.modoPovo = valor; if (valor === 'um') { s.benPovo = s.benPovo.slice(0, 1); s.pecPovo = [] } }
     else s[campo] = valor
     if (campo.startsWith('atrib.')) {
@@ -438,7 +468,7 @@ export class CriacaoPersonagem extends comJanela(HandlebarsApplicationMixin(Appl
   }
   static #escolherClasse(_e, el) {
     const s = this.s
-    if (s.classe !== el.dataset.id) { s.escolhas = {}; s.trocarHab = ''; s.profissao = ''; s.profsEscolha = {}; s.biografia = s.ideal = s.defeito = s.missao = s.relacionamento = '' }
+    if (s.classe !== el.dataset.id) { s.escolhas = {}; s.trocarHab = ''; s.duplaTroca = ''; s.profissao = ''; s.profsEscolha = {}; s.biografia = s.ideal = s.defeito = s.missao = s.relacionamento = '' }
     s.classe = el.dataset.id
     const trav = this.classe?.classe_e_povo
     if (trav) CriacaoPersonagem.#selecionarPovo.call(this, trav)
@@ -506,7 +536,7 @@ export class CriacaoPersonagem extends comJanela(HandlebarsApplicationMixin(Appl
     const update = {
       name: s.nome || actor.name,
       'system.pronouns': s.pronomes,
-      'system.class': c.nome, 'system.folk': p.nome, 'system.homeland': t.nome,
+      'system.class': this.nomeClasse(), 'system.folk': p.nome, 'system.homeland': t.nome,
       'system.size': s.tamanho ?? p.tamanho?.[0] ?? 'medium',
       'system.level': 1,
       'system.attributes': Object.fromEntries(Object.entries(s.atrib).map(([k, v]) => [k, Number(v)])),
@@ -521,7 +551,7 @@ export class CriacaoPersonagem extends comJanela(HandlebarsApplicationMixin(Appl
       'system.backstory': [html(s.biografia), ...bio.aliados.map((x) => html(`${x.rotulo}: ${x.valor}`)), ...bio.rivais.map((x) => html(`${x.rotulo}: ${x.valor}`))].join(''),
       'system.ideals': html(s.ideal), 'system.flaws': bio.defeitos.map(html).join(''), 'system.personalQuest': bio.missoes.map(html).join(''),
       'system.relationships': html(s.relacionamento),
-      [`flags.${ID}.criacao`]: { classe: c.id, povo: p.id, terra: t.id, profissoes: s.profissao ? [{ id: s.profissao, grau: 1 }] : [] },
+      [`flags.${ID}.criacao`]: { classe: c.id, dupla: s.dupla || null, povo: p.id, terra: t.id, profissoes: s.profissao ? [{ id: s.profissao, grau: 1 }] : [] },
     }
     if (p.xp_inicial) update['system.xp'] = (actor.system.xp ?? 0) + Number(p.xp_inicial)
     if (c.arte && (!actor.img || actor.img.includes('mystery-man') || actor.img.includes('tokens/player'))) update.img = c.arte
@@ -536,6 +566,7 @@ export class CriacaoPersonagem extends comJanela(HandlebarsApplicationMixin(Appl
       d._stats = { ...(d._stats ?? {}), compendiumSource: it.uuid }
       d.system.collapsed = true
       if (d.type === 'ability' && d.flags?.[ID]?.tipo === 'habilidade') d.flags[ID].aprimorada = false
+      if (it.substitui) d.flags[ID] = { ...d.flags[ID], substitui: it.substitui }
       if (it.profissao) d.flags[ID] = { ...d.flags[ID], substitui: s.trocarHab }
       docs.push(d)
     }

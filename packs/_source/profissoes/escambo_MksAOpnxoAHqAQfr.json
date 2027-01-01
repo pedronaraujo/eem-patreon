@@ -1,0 +1,43 @@
+{
+ "_id": "MksAOpnxoAHqAQfr",
+ "name": "Escambo",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/balanca.svg",
+ "folder": "3FyBe4g6J2ot1irO",
+ "system": {
+  "description": "<p>@SkillCheck[charm]{Teste de Charme}: Uma vez por sessão, o Mercador pode fechar um acordo trocando seu(s) item(ns) por algo não material (um serviço, ajuda, clemência etc.). Quanto mais importante o acordo, maior o preço pedido.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Mercador (Profissão 3)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "merchant",
+   "grau": 3,
+   "nome_en": "Barter",
+   "auto": {
+    "uso": "sessao",
+    "teste": "charm"
+   }
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!MksAOpnxoAHqAQfr"
+}

@@ -7,7 +7,7 @@
   {
    "_id": "Z2tSGJlWhrVdv23r",
    "type": "document",
-   "name": "Elixir of Wind",
+   "name": "Elixir do Vento",
    "img": "modules/eem-patreon/assets/icones/pocao.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.TEvg89kx9N7lhGwf",
@@ -23,7 +23,7 @@
   {
    "_id": "8QD2c09XFV0C1GZ4",
    "type": "document",
-   "name": "Vapor Potion",
+   "name": "Poção de Vapor",
    "img": "modules/eem-patreon/assets/icones/pocao.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.D3Gq94eSBtQBaIlz",
@@ -39,7 +39,7 @@
   {
    "_id": "R1BveLn9mZ9K2EDt",
    "type": "document",
-   "name": "Doubling Potion",
+   "name": "Poção da Duplicação",
    "img": "modules/eem-patreon/assets/icones/pocao.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.E6Ud7bqAzO6j2r6u",
@@ -55,7 +55,7 @@
   {
    "_id": "GaCWEXEK7XPF7Brj",
    "type": "document",
-   "name": "Blazing Bubbles",
+   "name": "Bolhas Flamejantes",
    "img": "modules/eem-patreon/assets/icones/pocao.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.LU62ptDsqdovXWWI",
@@ -71,7 +71,7 @@
   {
    "_id": "1fU9A7huJOIJrmg6",
    "type": "document",
-   "name": "Mega Burp Powder",
+   "name": "Pó do Mega-Arroto",
    "img": "modules/eem-patreon/assets/icones/pocao.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Vorr9OAFRzriR0a6",
@@ -87,7 +87,7 @@
   {
    "_id": "j3AgLL63SqoyliBi",
    "type": "document",
-   "name": "Vial of Liquid Midnight",
+   "name": "Frasco de Meia-Noite Líquida",
    "img": "modules/eem-patreon/assets/icones/pocao.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.ClE8oy67drOhx9rO",
@@ -103,7 +103,7 @@
   {
    "_id": "PzOtXRoZr93KkKj0",
    "type": "document",
-   "name": "Petrifying Dust",
+   "name": "Pó Petrificante",
    "img": "modules/eem-patreon/assets/icones/pocao.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.OQv1qUqoW71OFnyj",
@@ -119,7 +119,7 @@
   {
    "_id": "t8qh9I898xZvuSui",
    "type": "document",
-   "name": "Elixir of Cloud Running",
+   "name": "Elixir da Corrida nas Nuvens",
    "img": "modules/eem-patreon/assets/icones/pocao.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.y4OrR8wA5PVAJZjI",
@@ -135,7 +135,7 @@
   {
    "_id": "lklzqjQ9RkOtMoVP",
    "type": "document",
-   "name": "Balm of Fury",
+   "name": "Bálsamo da Fúria",
    "img": "modules/eem-patreon/assets/icones/pocao.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.R8Fh6PTbGukhNxb3",
@@ -151,7 +151,7 @@
   {
    "_id": "I7HSH0xUFy9uMqGH",
    "type": "document",
-   "name": "Epolian Poultice",
+   "name": "Cataplasma Epoliano",
    "img": "modules/eem-patreon/assets/icones/bandagem.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.ZMG2Memli0hfSPFW",
@@ -167,7 +167,7 @@
   {
    "_id": "1HTcyOMMwolVfR37",
    "type": "document",
-   "name": "Unicorn Shampoo",
+   "name": "Xampu de Unicórnio",
    "img": "modules/eem-patreon/assets/icones/unicornio.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.akNryf0u7ulZZsuV",
@@ -183,7 +183,7 @@
   {
    "_id": "A4UsNCstKUizPSHY",
    "type": "document",
-   "name": "Welkin Ointment",
+   "name": "Unguento Alígero",
    "img": "modules/eem-patreon/assets/icones/passaro.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.4xWD8VXnHkjYj6il",
@@ -199,7 +199,7 @@
   {
    "_id": "hQ7Np12KoZfS6HQq",
    "type": "document",
-   "name": "Dust of Banishment",
+   "name": "Pó do Banimento",
    "img": "modules/eem-patreon/assets/icones/pocao.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.4L0FG1nQ2sIMzj7s",
@@ -215,7 +215,7 @@
   {
    "_id": "dxP5sm4PENNhaJ5E",
    "type": "document",
-   "name": "Elixir of Ettin Speech",
+   "name": "Elixir da Fala dos Ettins",
    "img": "modules/eem-patreon/assets/icones/pocao.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Nm2MQ4V26sc3NyJZ",
@@ -231,7 +231,7 @@
   {
    "_id": "Vb1eLBSC8mjSsWfz",
    "type": "document",
-   "name": "Elixir of Gliding",
+   "name": "Elixir do Planar",
    "img": "modules/eem-patreon/assets/icones/pocao.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.sflhZbRVDpmum0nI",
@@ -247,7 +247,7 @@
   {
    "_id": "rznQPwMKIjwNQp98",
    "type": "document",
-   "name": "Elixir of Mimicry",
+   "name": "Elixir do Mimetismo",
    "img": "modules/eem-patreon/assets/icones/pocao.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Eqdpc7fi8TdVxC4T",
@@ -263,7 +263,7 @@
   {
    "_id": "zBJHVqi0bbXDQboM",
    "type": "document",
-   "name": "Jumping Blood",
+   "name": "Sangue Saltitante",
    "img": "modules/eem-patreon/assets/icones/bota.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.HJUjRrcLrIUeJi1k",
@@ -279,7 +279,7 @@
   {
    "_id": "dGGKvQACJwYdC9Gk",
    "type": "document",
-   "name": "Potion of Dreams",
+   "name": "Poção dos Sonhos",
    "img": "modules/eem-patreon/assets/icones/lua_estrelas.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.F2wvlhlbxFaHNhlc",
@@ -295,7 +295,7 @@
   {
    "_id": "jrX8eaqZMHK1kjBC",
    "type": "document",
-   "name": "Cagey Potion",
+   "name": "Poção Engaiolada",
    "img": "modules/eem-patreon/assets/icones/pocao.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.KidC23cmVYeStvXQ",
@@ -311,7 +311,7 @@
   {
    "_id": "LqjVJdJOogwPMMtz",
    "type": "document",
-   "name": "Tonic of Shouting",
+   "name": "Tônico dos Gritos",
    "img": "modules/eem-patreon/assets/icones/pocao.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.NsJxP2iqA16xtAkU",

@@ -1,0 +1,57 @@
+{
+ "_id": "jzelGKVaozEjj44s",
+ "name": "Combate e Táticas",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/tatica.svg",
+ "folder": "rPb0LcFVEDX50kGs",
+ "system": {
+  "description": "<p>Uma vez por sessão, o Estudante da Academia de Masmorreiros pode mover o grupo inteiro para uma área à vista, em vez de cada um usar ações ou fazer Testes. Uma vez por Combate, todos no grupo ganham 2 de Bloqueio por uma rodada. Ação Instantânea.</p>",
+  "collapsed": true,
+  "level": 4,
+  "source": "Estudante da Academia de Masmorreiros",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "dungeoneer-academy-student",
+   "nivel": 4,
+   "nome_pt": null,
+   "nome_en": "Combat and Tactics",
+   "auto": {
+    "uso": "combate",
+    "instantanea": true,
+    "efeito_grupo": {
+     "rotulo": "+2 Bloqueio (1 rodada)",
+     "changes": [
+      {
+       "key": "system.block",
+       "type": "add",
+       "value": 2
+      }
+     ],
+     "duracao": {
+      "rounds": 1
+     }
+    }
+   }
+  }
+ },
+ "sort": 140,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!jzelGKVaozEjj44s"
+}

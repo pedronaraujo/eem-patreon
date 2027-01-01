@@ -1,0 +1,40 @@
+{
+ "_id": "22nDgoZJXh0TFpxX",
+ "name": "Comilão Compulsivo",
+ "type": "quirk",
+ "img": "modules/eem-patreon/assets/icones/comida.svg",
+ "folder": "BJbit7oeg1xhksiQ",
+ "system": {
+  "description": "<p>Todo dia, o PJ precisa fazer um @SkillCheck[mettle]{Teste de Brio}. Num 5–, precisa comer um item próximo, de preferência uma peça de tecnologia.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "peculiaridade",
+   "povo": "gremlin",
+   "nome_pt": null,
+   "nome_en": "Compulsive Eater",
+   "auto": {
+    "teste": "mettle"
+   }
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!22nDgoZJXh0TFpxX"
+}

@@ -7,7 +7,7 @@
   {
    "_id": "wu61VlC4e5Deqmy1",
    "type": "document",
-   "name": "The Juke Socks",
+   "name": "As Meias do Drible",
    "img": "modules/eem-patreon/assets/icones/bota.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.ViZlR9blWUoaNiqa",
@@ -23,7 +23,7 @@
   {
    "_id": "UL8YROL3v2WSdYd5",
    "type": "document",
-   "name": "Cloudkicks",
+   "name": "Pisa-Nuvens",
    "img": "modules/eem-patreon/assets/icones/nuvem_tempo.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.dPct69ndk31TlTLr",
@@ -39,7 +39,7 @@
   {
    "_id": "v7vHtKCTELD8oeVy",
    "type": "document",
-   "name": "Willowfeet",
+   "name": "Pés-de-Salgueiro",
    "img": "modules/eem-patreon/assets/icones/bota.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.srjVE30SweKuBeyH",
@@ -55,7 +55,7 @@
   {
    "_id": "NaKLibs01l1hLxut",
    "type": "document",
-   "name": "Stone Clogs",
+   "name": "Tamancos de Pedra",
    "img": "modules/eem-patreon/assets/icones/cinzel.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.hjyIgqkwuzKeAqG9",
@@ -71,7 +71,7 @@
   {
    "_id": "MBb6QspY1PnewJpb",
    "type": "document",
-   "name": "Molten Sabatons",
+   "name": "Escarpes Derretidos",
    "img": "modules/eem-patreon/assets/icones/bota.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.LdToR0OoRaXSQTGr",
@@ -87,7 +87,7 @@
   {
    "_id": "cWrulFchX7cxTojA",
    "type": "document",
-   "name": "Ratwalkers",
+   "name": "Pisa-Ratos",
    "img": "modules/eem-patreon/assets/icones/bota.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.TPwCGFbchPhikOsM",
@@ -103,7 +103,7 @@
   {
    "_id": "5f1buKhuUdsyvcvL",
    "type": "document",
-   "name": "Clogs of Comedy",
+   "name": "Tamancos da Comédia",
    "img": "modules/eem-patreon/assets/icones/teatro.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.pVyf1iB8jewlbQhX",
@@ -119,7 +119,7 @@
   {
    "_id": "p8bSJvMUjX10Wl96",
    "type": "document",
-   "name": "The Twinkletoes",
+   "name": "Os Pés-Cintilantes",
    "img": "modules/eem-patreon/assets/icones/bota.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.XTSCFtoMdhDvHhep",
@@ -135,7 +135,7 @@
   {
    "_id": "RA8AqdQOOODcChw2",
    "type": "document",
-   "name": "Imp-Winged Boots",
+   "name": "Botas com Asas de Diabrete",
    "img": "modules/eem-patreon/assets/icones/asa_morcego.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.BrHjUjCcj2fRoob6",
@@ -151,7 +151,7 @@
   {
    "_id": "INKEPhstC7eplj5c",
    "type": "document",
-   "name": "Solomun's Scalers",
+   "name": "Escaladoras de Solomun",
    "img": "modules/eem-patreon/assets/icones/bota.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.YoDM8GFBb62xSOnM",
@@ -167,7 +167,7 @@
   {
    "_id": "CU7MByxoWMDJwGST",
    "type": "document",
-   "name": "Spritely Sandals",
+   "name": "Sandálias Serelepes",
    "img": "modules/eem-patreon/assets/icones/bota.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.ueuNgW8v1CXliIQM",
@@ -183,7 +183,7 @@
   {
    "_id": "ftZieEJQUUZ36Kzr",
    "type": "document",
-   "name": "The Yowling Dogs",
+   "name": "Os Pés que Uivam",
    "img": "modules/eem-patreon/assets/icones/cachorro.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.KtZKccinoQVG8GR8",

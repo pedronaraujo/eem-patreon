@@ -54,7 +54,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "No centro da área, as tábuas do chão racham e cedem para um fosso cheio de leechlings.",
+   "description": "No centro da área, as tábuas do chão racham e cedem para um fosso cheio de sanguessuguinhas.",
    "weight": 1,
    "range": [
     7,
@@ -354,7 +354,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Um sputter-bot em forma de marinheiro arremessa arpões.",
+   "description": "Um robô crepitante em forma de marinheiro arremessa arpões.",
    "weight": 1,
    "range": [
     47,
@@ -474,7 +474,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Um canteiro de funghouls vorazes morde e rosna sob os pés.",
+   "description": "Um canteiro de fungouls vorazes morde e rosna sob os pés.",
    "weight": 1,
    "range": [
     63,

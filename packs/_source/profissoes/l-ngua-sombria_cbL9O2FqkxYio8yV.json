@@ -1,0 +1,45 @@
+{
+ "_id": "cbL9O2FqkxYio8yV",
+ "name": "Língua Sombria",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/fala.svg",
+ "folder": "kfHM7uPdeqXce10q",
+ "system": {
+  "description": "<p>O Ocultista pode falar e Negociar com mortos-vivos, incluindo Liches. O Ocultista não pode ficar Apavorado, Enfeitiçado nem ser possuído.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Ocultista (Profissão 2)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "occultist",
+   "grau": 2,
+   "nome_en": "Gloom Tongue",
+   "auto": {
+    "imune": [
+     "frightened",
+     "ensorcelled"
+    ]
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!cbL9O2FqkxYio8yV"
+}

@@ -1,0 +1,43 @@
+{
+ "_id": "AK1qUIjIDebIgVDW",
+ "name": "Crime Organizado",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/capuz.svg",
+ "folder": "cG3FhLaKeMOxKSFT",
+ "system": {
+  "description": "<p>@SkillCheck[trickery]{Teste de Trapaça}: Uma vez por sessão, declare retroativamente que a gangue do Gângster já cuidou de algo. Por exemplo, mandou uma mensagem a um PNJ, plantou um item útil, destrancou uma porta etc.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Gângster (Profissão 3)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "gangster",
+   "grau": 3,
+   "nome_en": "Organized Crime",
+   "auto": {
+    "uso": "sessao",
+    "teste": "trickery"
+   }
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!AK1qUIjIDebIgVDW"
+}

@@ -1,0 +1,43 @@
+{
+ "_id": "S1ww0rxmU5vxEMkw",
+ "name": "Amigos em Todo Canto",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/aperto_mao.svg",
+ "folder": "NmnGH6WYTq1xaoQF",
+ "system": {
+  "description": "<p>@SkillCheck[realms]{Teste de Terras}: Uma vez por sessão, ao viajar (não num povoado, masmorra etc.), crie um amigo que o Peregrino encontra por acaso.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Peregrino (Profissão 3)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "pilgrim",
+   "grau": 3,
+   "nome_en": "Friends In Every Corner",
+   "auto": {
+    "uso": "sessao",
+    "teste": "realms"
+   }
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!S1ww0rxmU5vxEMkw"
+}

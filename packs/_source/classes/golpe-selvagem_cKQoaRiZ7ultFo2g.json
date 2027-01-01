@@ -1,0 +1,52 @@
+{
+ "_id": "cKQoaRiZ7ultFo2g",
+ "name": "Golpe Selvagem",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/machado.svg",
+ "folder": "a0q1204DmOoOTlQi",
+ "system": {
+  "description": "<p>Uma vez por Combate, ataque todos os Capangas em Curta distância (uma rolagem de Ataque contra várias Defesas, e os alvos ainda podem Contra-atacar); ou ataque um único alvo e cause +[[/r 1d8]] de Pavor.</p>",
+  "collapsed": true,
+  "level": 3,
+  "source": "Forasteiro",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "outlander",
+   "nivel": 3,
+   "nome_pt": null,
+   "nome_en": "Savage Strike",
+   "auto": {
+    "uso": "combate",
+    "ataque": true,
+    "alvo_min": 6,
+    "rolar": [
+     {
+      "rotulo": "Pavor extra",
+      "formula": "1d8",
+      "tipo": "pavor"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 130,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!cKQoaRiZ7ultFo2g"
+}

@@ -1,48 +1,48 @@
 # Zrr'ghgrg
 
-O centro de viagens subterrâneo dos dweorgs nômades, e cidade-irmã de Yrr'ghgrg, no mundo da superfície. Pronuncia-se ZUR-gâ-gurg (mais ou menos "ponto de parada das Subterras"), e a cidade tem, ao que tudo indica, a maior população de dweorgs da Land of Eem. E tem uma tradição antiga de formar alguns dos maiores rastreadores de gemas e de feras de todas as Subterras.
+O centro de viagens subterrâneo dos dweorgs nômades, e cidade-irmã de Yrr'ghgrg, no mundo da superfície. Pronuncia-se ZUR-gâ-gurg (mais ou menos "ponto de parada das Subterras"), e a cidade tem, ao que tudo indica, a maior população de dweorgs das Terras de Eem. E tem uma tradição antiga de formar alguns dos maiores rastreadores de gemas e de feras de todas as Subterras.
 
 ## Boatos
 
-- Eeshar Odryn procura aventureiros para explorar o Crystal Kingdom.
-- O Battle Beast Tournament of Champions acontece todo ano em Zrr'ghgrg, e está chegando.
+- Eeshar Odryn procura aventureiros para explorar o Reino de Cristal.
+- O Torneio de Campeões das Feras de Batalha acontece todo ano em Zrr'ghgrg, e está chegando.
 - Em Zrr'ghgrg dá para comprar bichos exóticos e engastar gemas em itens.
 
 ## Personagens
 
-- **Eeshar Odryn:** da realeza, ela consegue traçar sua linhagem até o grande reino do Crystal Kingdom. Eeshar é a Krg e líder de fato dos dweorgs de Zrr'gh'grg. Como Krg, é seu dever resolver as muitas disputas que chegam até ela, e ela o faz com imparcialidade. Exceto, talvez, quando se trata de atender aos desejos políticos de Krol, Prince of Gems, título que ela mesma concedeu oficialmente ao minerador. Na verdade, Eeshar ama Krol, mas nunca demonstraria.
+- **Eeshar Odryn:** da realeza, ela consegue traçar sua linhagem até o grande reino do Reino de Cristal. Eeshar é a Krg e líder de fato dos dweorgs de Zrr'gh'grg. Como Krg, é seu dever resolver as muitas disputas que chegam até ela, e ela o faz com imparcialidade. Exceto, talvez, quando se trata de atender aos desejos políticos de Krol, Príncipe das Gemas, título que ela mesma concedeu oficialmente ao minerador. Na verdade, Eeshar ama Krol, mas nunca demonstraria.
   - *Traços:* paciente, sobrecarregada, esfrega o queixo.
-  - *Motivação:* honrar a família e encontrar o Heart of Odryn, a gema sagrada dos antigos reis dweorg.
-- **Krol, Prince of Gems:** famoso entre os mineradores de toda a Land of Eem. Krol é o maior rastreador de gemas do mundo, e sua fortuna rivaliza com a das grandes empresas de exploração das Terras Cacas, embora ninguém diga. Krol é conhecido por fazer parceria com gosmas gelatinosas, em vez de capturá-los, para ajudá-lo a minerar gemas, o que o tornou uma espécie de celebridade entre os dweorgs.
+  - *Motivação:* honrar a família e encontrar o Coração de Odryn, a gema sagrada dos antigos reis dweorg.
+- **Krol, Príncipe das Gemas:** famoso entre os mineradores de todas as Terras de Eem. Krol é o maior rastreador de gemas do mundo, e sua fortuna rivaliza com a das grandes empresas de exploração das Terras Cacas, embora ninguém diga. Krol é conhecido por fazer parceria com gosmas gelatinosas, em vez de capturá-los, para ajudá-lo a minerar gemas, o que o tornou uma espécie de celebridade entre os dweorgs.
   - *Traços:* dissimulado, sedento de poder, obcecado por gemas.
   - *Motivação:* riqueza pela riqueza.
-- **Wedge the Sniffmaster:** o mestre farejador de gemas de Krol, Wedge é o melhor goo farejador de gemas do mundo e responsável por um programa de treinamento que ensina goos jovens a usar seus dons para farejar gemas como cães de caça.
+- **Wedge, o Mestre do Faro:** o mestre farejador de gemas de Krol, Wedge é o melhor goo farejador de gemas do mundo e responsável por um programa de treinamento que ensina gosmas jovens a usar seus dons para farejar gemas como cães de caça.
   - *Traços:* empreendedor, animado, fareja as pessoas.
   - *Motivação:* acabar com a rixa frequente entre dweorgs e gosmas gelatinosas para que trabalhem juntos e prosperem.
 
 ## Missões
 
-- **The Heart of Odryn (Derring-Do):** Eeshar Odryn quer contratar um grupo de aventureiros em quem possa confiar. Ela soube que as portas do Crystal Kingdom foram abertas, atraindo masmorreiros, caçadores de tesouro e outros oportunistas para saquear suas riquezas e segredos. O Crystal Kingdom é uma antiga fortaleza dweorg onde a família Odryn reinou, gerações atrás. O símbolo do seu poder se chamava Heart of Odryn, uma gema que brilhava com luz própria e ficava presa a um cetro. Eeshar pede que a gema seja recuperada, para que ela consolide seu poder e governe Zrr'ghgrg. Ela promete Moedas de Ouro e títulos de nobreza.
-  - O Heart of Odryn é uma gema mágica: na verdade, o coração de um antigo rei chromadyte morto pela Queen Shara Odryn, Mistress of the Crystal Caverns. A gema agora está dentro do Crystal Kingdom, mas é procurada em segredo por Krol, Prince of Gems, numa tentativa de usurpar o direito de Eeshar ao trono. O caminho para o Crystal Kingdom está cheio de inimigos, como dweorgs, lorgads e {{Masmorreiro Rival|masmorreiros rivais}} que respondem a Krol.
-  - Krol acredita que, com toda a turbulência na família real de New Delve City, é a hora perfeita para largar as velhas tradições e tomar Zrr'ghgrg como seu pequeno reino.
-  - O Heart of Odryn fica na Sala do Trono, bem no fundo do Crystal Kingdom.
+- **O Coração de Odryn (Ousadia):** Eeshar Odryn quer contratar um grupo de aventureiros em quem possa confiar. Ela soube que as portas do Reino de Cristal foram abertas, atraindo masmorreiros, caçadores de tesouro e outros oportunistas para saquear suas riquezas e segredos. O Reino de Cristal é uma antiga fortaleza dweorg onde a família Odryn reinou, gerações atrás. O símbolo do seu poder se chamava Coração de Odryn, uma gema que brilhava com luz própria e ficava presa a um cetro. Eeshar pede que a gema seja recuperada, para que ela consolide seu poder e governe Zrr'ghgrg. Ela promete Moedas de Ouro e títulos de nobreza.
+  - O Coração de Odryn é uma gema mágica: na verdade, o coração de um antigo rei cromadita morto pela Rainha Shara Odryn, Senhora das Cavernas de Cristal. A gema agora está dentro do Reino de Cristal, mas é procurada em segredo por Krol, Príncipe das Gemas, numa tentativa de usurpar o direito de Eeshar ao trono. O caminho para o Reino de Cristal está cheio de inimigos, como dweorgs, lorgads e {{Masmorreiro Rival|masmorreiros rivais}} que respondem a Krol.
+  - Krol acredita que, com toda a turbulência na família real de Nova Cava, é a hora perfeita para largar as velhas tradições e tomar Zrr'ghgrg como seu pequeno reino.
+  - O Coração de Odryn fica na Sala do Trono, bem no fundo do Reino de Cristal.
   - Se os PJs recuperarem a gema, Krol tenta roubá-la deles, liderando um grupo de dweorgs e mung. Krol também diz que é o indivíduo mais rico de todas as Subterras e que seria um governante benevolente. Se receber a gema, revela a mentira e manda os capangas darem cabo dos PJs.
   - Se Eeshar ficar com a gema, o povo se inspira e a procura para liderá-lo, rejeitando Krol pelas tentativas desenfreadas de liderá-lo com dinheiro e influência.
-  - **Conquista de Título Heroico:** entregar o Heart of Odryn a Eeshar Odryn.
-    - **Título Heroico: Vassal of Odryn.** Todos os PJs são considerados vassalos de confiança de Eeshar Odryn, e ela oferece conselho e ajuda financeira em troca.
-- **The Merciless Mung (Hijinks):** Wedge the Sniffmaster está sendo deixado de lado, porque recentemente Krol começou a treinar mung para farejar gemas por pouco. Gosmas gelatinosas como Wedge, que tinham boas parcerias com os dweorgs de Zrr'ghgrg, estão ficando sem trabalho porque os mung fazem por menos. Os mung, por outro lado, estão adorando a relação, porque veem nela um jeito de provocar seus velhos adversários, os goos. Wedge não sabe qual é a solução, mas pede que vocês falem com Krol, Grol ou Eeshar para chegar a um acordo viável.
-  - Os mung, em segredo, trabalham com Krol para se infiltrar na sociedade de Zrr'ghgrg e expulsar os goos. Os mung sabem que o salário é baixo demais para viver, mas pretendem forçar os goos a deixar a cidade de vez.
+  - **Conquista de Título Heroico:** entregar o Coração de Odryn a Eeshar Odryn.
+    - **Título Heroico: Vassalo de Odryn.** Todos os PJs são considerados vassalos de confiança de Eeshar Odryn, e ela oferece conselho e ajuda financeira em troca.
+- **O Mung Impiedoso (Trapalhadas):** Wedge, o Mestre do Faro está sendo deixado de lado, porque recentemente Krol começou a treinar mung para farejar gemas por pouco. Gosmas gelatinosas como Wedge, que tinham boas parcerias com os dweorgs de Zrr'ghgrg, estão ficando sem trabalho porque os mung fazem por menos. Os mung, por outro lado, estão adorando a relação, porque veem nela um jeito de provocar seus velhos adversários, os gosmas. Wedge não sabe qual é a solução, mas pede que vocês falem com Krol, Grol ou Eeshar para chegar a um acordo viável.
+  - Os mung, em segredo, trabalham com Krol para se infiltrar na sociedade de Zrr'ghgrg e expulsar os gosmas. Os mung sabem que o salário é baixo demais para viver, mas pretendem forçar os gosmas a deixar a cidade de vez.
 
-## The Menagerie
+## O Zoológico
 
 Um bazar movimentado onde dweorgs trocam gemas, minerais, suprimentos e feras. Centenas de vendedores dweorg alinham carroças e carrinhos em corredores desordenados, vendendo mercadorias novas antes de sair para mais uma expedição.
 
 ### Comida (Moedas de Cobre)
 
-- **Dweorg Tack:** biscoito duro e sem gosto feito de farinha de cogumelo. Rações normais, mas matam a fome por 2 dias.
-- **Dweorg Draught:** um líquido preto e ardido feito de carvão. Ganhe +1 em Vitalidade contra Veneno.
-- **Hard-boiled Moppet Egg:** ganhe +1 em Agilidade pela sessão.
-- **Slrp Noodles:** um básico dweorg, o macarrão é feito de partes de slurpworm. Recupere 3 de Coragem.
+- **Bolacha Dura Dweorg:** biscoito duro e sem gosto feito de farinha de cogumelo. Rações normais, mas matam a fome por 2 dias.
+- **Trago Dweorg:** um líquido preto e ardido feito de carvão. Ganhe +1 em Vitalidade contra Veneno.
+- **Ovo de Moppet Cozido:** ganhe +1 em Agilidade pela sessão.
+- **Macarrão Slrp:** um básico dweorg, o macarrão é feito de partes de verme-sorvedor. Recupere 3 de Coragem.
 
 ### Equipamento
 
@@ -50,11 +50,11 @@ Todos os itens Mundanos do Livro Básico, mais o seguinte equipamento dweorg:
 
 | Item | Descrição | Preço |
 | --- | --- | --- |
-| Firespit | Lagarto num espeto que arrota bolas de fogo. O lagarto come Ração Animal. | Ouro |
-| Dweorg Rope | Corda que não arrebenta à força, mas pode ser cortada. | Prata |
-| Beast Saddle | Sela com tiras e presilhas ajustáveis que serve em qualquer bicho. | Ouro |
-| Candle Staff | Cajado de madeira com uma vela resistente e duradoura no topo. | Prata |
-| Beast Cage | Jaula (cabem três quobs) montada numa carroça robusta para qualquer terreno, conversível em trenó. | Ouro ×2 |
+| Cuspe de Fogo | Lagarto num espeto que arrota bolas de fogo. O lagarto come Ração Animal. | Ouro |
+| Corda Dweorg | Corda que não arrebenta à força, mas pode ser cortada. | Prata |
+| Sela de Fera | Sela com tiras e presilhas ajustáveis que serve em qualquer bicho. | Ouro |
+| Cajado-Vela | Cajado de madeira com uma vela resistente e duradoura no topo. | Prata |
+| Jaula da Fera | Jaula (cabem três quobs) montada numa carroça robusta para qualquer terreno, conversível em trenó. | Ouro ×2 |
 
 ### Minerais
 
@@ -80,26 +80,26 @@ Todas as feras precisam ser alimentadas com regularidade, senão ficam desconten
 | Fera | Descrição |
 | --- | --- |
 | Quob | +10 de Inventário. Ótimo escalador. Moedas de Ouro. |
-| Eyebat | Voa e tem ótima visão. |
-| Winky spoiler | Só come metal, enferrujando-o. |
-| Stalag Mite | Nada simpático, dorme quase o tempo todo. |
-| Moppet Spider | +4 de Inventário. Tece teia sem parar. Moedas de Prata ×2. |
+| Morceg'olho | Voa e tem ótima visão. |
+| Piscador corruptor | Só come metal, enferrujando-o. |
+| Estalagácaro | Nada simpático, dorme quase o tempo todo. |
+| Aranha Moppet | +4 de Inventário. Tece teia sem parar. Moedas de Prata ×2. |
 | Jacaruja | Voa, tem dentes afiados e um chamado característico que parece uma pessoa. |
 | Gaturana | Muito independente. Come rastejantes pequenos. |
 | Pantachorro | Amigo leal e latido feroz. |
-| Spore Cobra | Surpreendentemente amigável com o dono, e malvada com os outros. |
+| Cobra-Esporo | Surpreendentemente amigável com o dono, e malvada com os outros. |
 | Blorp | Metamorfo enigmático. |
-| Gurblepig | Feliz desde que receba 2 porções de rações por dia. |
-| Oozer | Uma poça grudenta sem personalidade. |
-| Wompwalker | +30 de Inventário. Muito lento, mas aguenta qualquer clima. Come 4 Rações Animais por dia. Moedas Antigas. |
+| Porco-Gorgolejo | Feliz desde que receba 2 porções de rações por dia. |
+| Escorrido | Uma poça grudenta sem personalidade. |
+| Pisa-Charco | +30 de Inventário. Muito lento, mas aguenta qualquer clima. Come 4 Rações Animais por dia. Moedas Antigas. |
 
-## Gran'gor Battle Beast Arena
+## Arena de Feras de Batalha Gran'gor
 
 A maior construção de Zrr'ghgrg, essa arena de pedra está sempre lotada de fãs ansiosos pela próxima luta de feras. Chamada de "Gran'gor" na língua dweorg, que significa "domador de feras", os competidores colocam suas feras treinadas umas contra as outras diante de uma torcida fanática que idolatra os treinadores. Cada treinador entra na luta com três feras, e vence quem tiver a última fera de pé.
 
 ### Regras da Luta
 
-1. Um PJ precisa ter 3 feras para entrar numa luta. Elas podem ser compradas na Menagerie, mas também pode ser praticamente qualquer bicho conseguido ao longo da carreira de aventureiro do PJ.
+1. Um PJ precisa ter 3 feras para entrar numa luta. Elas podem ser compradas no Zoológico, mas também pode ser praticamente qualquer bicho conseguido ao longo da carreira de aventureiro do PJ.
 2. Cada fera tem 10 de Coragem. Duas vezes por luta, tanto o PJ quanto o oponente podem fazer um Teste de Sobrevivência para curar uma fera nesse valor de Coragem.
 3. Cada fera recebe um Tipo de Batalha. Escolha um que faça sentido na ficção para cada fera. Certos tipos são melhores ou piores contra outros (veja a tabela abaixo).
 4. No começo da luta, o PJ declara qual de suas feras começa. O MC rola aleatoriamente qual fera do oponente começa.
@@ -131,14 +131,14 @@ A coluna da esquerda é a fera atacante. V = Vantagem, D = Desvantagem.
 - Venenoso
 :::
 
-- **Redgar Bloog:** o maior lutador de feras de Zrr'ghgrg, Redgar treinou um zoológico de bichos e encara cada luta como um mestre estrategista. Sua fera mais temida é um dracopillar que ele chama de Charbroil.
+- **Redgar Bloog:** o maior lutador de feras de Zrr'ghgrg, Redgar treinou um zoológico de bichos e encara cada luta como um mestre estrategista. Sua fera mais temida é uma dragarta que ele chama de Na Brasa.
   - *Traços:* convencido, gosto pelo drama, desdenha de tudo.
   - *Motivação:* derrotar qualquer desafiante na arena.
 
 ### Missões
 
-- **Battle Beast Tournament of Champions (Hijinks):** chegou a hora do Battle Beast Tournament of Champions. As eliminatórias já começaram, e agora é a última chance de se inscrever. Vencer o torneio inteiro garante um patrocínio de Eeshar Odryn!
+- **Torneio de Campeões das Feras de Batalha (Trapalhadas):** chegou a hora do Torneio de Campeões das Feras de Batalha. As eliminatórias já começaram, e agora é a última chance de se inscrever. Vencer o torneio inteiro garante um patrocínio de Eeshar Odryn!
   - Para cada oponente, escolha uma combinação de tipos de fera aleatoriamente.
   - A eliminatória coloca o(s) PJ(s) contra um treinador com Sobrevivência +0. Se vencerem, entram no torneio.
   - São 3 rodadas: a primeira contra um oponente +1, a segunda contra um +2 e a última contra um +3. Se vários PJs avançarem no torneio, coloque-os uns contra os outros.
-  - O vencedor é patrocinado por Eeshar Odryn, o que significa que ela ajuda a cobrir os custos das aventuras e expedições. Isso sempre irrita Krol, Prince of Gems, porque ele não quer dividir recursos.
+  - O vencedor é patrocinado por Eeshar Odryn, o que significa que ela ajuda a cobrir os custos das aventuras e expedições. Isso sempre irrita Krol, Príncipe das Gemas, porque ele não quer dividir recursos.

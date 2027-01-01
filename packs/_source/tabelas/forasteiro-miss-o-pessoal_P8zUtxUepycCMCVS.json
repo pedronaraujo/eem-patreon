@@ -1,0 +1,119 @@
+{
+ "_id": "P8zUtxUepycCMCVS",
+ "name": "Forasteiro: Missão Pessoal",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "JCYp9bcWDXmrgjXE",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Fazer justiça contra ___, que saqueou minha aldeia e fugiu para ___.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!P8zUtxUepycCMCVS.JCYp9bcWDXmrgjXE"
+  },
+  {
+   "_id": "gLvId37d85v3fmJL",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Encontrar o covil escondido de ___, que me expulsou da minha terra natal.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!P8zUtxUepycCMCVS.gLvId37d85v3fmJL"
+  },
+  {
+   "_id": "86dI8Ef6fViavJoD",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Localizar ___, que salvou minha vida, para que eu possa pagar a dívida.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!P8zUtxUepycCMCVS.86dI8Ef6fViavJoD"
+  },
+  {
+   "_id": "S858TmV32771vAVx",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Caçar o lendário ___ e voltar à minha terra natal com a prova.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!P8zUtxUepycCMCVS.S858TmV32771vAVx"
+  },
+  {
+   "_id": "UQKWf8Lon0fCmkY5",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Descobrir a tumba perdida de ___ e prestar homenagem aos deuses.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!P8zUtxUepycCMCVS.UQKWf8Lon0fCmkY5"
+  },
+  {
+   "_id": "EO5lGHn3qFqYoHAE",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Proteger ___ de qualquer mal causado por ___.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!P8zUtxUepycCMCVS.EO5lGHn3qFqYoHAE"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "QWYIbSsAEHlz8LHw",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!P8zUtxUepycCMCVS"
+}

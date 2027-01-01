@@ -1,0 +1,43 @@
+{
+ "_id": "eq59dg9wsTp8a7Un",
+ "name": "Mestre das Feras",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/cachorro.svg",
+ "folder": "a0q1204DmOoOTlQi",
+ "system": {
+  "description": "<p>Pelo resto da sessão, o Forasteiro atrai um pequeno amigo animal com um dos seguintes Traços de Fera (Fofo, Temível, Ligeiro, Sorrateiro ou Vigilante); o animal obedece a comandos simples. Uma vez por sessão, o Forasteiro pode ganhar +1 para Domar um Bicho.</p>",
+  "collapsed": true,
+  "level": 2,
+  "source": "Forasteiro",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "outlander",
+   "nivel": 2,
+   "nome_pt": null,
+   "nome_en": "Master of Beasts",
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 120,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!eq59dg9wsTp8a7Un"
+}

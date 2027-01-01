@@ -1,0 +1,50 @@
+{
+ "_id": "s28K2RY1sxj0o0GJ",
+ "name": "Cativar",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/espiral.svg",
+ "folder": "8EfZ3EKVkFDL9UL1",
+ "system": {
+  "description": "<p>@SkillCheck[charm]{Teste de Charme}: Uma vez por sessão, ganhe a atenção total de alguém, até de uma multidão enorme. Em Conflito, num 9+, isso funciona contra Capangas por [[/r 1d4]] rodadas.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Ator (Profissão 2)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "actor",
+   "grau": 2,
+   "nome_en": "Captivate",
+   "auto": {
+    "uso": "sessao",
+    "teste": "charm",
+    "rolar": [
+     {
+      "rotulo": "Rodadas",
+      "formula": "1d4",
+      "tipo": "generico"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!s28K2RY1sxj0o0GJ"
+}

@@ -1,0 +1,49 @@
+{
+ "_id": "16Bn0axjyAXmZGec",
+ "name": "Amigo Fera",
+ "type": "perk",
+ "img": "modules/eem-patreon/assets/icones/pata.svg",
+ "folder": "a0q1204DmOoOTlQi",
+ "system": {
+  "description": "<p><em>Escolha um Amigo Fera</em></p><p>Um companheiro animal que serve de montaria e obedece a comandos: um Bicho Médio ou Grande, que não voe e não seja aquático. O Amigo Fera tem, de base, Coragem: 10, Pavor: [[/r 1d10]], Ataque: +0, Defesa: +0 e Bloqueio: +0. Tem +0 em Atletismo, Charme, Intimidação, Agilidade, Percepção, Furtividade e Busca, e não pode usar outras Perícias. Se o Amigo Fera for reduzido a 0 de Coragem, não pode mais ser usado na sessão (mas continua presente).</p><p>Amigos Fera participam de Conflitos e compartilham a ação e o movimento do Forasteiro. Uma vez por Combate, o Amigo Fera pode usar sua própria ação e seu próprio movimento.</p>",
+  "collapsed": true,
+  "source": "Forasteiro"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio",
+   "classe": "outlander",
+   "grupo": "Escolha um Amigo Fera",
+   "nome_en": "Beast Friend",
+   "auto": {
+    "uso": "combate",
+    "invocar": {
+     "nome": "Amigo Fera",
+     "fera": true,
+     "ataque": 0,
+     "defesa": 0,
+     "bloqueio": 0,
+     "coragem": 10,
+     "pavor": "d10"
+    }
+   }
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!16Bn0axjyAXmZGec"
+}

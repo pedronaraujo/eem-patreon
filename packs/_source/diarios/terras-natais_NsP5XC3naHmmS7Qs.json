@@ -308,7 +308,7 @@
   },
   {
    "_id": "sDbbFqFFHu0y1vzQ",
-   "name": "Grimly Wood",
+   "name": "Bosque Grimly",
    "type": "text",
    "title": {
     "show": true,
@@ -392,7 +392,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h3>Thalatos</h3><p>A lenda conta que, há eras, uma estrela mágica despencou do céu e atingiu uma ilha na costa oeste de Eem. A estrela partiu em dois a grande montanha de Thalatos, abrindo um vale tremendo e lançando a ilha para fora do tempo e do espaço.</p><p>Dizem que o vale, conhecido como Gates of Thalatos, separa o lar de todos os unicorns da Land of Eem como um desafio belo e mortal — uma maravilha natural de pedra antiga, terra rasgada, árvores majestosas e poeira estelar cintilante. Atravessar os Gates até a Land of Eem é uma provação que só os pôneis mais firmes, os mais puros de coração, conseguem cumprir.</p><p>Não existe estrada, canal ou mar para chegar a Thalatos a partir da Land of Eem. É impossível sem magia, e por isso poucos têm a chance de ver a incrível beleza da terra natal dos unicorns.</p><p>Unicorns não começam com equipamento. Em vez disso, ganham 4 XP para aumentar Perícias (gastos antes de jogar).</p><p><strong>Proficiências:</strong> Conhecimento Animal, Conhecimento Arcano, Resistência, Saltar, Correr</p>"
+    "content": "<h3>Thalatos</h3><p>A lenda conta que, há eras, uma estrela mágica despencou do céu e atingiu uma ilha na costa oeste de Eem. A estrela partiu em dois a grande montanha de Thalatos, abrindo um vale tremendo e lançando a ilha para fora do tempo e do espaço.</p><p>Dizem que o vale, conhecido como Portões de Thalatos, separa o lar de todos os unicórnios das Terras de Eem como um desafio belo e mortal — uma maravilha natural de pedra antiga, terra rasgada, árvores majestosas e poeira estelar cintilante. Atravessar os Gates até as Terras de Eem é uma provação que só os pôneis mais firmes, os mais puros de coração, conseguem cumprir.</p><p>Não existe estrada, canal ou mar para chegar a Thalatos a partir da Land of Eem. É impossível sem magia, e por isso poucos têm a chance de ver a incrível beleza da terra natal dos unicórnios.</p><p>Unicórnios não começam com equipamento. Em vez disso, ganham 4 XP para aumentar Perícias (gastos antes de jogar).</p><p><strong>Proficiências:</strong> Conhecimento Animal, Conhecimento Arcano, Resistência, Saltar, Correr</p>"
    },
    "sort": 1000000,
    "ownership": {

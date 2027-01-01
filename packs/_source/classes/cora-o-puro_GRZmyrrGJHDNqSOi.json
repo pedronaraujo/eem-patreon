@@ -1,0 +1,46 @@
+{
+ "_id": "GRZmyrrGJHDNqSOi",
+ "name": "Coração Puro",
+ "type": "perk",
+ "img": "modules/eem-patreon/assets/icones/coracao.svg",
+ "folder": "chtIeKLAsfI5UOGu",
+ "system": {
+  "description": "<p><em>Corpo Equino</em></p><p>Unicórnios ganham +1 de Coragem por Nível.</p>",
+  "collapsed": true,
+  "source": "Unicórnio"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio",
+   "classe": "unicorn",
+   "grupo": "Corpo Equino",
+   "nome_en": "Pure Heart",
+   "auto": {
+    "efeitos": [
+     {
+      "key": "system.courage.max",
+      "type": "add",
+      "value": "@level"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!GRZmyrrGJHDNqSOi"
+}

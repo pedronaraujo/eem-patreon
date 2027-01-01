@@ -1,0 +1,42 @@
+{
+ "_id": "ayEVJfacrtw0K95A",
+ "name": "Estalo e Faísca",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/raios_mecanicos.svg",
+ "folder": "Ga7gQwAbVXbwwfv7",
+ "system": {
+  "description": "<p>Uma vez por sessão, fabrique um item de crepitação ou faísca, dando-lhe funções mecânicas e/ou elétricas (pense em tecnologia steampunk). Siga as regras normais de Manufatura.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Mecânico (Profissão 3)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "mechanic",
+   "grau": 3,
+   "nome_en": "Sputter and Spark",
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!ayEVJfacrtw0K95A"
+}

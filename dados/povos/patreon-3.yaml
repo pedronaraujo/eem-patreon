@@ -1,93 +1,93 @@
 - id: nyad
-  nome: Nyad
+  nome: Náiade
   descricao: >-
     Criaturas anfíbias que vivem principalmente em recifes de coral e assumem as várias cores do ambiente, muitas vezes rosas,
-    laranjas, amarelos, vermelhos e pretos. Historicamente, os povos da terra firme veem as nyads dos recifes como saqueadoras
+    laranjas, amarelos, vermelhos e pretos. Historicamente, os povos da terra firme veem as náiades dos recifes como saqueadoras
     e bandidas, embora isso certamente nem sempre seja verdade; em geral elas só caçam na costa.
   nomes: Edra'Va, Geeza, Shama'Ko, Palo, Symar, Lorsha, Yarev, Zar'Kun
   tamanho: [medium, big]
   pericias: {bonus: [wilderness, athletics, nimbleness], penalidade: [perception, vitality, realms]}
   terras_natais: [Costa dos Velhacos]
   beneficios:
-    - {id: net-trap, nome: Net Trap, tipo: Cultural, texto: "Nyads aprendem a manejar redes desde jovens. Uma vez por Combate, num Acerto 9+, um alvo Grande ou menor fica Enredado.", auto: {uso: combate, ataque: true, condicao_alvo: {9: entangled, 12: entangled}}}
-    - {id: aquatic-friends, nome: Aquatic Friends, tipo: Ancestral, texto: "Teste de Sobrevivência: Uma vez por sessão, num oceano, rio ou lago, o PJ pode convocar a ajuda de peixinhos.", auto: {uso: sessao, teste: wilderness}}
-    - {id: swim-like-a-fish-nyad, nome: Swim Like A Fish, tipo: Ancestral, texto: O PJ tem Proficiência em Nadar e Velocidade 2 na água., auto: {proficiencia: Nadar}}
+    - {id: net-trap, nome: Armadilha de Rede, tipo: Cultural, texto: "Náiades aprendem a manejar redes desde jovens. Uma vez por Combate, num Acerto 9+, um alvo Grande ou menor fica Enredado.", auto: {uso: combate, ataque: true, condicao_alvo: {9: entangled, 12: entangled}}}
+    - {id: aquatic-friends, nome: Amigos Aquáticos, tipo: Ancestral, texto: "Teste de Sobrevivência: Uma vez por sessão, num oceano, rio ou lago, o PJ pode convocar a ajuda de peixinhos.", auto: {uso: sessao, teste: wilderness}}
+    - {id: swim-like-a-fish-nyad, nome: Nadar Como Um Peixe, tipo: Ancestral, texto: O PJ tem Proficiência em Nadar e Velocidade 2 na água., auto: {proficiencia: Nadar}}
   peculiaridades:
-    - {id: marauder, nome: Marauder, tipo: Cultural, texto: O PJ sofre Desvantagem em Testes Sociais com povos de regiões costeiras.}
-    - {id: ocean-dweller, nome: Ocean Dweller, tipo: Ancestral, texto: "Viver fora d'água o tempo todo dá sede. O PJ precisa molhar a pele todo dia (pode usar uma Ração para isso). Se não fizer, fica Enfraquecido até conseguir.", auto: {condicao_propria_botao: weakened}}
+    - {id: marauder, nome: Saqueador, tipo: Cultural, texto: O PJ sofre Desvantagem em Testes Sociais com povos de regiões costeiras.}
+    - {id: ocean-dweller, nome: Morador do Oceano, tipo: Ancestral, texto: "Viver fora d'água o tempo todo dá sede. O PJ precisa molhar a pele todo dia (pode usar uma Ração para isso). Se não fizer, fica Enfraquecido até conseguir.", auto: {condicao_propria_botao: weakened}}
 
 - id: orch
   nome: Orque
   descricao: >-
-    Orques (rima com “torches”) são criaturas supersticiosas que vivem no fundo dos pântanos e áreas alagadas das Terras Cacas.
+    Orques (rima com “forques”) são criaturas supersticiosas que vivem no fundo dos pântanos e áreas alagadas das Terras Cacas.
     Orques são conhecidos por sua ferocidade e implacabilidade em batalha, além de suas habilidades de caça. Respeitam a
     força física acima de todos os outros atributos, tanto que sua estrutura social se baseia em servir e seguir os maiores
     orques de uma aldeia.
   nomes: Sklunch, Skeeb, Roik, Gorch, Oing, Squotch, Glunk, Oronch
   tamanho: [small, medium, big]
   pericias: {bonus: [intimidate, wilderness, athletics], penalidade: [inspire, trickery, lore]}
-  terras_natais: [O Lamaçal, Terras Fluviais, As Subterras, Grimly Wood]
+  terras_natais: [O Lamaçal, Terras Fluviais, As Subterras, Bosque Grimly]
   beneficios:
-    - {id: eat-anything, nome: Eat Anything, tipo: Ancestral, texto: "O PJ pode comer qualquer comida caçada, ou qualquer Componente de Fera, Erva ou Peixe, sem cozinhar."}
-    - {id: trapper, nome: Trapper, tipo: Cultural, texto: "Ganhe +1 em Gambiarra para armar armadilhas e +1 em Testes de Caça."}
-    - {id: phalanx, nome: Phalanx, tipo: Cultural, texto: "Uma vez por Combate, o PJ pode Bloquear 1d6 de Pavor contra um aliado em Média distância.", auto: {uso: combate, rolar: [{rotulo: Bloqueio, formula: 1d6, tipo: bloqueio}]}}
+    - {id: eat-anything, nome: Come de Tudo, tipo: Ancestral, texto: "O PJ pode comer qualquer comida caçada, ou qualquer Componente de Fera, Erva ou Peixe, sem cozinhar."}
+    - {id: trapper, nome: Armadilheiro, tipo: Cultural, texto: "Ganhe +1 em Gambiarra para armar armadilhas e +1 em Testes de Caça."}
+    - {id: phalanx, nome: Falange, tipo: Cultural, texto: "Uma vez por Combate, o PJ pode Bloquear 1d6 de Pavor contra um aliado em Média distância.", auto: {uso: combate, rolar: [{rotulo: Bloqueio, formula: 1d6, tipo: bloqueio}]}}
   peculiaridades:
-    - {id: superstitious, nome: Superstitious, tipo: Cultural, texto: O PJ teme magia e fica Apavorado com Adversários Dwimmercrafty., auto: {condicao_propria_botao: frightened}}
-    - {id: short-tempered, nome: Short Tempered, tipo: Cultural, texto: O PJ precisa fazer um Teste de Brio para não perder as estribeiras sempre que for insultado., auto: {teste: mettle}}
+    - {id: superstitious, nome: Supersticioso, tipo: Cultural, texto: O PJ teme magia e fica Apavorado com Adversários Sortilegista., auto: {condicao_propria_botao: frightened}}
+    - {id: short-tempered, nome: Pavio Curto, tipo: Cultural, texto: O PJ precisa fazer um Teste de Brio para não perder as estribeiras sempre que for insultado., auto: {teste: mettle}}
 
 - id: sarpathi
   nome: Sarpathi
   descricao: >-
-    Nem todos os sarpathi caíram sob a influência do Cult of Ehk. Alguns desafiam o culto, repudiando sua violência e
+    Nem todos os sarpathi caíram sob a influência do Culto de Ehk. Alguns desafiam o culto, repudiando sua violência e
     fanatismo. Esses poucos sarpathi são conhecidos por serem muito mais comedidos e razoáveis, seguindo os costumes
-    imperiais da antiga Sarpath. Todos os PJs sarpathi são inimigos do Cult of Ehk.
+    imperiais da antiga Sarpath. Todos os PJs sarpathi são inimigos do Culto de Ehk.
   nomes: ""
   tamanho: [medium, big]
   pericias: {bonus: [mettle, trickery, intimidate], penalidade: [charm, inspire, vitality]}
   terras_natais: [As Subterras]
   beneficios:
-    - {id: slither, nome: Slither, tipo: Ancestral, texto: O PJ nunca sofre Desvantagem em Testes de Furtividade para se mover em silêncio.}
-    - {id: unyielding, nome: Unyielding, tipo: Cultural, texto: "Uma vez por sessão, rerrole um Teste de Brio ou Vitalidade.", auto: {uso: sessao, rerrolar: true}}
-    - {id: snake-bite, nome: Snake Bite, tipo: Ancestral, texto: "Uma vez por Combate, o PJ pode fazer um ataque de Snake Bite. Num 9+, o alvo fica Envenenado.", auto: {uso: combate, ataque: true, condicao_alvo: {9: poisoned, 12: poisoned}}}
+    - {id: slither, nome: Rastejar, tipo: Ancestral, texto: O PJ nunca sofre Desvantagem em Testes de Furtividade para se mover em silêncio.}
+    - {id: unyielding, nome: Inflexível, tipo: Cultural, texto: "Uma vez por sessão, rerrole um Teste de Brio ou Vitalidade.", auto: {uso: sessao, rerrolar: true}}
+    - {id: snake-bite, nome: Mordida de Cobra, tipo: Ancestral, texto: "Uma vez por Combate, o PJ pode fazer um ataque de Mordida de Cobra. Num 9+, o alvo fica Envenenado.", auto: {uso: combate, ataque: true, condicao_alvo: {9: poisoned, 12: poisoned}}}
   peculiaridades:
-    - {id: fugitive, nome: Fugitive, tipo: Cultural, texto: "O PJ é caçado pelo Cult of Ehk. A cada sessão, a critério do Mestre, 1d4 sarpathi reavers podem aparecer para atacar o PJ.", auto: {rolar: [{rotulo: Sarpathi reavers, formula: 1d4, tipo: generico}]}}
-    - {id: mutation-sarpathi, nome: Mutation, tipo: Ancestral, texto: "O PJ tem uma Mutação aleatória da tabela de Mutações (combine com o Mestre para adaptá-la ao PJ).", auto: {tabela: mutacoes}}
+    - {id: fugitive, nome: Fugitivo, tipo: Cultural, texto: "O PJ é caçado pelo Culto de Ehk. A cada sessão, a critério do Mestre, 1d4 saqueadores sarpathi podem aparecer para atacar o PJ.", auto: {rolar: [{rotulo: Saqueadores sarpathi, formula: 1d4, tipo: generico}]}}
+    - {id: mutation-sarpathi, nome: Mutação, tipo: Ancestral, texto: "O PJ tem uma Mutação aleatória da tabela de Mutações (combine com o Mestre para adaptá-la ao PJ).", auto: {tabela: mutacoes}}
 
 - id: selkie
   nome: Selkie
   descricao: >-
     Conhecidos como marinheiros brilhantes, esse povo-foca ganhou fama por embarcar em expedições angustiantes para pescar
     kraken e outras presas perigosas. Vivendo principalmente em enormes navios-colônia que atravessam os grandes oceanos do
-    mundo, cada vez mais selkies migram para as costas das Terras Cacas para comerciar com povos como balenos, finfolk, nyads e krabraks.
+    mundo, cada vez mais selkies migram para as costas das Terras Cacas para comerciar com povos como balenos, barbatânio, náiades e krabraks.
   nomes: Loney, Harbo, Kelsea, Lyon, Sealick, Flippa, Pinnley, Arp
   tamanho: [small, medium]
   pericias: {bonus: [charm, perception, tinker], penalidade: [trickery, athletics, nimbleness]}
   terras_natais: [Costa dos Velhacos]
   beneficios:
-    - {id: heavy-artillery, nome: Heavy Artillery, tipo: Cultural, texto: Ganhe +1 de Ataque com armas de artilharia.}
-    - {id: sailor, nome: Sailor, tipo: Cultural, texto: "Uma vez por sessão, o PJ pode rerrolar um Teste de Terras no mar.", auto: {uso: sessao, rerrolar: true}}
-    - {id: deep-breath-selkie, nome: Deep Breath, tipo: Ancestral, texto: Selkies são mergulhadores natos. O PJ pode prender a respiração por uma hora.}
+    - {id: heavy-artillery, nome: Artilharia Pesada, tipo: Cultural, texto: Ganhe +1 de Ataque com armas de artilharia.}
+    - {id: sailor, nome: Marinheiro, tipo: Cultural, texto: "Uma vez por sessão, o PJ pode rerrolar um Teste de Terras no mar.", auto: {uso: sessao, rerrolar: true}}
+    - {id: deep-breath-selkie, nome: Fôlego Profundo, tipo: Ancestral, texto: Selkies são mergulhadores natos. O PJ pode prender a respiração por uma hora.}
   peculiaridades:
-    - {id: slowpoke, nome: Slowpoke, tipo: Ancestral, texto: O PJ sofre Desvantagem ao fugir e durante cenas de perseguição.}
-    - {id: stay-hydrated-selkie, nome: Stay Hydrated, tipo: Ancestral, texto: "Viver fora d'água o tempo todo dá sede. O PJ precisa molhar a pele todo dia (pode usar uma Ração para isso). Se não fizer, fica Cansado até conseguir.", auto: {condicao_propria_botao: tired}}
+    - {id: slowpoke, nome: Molenga, tipo: Ancestral, texto: O PJ sofre Desvantagem ao fugir e durante cenas de perseguição.}
+    - {id: stay-hydrated-selkie, nome: Manter-se Hidratado, tipo: Ancestral, texto: "Viver fora d'água o tempo todo dá sede. O PJ precisa molhar a pele todo dia (pode usar uma Ração para isso). Se não fizer, fica Cansado até conseguir.", auto: {condicao_propria_botao: tired}}
 
 - id: sharkuni
-  nome: Sharkuni
+  nome: Tubarúni
   descricao: >-
     Uma espécie de povo-tubarão anfíbio temida pelos outros habitantes do mar por suas práticas de caça implacáveis e seu
-    jeito áspero. Os sharkuni preferem viajar e trabalhar sozinhos como caçadores de recompensas, caçadores ilegais e
+    jeito áspero. O tubarúni preferem viajar e trabalhar sozinhos como caçadores de recompensas, caçadores ilegais e
     armadilheiros. Variam de aparência tanto quanto os tubarões, de magros e esguios a bem musculosos e corpulentos.
   nomes: Rooka, Nurza, Meyko, Zandrella
   tamanho: [small, medium, big]
   pericias: {bonus: [vitality, intimidate, search], penalidade: [inspire, nimbleness, tinker]}
   terras_natais: [Costa dos Velhacos]
   beneficios:
-    - {id: blood-in-the-water, nome: Blood in the Water, tipo: Cultural, texto: "Teste de Intimidação: A cada sessão, aponte uma fraqueza de um PNJ ou Capanga.", auto: {uso: cada_sessao, teste: intimidate}}
-    - {id: jaws, nome: Jaws, tipo: Ancestral, texto: "Uma vez por sessão, faça um Ataque de Jaws. Num 9+, quebre uma arma ou objeto (que caiba numa boca de tubarão).", auto: {uso: sessao, ataque: true}}
-    - {id: light-sleeper, nome: Light Sleeper, tipo: Ancestral, texto: "Durante o acampamento, o PJ não precisa dormir para curar e pode passar o tempo acordado fazendo outras coisas. Se estiver Cansado, um Turno de Viagem de sono remove a Condição."}
+    - {id: blood-in-the-water, nome: Sangue na Água, tipo: Cultural, texto: "Teste de Intimidação: A cada sessão, aponte uma fraqueza de um PNJ ou Capanga.", auto: {uso: cada_sessao, teste: intimidate}}
+    - {id: jaws, nome: Mandíbulas, tipo: Ancestral, texto: "Uma vez por sessão, faça um Ataque de Mandíbulas. Num 9+, quebre uma arma ou objeto (que caiba numa boca de tubarão).", auto: {uso: sessao, ataque: true}}
+    - {id: light-sleeper, nome: Sono Leve, tipo: Ancestral, texto: "Durante o acampamento, o PJ não precisa dormir para curar e pode passar o tempo acordado fazendo outras coisas. Se estiver Cansado, um Turno de Viagem de sono remove a Condição."}
   peculiaridades:
-    - {id: insatiable, nome: Insatiable, tipo: Ancestral, texto: O PJ precisa comer 2 Rações por dia.}
-    - {id: sensitive-nose, nome: Sensitive Nose, tipo: Ancestral, texto: Acertos Críticos também Atordoam o PJ., auto: {condicao_propria_botao: stunned}}
+    - {id: insatiable, nome: Insaciável, tipo: Ancestral, texto: O PJ precisa comer 2 Rações por dia.}
+    - {id: sensitive-nose, nome: Nariz Sensível, tipo: Ancestral, texto: Acertos Críticos também Atordoam o PJ., auto: {condicao_propria_botao: stunned}}
 
 - id: spithra
   nome: Spithra
@@ -100,34 +100,34 @@
   pericias: {bonus: [tinker, vitality, sneak], penalidade: [realms, charm, nimbleness]}
   terras_natais: [Shrym, Condado Pulguento, As Subterras]
   beneficios:
-    - {id: multidextrous-spithra, nome: Multidextrous, tipo: Ancestral, texto: "Uma vez por Conflito, o PJ tem 2 Ações numa rodada.", auto: {uso: combate}}
-    - {id: gossamer-thread, nome: Gossamer Thread, tipo: Ancestral, texto: "O PJ produz teia adesiva pegajosa. Uma vez por Combate, deixe Enredado um alvo em Média distância.", auto: {uso: combate, condicao_alvo: {1: entangled}}}
-    - {id: great-climber, nome: Great Climber, tipo: Ancestral, texto: "O PJ tem Proficiência em Escalar e gruda em superfícies secas como uma aranha (até de cabeça para baixo).", auto: {proficiencia: Escalar}}
+    - {id: multidextrous-spithra, nome: Multidestro, tipo: Ancestral, texto: "Uma vez por Conflito, o PJ tem 2 Ações numa rodada.", auto: {uso: combate}}
+    - {id: gossamer-thread, nome: Fio de Teia, tipo: Ancestral, texto: "O PJ produz teia adesiva pegajosa. Uma vez por Combate, deixe Enredado um alvo em Média distância.", auto: {uso: combate, condicao_alvo: {1: entangled}}}
+    - {id: great-climber, nome: Grande Escalador, tipo: Ancestral, texto: "O PJ tem Proficiência em Escalar e gruda em superfícies secas como uma aranha (até de cabeça para baixo).", auto: {proficiencia: Escalar}}
   peculiaridades:
-    - {id: loner, nome: Loner, tipo: Cultural, texto: "O PJ tem o Defeito: Sair sozinho no momento errado."}
-    - {id: appetite, nome: Appetite, tipo: Ancestral, texto: "O PJ precisa comer comida Caçada, ou não consegue curar após descansar."}
+    - {id: loner, nome: Solitário, tipo: Cultural, texto: "O PJ tem o Defeito: Sair sozinho no momento errado."}
+    - {id: appetite, nome: Apetite, tipo: Ancestral, texto: "O PJ precisa comer comida Caçada, ou não consegue curar após descansar."}
 
 - id: sputter-person
-  nome: Sputter-Person
+  nome: Pessoa-Crepitante
   descricao: >-
-    Um avanço da tecnologia sputter de Shrym, os sputter-people são povos mecânicos programados, geralmente construídos para
+    Um avanço da tecnologia crepitante de Shrym, as pessoas-crepitantes são povos mecânicos programados, geralmente construídos para
     ajudar outros no dia a dia ou como guardas por toda Eem. Caros e complexos, poucos fora das grandes corporações, dos
-    tycoons industriais e dos próprios muçaros conseguem mantê-los. A maioria é limitada em sua capacidade de funcionar como
-    pessoa livre e autônoma, mas alguns modelos, antigos e novos, são bem avançados. Sputter-people não comem, mas precisam
+    magnatas industriais e dos próprios muçaros conseguem mantê-los. A maioria é limitada em sua capacidade de funcionar como
+    pessoa livre e autônoma, mas alguns modelos, antigos e novos, são bem avançados. Pessoas-crepitantes não comem, mas precisam
     descansar. Não podem ser curados, mas podem ser consertados por um aliado que faça um Teste de Gambiarra e gaste um
     Turno de Viagem e 2 Materiais. Em 6–11, o PJ recupera 1d6 de Coragem. Em 12+, recupera 2d6 de Coragem.
-  nomes: Victor Seven, Automatic Dan, Zee-Dee-Bee, R-12, Unit 6, SG-40, Arcano-500, Robo Nine-Nine
+  nomes: Victor Sete, Dan Automático, Zee-Dee-Bee, R-12, Unidade 6, SG-40, Arcano-500, Robô Nove-Nove
   tamanho: [medium, big]
   pericias: {bonus: [lore, vitality, might], penalidade: [inspire, sneak, trickery]}
   terras_natais: [Condado Pulguento, Shrym]
   equipamento_extra: {remover: [Cantil, Rações], adicionar: [{nome: Materiais, quantidade: 4, espacos: 0}], texto: "Em vez de cantil e rações, o PJ começa com 4 Materiais."}
   beneficios:
-    - {id: servo-power, nome: Servo Power, tipo: Ancestral, texto: "Ganhe a Proficiência Resistência. O PJ não fica Cansado ao viajar um 3º Turno de Viagem no dia.", auto: {proficiencia: Resistência}}
-    - {id: encyclopedic-databanks, nome: Encyclopedic Databanks, tipo: Ancestral, texto: "Uma vez por sessão, rerrole um Teste de Conhecimento.", auto: {uso: sessao, rerrolar: true}}
-    - {id: universal-parts, nome: Universal Parts, tipo: Ancestral, texto: O PJ pode ser consertado com 1 Material em vez de 2.}
+    - {id: servo-power, nome: Força Servomotora, tipo: Ancestral, texto: "Ganhe a Proficiência Resistência. O PJ não fica Cansado ao viajar um 3º Turno de Viagem no dia.", auto: {proficiencia: Resistência}}
+    - {id: encyclopedic-databanks, nome: Banco de Dados Enciclopédico, tipo: Ancestral, texto: "Uma vez por sessão, rerrole um Teste de Conhecimento.", auto: {uso: sessao, rerrolar: true}}
+    - {id: universal-parts, nome: Peças Universais, tipo: Ancestral, texto: O PJ pode ser consertado com 1 Material em vez de 2.}
   peculiaridades:
-    - {id: rigid-programming, nome: Rigid Programming, tipo: Ancestral, texto: "Se o PJ não demonstrar seus Defeitos e Ideais numa sessão, começa a próxima sessão com –1 Ponto de Missão."}
-    - {id: gullible, nome: Gullible, tipo: Ancestral, texto: "O PJ ganha o Defeito: Aceitar algo suspeito sem questionar. O PJ sofre –1 em Percepção em situações sociais."}
+    - {id: rigid-programming, nome: Programação Rígida, tipo: Ancestral, texto: "Se o PJ não demonstrar seus Defeitos e Ideais numa sessão, começa a próxima sessão com –1 Ponto de Missão."}
+    - {id: gullible, nome: Ingênuo, tipo: Ancestral, texto: "O PJ ganha o Defeito: Aceitar algo suspeito sem questionar. O PJ sofre –1 em Percepção em situações sociais."}
   extra: {reparo: {teste: tinker, resultados: {6: 1d6, 9: 1d6, 12: 2d6}}}
 
 - id: troll
@@ -139,51 +139,51 @@
   nomes: Mumpworth, Dennis, Elga, Haroomph, Argamel, Dunkly, Vera, Shmuckles
   tamanho: [big]
   pericias: {bonus: [might, intimidate, lore], penalidade: [nimbleness, charm, realms]}
-  terras_natais: [Grimly Wood, As Colinas Pingantes, Já Foiresta, O Lamaçal, Terras Fluviais, As Subterras]
+  terras_natais: [Bosque Grimly, As Colinas Pingantes, Já Foiresta, O Lamaçal, Terras Fluviais, As Subterras]
   beneficios:
-    - {id: toll-pass, nome: Toll Pass, tipo: Cultural, texto: O PJ e seu grupo nunca precisam pagar pedágios.}
-    - {id: heckle, nome: Heckle, tipo: Cultural, texto: "Trolls valorizam a réplica e a zoeira. Uma vez por sessão, o PJ pode impor –1 numa rolagem do Mestre antes de ela ser feita.", auto: {uso: sessao}}
-    - {id: hulk, nome: Hulk, tipo: Ancestral, texto: Trolls são grandes e robustos. O PJ ganha +2 de Coragem., auto: {efeitos: [{key: system.courage.max, type: add, value: 2}]}}
+    - {id: toll-pass, nome: Passe Livre de Pedágio, tipo: Cultural, texto: O PJ e seu grupo nunca precisam pagar pedágios.}
+    - {id: heckle, nome: Zombaria, tipo: Cultural, texto: "Trolls valorizam a réplica e a zoeira. Uma vez por sessão, o PJ pode impor –1 numa rolagem do Mestre antes de ela ser feita.", auto: {uso: sessao}}
+    - {id: hulk, nome: Grandalhão, tipo: Ancestral, texto: Trolls são grandes e robustos. O PJ ganha +2 de Coragem., auto: {efeitos: [{key: system.courage.max, type: add, value: 2}]}}
   peculiaridades:
-    - {id: cranky, nome: Cranky, tipo: Cultural, texto: "Trolls podem ser irritadiços. Num momento inapropriado, reclame da gentileza quando alguém estiver sendo generoso."}
-    - {id: too-big, nome: Too Big, tipo: Ancestral, texto: "A arquitetura de Eem nem sempre comporta trolls. O PJ tem Deficiência em Esconder-se em Povoados.", auto: {deficiencia: Esconder-se em Povoados}}
+    - {id: cranky, nome: Rabugento, tipo: Cultural, texto: "Trolls podem ser irritadiços. Num momento inapropriado, reclame da gentileza quando alguém estiver sendo generoso."}
+    - {id: too-big, nome: Grande Demais, tipo: Ancestral, texto: "A arquitetura de Eem nem sempre comporta trolls. O PJ tem Deficiência em Esconder-se em Povoados.", auto: {deficiencia: Esconder-se em Povoados}}
 
 - id: warsp
-  nome: Warsp
+  nome: Vespério
   descricao: >-
     Povo-vespa que vive em planícies áridas e cordilheiras. Moram em grandes ninhos-fortaleza onde servem a uma rainha como
-    guardas, batedores e saqueadores, atormentando povoados próximos para roubar comida e outros recursos. Raramente, warsps
+    guardas, batedores e saqueadores, atormentando povoados próximos para roubar comida e outros recursos. Raramente, vespérios
     exilados se integram às margens da sociedade das Terras Cacas, trabalhando como bandidos ou mercenários autônomos. Todos os
-    warsps voam, mas voar para eles é como correr para humanos, então se cansam relativamente rápido.
+    vespérios voam, mas voar para eles é como correr para humanos, então se cansam relativamente rápido.
   nomes: Ryza, Guza, Urzur, Zish, Zymph, Ikthiz, Azarize, Bozz
   tamanho: [small, medium]
   pericias: {bonus: [athletics, nimbleness, tinker], penalidade: [mettle, sneak, lore]}
-  terras_natais: [Shrym, Já Foiresta, Grimly Wood]
+  terras_natais: [Shrym, Já Foiresta, Bosque Grimly]
   beneficios:
-    - {id: stinger, nome: Stinger, tipo: Ancestral, texto: "Uma vez por Combate, num Acerto Crítico, Envenene um alvo.", auto: {uso: combate, condicao_alvo: {12: poisoned}}}
-    - {id: coordinated-action, nome: Coordinated Action, tipo: Cultural, texto: "Uma vez por Conflito, o PJ e até dois aliados podem combinar suas Ações para dar Vantagem a um único Teste ou Ataque.", auto: {uso: combate}}
-    - {id: hard-worker, nome: Hard Worker, tipo: Cultural, texto: "O PJ tem Proficiência em Trabalho Braçal. A cada sessão, rerrole um Teste de Gambiarra.", auto: {uso: cada_sessao, rerrolar: true, proficiencia: Trabalho Braçal}}
+    - {id: stinger, nome: Ferrão, tipo: Ancestral, texto: "Uma vez por Combate, num Acerto Crítico, Envenene um alvo.", auto: {uso: combate, condicao_alvo: {12: poisoned}}}
+    - {id: coordinated-action, nome: Ação Coordenada, tipo: Cultural, texto: "Uma vez por Conflito, o PJ e até dois aliados podem combinar suas Ações para dar Vantagem a um único Teste ou Ataque.", auto: {uso: combate}}
+    - {id: hard-worker, nome: Trabalhador Incansável, tipo: Cultural, texto: "O PJ tem Proficiência em Trabalho Braçal. A cada sessão, rerrole um Teste de Gambiarra.", auto: {uso: cada_sessao, rerrolar: true, proficiencia: Trabalho Braçal}}
   peculiaridades:
-    - {id: incessant-buzzing, nome: Incessant Buzzing, tipo: Ancestral, texto: O PJ tem Deficiência em Ficar em Silêncio., auto: {deficiencia: Ficar em Silêncio}}
-    - {id: delicate-frame, nome: Delicate Frame, tipo: Ancestral, texto: O PJ tem –5 Espaços de Inventário., auto: {efeitos: [{key: system.inventory.max, type: add, value: -5}]}}
+    - {id: incessant-buzzing, nome: Zumbido Incessante, tipo: Ancestral, texto: O PJ tem Deficiência em Ficar em Silêncio., auto: {deficiencia: Ficar em Silêncio}}
+    - {id: delicate-frame, nome: Corpo Delicado, tipo: Ancestral, texto: O PJ tem –5 Espaços de Inventário., auto: {efeitos: [{key: system.inventory.max, type: add, value: -5}]}}
   extra: {voo: true}
 
 - id: yowljack
-  nome: Yowljack
+  nome: Uivachal
   descricao: >-
-    Povo-hiena desgrenhado de pelo pintado, conhecido por suas gargalhadas infernais e hordas errantes chamadas cackles.
-    Pertencentes a uma sociedade nômade de saque e comércio, os yowljacks estão entre os maiores bandidos do mundo. Juram
+    Povo-hiena desgrenhado de pelo pintado, conhecido por suas gargalhadas infernais e hordas errantes chamadas gargalhas.
+    Pertencentes a uma sociedade nômade de saque e comércio, os uivachais estão entre os maiores bandidos do mundo. Juram
     seus “ossos e dentes” aos estandartes de líderes tribais poderosos, os que prometem mais riquezas, comida e glória.
-    Yowljacks costumam subir de posto em grupos mistos de salteadores graças a uma dedicação quase religiosa à arte da pilhagem.
+    Uivachais costumam subir de posto em grupos mistos de salteadores graças a uma dedicação quase religiosa à arte da pilhagem.
   nomes: Kodar, Hekk, Yip-Yip, Bowran, Mangie, Rowla, Valka, Heesh
   tamanho: [small, medium, big]
   pericias: {bonus: [perception, trickery, athletics], penalidade: [lore, tinker, mettle]}
   terras_natais: [Já Foiresta, As Colinas Pingantes, As Subterras]
   beneficios:
-    - {id: bushwack, nome: Bushwack, tipo: Cultural, texto: O PJ pode agir primeiro na primeira rodada de Combate sem rolar iniciativa.}
-    - {id: eye-for-treasure, nome: Eye For Treasure, tipo: Cultural, texto: O PJ ganha +1 em Testes de Conhecimento ao identificar itens.}
-    - {id: canine-agility, nome: Canine Agility, tipo: Ancestral, texto: "Uma vez por sessão, o PJ pode ganhar Vantagem num Teste de Atletismo ou Agilidade ao se esquivar ou perseguir um alvo.", auto: {uso: sessao}}
+    - {id: bushwack, nome: Emboscada, tipo: Cultural, texto: O PJ pode agir primeiro na primeira rodada de Combate sem rolar iniciativa.}
+    - {id: eye-for-treasure, nome: Olho para Tesouros, tipo: Cultural, texto: O PJ ganha +1 em Testes de Conhecimento ao identificar itens.}
+    - {id: canine-agility, nome: Agilidade Canina, tipo: Ancestral, texto: "Uma vez por sessão, o PJ pode ganhar Vantagem num Teste de Atletismo ou Agilidade ao se esquivar ou perseguir um alvo.", auto: {uso: sessao}}
   peculiaridades:
-    - {id: disconcerting-laugh, nome: Disconcerting Laugh, tipo: Ancestral, texto: "Yowljacks têm uma gargalhada aguda que poucos aguentam. O PJ sofre –1 em Testes Sociais na presença de nobres e do povo comum."}
-    - {id: the-old-gang, nome: The Old Gang, tipo: Cultural, texto: O PJ tem laços com uma antiga gangue que espera comida e dinheiro.}
+    - {id: disconcerting-laugh, nome: Risada Desconcertante, tipo: Ancestral, texto: "Uivachais têm uma gargalhada aguda que poucos aguentam. O PJ sofre –1 em Testes Sociais na presença de nobres e do povo comum."}
+    - {id: the-old-gang, nome: A Velha Gangue, tipo: Cultural, texto: O PJ tem laços com uma antiga gangue que espera comida e dinheiro.}
 

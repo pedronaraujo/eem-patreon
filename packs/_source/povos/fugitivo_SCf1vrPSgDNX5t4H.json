@@ -1,0 +1,46 @@
+{
+ "_id": "SCf1vrPSgDNX5t4H",
+ "name": "Fugitivo",
+ "type": "quirk",
+ "img": "modules/eem-patreon/assets/icones/cartaz_procurado.svg",
+ "folder": "1jw6eLYIpTL90fgf",
+ "system": {
+  "description": "<p>O PJ é caçado pelo Culto de Ehk. A cada sessão, a critério do Mestre, [[/r 1d4]] saqueadores sarpathi podem aparecer para atacar o PJ.</p>",
+  "collapsed": true,
+  "source": "Cultural"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "peculiaridade",
+   "povo": "sarpathi",
+   "nome_pt": null,
+   "nome_en": "Fugitive",
+   "auto": {
+    "rolar": [
+     {
+      "rotulo": "Saqueadores sarpathi",
+      "formula": "1d4",
+      "tipo": "generico"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!SCf1vrPSgDNX5t4H"
+}

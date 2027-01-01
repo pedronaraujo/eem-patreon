@@ -1,0 +1,50 @@
+{
+ "_id": "9yxdQpTdhHfJLpPK",
+ "name": "Companheiro de Guerra",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/aperto_mao.svg",
+ "folder": "i55NazcXDeET9y3p",
+ "system": {
+  "description": "<p>@SkillCheck[realms]{Teste de Terras}: Uma vez por sessão, num povoado, encontre um velho companheiro de guerra que se junta ao grupo pelo resto da sessão, até lutando em Combate. (Ataque: +1, Defesa: +0, Coragem: 10, Pavor: [[/r 1d8]], Brio: +0)</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Soldado (Profissão 2)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "soldier",
+   "grau": 2,
+   "nome_en": "War Buddy",
+   "auto": {
+    "uso": "sessao",
+    "teste": "realms",
+    "invocar": {
+     "nome": "Companheiro de Guerra",
+     "ataque": 1,
+     "defesa": 0,
+     "coragem": 10,
+     "pavor": "d8"
+    }
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!9yxdQpTdhHfJLpPK"
+}

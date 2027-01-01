@@ -7,7 +7,7 @@
   {
    "_id": "eZ89AIH8Ed15FuL1",
    "type": "document",
-   "name": "Brilliant Chanfron of Thalatos",
+   "name": "Testeira Brilhante de Thalatos",
    "img": "modules/eem-patreon/assets/icones/ferradura.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.2rLUXps1wUSI7JlS",
@@ -23,7 +23,7 @@
   {
    "_id": "vZjyuiD2OlRgcHyI",
    "type": "document",
-   "name": "Horseshoes of the Flame",
+   "name": "Ferraduras da Chama",
    "img": "modules/eem-patreon/assets/icones/ferradura.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Mknrhv7e9xfLBTEi",
@@ -39,7 +39,7 @@
   {
    "_id": "IYquf4zdyMeM25gt",
    "type": "document",
-   "name": "Light-Heart Barding",
+   "name": "Barda do Coração Leve",
    "img": "modules/eem-patreon/assets/icones/ferradura.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.d2k7b4uvwPHRPPEM",
@@ -55,7 +55,7 @@
   {
    "_id": "W4n27gqru4O5g5V0",
    "type": "document",
-   "name": "Poitrel of the Juggernaut",
+   "name": "Peitoral do Juggernaut",
    "img": "modules/eem-patreon/assets/icones/ferradura.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.QuclabItQcNS4cbq",
@@ -71,7 +71,7 @@
   {
    "_id": "FGU6UZIJyWwj3Swp",
    "type": "document",
-   "name": "Barding of the Ember",
+   "name": "Barda da Brasa",
    "img": "modules/eem-patreon/assets/icones/ferradura.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.MW2iMz5zwPjmdocv",
@@ -87,7 +87,7 @@
   {
    "_id": "BdvWgnPqYEKkasL5",
    "type": "document",
-   "name": "Barding of the Messenger",
+   "name": "Barda do Mensageiro",
    "img": "modules/eem-patreon/assets/icones/ferradura.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.QJu9tjJBJZRx5bno",

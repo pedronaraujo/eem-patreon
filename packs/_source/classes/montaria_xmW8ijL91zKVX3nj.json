@@ -1,0 +1,40 @@
+{
+ "_id": "xmW8ijL91zKVX3nj",
+ "name": "Montaria",
+ "type": "perk",
+ "img": "modules/eem-patreon/assets/icones/cavalo.svg",
+ "folder": "chtIeKLAsfI5UOGu",
+ "system": {
+  "description": "<p><em>Corpo Equino</em></p><p>Unicórnios carregam confortavelmente 1 passageiro e ficam Sobrecarregados com mais passageiros.</p>",
+  "collapsed": true,
+  "source": "Unicórnio"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio",
+   "classe": "unicorn",
+   "grupo": "Corpo Equino",
+   "nome_en": "Mount",
+   "auto": {
+    "passivo": true
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!xmW8ijL91zKVX3nj"
+}

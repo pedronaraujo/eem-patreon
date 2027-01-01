@@ -1,0 +1,44 @@
+{
+ "_id": "tMEPpMEYaRHFmmNE",
+ "name": "Presságios",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/lua_estrelas.svg",
+ "folder": "a0q1204DmOoOTlQi",
+ "system": {
+  "description": "<p>@SkillCheck[lore]{Teste de Conhecimento}: Uma vez por sessão, invente um acontecimento ou declare que um evento é um bom ou mau presságio. Bons presságios são golpes de sorte que dão um benefício narrativo ao Forasteiro e seus aliados. Maus presságios criam perigos e complicações que afetam todos, amigos e inimigos.</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> Os PJs resgataram um prisioneiro da fortaleza dos bandidos e fogem numa noite de tempestade, mas os bandidos logo vão descobrir.</p><p><strong>Solução do PJ.</strong> (Bom presságio) “Vejam, uma lua gibosa se revela no céu! Com certeza teremos tempo de nos preparar para a batalha antes que os bandidos ataquem!” (Mau presságio) “Nuvens sinistras ameaçam a todos nós. Os bandidos vão sofrer para nos perseguir na lama, mas sem dúvida será difícil seguir viagem.”</p></blockquote>",
+  "collapsed": true,
+  "level": 8,
+  "source": "Forasteiro",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "outlander",
+   "nivel": 8,
+   "nome_pt": null,
+   "nome_en": "Omens",
+   "auto": {
+    "uso": "sessao",
+    "teste": "lore"
+   }
+  }
+ },
+ "sort": 181,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!tMEPpMEYaRHFmmNE"
+}

@@ -9,7 +9,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Hold / Spire",
+   "description": "A Fortaleza / O Pináculo",
    "weight": 1,
    "range": [
     1,
@@ -24,7 +24,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Ruins / Stone",
+   "description": "As Ruínas / A Pedra",
    "weight": 1,
    "range": [
     2,
@@ -39,7 +39,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Crags / Hollow",
+   "description": "As Fragas / A Baixada",
    "weight": 1,
    "range": [
     3,
@@ -54,7 +54,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Gully / Castle",
+   "description": "A Vala / O Castelo",
    "weight": 1,
    "range": [
     4,
@@ -69,7 +69,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Gulch / Graveyard",
+   "description": "A Garganta / O Cemitério",
    "weight": 1,
    "range": [
     5,
@@ -84,7 +84,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Tor / Barrow",
+   "description": "O Outeiro / O Túmulo",
    "weight": 1,
    "range": [
     6,
@@ -99,7 +99,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Wood / Fissure",
+   "description": "O Bosque / A Fissura",
    "weight": 1,
    "range": [
     7,
@@ -114,7 +114,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Fen / Glade",
+   "description": "O Charco / A Clareira",
    "weight": 1,
    "range": [
     8,
@@ -129,7 +129,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Cave / Pit",
+   "description": "A Caverna / O Fosso",
    "weight": 1,
    "range": [
     9,
@@ -144,7 +144,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Crater / Mire",
+   "description": "A Cratera / O Lodaçal",
    "weight": 1,
    "range": [
     10,
@@ -159,7 +159,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Gorge / Tower",
+   "description": "O Desfiladeiro / A Torre",
    "weight": 1,
    "range": [
     11,
@@ -174,7 +174,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Vale / Well",
+   "description": "O Vale / O Poço",
    "weight": 1,
    "range": [
     12,
@@ -189,7 +189,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Bluff / Ridge",
+   "description": "O Barranco / A Serra",
    "weight": 1,
    "range": [
     13,
@@ -204,7 +204,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Cliff / Dune",
+   "description": "O Penhasco / A Duna",
    "weight": 1,
    "range": [
     14,
@@ -219,7 +219,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Ridge / Pond",
+   "description": "O Espinhaço / O Lago",
    "weight": 1,
    "range": [
     15,
@@ -234,7 +234,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Falls / Trail",
+   "description": "As Cataratas / A Trilha",
    "weight": 1,
    "range": [
     16,
@@ -249,7 +249,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Reach / Heights",
+   "description": "Os Confins / As Alturas",
    "weight": 1,
    "range": [
     17,
@@ -264,7 +264,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Hill / Junkyard",
+   "description": "A Colina / O Ferro-Velho",
    "weight": 1,
    "range": [
     18,
@@ -279,7 +279,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Tomb / Lake",
+   "description": "A Tumba / A Lagoa",
    "weight": 1,
    "range": [
     19,
@@ -294,7 +294,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Dump / Den",
+   "description": "O Lixão / O Covil",
    "weight": 1,
    "range": [
     20,

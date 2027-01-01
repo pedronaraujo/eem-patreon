@@ -1,0 +1,49 @@
+{
+ "_id": "3NOHWsKyDBrpEWHJ",
+ "name": "Companheiro Gnomo",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/aperto_mao.svg",
+ "folder": "chtIeKLAsfI5UOGu",
+ "system": {
+  "description": "<p>O Unicórnio tem um gnomo companheiro corajoso que ainda não conquistou seu título gnomesco. Pode ser jovem ou velho, mas é um aventureiro inexperiente aprendendo o ofício. Escolha uma Habilidade de Gnomo dos Níveis 1 a 4. O gnomo é especialmente útil para usar itens e interagir com o ambiente pelo Unicórnio. O gnomo pode atacar no lugar do Unicórnio em Combate ([[/r 1d8]] de Pavor). Todo Pavor do gnomo vai para o Unicórnio, e ambos são Derrotados ao mesmo tempo.</p>",
+  "collapsed": true,
+  "level": 6,
+  "source": "Unicórnio",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "unicorn",
+   "nivel": 6,
+   "nome_pt": null,
+   "nome_en": "Gnome Companion",
+   "auto": {
+    "rolar": [
+     {
+      "rotulo": "Ataque do gnomo",
+      "formula": "1d8",
+      "tipo": "pavor"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 160,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!3NOHWsKyDBrpEWHJ"
+}

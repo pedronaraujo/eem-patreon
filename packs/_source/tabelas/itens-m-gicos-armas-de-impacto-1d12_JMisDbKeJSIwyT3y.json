@@ -7,7 +7,7 @@
   {
    "_id": "8TciywLu0p2dIoGu",
    "type": "document",
-   "name": "Gauntlets of the Minotaur",
+   "name": "Manoplas do Minotauro",
    "img": "modules/eem-patreon/assets/icones/armadura.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.CfW7b3OehGSIFCBf",
@@ -23,7 +23,7 @@
   {
    "_id": "FCE95oWS9onhQITv",
    "type": "document",
-   "name": "Flail of the Frog Prince",
+   "name": "Mangual do Príncipe Sapo",
    "img": "modules/eem-patreon/assets/icones/chicote.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.0QRB1f8zz2T1oaZU",
@@ -39,7 +39,7 @@
   {
    "_id": "LL1gayKxq7HwxxZQ",
    "type": "document",
-   "name": "Elfin Staff of Swarming Ants",
+   "name": "Cajado Élfico do Enxame de Formigas",
    "img": "modules/eem-patreon/assets/icones/martelo_guerra.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.kTjx0BbVCWnLnLA0",
@@ -55,7 +55,7 @@
   {
    "_id": "JvwtfLAjJ1eKZeN5",
    "type": "document",
-   "name": "The Bear Club",
+   "name": "A Clava do Urso",
    "img": "modules/eem-patreon/assets/icones/martelo_guerra.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.wtgBDJKqdZYn7oxo",
@@ -71,7 +71,7 @@
   {
    "_id": "A7EDzjELgqfG9PdS",
    "type": "document",
-   "name": "Brownie's Morning Star",
+   "name": "Maça-Estrela de Brownie",
    "img": "modules/eem-patreon/assets/icones/martelo_guerra.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Q3Bfqj8ckiBkmhFH",
@@ -87,7 +87,7 @@
   {
    "_id": "Kt0lwrH4L51ztz1R",
    "type": "document",
-   "name": "Mallet of Kargamak",
+   "name": "Malho de Kargamak",
    "img": "modules/eem-patreon/assets/icones/martelo.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.z8OFjYE2RxNvpiaB",
@@ -103,7 +103,7 @@
   {
    "_id": "kG9KqgLiHj7wrEv2",
    "type": "document",
-   "name": "Brigand's Ball and Chain",
+   "name": "Bola e Corrente do Salteador",
    "img": "modules/eem-patreon/assets/icones/martelo_guerra.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.jtM2AL5MFrVbO0fQ",
@@ -119,7 +119,7 @@
   {
    "_id": "Sb8RQJlf7P8xsHl6",
    "type": "document",
-   "name": "Staff of Corridors",
+   "name": "Cajado dos Corredores",
    "img": "modules/eem-patreon/assets/icones/martelo_guerra.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.7RQs6L2fdMXqJWCm",
@@ -135,7 +135,7 @@
   {
    "_id": "LQWW5l8P9v7XsK23",
    "type": "document",
-   "name": "The Night Watchman",
+   "name": "O Vigia Noturno",
    "img": "modules/eem-patreon/assets/icones/martelo_guerra.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.VEN2sF4PLI4PE91X",
@@ -151,7 +151,7 @@
   {
    "_id": "Svcb7k4qwPaTXPwc",
    "type": "document",
-   "name": "Windywhirl",
+   "name": "Gira-Vento",
    "img": "modules/eem-patreon/assets/icones/martelo_guerra.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.jSaW5uXWQEB83cxM",
@@ -167,7 +167,7 @@
   {
    "_id": "lkCvZV4fa7bf9nXw",
    "type": "document",
-   "name": "Winged Staff of Hamarung",
+   "name": "Cajado Alado de Hamarung",
    "img": "modules/eem-patreon/assets/icones/martelo_guerra.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.aelFJ6kK3cvwrIkB",
@@ -183,7 +183,7 @@
   {
    "_id": "3LtSlMZLFFTeLOGw",
    "type": "document",
-   "name": "Pommel of the Lion",
+   "name": "Pomo do Leão",
    "img": "modules/eem-patreon/assets/icones/martelo_guerra.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.BVmZfPXsOF9z6wU3",

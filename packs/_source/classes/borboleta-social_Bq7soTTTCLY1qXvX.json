@@ -1,0 +1,40 @@
+{
+ "_id": "Bq7soTTTCLY1qXvX",
+ "name": "Borboleta Social",
+ "type": "perk",
+ "img": "modules/eem-patreon/assets/icones/conversa.svg",
+ "folder": "rPb0LcFVEDX50kGs",
+ "system": {
+  "description": "<p><em>Escolha o seu Círculo</em></p><p>Duas vezes por sessão, anule a Desvantagem em um Teste Social.</p>",
+  "collapsed": true,
+  "source": "Estudante da Academia de Masmorreiros"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio",
+   "classe": "dungeoneer-academy-student",
+   "grupo": "Escolha o seu Círculo",
+   "nome_en": "Social Butterfly",
+   "auto": {
+    "uso": "sessao2"
+   }
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!Bq7soTTTCLY1qXvX"
+}

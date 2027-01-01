@@ -42,7 +42,7 @@
   },
   {
    "_id": "hugMF8wwCUSo5grq",
-   "name": "Actor",
+   "name": "Ator",
    "type": "text",
    "title": {
     "show": true,
@@ -50,7 +50,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.q4yERJffkFjz9RnX]{Impersonations}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.s28K2RY1sxj0o0GJ]{Captivate}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.JBHTPYxVFLJFi0Qd]{Playwright}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.q4yERJffkFjz9RnX]{Imitações}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.s28K2RY1sxj0o0GJ]{Cativar}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.JBHTPYxVFLJFi0Qd]{Dramaturgo}</p>"
    },
    "sort": 100000,
    "ownership": {
@@ -80,7 +80,7 @@
   },
   {
    "_id": "q1Sv8naVG6zlmhGh",
-   "name": "Alchemist",
+   "name": "Alquimista",
    "type": "text",
    "title": {
     "show": true,
@@ -88,7 +88,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.MgvR6CmY2StAe5RQ]{Efficient Mixture}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.gzDoTSMRwA2kQloY]{Herbs Collector}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.AoHw6QXyKMOLcAkf]{Experimental Formula}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.MgvR6CmY2StAe5RQ]{Mistura Eficiente}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.gzDoTSMRwA2kQloY]{Coletor de Ervas}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.AoHw6QXyKMOLcAkf]{Fórmula Experimental}</p>"
    },
    "sort": 200000,
    "ownership": {
@@ -118,7 +118,7 @@
   },
   {
    "_id": "xOtxMDkgLjQAl61N",
-   "name": "Archaeologist",
+   "name": "Arqueólogo",
    "type": "text",
    "title": {
     "show": true,
@@ -126,7 +126,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.zCqhmXd0L4I0Rpnl]{Item Lore}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.QYYvFeo4mH1kfIIe]{Significant Find}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.3gt5xMIaV31v3Ef5]{Unearthed Treasures}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.zCqhmXd0L4I0Rpnl]{Saber dos Itens}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.QYYvFeo4mH1kfIIe]{Achado Importante}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.3gt5xMIaV31v3Ef5]{Tesouros Desenterrados}</p>"
    },
    "sort": 300000,
    "ownership": {
@@ -156,7 +156,7 @@
   },
   {
    "_id": "6rkeyNMVs2ZiYg6u",
-   "name": "Artisan",
+   "name": "Artesão",
    "type": "text",
    "title": {
     "show": true,
@@ -164,7 +164,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.ZQ48ZvNzxGx1tt6s]{Fast Crafting}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.i2DvZLTj7YnwoVTi]{Artisanal Goods}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.dPrkjoGE1jU4UgCW]{Master Artisan}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.ZQ48ZvNzxGx1tt6s]{Manufatura Rápida}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.i2DvZLTj7YnwoVTi]{Produtos Artesanais}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.dPrkjoGE1jU4UgCW]{Mestre Artesão}</p>"
    },
    "sort": 400000,
    "ownership": {
@@ -194,7 +194,7 @@
   },
   {
    "_id": "HQd0YvX9EHLFldf1",
-   "name": "Artist",
+   "name": "Artista",
    "type": "text",
    "title": {
     "show": true,
@@ -202,7 +202,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.3FyAGYQVH31utKjh]{Artistic Eye}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.9QUL8pIW6QC5S7hQ]{Font of Inspiration}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.tvXs5RbmEehjSmNl]{Muse}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.3FyAGYQVH31utKjh]{Olhar Artístico}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.9QUL8pIW6QC5S7hQ]{Fonte de Inspiração}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.tvXs5RbmEehjSmNl]{Musa}</p>"
    },
    "sort": 500000,
    "ownership": {
@@ -232,7 +232,7 @@
   },
   {
    "_id": "hIrXTBs15Nx3cqci",
-   "name": "Bandit",
+   "name": "Bandido",
    "type": "text",
    "title": {
     "show": true,
@@ -240,7 +240,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.zIjBrRdGpJ3YvOr9]{Outlaw}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.eTh5s9ZYmDYB2Lyj]{Ambush}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.hWfNEeDhjsGLKr02]{Ransack}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.zIjBrRdGpJ3YvOr9]{Fora da Lei}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.eTh5s9ZYmDYB2Lyj]{Emboscada}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.hWfNEeDhjsGLKr02]{Saquear}</p>"
    },
    "sort": 600000,
    "ownership": {
@@ -270,7 +270,7 @@
   },
   {
    "_id": "auqWdX0dzsIfYAQ6",
-   "name": "Barber Surgeon",
+   "name": "Cirurgião-Barbeiro",
    "type": "text",
    "title": {
     "show": true,
@@ -278,7 +278,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.PNf5EEnYwJoaL6Oo]{Leeches}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.nDoHZFFHEHA7vRSF]{Spruce Up}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.FxrK5SOv1gHyV8MI]{Field Medic}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.PNf5EEnYwJoaL6Oo]{Sanguessugas}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.nDoHZFFHEHA7vRSF]{Dar um Trato}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.FxrK5SOv1gHyV8MI]{Médico de Campo}</p>"
    },
    "sort": 700000,
    "ownership": {
@@ -308,7 +308,7 @@
   },
   {
    "_id": "6FQWVM9lX9JQCMQZ",
-   "name": "Barrister",
+   "name": "Advogado",
    "type": "text",
    "title": {
     "show": true,
@@ -316,7 +316,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.mObaulsSmWCSz79F]{Legal Verdict}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.H63lOEKsvb2biyrJ]{Objection!}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.uSSzEnhxCq6evdDX]{Cease and Desist}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.mObaulsSmWCSz79F]{Veredito Legal}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.H63lOEKsvb2biyrJ]{Protesto!}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.uSSzEnhxCq6evdDX]{Notificação Extrajudicial}</p>"
    },
    "sort": 800000,
    "ownership": {
@@ -346,7 +346,7 @@
   },
   {
    "_id": "2GeVFS5csnwVUofE",
-   "name": "Beastmaster",
+   "name": "Mestre das Feras",
    "type": "text",
    "title": {
     "show": true,
@@ -354,7 +354,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.EzwIViafkzCmW2dK]{Loyal Beast}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.lUrm0F9Y1yAfEn0y]{Critter Tongue}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.tTXEZE6scBSrS5dW]{Tame Critter}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.EzwIViafkzCmW2dK]{Fera Leal}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.lUrm0F9Y1yAfEn0y]{Língua dos Bichos}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.tTXEZE6scBSrS5dW]{Amansar Bicho}</p>"
    },
    "sort": 900000,
    "ownership": {
@@ -384,7 +384,7 @@
   },
   {
    "_id": "UteokVvGUFKTWMJz",
-   "name": "Blacksmith",
+   "name": "Ferreiro",
    "type": "text",
    "title": {
     "show": true,
@@ -392,7 +392,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.ESPCnrVyAD9HpEYI]{Expert Tinker}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.Rv95aOjNTNoYK0cY]{Trusty Forge}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.xZXNnaoeyJz7ZnWC]{Master Smith}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.ESPCnrVyAD9HpEYI]{Gambiarreiro Experiente}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.Rv95aOjNTNoYK0cY]{Forja de Confiança}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.xZXNnaoeyJz7ZnWC]{Mestre Ferreiro}</p>"
    },
    "sort": 1000000,
    "ownership": {
@@ -422,7 +422,7 @@
   },
   {
    "_id": "YX9QL9s1hp1u7wLi",
-   "name": "Bodyguard",
+   "name": "Guarda-costas",
    "type": "text",
    "title": {
     "show": true,
@@ -430,7 +430,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.2XEWRvBfDQ1e47t5]{Protector}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.lp36P4ppHvXDe97D]{Meat Shield}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.8Ypi4jnSM3KAOS1w]{Strike Back}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.2XEWRvBfDQ1e47t5]{Protetor}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.lp36P4ppHvXDe97D]{Escudo Humano}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.8Ypi4jnSM3KAOS1w]{Revidar}</p>"
    },
    "sort": 1100000,
    "ownership": {
@@ -460,7 +460,7 @@
   },
   {
    "_id": "XMNyth0WU7m8ywAb",
-   "name": "Bounty Hunter",
+   "name": "Caçador de Recompensas",
    "type": "text",
    "title": {
     "show": true,
@@ -468,7 +468,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.b3Po3jekwUFPgMyl]{Spill the Beans}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.qzh9SqKfKzQ1IgRI]{Cuff 'Em}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.54Dhusq0AyUWf3jg]{Marked Target}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.b3Po3jekwUFPgMyl]{Abrir o Bico}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.qzh9SqKfKzQ1IgRI]{Algemar}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.54Dhusq0AyUWf3jg]{Alvo Marcado}</p>"
    },
    "sort": 1200000,
    "ownership": {
@@ -498,7 +498,7 @@
   },
   {
    "_id": "yNUp6HwMMzeE2qT9",
-   "name": "Brawler",
+   "name": "Brigão",
    "type": "text",
    "title": {
     "show": true,
@@ -506,7 +506,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.e2bXLd5jyMPY90bR]{Haymaker}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.hijOUULKkq52OcYq]{Bar Fight!}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.byaaKZsKR5InIvWe]{Improvised Combat}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.e2bXLd5jyMPY90bR]{Murro Giratório}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.hijOUULKkq52OcYq]{Briga de Bar!}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.byaaKZsKR5InIvWe]{Combate Improvisado}</p>"
    },
    "sort": 1300000,
    "ownership": {
@@ -536,7 +536,7 @@
   },
   {
    "_id": "PQGrsT1uAxmY6gwX",
-   "name": "Bulwark",
+   "name": "Baluarte",
    "type": "text",
    "title": {
     "show": true,
@@ -544,7 +544,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.9euOOR55PwzY5g9e]{Local Authority}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.bIRAQNZtfHOjktNJ]{Tortoise Mount}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.eSvxoXwoOoDgFB70]{Law Enforcer}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.9euOOR55PwzY5g9e]{Autoridade Local}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.bIRAQNZtfHOjktNJ]{Montaria de Tartaruga}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.eSvxoXwoOoDgFB70]{Agente da Lei}</p>"
    },
    "sort": 1400000,
    "ownership": {
@@ -574,7 +574,7 @@
   },
   {
    "_id": "SPPRIlnmAoIgBzOz",
-   "name": "Cavalier",
+   "name": "Cavaleiro",
    "type": "text",
    "title": {
     "show": true,
@@ -582,7 +582,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.Bnp68fWA45w3XbHf]{Flair For the Dramatic}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.N5B5LUPjodjtrmkL]{Loyal Pony}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.WeJ5pprVuD9X49IK]{Chivalrous}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.Bnp68fWA45w3XbHf]{Veia Dramática}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.N5B5LUPjodjtrmkL]{Pônei Leal}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.WeJ5pprVuD9X49IK]{Cavalheiresco}</p>"
    },
    "sort": 1500000,
    "ownership": {
@@ -612,7 +612,7 @@
   },
   {
    "_id": "etGRU91abg3gbuu0",
-   "name": "Charlatan",
+   "name": "Charlatão",
    "type": "text",
    "title": {
     "show": true,
@@ -620,7 +620,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.7BzzKV6416p2e7qt]{Fake It Til You Make It}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.mqcOMVwgdKHLs1hf]{Dupe}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.L1MZjNGFrIVDGZgV]{Forgery}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.7BzzKV6416p2e7qt]{Finja Até Conseguir}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.mqcOMVwgdKHLs1hf]{Tapear}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.L1MZjNGFrIVDGZgV]{Falsificação}</p>"
    },
    "sort": 1600000,
    "ownership": {
@@ -658,7 +658,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.qEcLazlEasxx3XDs]{Comfort Food}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.aRqV6vDqYMHwnoK1]{Make Do}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.3b3L3IDzOgIjGOgI]{Rare Spices}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.qEcLazlEasxx3XDs]{Comida Afetiva}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.aRqV6vDqYMHwnoK1]{Dar um Jeito}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.3b3L3IDzOgIjGOgI]{Especiarias Raras}</p>"
    },
    "sort": 1700000,
    "ownership": {
@@ -688,7 +688,7 @@
   },
   {
    "_id": "cKl0T931ZUs71usJ",
-   "name": "Comedian",
+   "name": "Comediante",
    "type": "text",
    "title": {
     "show": true,
@@ -696,7 +696,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.BjPZY04TQBpUZxXq]{Taunt}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.K70KJMrAHd0BdHLT]{Punchline}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.mLvWI1qdF2jlnkAK]{One Liner}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.BjPZY04TQBpUZxXq]{Provocação}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.K70KJMrAHd0BdHLT]{Arremate da Piada}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.mLvWI1qdF2jlnkAK]{Frase de Efeito}</p>"
    },
    "sort": 1800000,
    "ownership": {
@@ -726,7 +726,7 @@
   },
   {
    "_id": "xE9i4mp2mQxR3Ez7",
-   "name": "Cryptozoologist",
+   "name": "Criptozoólogo",
    "type": "text",
    "title": {
     "show": true,
@@ -734,7 +734,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.w7Rto2BWA2h4eXTH]{Dog-Eared Bestiary}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.HHqagcEOss2p1k52]{Rarely Seen In The Wild}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.oRsCpsE7y5Jh2zkv]{Unbelievable Discovery}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.w7Rto2BWA2h4eXTH]{Bestiário Surrado}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.HHqagcEOss2p1k52]{Raramente Visto na Natureza}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.oRsCpsE7y5Jh2zkv]{Descoberta Inacreditável}</p>"
    },
    "sort": 1900000,
    "ownership": {
@@ -764,7 +764,7 @@
   },
   {
    "_id": "MwSH4lreu3QW6Tmy",
-   "name": "Exterminator",
+   "name": "Exterminador",
    "type": "text",
    "title": {
     "show": true,
@@ -772,7 +772,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.ypUnEOgfMNP5NAvB]{Various Sprays and Repellents}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.CwKgzppYVdQRruqL]{We're the Exterminators}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.LECHFzkduTaxBI9d]{Various Holy and Magic Implements}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.ypUnEOgfMNP5NAvB]{Sprays e Repelentes Diversos}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.CwKgzppYVdQRruqL]{Somos os Exterminadores}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.LECHFzkduTaxBI9d]{Apetrechos Sagrados e Mágicos Diversos}</p>"
    },
    "sort": 2000000,
    "ownership": {
@@ -802,7 +802,7 @@
   },
   {
    "_id": "55kFssSfYLxjpkpz",
-   "name": "Farmer",
+   "name": "Fazendeiro",
    "type": "text",
    "title": {
     "show": true,
@@ -810,7 +810,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.ARhQktzBezE0E1V6]{Good Harvest}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.6VZxjBPyQ11kwfHP]{Wrangler}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.jvK18XqQOXBQSeiB]{Herder}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.ARhQktzBezE0E1V6]{Boa Colheita}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.6VZxjBPyQ11kwfHP]{Amansador}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.jvK18XqQOXBQSeiB]{Pastor}</p>"
    },
    "sort": 2100000,
    "ownership": {
@@ -840,7 +840,7 @@
   },
   {
    "_id": "ySU0seU4sfY3B8SN",
-   "name": "Fisher",
+   "name": "Pescador",
    "type": "text",
    "title": {
     "show": true,
@@ -848,7 +848,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.WlqTVJNfRTApD7Rs]{Expert Angler}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.Hr0H5ZDzEyJYG146]{Hook, Line, And Sinker}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.2vTcefTLNvsMckjx]{Strange Find}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.WlqTVJNfRTApD7Rs]{Pescador Experiente}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.Hr0H5ZDzEyJYG146]{Anzol, Linha e Chumbada}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.2vTcefTLNvsMckjx]{Achado Estranho}</p>"
    },
    "sort": 2200000,
    "ownership": {
@@ -878,7 +878,7 @@
   },
   {
    "_id": "QHCfllydfxUKqRKe",
-   "name": "Fortune Teller",
+   "name": "Vidente",
    "type": "text",
    "title": {
     "show": true,
@@ -886,7 +886,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.KpVrWgREuTTfUx8z]{Fortunes}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.nYysXvTEZ2fl9Eql]{Lucky Charms}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.6d3wm1oQwmgZFpf7]{Forecasts}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.KpVrWgREuTTfUx8z]{Ler a Sorte}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.nYysXvTEZ2fl9Eql]{Amuletos da Sorte}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.6d3wm1oQwmgZFpf7]{Previsões}</p>"
    },
    "sort": 2300000,
    "ownership": {
@@ -916,7 +916,7 @@
   },
   {
    "_id": "S13CFwbEt2Rm9LP0",
-   "name": "Gambler",
+   "name": "Apostador",
    "type": "text",
    "title": {
     "show": true,
@@ -924,7 +924,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.YgEruNwERjqTiTXW]{Stack the Deck}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.kF4uGxs5OkRBIVe6]{Double or Nothing}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.uoDuqJz5O1YQZLj3]{Lucky Number}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.YgEruNwERjqTiTXW]{Baralho Marcado}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.kF4uGxs5OkRBIVe6]{Dobro ou Nada}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.uoDuqJz5O1YQZLj3]{Número da Sorte}</p>"
    },
    "sort": 2400000,
    "ownership": {
@@ -954,7 +954,7 @@
   },
   {
    "_id": "wLoZoFfTRFW1C3cd",
-   "name": "Gangster",
+   "name": "Gângster",
    "type": "text",
    "title": {
     "show": true,
@@ -962,7 +962,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.1i5shKIGEdXY4BLJ]{Rough Up}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.Z0DJbXlhY1QbA1be]{Streetwise}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.AK1qUIjIDebIgVDW]{Organized Crime}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.1i5shKIGEdXY4BLJ]{Dar uma Prensa}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.Z0DJbXlhY1QbA1be]{Malícia das Ruas}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.AK1qUIjIDebIgVDW]{Crime Organizado}</p>"
    },
    "sort": 2500000,
    "ownership": {
@@ -992,7 +992,7 @@
   },
   {
    "_id": "0quXtOjg449w7jDa",
-   "name": "Healer",
+   "name": "Curandeiro",
    "type": "text",
    "title": {
     "show": true,
@@ -1000,7 +1000,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.2GQeEiwS0oR8SRNu]{Healing Hands}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.0jwIKZ0PrEc1JGQy]{Healing Salve}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.SlLTxF0lGpOcX303]{Revive}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.2GQeEiwS0oR8SRNu]{Mãos Curativas}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.0jwIKZ0PrEc1JGQy]{Pomada Curativa}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.SlLTxF0lGpOcX303]{Reanimar}</p>"
    },
    "sort": 2600000,
    "ownership": {
@@ -1030,7 +1030,7 @@
   },
   {
    "_id": "FmMY8y5KqeDwqMcR",
-   "name": "Herbalist",
+   "name": "Herbalista",
    "type": "text",
    "title": {
     "show": true,
@@ -1038,7 +1038,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.5gZAte3APKFllGee]{Master Herbs Picker}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.KkYsAHS4aK54ihm0]{Herbology}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.HGlsho5IcRfvv08S]{Rare Flora}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.5gZAte3APKFllGee]{Mestre Coletor de Ervas}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.KkYsAHS4aK54ihm0]{Herbologia}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.HGlsho5IcRfvv08S]{Flora Rara}</p>"
    },
    "sort": 2700000,
    "ownership": {
@@ -1068,7 +1068,7 @@
   },
   {
    "_id": "nXZgYyjFKN53l9QZ",
-   "name": "Historian",
+   "name": "Historiador",
    "type": "text",
    "title": {
     "show": true,
@@ -1076,7 +1076,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.qOkftTaIvz3LJ4ir]{Breadth of History}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.zju7hzvH5hyvAb4G]{Lore Dump}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.iydzG6YpHtyYYFjm]{History Repeats Itself}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.qOkftTaIvz3LJ4ir]{Amplidão da História}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.zju7hzvH5hyvAb4G]{Despejar Conhecimento}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.iydzG6YpHtyYYFjm]{A História se Repete}</p>"
    },
    "sort": 2800000,
    "ownership": {
@@ -1106,7 +1106,7 @@
   },
   {
    "_id": "42u6Y7z3LoRs5vyP",
-   "name": "Hunter",
+   "name": "Caçador",
    "type": "text",
    "title": {
     "show": true,
@@ -1114,7 +1114,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.gpQGhylK0mSc5g1c]{Tracking}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.VFsnxEGSrceSFREb]{Beast Lore}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.l1mXxYAsbZ30u8hf]{The Hunted}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.gpQGhylK0mSc5g1c]{Rastreamento}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.VFsnxEGSrceSFREb]{Saber das Feras}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.l1mXxYAsbZ30u8hf]{A Presa}</p>"
    },
    "sort": 2900000,
    "ownership": {
@@ -1144,7 +1144,7 @@
   },
   {
    "_id": "oqOhnd85iNU8eC4n",
-   "name": "Jester",
+   "name": "Bobo da Corte",
    "type": "text",
    "title": {
     "show": true,
@@ -1152,7 +1152,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.RvZgnjKMQFiqe9i2]{Play the Fool}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.r2trh0xGfSwKEdCu]{Pratfall}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.5OyRcBVOE4ihFKld]{Prop Comedy}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.RvZgnjKMQFiqe9i2]{Bancar o Bobo}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.r2trh0xGfSwKEdCu]{Tombo Cômico}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.5OyRcBVOE4ihFKld]{Comédia de Adereços}</p>"
    },
    "sort": 3000000,
    "ownership": {
@@ -1182,7 +1182,7 @@
   },
   {
    "_id": "DeIS53AH5nmH0rLY",
-   "name": "Junkmonger",
+   "name": "Sucateiro",
    "type": "text",
    "title": {
     "show": true,
@@ -1190,7 +1190,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.eej5ZX7PsNIVmnBK]{Hoarder}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.gXEXutrz0IWFlYnu]{Uncanny Heap}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.YZ5JtgiiMfhieyam]{One Man's Trash Is A Junkmonger's Treasure}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.eej5ZX7PsNIVmnBK]{Acumulador}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.gXEXutrz0IWFlYnu]{Pilha Misteriosa}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.YZ5JtgiiMfhieyam]{O Lixo de Um É o Tesouro do Sucateiro}</p>"
    },
    "sort": 3100000,
    "ownership": {
@@ -1220,7 +1220,7 @@
   },
   {
    "_id": "NAERA3SoEnu5Pltr",
-   "name": "Magician",
+   "name": "Mágico",
    "type": "text",
    "title": {
     "show": true,
@@ -1228,7 +1228,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.qwBFKjGfexnNkR3o]{Prestidigitation}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.mMW9kFbAMlTkGwrp]{Trick Item}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.2dpnZkzwPfs9d4FD]{Scroll Collection}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.qwBFKjGfexnNkR3o]{Prestidigitação}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.mMW9kFbAMlTkGwrp]{Item de Truque}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.2dpnZkzwPfs9d4FD]{Coleção de Pergaminhos}</p>"
    },
    "sort": 3200000,
    "ownership": {
@@ -1258,7 +1258,7 @@
   },
   {
    "_id": "TQ1l1qiubNpQLmZG",
-   "name": "Mathemagician",
+   "name": "Matemágico",
    "type": "text",
    "title": {
     "show": true,
@@ -1266,7 +1266,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.U4AdbIL1giUMAcjl]{Probability Control}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.X4Ei9fjndE8t4qLP]{Carry the One}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.LRxyQoqhXvE1XHI3]{Crunch the Numbers}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.U4AdbIL1giUMAcjl]{Controle de Probabilidade}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.X4Ei9fjndE8t4qLP]{Vai Um}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.LRxyQoqhXvE1XHI3]{Fazer as Contas}</p>"
    },
    "sort": 3300000,
    "ownership": {
@@ -1296,7 +1296,7 @@
   },
   {
    "_id": "MHTY1a326lYeJ5Vm",
-   "name": "Mechanic",
+   "name": "Mecânico",
    "type": "text",
    "title": {
     "show": true,
@@ -1304,7 +1304,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.t6FWgh8qI0KmSm4d]{Jury-Rig}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.567H2sLcK6hxEEab]{Sputter-Drone}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.ayEVJfacrtw0K95A]{Sputter and Spark}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.t6FWgh8qI0KmSm4d]{Gambiarra de Emergência}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.567H2sLcK6hxEEab]{Drone Crepitante}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.ayEVJfacrtw0K95A]{Estalo e Faísca}</p>"
    },
    "sort": 3400000,
    "ownership": {
@@ -1334,7 +1334,7 @@
   },
   {
    "_id": "WAEHBLwIcfYY5wbI",
-   "name": "Merchant",
+   "name": "Mercador",
    "type": "text",
    "title": {
     "show": true,
@@ -1342,7 +1342,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.h49wEvIId0NQmvMU]{Cargo Chest}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.PSWuydWU0mtrW3eQ]{Wholesale}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.MksAOpnxoAHqAQfr]{Barter}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.h49wEvIId0NQmvMU]{Baú de Carga}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.PSWuydWU0mtrW3eQ]{Atacado}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.MksAOpnxoAHqAQfr]{Escambo}</p>"
    },
    "sort": 3500000,
    "ownership": {
@@ -1372,7 +1372,7 @@
   },
   {
    "_id": "IU6z15EBMczjdBtI",
-   "name": "Miner",
+   "name": "Minerador",
    "type": "text",
    "title": {
     "show": true,
@@ -1380,7 +1380,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.I8VlCgk2AYVCxWB3]{Major Miner}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.JPeNLgloHI0KbSTq]{Tunneler}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.dQkLJmnnK0VDm3sK]{Subterras Knowledge}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.I8VlCgk2AYVCxWB3]{Minerador de Primeira}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.JPeNLgloHI0KbSTq]{Tuneleiro}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.dQkLJmnnK0VDm3sK]{Conhecimento das Subterras}</p>"
    },
    "sort": 3600000,
    "ownership": {
@@ -1410,7 +1410,7 @@
   },
   {
    "_id": "d1GiLwdAl7U99zFU",
-   "name": "Monk",
+   "name": "Monge",
    "type": "text",
    "title": {
     "show": true,
@@ -1418,7 +1418,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.KQWvFfRcDDJlMHDn]{Pray to the Gods}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.uNYEEZkd7wOeiNmY]{Peaceful Mind}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.A2JgdjHj3dy42F4L]{Great Focus}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.KQWvFfRcDDJlMHDn]{Orar aos Deuses}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.uNYEEZkd7wOeiNmY]{Mente Tranquila}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.A2JgdjHj3dy42F4L]{Grande Foco}</p>"
    },
    "sort": 3700000,
    "ownership": {
@@ -1448,7 +1448,7 @@
   },
   {
    "_id": "CPaeU8H9zGDJCztW",
-   "name": "Mountaineer",
+   "name": "Montanhista",
    "type": "text",
    "title": {
     "show": true,
@@ -1456,7 +1456,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.xwRQvQDxlCtzov4V]{Climber}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.FHnAJ5hioxPOuG91]{Hiker}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.wXnyj03HkwnlLtCr]{High Ground}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.xwRQvQDxlCtzov4V]{Escalador}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.FHnAJ5hioxPOuG91]{Caminhante}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.wXnyj03HkwnlLtCr]{Terreno Elevado}</p>"
    },
    "sort": 3800000,
    "ownership": {
@@ -1486,7 +1486,7 @@
   },
   {
    "_id": "lLWgO0WVbfdme7by",
-   "name": "Musician",
+   "name": "Músico",
    "type": "text",
    "title": {
     "show": true,
@@ -1494,7 +1494,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.aetFDJ2TN7OuEc3I]{Busking}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.vQSLy5GZDxe26B1R]{Serenade}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.xQNhLziwRiJKS9lZ]{The Band}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.aetFDJ2TN7OuEc3I]{Tocar por Trocados}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.vQSLy5GZDxe26B1R]{Serenata}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.xQNhLziwRiJKS9lZ]{A Banda}</p>"
    },
    "sort": 3900000,
    "ownership": {
@@ -1524,7 +1524,7 @@
   },
   {
    "_id": "Dmjf66Jh8kskpkVH",
-   "name": "Mystic",
+   "name": "Místico",
    "type": "text",
    "title": {
     "show": true,
@@ -1532,7 +1532,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<p>O Mystic é uma Profissão rara, e quem se mete com essas coisas costuma ser vigiado ou evitado.</p><h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.q3KRsFYDBbpnaz3D]{Mind Magic}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.xuLjLIIKQIndQrmI]{Magic Ritual}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.VoYmQQJm3pw8JS0X]{Premonition}</p>"
+    "content": "<p>O Místico é uma Profissão rara, e quem se mete com essas coisas costuma ser vigiado ou evitado.</p><h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.q3KRsFYDBbpnaz3D]{Magia da Mente}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.xuLjLIIKQIndQrmI]{Ritual Mágico}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.VoYmQQJm3pw8JS0X]{Premonição}</p>"
    },
    "sort": 4000000,
    "ownership": {
@@ -1562,7 +1562,7 @@
   },
   {
    "_id": "HZRK4651zmPLmHkh",
-   "name": "Noble",
+   "name": "Nobre",
    "type": "text",
    "title": {
     "show": true,
@@ -1570,7 +1570,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.3N8GhtjsXSR3WDnr]{Etiquette}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.Dst86lOhY9w14bOu]{High Society}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.FggMoIKF0n4AqyT6]{Generational Wealth}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.3N8GhtjsXSR3WDnr]{Etiqueta}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.Dst86lOhY9w14bOu]{Alta Sociedade}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.FggMoIKF0n4AqyT6]{Riqueza de Família}</p>"
    },
    "sort": 4100000,
    "ownership": {
@@ -1600,7 +1600,7 @@
   },
   {
    "_id": "Kw75t1wXbOaSlBks",
-   "name": "Occultist",
+   "name": "Ocultista",
    "type": "text",
    "title": {
     "show": true,
@@ -1608,7 +1608,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.T8NxXfJsNMq0nktB]{Weird Lore}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.cbL9O2FqkxYio8yV]{Gloom Tongue}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.wOcsubb2bw2N5Wn4]{Ghost Stories}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.T8NxXfJsNMq0nktB]{Saber Esquisito}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.cbL9O2FqkxYio8yV]{Língua Sombria}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.wOcsubb2bw2N5Wn4]{Histórias de Fantasma}</p>"
    },
    "sort": 4200000,
    "ownership": {
@@ -1638,7 +1638,7 @@
   },
   {
    "_id": "clgg77DH00yCNCNV",
-   "name": "Pilgrim",
+   "name": "Peregrino",
    "type": "text",
    "title": {
     "show": true,
@@ -1646,7 +1646,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.1fcamg9h7fMRg5FC]{Wayfinder}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.0Vp8nz9N4p0bFrxJ]{Indefatigable}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.S1ww0rxmU5vxEMkw]{Friends In Every Corner}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.1fcamg9h7fMRg5FC]{Desbravador}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.0Vp8nz9N4p0bFrxJ]{Incansável}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.S1ww0rxmU5vxEMkw]{Amigos em Todo Canto}</p>"
    },
    "sort": 4300000,
    "ownership": {
@@ -1676,7 +1676,7 @@
   },
   {
    "_id": "iGXBEdehj1Oihx5A",
-   "name": "Pilot",
+   "name": "Piloto",
    "type": "text",
    "title": {
     "show": true,
@@ -1684,7 +1684,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.M1cxffy83q6trd5e]{Daring Maneuvers}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.NE3wFrTi2rwU7oks]{Hot Shot Ace}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.qIIhJgH2gFbZL2YG]{Special Modifications}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.M1cxffy83q6trd5e]{Manobras Ousadas}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.NE3wFrTi2rwU7oks]{Ás do Volante}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.qIIhJgH2gFbZL2YG]{Modificações Especiais}</p>"
    },
    "sort": 4400000,
    "ownership": {
@@ -1714,7 +1714,7 @@
   },
   {
    "_id": "WBwdTwK5Ttni6cFL",
-   "name": "Pirate",
+   "name": "Pirata",
    "type": "text",
    "title": {
     "show": true,
@@ -1722,7 +1722,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.eu5sYDc1tksiN3eD]{Buckle Some Swash}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.FOSM0hSDETHmpoKp]{Plunder}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.6Dd7BMTV9r9gVnfT]{Blunderbuss}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.eu5sYDc1tksiN3eD]{Bravata de Capa e Espada}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.FOSM0hSDETHmpoKp]{Pilhagem}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.6Dd7BMTV9r9gVnfT]{Bacamarte}</p>"
    },
    "sort": 4500000,
    "ownership": {
@@ -1752,7 +1752,7 @@
   },
   {
    "_id": "cOaqAH848JIt3SYP",
-   "name": "Puppeteer",
+   "name": "Marionetista",
    "type": "text",
    "title": {
     "show": true,
@@ -1760,7 +1760,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.IJIAreO3t0iGTShy]{Puppet Show}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.g9FVLPEfGMY3wsXh]{Ventriloquism}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.o6pIwiHG1N6lE2Ha]{Shadow Puppets}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.IJIAreO3t0iGTShy]{Teatro de Marionetes}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.g9FVLPEfGMY3wsXh]{Ventriloquia}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.o6pIwiHG1N6lE2Ha]{Marionetes de Sombra}</p>"
    },
    "sort": 4600000,
    "ownership": {
@@ -1790,7 +1790,7 @@
   },
   {
    "_id": "bD8n2G8rJeOoVf98",
-   "name": "Scholar",
+   "name": "Erudito",
    "type": "text",
    "title": {
     "show": true,
@@ -1798,7 +1798,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.krveJzmHBtD9Aox0]{Well-Read}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.Qx6x1lDpF6v61V66]{Fact Check}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.bYYg1xgFLhEYjeaf]{The Classics}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.krveJzmHBtD9Aox0]{Culto}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.Qx6x1lDpF6v61V66]{Checar os Fatos}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.bYYg1xgFLhEYjeaf]{Os Clássicos}</p>"
    },
    "sort": 4700000,
    "ownership": {
@@ -1828,7 +1828,7 @@
   },
   {
    "_id": "4Pydas3Iv35Fzd9y",
-   "name": "Sharpshooter",
+   "name": "Atirador de Elite",
    "type": "text",
    "title": {
     "show": true,
@@ -1836,7 +1836,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.befrONx9Nf5CWxw8]{Deadly Aim}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.AZCZ5YXGWAbPVTZ5]{Cover Fire}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.aG2nrkYNCDGG112u]{Volley}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.befrONx9Nf5CWxw8]{Mira Mortal}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.AZCZ5YXGWAbPVTZ5]{Fogo de Cobertura}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.aG2nrkYNCDGG112u]{Saraivada}</p>"
    },
    "sort": 4800000,
    "ownership": {
@@ -1866,7 +1866,7 @@
   },
   {
    "_id": "eeDWQrB0h48ebYmD",
-   "name": "Smuggler",
+   "name": "Contrabandista",
    "type": "text",
    "title": {
     "show": true,
@@ -1874,7 +1874,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.IVML5LR7mCHXm2j4]{Hide It in Plain Sight}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.XVdv87wC0iW9jOb6]{Hidden Pockets}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.WqO5BZmzQtVXz2we]{Illicit Goods}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.IVML5LR7mCHXm2j4]{Esconder à Vista de Todos}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.XVdv87wC0iW9jOb6]{Bolsos Secretos}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.WqO5BZmzQtVXz2we]{Mercadoria Ilícita}</p>"
    },
    "sort": 4900000,
    "ownership": {
@@ -1904,7 +1904,7 @@
   },
   {
    "_id": "bBKIPqr367eZDIAc",
-   "name": "Spy",
+   "name": "Espião",
    "type": "text",
    "title": {
     "show": true,
@@ -1912,7 +1912,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.upHydGC2C12dJWoy]{Eavesdrop}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.1ZkNsHx7Z8TWzmoI]{Elaborate Disguises}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.RTk7N9idvUf0XHdh]{Blend In}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.upHydGC2C12dJWoy]{Bisbilhotar}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.1ZkNsHx7Z8TWzmoI]{Disfarces Elaborados}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.RTk7N9idvUf0XHdh]{Misturar-se}</p>"
    },
    "sort": 5000000,
    "ownership": {
@@ -1942,7 +1942,7 @@
   },
   {
    "_id": "3W942dWrpKQlMF9P",
-   "name": "Squire",
+   "name": "Escudeiro",
    "type": "text",
    "title": {
     "show": true,
@@ -1950,7 +1950,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.KMS4p1yI2DqWAAfD]{Equipment Buff}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.zQ9UtqOkhfc2dqhg]{Shield Bearer}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.ABMiFUo7y6fiYRhb]{Flag Bearer}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.KMS4p1yI2DqWAAfD]{Lustrar Equipamento}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.zQ9UtqOkhfc2dqhg]{Porta-Escudo}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.ABMiFUo7y6fiYRhb]{Porta-Bandeira}</p>"
    },
    "sort": 5100000,
    "ownership": {
@@ -1980,7 +1980,7 @@
   },
   {
    "_id": "jOn9HlOWFVQv0ulr",
-   "name": "Soldier",
+   "name": "Soldado",
    "type": "text",
    "title": {
     "show": true,
@@ -1988,7 +1988,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.QfhxiW2GaMgIBY9i]{Battle Tactics}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.9yxdQpTdhHfJLpPK]{War Buddy}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.rxes8REBxqEqLz84]{Weapons Specialist}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.QfhxiW2GaMgIBY9i]{Táticas de Batalha}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.9yxdQpTdhHfJLpPK]{Companheiro de Guerra}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.rxes8REBxqEqLz84]{Especialista em Armas}</p>"
    },
    "sort": 5200000,
    "ownership": {
@@ -2018,7 +2018,7 @@
   },
   {
    "_id": "NdvoZn3KQhRuM3YA",
-   "name": "Tailor",
+   "name": "Alfaiate",
    "type": "text",
    "title": {
     "show": true,
@@ -2026,7 +2026,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.YQ0k2harm4Z5UwWr]{Size Them Up}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.E8sHKJyNaYNXJh4s]{Dress Them Up and Dress Them Down}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.11K7sLH3fQf71kSX]{Master Tailor}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.YQ0k2harm4Z5UwWr]{Tirar as Medidas}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.E8sHKJyNaYNXJh4s]{Vestir Bem e Dar um Corte}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.11K7sLH3fQf71kSX]{Mestre Alfaiate}</p>"
    },
    "sort": 5300000,
    "ownership": {
@@ -2056,7 +2056,7 @@
   },
   {
    "_id": "LnSvjZhHQ5UOzemQ",
-   "name": "Thief",
+   "name": "Ladrão",
    "type": "text",
    "title": {
     "show": true,
@@ -2064,7 +2064,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.fdkwVvXicTp9ddaH]{Pickpocketing}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.FRrJVtqjkCLMKWvS]{Breaking and Entering}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.HKNnhvl7vG4BnGs1]{Thieves Guild}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.fdkwVvXicTp9ddaH]{Bater Carteiras}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.FRrJVtqjkCLMKWvS]{Arrombamento}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.HKNnhvl7vG4BnGs1]{Guilda de Ladrões}</p>"
    },
    "sort": 5400000,
    "ownership": {
@@ -2094,7 +2094,7 @@
   },
   {
    "_id": "YADp42ljofcDIJXV",
-   "name": "Tourist",
+   "name": "Turista",
    "type": "text",
    "title": {
     "show": true,
@@ -2102,7 +2102,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.rusLxwv3m57Yk1Qf]{Sightseeing}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.7HRZAjasb34P1wPk]{Souvenirs}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.B9KNvJ2XV3TE8E13]{Brochures and Gazetteers}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.rusLxwv3m57Yk1Qf]{Passeio Turístico}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.7HRZAjasb34P1wPk]{Lembrancinhas}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.B9KNvJ2XV3TE8E13]{Folhetos e Guias de Viagem}</p>"
    },
    "sort": 5500000,
    "ownership": {
@@ -2132,7 +2132,7 @@
   },
   {
    "_id": "wVKuDkqw35uxr8kW",
-   "name": "Wrestler",
+   "name": "Lutador",
    "type": "text",
    "title": {
     "show": true,
@@ -2140,7 +2140,7 @@
    },
    "text": {
     "format": 1,
-    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.F56CUjC8P7ozjOCD]{Grapple}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.Q8q9YkH0y0ywHOGw]{Submission}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.NbJXMsPwcQUEnKok]{Finishing Move}</p>"
+    "content": "<h2>Grau 1</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.F56CUjC8P7ozjOCD]{Agarrão}</p><h2>Grau 2</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.Q8q9YkH0y0ywHOGw]{Finalização}</p><h2>Grau 3</h2><p>@DisplayAbility[Compendium.eem-patreon.profissoes.Item.NbJXMsPwcQUEnKok]{Golpe Final}</p>"
    },
    "sort": 5600000,
    "ownership": {

@@ -9,7 +9,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Gunk",
+   "description": "de Imundície",
    "weight": 1,
    "range": [
     1,
@@ -24,7 +24,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Gutter",
+   "description": "de Sarjeta",
    "weight": 1,
    "range": [
     3,
@@ -39,7 +39,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Slime",
+   "description": "de Gosma",
    "weight": 1,
    "range": [
     5,
@@ -54,7 +54,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Rot",
+   "description": "de Podridão",
    "weight": 1,
    "range": [
     7,
@@ -69,7 +69,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Death",
+   "description": "da Morte",
    "weight": 1,
    "range": [
     9,
@@ -84,7 +84,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Thunder",
+   "description": "de Trovão",
    "weight": 1,
    "range": [
     11,
@@ -99,7 +99,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Flame",
+   "description": "de Chamas",
    "weight": 1,
    "range": [
     13,
@@ -114,7 +114,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Ice",
+   "description": "de Gelo",
    "weight": 1,
    "range": [
     15,
@@ -129,7 +129,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Pitch",
+   "description": "de Piche",
    "weight": 1,
    "range": [
     17,
@@ -144,7 +144,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Bone",
+   "description": "de Osso",
    "weight": 1,
    "range": [
     19,
@@ -159,7 +159,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Canker",
+   "description": "de Cancro",
    "weight": 1,
    "range": [
     21,
@@ -174,7 +174,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Warp",
+   "description": "de Distorção",
    "weight": 1,
    "range": [
     23,
@@ -189,7 +189,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Wither",
+   "description": "de Ruína",
    "weight": 1,
    "range": [
     25,
@@ -219,7 +219,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Blood",
+   "description": "de Sangue",
    "weight": 1,
    "range": [
     29,
@@ -234,7 +234,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Ooze",
+   "description": "de Limo",
    "weight": 1,
    "range": [
     31,
@@ -249,7 +249,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Scratch",
+   "description": "de Arranhão",
    "weight": 1,
    "range": [
     33,
@@ -264,7 +264,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Rag",
+   "description": "de Trapo",
    "weight": 1,
    "range": [
     35,
@@ -279,7 +279,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Nag",
+   "description": "de Resmungo",
    "weight": 1,
    "range": [
     37,
@@ -294,7 +294,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Hag",
+   "description": "de Megera",
    "weight": 1,
    "range": [
     39,
@@ -309,7 +309,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Slag",
+   "description": "de Escória",
    "weight": 1,
    "range": [
     41,
@@ -324,7 +324,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Gnash",
+   "description": "de Rangido",
    "weight": 1,
    "range": [
     43,
@@ -339,7 +339,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Dread",
+   "description": "do Pavor",
    "weight": 1,
    "range": [
     45,
@@ -354,7 +354,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Skitter",
+   "description": "de Inseto",
    "weight": 1,
    "range": [
     47,
@@ -369,7 +369,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Chitter",
+   "description": "de Chiado",
    "weight": 1,
    "range": [
     49,
@@ -384,7 +384,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Whistle",
+   "description": "de Assobio",
    "weight": 1,
    "range": [
     51,
@@ -399,7 +399,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Scramble",
+   "description": "de Balbúrdia",
    "weight": 1,
    "range": [
     53,
@@ -414,7 +414,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Quiver",
+   "description": "de Tremedeira",
    "weight": 1,
    "range": [
     55,
@@ -429,7 +429,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Wriggle",
+   "description": "de Minhoca",
    "weight": 1,
    "range": [
     57,
@@ -444,7 +444,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Wiggle",
+   "description": "de Gelatina",
    "weight": 1,
    "range": [
     59,
@@ -459,7 +459,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Howl",
+   "description": "de Uivo",
    "weight": 1,
    "range": [
     61,
@@ -474,7 +474,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Snag",
+   "description": "de Gancho",
    "weight": 1,
    "range": [
     63,
@@ -489,7 +489,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Crag",
+   "description": "de Fraga",
    "weight": 1,
    "range": [
     65,
@@ -504,7 +504,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Rumble",
+   "description": "de Estrondo",
    "weight": 1,
    "range": [
     67,
@@ -519,7 +519,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Crumble",
+   "description": "de Farelo",
    "weight": 1,
    "range": [
     69,
@@ -534,7 +534,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Bite",
+   "description": "de Mordida",
    "weight": 1,
    "range": [
     71,
@@ -549,7 +549,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Stink",
+   "description": "de Fedor",
    "weight": 1,
    "range": [
     73,
@@ -564,7 +564,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Blight",
+   "description": "de Praga",
    "weight": 1,
    "range": [
     75,
@@ -579,7 +579,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Gut",
+   "description": "de Bucho",
    "weight": 1,
    "range": [
     77,
@@ -594,7 +594,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Venom",
+   "description": "de Veneno",
    "weight": 1,
    "range": [
     79,
@@ -609,7 +609,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Crud",
+   "description": "de Crosta",
    "weight": 1,
    "range": [
     81,
@@ -624,7 +624,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Man",
+   "description": "de Gente",
    "weight": 1,
    "range": [
     83,
@@ -639,7 +639,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "King",
+   "description": "de Rei",
    "weight": 1,
    "range": [
     85,
@@ -654,7 +654,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Snaggle",
+   "description": "de Dente Torto",
    "weight": 1,
    "range": [
     87,
@@ -669,7 +669,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Grave",
+   "description": "de Cova",
    "weight": 1,
    "range": [
     89,
@@ -684,7 +684,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Tomb",
+   "description": "de Tumba",
    "weight": 1,
    "range": [
     91,
@@ -699,7 +699,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Mean",
+   "description": "da Maldade",
    "weight": 1,
    "range": [
     93,
@@ -714,7 +714,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Vile",
+   "description": "da Vileza",
    "weight": 1,
    "range": [
     95,
@@ -729,7 +729,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Sour",
+   "description": "de Azedume",
    "weight": 1,
    "range": [
     97,
@@ -744,7 +744,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Murk",
+   "description": "da Escuridão",
    "weight": 1,
    "range": [
     99,

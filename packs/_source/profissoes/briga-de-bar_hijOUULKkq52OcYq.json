@@ -1,0 +1,43 @@
+{
+ "_id": "hijOUULKkq52OcYq",
+ "name": "Briga de Bar!",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/espadas_cruzadas.svg",
+ "folder": "agqTkixz91ubDKrG",
+ "system": {
+  "description": "<p>@SkillCheck[intimidate]{Teste de Intimidação}: Uma vez por sessão, no meio de uma multidão, faça estourar uma briga caótica.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Brigão (Profissão 2)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "brawler",
+   "grau": 2,
+   "nome_en": "Bar Fight!",
+   "auto": {
+    "uso": "sessao",
+    "teste": "intimidate"
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!hijOUULKkq52OcYq"
+}

@@ -1,0 +1,95 @@
+{
+ "_id": "QEU52ZJIIqIRC4ik",
+ "name": "Artefatos e Relíquias",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/gema.svg",
+ "folder": "rPb0LcFVEDX50kGs",
+ "system": {
+  "description": "<p>Ganhe +1 em Caça ao Tesouro. O Estudante da Academia de Masmorreiros identifica por completo qualquer item sem fazer um Teste e não precisa gastar XP para melhorar as próprias Relíquias.</p>",
+  "collapsed": true,
+  "level": 8,
+  "source": "Estudante da Academia de Masmorreiros",
+  "class": ""
+ },
+ "effects": [
+  {
+   "_id": "znOsjgvEVR2ZHCIM",
+   "name": "Artefatos e Relíquias",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.treasureHunting",
+      "type": "add",
+      "value": "1",
+      "priority": null,
+      "phase": "initial"
+     }
+    ]
+   },
+   "disabled": false,
+   "start": null,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "transfer": true,
+   "statuses": [],
+   "showIcon": 1,
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!items.effects!QEU52ZJIIqIRC4ik.znOsjgvEVR2ZHCIM"
+  }
+ ],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "dungeoneer-academy-student",
+   "nivel": 8,
+   "nome_pt": null,
+   "nome_en": "Artifacts and Relics",
+   "auto": {
+    "efeitos": [
+     {
+      "key": "system.treasureHunting",
+      "type": "add",
+      "value": 1
+     }
+    ]
+   }
+  }
+ },
+ "sort": 180,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!QEU52ZJIIqIRC4ik"
+}

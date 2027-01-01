@@ -1,0 +1,49 @@
+{
+ "_id": "uoDuqJz5O1YQZLj3",
+ "name": "Número da Sorte",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/trevo.svg",
+ "folder": "Z84uAWscCyBiSg84",
+ "system": {
+  "description": "<p>No início de cada sessão, role [[/r 1d12]]. O resultado é o número da sorte do Apostador na sessão. Sempre que o Apostador rolar o número da sorte, adicione um “a mais” narrativo à situação.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Apostador (Profissão 3)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "gambler",
+   "grau": 3,
+   "nome_en": "Lucky Number",
+   "auto": {
+    "uso": "inicio_sessao",
+    "rolar": [
+     {
+      "rotulo": "Número da sorte",
+      "formula": "1d12",
+      "tipo": "generico"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!uoDuqJz5O1YQZLj3"
+}

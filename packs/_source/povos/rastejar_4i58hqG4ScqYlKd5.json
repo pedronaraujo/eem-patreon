@@ -1,0 +1,37 @@
+{
+ "_id": "4i58hqG4ScqYlKd5",
+ "name": "Rastejar",
+ "type": "perk",
+ "img": "modules/eem-patreon/assets/icones/cobra.svg",
+ "folder": "1jw6eLYIpTL90fgf",
+ "system": {
+  "description": "<p>O PJ nunca sofre Desvantagem em Testes de Furtividade para se mover em silêncio.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "sarpathi",
+   "nome_pt": null,
+   "nome_en": "Slither"
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!4i58hqG4ScqYlKd5"
+}

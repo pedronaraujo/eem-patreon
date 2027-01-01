@@ -7,7 +7,7 @@
   {
    "_id": "gPSksDgG5SpwatP9",
    "type": "document",
-   "name": "The Rat Hat",
+   "name": "O Chapéu de Rato",
    "img": "modules/eem-patreon/assets/icones/chapeu.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.FE00LJYYyrmCfhk3",
@@ -23,7 +23,7 @@
   {
    "_id": "LIDjb8lxqobZ0LX8",
    "type": "document",
-   "name": "Helm of the Battering Ram",
+   "name": "Elmo do Aríete",
    "img": "modules/eem-patreon/assets/icones/elmo.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.uPSZ7IeOC4lvrYeQ",
@@ -39,7 +39,7 @@
   {
    "_id": "jastsnX04ai9HlGp",
    "type": "document",
-   "name": "The Harmonious Hat of Hetch",
+   "name": "O Chapéu Harmonioso de Hetch",
    "img": "modules/eem-patreon/assets/icones/chapeu.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.nAYOaQ2omoUzryyl",
@@ -55,7 +55,7 @@
   {
    "_id": "Zo4VkHeJr8y9oRex",
    "type": "document",
-   "name": "Vyn’s Visor",
+   "name": "Viseira de Vyn",
    "img": "modules/eem-patreon/assets/icones/chapeu.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.NQtQLIRypa1pMiTr",
@@ -71,7 +71,7 @@
   {
    "_id": "ykptPEacPzUtCEG0",
    "type": "document",
-   "name": "Pardood’s Parabola",
+   "name": "Parábola de Pardood",
    "img": "modules/eem-patreon/assets/icones/chapeu.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.w1kqsOZiBLhcZb8O",
@@ -87,7 +87,7 @@
   {
    "_id": "VeZpc0fOBcQM4R0X",
    "type": "document",
-   "name": "Flybber’s Time-traveling Tricorn",
+   "name": "Tricórnio Viajante do Tempo de Flybber",
    "img": "modules/eem-patreon/assets/icones/mapa.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.MXeNnrjBsmk6k9XH",
@@ -103,7 +103,7 @@
   {
    "_id": "ewbT8dso4JkFlsEN",
    "type": "document",
-   "name": "The Librarian’s Cap",
+   "name": "O Gorro do Bibliotecário",
    "img": "modules/eem-patreon/assets/icones/chapeu.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.xlBA0nV1p32dAgwo",
@@ -119,7 +119,7 @@
   {
    "_id": "46yfo6Wny7ckWIsN",
    "type": "document",
-   "name": "The Fish Head",
+   "name": "A Cabeça de Peixe",
    "img": "modules/eem-patreon/assets/icones/peixe.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.6e1Tta1A0brgMHhD",
@@ -135,7 +135,7 @@
   {
    "_id": "vwFzBpm2xhororBT",
    "type": "document",
-   "name": "Hearthlight Helm",
+   "name": "Elmo Luz-da-Lareira",
    "img": "modules/eem-patreon/assets/icones/coracao.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.r602oxJ3z1W5QpH5",
@@ -151,7 +151,7 @@
   {
    "_id": "if6A0BLbCraOBgLz",
    "type": "document",
-   "name": "The Wisecracking Headband",
+   "name": "A Faixa Engraçadinha",
    "img": "modules/eem-patreon/assets/icones/chapeu.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.pyn2rjpgIaELxs9M",
@@ -167,7 +167,7 @@
   {
    "_id": "ao65KLWA5fvMQUSD",
    "type": "document",
-   "name": "Hollow Helm of the Iron Sun",
+   "name": "Elmo Oco do Sol de Ferro",
    "img": "modules/eem-patreon/assets/icones/elmo.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.d3DFHcn6O2dyp1Hb",
@@ -183,7 +183,7 @@
   {
    "_id": "hADmh2c5tFFurIlp",
    "type": "document",
-   "name": "The Dragoon's Guile",
+   "name": "O Ardil do Dragão",
    "img": "modules/eem-patreon/assets/icones/chapeu.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.91MRj3uJ0t9yOJcJ",
@@ -199,7 +199,7 @@
   {
    "_id": "zKyRg3Wp2BIZxbKF",
    "type": "document",
-   "name": "The Taskmaster's Hat",
+   "name": "O Chapéu do Capataz",
    "img": "modules/eem-patreon/assets/icones/chapeu.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.7WGqZDtuKdZiaf4s",
@@ -215,7 +215,7 @@
   {
    "_id": "khomPQHfSvACBM0K",
    "type": "document",
-   "name": "The General's Visor",
+   "name": "A Viseira do General",
    "img": "modules/eem-patreon/assets/icones/chapeu.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.IbgRjEfJlFc5cwgK",
@@ -231,7 +231,7 @@
   {
    "_id": "JxuU9TVu6KhLv5gD",
    "type": "document",
-   "name": "Volcanic Mustache",
+   "name": "Bigode Vulcânico",
    "img": "modules/eem-patreon/assets/icones/chapeu.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.sZF3EcpJFfdAL8G5",
@@ -247,7 +247,7 @@
   {
    "_id": "HGgsYp7IEBlbfXRq",
    "type": "document",
-   "name": "Cloven Cowl of Concealment",
+   "name": "Capuz Fendido da Ocultação",
    "img": "modules/eem-patreon/assets/icones/chapeu.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.uZlzMPSvBqCT6wob",
@@ -263,7 +263,7 @@
   {
    "_id": "xktlPqJryMAFgS3b",
    "type": "document",
-   "name": "Junkmonger's Goggles",
+   "name": "Óculos do Sucateiro",
    "img": "modules/eem-patreon/assets/icones/oculos.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.wh4jyKilBBJOYsGq",
@@ -279,7 +279,7 @@
   {
    "_id": "ki3jFjcczCXp7pLX",
    "type": "document",
-   "name": "The Clay Mask",
+   "name": "A Máscara de Argila",
    "img": "modules/eem-patreon/assets/icones/mascara.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.uTOR9nKUUuggQYat",
@@ -295,7 +295,7 @@
   {
    "_id": "rsGHnkqLdNseUsUP",
    "type": "document",
-   "name": "Top Hat of the Pirate King",
+   "name": "Cartola do Rei Pirata",
    "img": "modules/eem-patreon/assets/icones/coroa.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.8zhPHuO3to5JttQj",
@@ -311,7 +311,7 @@
   {
    "_id": "M4SddOlYAneqHmwt",
    "type": "document",
-   "name": "Ursat's Ersatz Ur Hat",
+   "name": "O Falso Chapéu Ur de Ursat",
    "img": "modules/eem-patreon/assets/icones/chapeu.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.LfTrSzD0oIeSWNOo",

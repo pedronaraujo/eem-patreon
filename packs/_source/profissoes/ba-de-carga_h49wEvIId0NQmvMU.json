@@ -1,0 +1,43 @@
+{
+ "_id": "h49wEvIId0NQmvMU",
+ "name": "Baú de Carga",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/mochila.svg",
+ "folder": "3FyBe4g6J2ot1irO",
+ "system": {
+  "description": "<p>No início de cada sessão, role um Componente e um item Mundano aleatórios.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Mercador (Profissão 1)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "merchant",
+   "grau": 1,
+   "nome_en": "Cargo Chest",
+   "auto": {
+    "uso": "inicio_sessao",
+    "tabela": "mundano"
+   }
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!h49wEvIId0NQmvMU"
+}

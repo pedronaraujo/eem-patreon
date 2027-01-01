@@ -1,0 +1,177 @@
+{
+ "_id": "369NrCWxgxtZNHju",
+ "name": "Magnata",
+ "pages": [
+  {
+   "_id": "Iv31065fC6XFRbMr",
+   "name": "Visão geral",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<img src=\"modules/eem-patreon/assets/art/classe-tycoon.webp\" style=\"float:right;max-width:40%;border:none\"><p>Um empreendedor com influência social e os melhores contratados que o dinheiro pode comprar. Carregados de itens e muitas moedas, os Magnatas querem fazer fortuna e um nome para si.</p><p>Jogue de Magnata se quiser ser um negociador empreendedor com riqueza, itens e uma comitiva de PNJs.</p><p><strong>Coragem:</strong> 11+Tino &nbsp; <strong>Pavor:</strong> 1d4</p><p><em>Fonte: Classe Magnata, Playtest V1 (Patreon)</em></p>"
+   },
+   "sort": 0,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!369NrCWxgxtZNHju.Iv31065fC6XFRbMr",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "umdQ11pS5xfTWC8u",
+   "name": "Benefícios",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Escolha uma Carreira</h2><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.0JSOPWTg6emVXcGd]{Nobre}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.e52rPM03jsrVwEcN]{Mercador}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.4FTIbS7PAkIqYcau]{Industrial}</p><h2>Escolha um Guarda-roupa</h2><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.IvhqZ2O9AkV7XUxo]{Chique}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.DO3GEEGo3tjGz5iN]{Funcional}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.20tLZaSMrlm3Z9Oy]{Formal}</p>"
+   },
+   "sort": 100000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!369NrCWxgxtZNHju.umdQ11pS5xfTWC8u",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "EsV54AghABhwIH4B",
+   "name": "Habilidades",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Nível 1</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.LzbnijWLaC5azKp0]{Assistente}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.LWtcdBTU5X8h6u5P]{Itens em Estoque}</p><h2>Nível 2</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.84YEz92oTxbe7hzm]{Guarda-costas}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.JZeLaQdOVUF3Go4e]{Bem Relacionado}</p><h2>Nível 3</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.ku1DLWrvzyXxO4Ew]{Mestre da Barganha}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.YDM59epgH6jffMNG]{Contratar e Demitir}</p><h2>Nível 4</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.Cv791p2kqNRxOztD]{Técnicas de Gestão}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.zDzk8psTEaBVQ5pn]{Mercenário de Aluguel}</p><h2>Nível 5</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.EQZot0bWYSyzuqx9]{Uma Conversinha!}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.6bZJeNPmAWys40MY]{Transporte}</p><h2>Nível 6</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.6ddlSQ4ehHz5rXlJ]{Mão de Obra Contratada}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.Ldw3RTADuiZlMJxx]{VIP}</p><h2>Nível 7</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.E32eTbcd8pBXnkUX]{Advogado Poderoso}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.G3IpirXq7bR3orb0]{Plano de Ação}</p><h2>Nível 8</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.QxSv90FYLEd8oNfC]{Negócio no Mercado Clandestino}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.2SJmMp26IXblHxSz]{Mexer os Pauzinhos}</p><h2>Nível 9</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.XLQyLnwymiNhsWjC]{Esconderijo de Itens}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.fUDm3OMv8XGWSOj3]{Mercenários}</p><h2>Nível 10</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.GD2uN0wOmNyz4Q8t]{Politiqueiro}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.wn7zNlMMWwQLNUtK]{Quartel-General}</p>"
+   },
+   "sort": 200000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!369NrCWxgxtZNHju.EsV54AghABhwIH4B",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "K8wWqToOgPvSmw3R",
+   "name": "História",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Biografia</h2><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.CHfActTdh9Rk3KoV]</p><h2>Ideais</h2><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.IT69QKfdYY6JqHtN]</p><h2>Defeitos</h2><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.ya584jzX1Fz3G4qL]</p><h2>Missão Pessoal</h2><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.pfN3gycJO3Q9xbOp]</p><h2>Relacionamentos</h2><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.h64RBIYdk03Oa9Cf]</p><p><strong>Aliado:</strong> Talvez um colega mercador, um condutor de caravana ou um lojista amigável.</p><p><strong>Rival:</strong> Talvez um magnata rival, um antigo sócio ou um oficial corrupto.</p>"
+   },
+   "sort": 400000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!369NrCWxgxtZNHju.K8wWqToOgPvSmw3R",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  }
+ ],
+ "folder": "H2ByY0k3WKsQJKep",
+ "sort": 8,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!journal!369NrCWxgxtZNHju",
+ "categories": []
+}

@@ -7,7 +7,7 @@
   {
    "_id": "oDCWzuqcCbJWfVHb",
    "type": "document",
-   "name": "Aromatic Arrows",
+   "name": "Flechas Aromáticas",
    "img": "modules/eem-patreon/assets/icones/arco.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.9wbjo7LYXur89vsi",
@@ -23,7 +23,7 @@
   {
    "_id": "x56geO2Tya0cM6WR",
    "type": "document",
-   "name": "Azure Shortbow of Skash",
+   "name": "Arco Curto Azul-Celeste dos Skash",
    "img": "modules/eem-patreon/assets/icones/arco.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.MmKfGO29rsfdnMXd",
@@ -39,7 +39,7 @@
   {
    "_id": "HK4yaXrksU8I9uRQ",
    "type": "document",
-   "name": "Shattergun",
+   "name": "Estilhaçarma",
    "img": "modules/eem-patreon/assets/icones/arco.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Tm0kjy6Zc3fgr8ZF",
@@ -55,7 +55,7 @@
   {
    "_id": "X5sxSNgkGEwANhQO",
    "type": "document",
-   "name": "Spectral Arrows",
+   "name": "Flechas Espectrais",
    "img": "modules/eem-patreon/assets/icones/arco.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Q92tZBwgrysrcOOg",
@@ -71,7 +71,7 @@
   {
    "_id": "vDcOCMfQ8uNFht6w",
    "type": "document",
-   "name": "Tinker’s Cannon",
+   "name": "Canhão do Gambiarreiro",
    "img": "modules/eem-patreon/assets/icones/bacamarte.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.sCOhYeH9baMMKTw6",
@@ -87,7 +87,7 @@
   {
    "_id": "GcZctPnlzmjyxs4B",
    "type": "document",
-   "name": "Korbyl’s Double Whammy Crossbow",
+   "name": "Besta Duplo Impacto de Korbyl",
    "img": "modules/eem-patreon/assets/icones/arco.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.rC9yDSGPd8X3Hd7E",
@@ -103,7 +103,7 @@
   {
    "_id": "s74x4KmXlIBZqgQ1",
    "type": "document",
-   "name": "Snake Skewer Longbow",
+   "name": "Arco Longo Espeta-Cobra",
    "img": "modules/eem-patreon/assets/icones/arco.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.8JxW0XDr6VnLxgdU",
@@ -119,7 +119,7 @@
   {
    "_id": "NwdUAZwvYr1qrY3D",
    "type": "document",
-   "name": "Quiver of Flames",
+   "name": "Aljava das Chamas",
    "img": "modules/eem-patreon/assets/icones/arco.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.hu3bP03yIZ6DELvh",
@@ -135,7 +135,7 @@
   {
    "_id": "UemKu0FVOl3vf8O5",
    "type": "document",
-   "name": "The Troll Shooter",
+   "name": "O Atira-Troll",
    "img": "modules/eem-patreon/assets/icones/arco.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.F42dD7laZylUvBl1",
@@ -151,7 +151,7 @@
   {
    "_id": "3mTC0YnItPRFcqxP",
    "type": "document",
-   "name": "Tonguespitter",
+   "name": "Cospe-Língua",
    "img": "modules/eem-patreon/assets/icones/arco.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.1gKcNqSKWxExDMIM",
@@ -167,7 +167,7 @@
   {
    "_id": "qhbaFOFlmjEbFGz7",
    "type": "document",
-   "name": "Boomerang of Incapacitating",
+   "name": "Bumerangue da Incapacitação",
    "img": "modules/eem-patreon/assets/icones/estilingue.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.u0eDGdSWHhfP8JBp",
@@ -183,7 +183,7 @@
   {
    "_id": "wZGrAEzPUTader2y",
    "type": "document",
-   "name": "Tamer's Arrow",
+   "name": "Flecha do Domador",
    "img": "modules/eem-patreon/assets/icones/arco.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.3zhpEelWVT5YjTNa",

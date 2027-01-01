@@ -1,0 +1,45 @@
+{
+ "_id": "F9Utei5qUwxeQD8A",
+ "name": "Armadilha de Rede",
+ "type": "perk",
+ "img": "modules/eem-patreon/assets/icones/armadilha.svg",
+ "folder": "LIZMiAAXVwJixHeq",
+ "system": {
+  "description": "<p>Náiades aprendem a manejar redes desde jovens. Uma vez por Combate, num Acerto 9+, um alvo Grande ou menor fica Enredado.</p>",
+  "collapsed": true,
+  "source": "Cultural"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio_povo",
+   "povo": "nyad",
+   "nome_pt": null,
+   "nome_en": "Net Trap",
+   "auto": {
+    "uso": "combate",
+    "ataque": true,
+    "condicao_alvo": {
+     "9": "entangled",
+     "12": "entangled"
+    }
+   }
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!F9Utei5qUwxeQD8A"
+}

@@ -1,0 +1,53 @@
+{
+ "_id": "bUNr0QMXiEhudGdQ",
+ "name": "Amaldiçoar os Deuses",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/maldicao.svg",
+ "folder": "a0q1204DmOoOTlQi",
+ "system": {
+  "description": "<p>Deuses esquecidos podem ser bem temperamentais. @SkillCheck[intimidate]{Teste de Intimidação}: Uma vez por sessão, o Forasteiro pode repreender os deuses por não o ajudarem. Para adoçar esse pedido rabugento, ele pode oferecer uma promessa desesperada, um bem precioso, um item raro etc. e ganhar Vantagem no @SkillCheck[intimidate]{Teste de Intimidação}. Cada uso seguinte de Amaldiçoar os Deuses na mesma sessão dá –2 no Teste. Em 1–2, ou se o Forasteiro não cumprir a promessa, ele sofre uma MALDIÇÃO aleatória. Em 6–8, escolha 1 opção; em 9–11, escolha até 2; em 12+, escolha até 3:</p><ul><li>Ganhe +10 de Coragem Temporária.</li><li>De agora até o fim do encontro ou Conflito, o grupo ganha 2 Pontos de Missão compartilhados.</li><li>Assuma a Condição ou MALDIÇÃO de outra pessoa.</li><li>Remova uma Condição de si mesmo.</li></ul><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> O grupo encara a morte certa nas mãos de um lich, e fugir não é uma opção.</p><p><strong>Solução do PJ.</strong> “Maldito seja, Poderoso Mordan! Guie minha mão para derrubar este vilão e eu lhe entregarei minhas meias Mágicas na próxima lua nova! Aquelas vermelhas e felpudas que ganhei de um gnomo moribundo. Você sabe quais são!”</p></blockquote>",
+  "collapsed": true,
+  "level": 9,
+  "source": "Forasteiro",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "outlander",
+   "nivel": 9,
+   "nome_pt": null,
+   "nome_en": "Curse the Gods",
+   "auto": {
+    "uso": "sessao",
+    "teste": "intimidate",
+    "tabela": "maldicoes",
+    "coragem_temporaria": 10,
+    "resultados": {
+     "1": "Os deuses se ofendem: o Forasteiro sofre uma MALDIÇÃO aleatória.",
+     "3": "Nada acontece.",
+     "6": "Escolha 1 opção.",
+     "9": "Escolha até 2 opções.",
+     "12": "Escolha até 3 opções."
+    }
+   }
+  }
+ },
+ "sort": 190,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!bUNr0QMXiEhudGdQ"
+}

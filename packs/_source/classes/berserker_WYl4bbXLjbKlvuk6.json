@@ -1,0 +1,76 @@
+{
+ "_id": "WYl4bbXLjbKlvuk6",
+ "name": "Berserker",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/machado.svg",
+ "folder": "a0q1204DmOoOTlQi",
+ "system": {
+  "description": "<p>Os Acertos Críticos do Forasteiro são triplicados em vez de dobrados. Contra Adversários com modificador de Defesa negativo, o Forasteiro pode escolher sofrer uma penalidade na Defesa para aumentar seu Ataque no mesmo valor (uma penalidade de +2 na Defesa daria +2 de Ataque, e assim por diante) pelo resto do Combate.</p>",
+  "collapsed": true,
+  "level": 9,
+  "source": "Forasteiro",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "outlander",
+   "nivel": 9,
+   "nome_pt": null,
+   "nome_en": "Beserker",
+   "auto": {
+    "efeito_proprio": [
+     {
+      "rotulo": "+1 Ataque, +1 Defesa (penalidade)",
+      "changes": [
+       {
+        "key": "system.attack",
+        "type": "add",
+        "value": 1
+       },
+       {
+        "key": "system.defense",
+        "type": "add",
+        "value": 1
+       }
+      ],
+      "duracao": "combate"
+     },
+     {
+      "rotulo": "+2 Ataque, +2 Defesa (penalidade)",
+      "changes": [
+       {
+        "key": "system.attack",
+        "type": "add",
+        "value": 2
+       },
+       {
+        "key": "system.defense",
+        "type": "add",
+        "value": 2
+       }
+      ],
+      "duracao": "combate"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 191,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!WYl4bbXLjbKlvuk6"
+}

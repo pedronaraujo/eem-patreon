@@ -1,0 +1,48 @@
+{
+ "_id": "3TbgWTfSHrNg7YiT",
+ "name": "Pega!",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/mandibula.svg",
+ "folder": "a0q1204DmOoOTlQi",
+ "system": {
+  "description": "<p>O Amigo Fera do Forasteiro ganha um ataque livre adicional durante o Combate. @SkillCheck[wilderness]{Teste de Sobrevivência}: Uma vez por sessão, em um 9+, o Amigo Fera do Forasteiro pode investir contra um PNJ ou Adversário e deixá-lo ENREDADO, mantendo-o distraído.</p>",
+  "collapsed": true,
+  "level": 7,
+  "source": "Forasteiro",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "outlander",
+   "nivel": 7,
+   "nome_pt": null,
+   "nome_en": "Sic 'Em!",
+   "auto": {
+    "uso": "sessao",
+    "teste": "wilderness",
+    "alvo_min": 9,
+    "condicao_alvo": {
+     "9": "entangled"
+    }
+   }
+  }
+ },
+ "sort": 171,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!3TbgWTfSHrNg7YiT"
+}

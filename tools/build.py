@@ -87,6 +87,9 @@ def pt_basico(o):
 
 
 TERRA_PT = {}
+# Nomes originais em inglês do que foi traduzido na v1.1.0. Mantêm estáveis os IDs que nascem do nome
+# (adversários, pastas e tabelas dos diários), a escolha dos ícones e o reconhecimento das fichas antigas.
+NOMES_EN = json.loads((DADOS / 'nomes-en.json').read_text(encoding='utf-8'))
 
 
 def load(p):
@@ -263,9 +266,13 @@ def make_item(pack, key, typ, name, desc, system, folder, flags, auto, img=None,
             defs = defs if isinstance(defs, list) else [defs]
             effects.append(effect(iid, f'{name}: Deficiência', [
                 {'key': 'system.deficiencies', 'type': 'add', 'value': p} for p in defs], key='def'))
+    traduzido_de = NOMES_EN['itens'].get(iid)
+    en = flags.get('nome_en') or traduzido_de
+    if en and en != name:
+        flags = {**flags, 'nome_en': en}
     fl = {MOD: {**flags, **({'auto': auto} if auto else {})}}
     if not img:
-        m, _ = motivo_icone([name, flags.get('nome_en'), flags.get('nome_pt')], desc)
+        m, _ = motivo_icone([traduzido_de] if traduzido_de else [name, flags.get('nome_en'), flags.get('nome_pt')], desc)
         img = f'modules/{MOD}/assets/icones/{m}.svg' if m else None
     doc = {
         '_id': iid, 'name': name, 'type': typ, 'img': img or IMG[typ], 'folder': folder,
@@ -328,6 +335,11 @@ def auto_de(d):
     return a or None
 
 
+def icone_de(d):
+    """Ícone escolhido à mão no yaml (campo `icone`); sem ele, sai do nome."""
+    return f'modules/{MOD}/assets/icones/{d["icone"]}.svg' if d.get('icone') else None
+
+
 def build_classes(P_cls, P_tab, P_jr, criacao):
     files = sorted(glob.glob(str(DADOS / 'classes' / '*.yaml')), key=lambda f: (not pathlib.Path(f).stem.startswith('basico'), f))
     fbase = P_cls.add(folder('classes', 'basico', 'Livro Básico', 'Item', sort=1))
@@ -338,12 +350,13 @@ def build_classes(P_cls, P_tab, P_jr, criacao):
     for ci, f in enumerate(files):
         c = load(f)
         cid = c['id']
+        c.setdefault('nome_en', NOMES_EN['classes'].get(cid))
         core = c.get('fonte') == 'Livro Básico'
         fold = P_cls.add(folder('classes', cid, c['nome'], 'Item', parent=fbase['_id'] if core else fpat['_id'], sort=ci))
         art = (f'systems/{SYS}/assets/art/{CORE_CLASS_ART[cid]}' if core else f'modules/{MOD}/assets/art/classe-{cid}.webp')
         entry = {'id': cid, 'nome': c['nome'], 'nome_en': c.get('nome_en'), 'nome_pt': c.get('nome_pt', c['nome']), 'fonte': c.get('fonte'),
                  'arte': art, 'descricao': c.get('descricao', ''), 'jogue': c.get('jogue', ''),
-                 'coragem': c['coragem'], 'pavor': c['pavor'], 'beneficios': [], 'habilidades': {}, 'tabelas': {},
+                 'coragem': c.get('coragem'), 'pavor': c.get('pavor'), 'beneficios': [], 'habilidades': {}, 'tabelas': {},
                  'classe_e_povo': c.get('classe_e_povo') or ('gnomes' if cid == 'gnome' else None)}
         jr_pages = []
         # benefícios
@@ -363,8 +376,10 @@ def build_classes(P_cls, P_tab, P_jr, criacao):
             for b in g.get('itens', []):
                 a = auto_de(b)
                 desc = (f'<p><em>{html.escape(g["grupo"])}</em></p>' if g['grupo'] else '') + item_html(b)
+                if b.get('nome_en') and not core:
+                    NOMES_EN['itens'][gid('classes', f'{cid}/perk/{b["id"]}')] = b['nome_en']
                 it = make_item('classes', f'{cid}/perk/{b["id"]}', 'perk', b['nome'], desc, {'source': c['nome']},
-                               fold['_id'], {'tipo': 'beneficio', 'classe': cid, 'grupo': g['grupo']}, a, sort=s)
+                               fold['_id'], {'tipo': 'beneficio', 'classe': cid, 'grupo': g['grupo']}, a, img=icone_de(b), sort=s)
                 P_cls.add(it)
                 s += 1
                 grp['itens'].append({'id': b['id'], 'nome': b['nome'], 'texto': b.get('texto', ''),
@@ -375,16 +390,18 @@ def build_classes(P_cls, P_tab, P_jr, criacao):
             entry['habilidades'][lv] = []
             for h in c['habilidades'][lv] if lv in c['habilidades'] else c['habilidades'][str(lv)]:
                 a = auto_de(h)
+                if h.get('nome_en') and not core:
+                    NOMES_EN['itens'][gid('classes', f'{cid}/ab/{h["id"]}')] = h['nome_en']
                 it = make_item('classes', f'{cid}/ab/{h["id"]}', 'ability', h['nome'], item_html(h),
                                {'level': lv, 'source': c['nome'], 'class': ''}, fold['_id'],
-                               {'tipo': 'habilidade', 'classe': cid, 'nivel': lv, 'nome_pt': h.get('nome_pt')}, a,
+                               {'tipo': 'habilidade', 'classe': cid, 'nivel': lv, 'nome_pt': h.get('nome_pt')}, a, img=icone_de(h),
                                sort=100 + lv * 10 + len(entry['habilidades'][lv]))
                 P_cls.add(it)
-                entry['habilidades'][lv].append({'id': h['id'], 'nome': h['nome'], 'nome_pt': h.get('nome_pt'),
+                entry['habilidades'][lv].append({'id': h['id'], 'nome': h['nome'], 'nome_pt': h.get('nome_pt'), 'nome_en': it['flags'][MOD].get('nome_en'),
                                                  'texto': h.get('texto', ''), 'uuid': uuid('classes', 'Item', it['_id']), **({'criacao': criacao_de(h)} if criacao_de(h) else {})})
         # tabelas de história
         hist = c.get('historia') or {}
-        tf = P_tab.add(folder('tabelas', f'hist/{cid}', c['nome'], 'RollTable', parent=tbase['_id'], sort=ci))
+        tf = hist and P_tab.add(folder('tabelas', f'hist/{cid}', c['nome'], 'RollTable', parent=tbase['_id'], sort=ci))
         for k, rot in (('biografia', 'Biografia'), ('ideais', 'Ideais'), ('defeitos', 'Defeitos'),
                        ('missoes', 'Missão Pessoal'), ('relacionamentos', 'Relacionamentos')):
             if hist.get(k):
@@ -400,15 +417,19 @@ def build_classes(P_cls, P_tab, P_jr, criacao):
                           formula=tb.get('formula'), sort=ti)
             P_tab.add(t)
             entry['tabelas'][tb['id']] = uuid('tabelas', 'RollTable', t['_id'])
-        # povo embutido (Unicorn)
+        # povo embutido (Unicórnio)
         if c.get('povo'):
             entry['povo'] = c['povo']
         # diário
         jid = gid('diarios', f'classe/{cid}')
         pages = []
         intro = f'<img src="{art}" style="float:right;max-width:40%;border:none">' + para(c.get('descricao')) + para(c.get('jogue'))
-        intro += (f'<p><strong>Coragem:</strong> {c["coragem"]["base"]}+Tino &nbsp; <strong>Pavor:</strong> 1{c["pavor"]}</p>'
-                  f'<p><em>Fonte: {html.escape(c.get("fonte") or "")}</em></p>')
+        if c.get('dupla'):
+            intro += ('<p><strong>Classe Dupla.</strong> Combine com outra Classe, a principal: o PJ usa a Coragem, o Pavor e um '
+                      'conjunto de Benefícios dela. Em cada Nível, a Habilidade daqui substitui uma das duas Habilidades da Classe principal.</p>')
+        else:
+            intro += f'<p><strong>Coragem:</strong> {c["coragem"]["base"]}+Tino &nbsp; <strong>Pavor:</strong> 1{c["pavor"]}</p>'
+        intro += (f'<p><em>Fonte: {html.escape(c.get("fonte") or "")}</em></p>')
         pages.append(jpage(jid, 'visao', 'Visão geral', intro, 0))
         bh = ''
         for g in entry['beneficios']:
@@ -429,13 +450,14 @@ def build_classes(P_cls, P_tab, P_jr, criacao):
                 sh += f'<h2>{rot}</h2><p>@DisplayTable[{entry["tabelas"][k]}]</p>'
         if hist.get('aliado'):
             sh += f'<p><strong>Aliado:</strong> {enrich(hist["aliado"])}</p><p><strong>Rival:</strong> {enrich(hist.get("rival"))}</p>'
-        pages.append(jpage(jid, 'historia', 'História', sh, 4))
+        if sh:
+            pages.append(jpage(jid, 'historia', 'História', sh, 4))
         extra_t = [k for k in entry['tabelas'] if k not in ('biografia', 'ideais', 'defeitos', 'missoes', 'relacionamentos')]
         if extra_t:
             pages.append(jpage(jid, 'tabelas', 'Tabelas', ''.join(f'<p>@DisplayTable[{entry["tabelas"][k]}]</p>' for k in extra_t), 5))
         P_jr.add(journal(jid, c['nome'], pages, jfold['_id'], ci))
         entry['diario'] = uuid('diarios', 'JournalEntry', jid)
-        criacao['classes'].append(entry)
+        criacao['classes_duplas' if c.get('dupla') else 'classes'].append(entry)
 
 
 def rolltable(pack, key, name, rows, fold, formula=None, desc='', sort=0):
@@ -495,12 +517,12 @@ def build_povos(P_pov, P_jr, criacao):
             e = criacao['povos'][-1]
             pages.append(jpage(jid, p['id'], p['nome'], povo_html(e), pi))
         P_jr.add(journal(jid, f'Povos ({gn})', pages, jfold['_id'], gi))
-    # Unicorn (classe e povo)
+    # Unicórnio (classe e povo)
     for c in criacao['classes']:
         if c.get('povo'):
             p = dict(c['povo'])
             p.setdefault('id', c['classe_e_povo'])
-            p.setdefault('nome', 'Unicorns')
+            p.setdefault('nome', 'Unicórnios')
             fpar = gid('povos', 'folder', 'patreon')
             e = povo_entry(P_pov, p, fpar, 99, 'patreon')
             if not (ROOT / 'assets' / 'art' / f'povo-{e["id"]}.webp').exists():
@@ -513,6 +535,8 @@ def build_povos(P_pov, P_jr, criacao):
 
 def povo_entry(P_pov, p, parent, sort, grupo):
     pid = p['id']
+    if grupo != 'basico':
+        p.setdefault('nome_en', NOMES_EN['povos'].get(pid))
     fold = P_pov.add(folder('povos', pid, p['nome'], 'Item', parent=parent, sort=sort))
     if grupo == 'basico':
         art = f'systems/{SYS}/assets/art/folk/{CORE_FOLK_ART.get(pid, "human")}.webp'
@@ -583,7 +607,7 @@ def build_terras(P_jr, criacao):
         t.setdefault('nome_pt', t['nome'])
         t['fonte'] = 'Patreon'
     todas = terras + nov
-    # Thalatos vem do povo Unicorn
+    # Thalatos vem do povo Unicórnio
     for c in criacao['povos']:
         if c.get('so_classe') == 'unicorn':
             todas.append({'id': 'thalatos', 'nome': 'Thalatos', 'nome_pt': 'Thalatos', 'descricao': c.get('texto_terra') or '',
@@ -597,7 +621,7 @@ def build_terras(P_jr, criacao):
         d = t.get('descricao') or ''
         h = d if d.lstrip().startswith('<') else para(d)
         if t.get('sem_equipamento'):
-            h += '<p>Unicorns não começam com equipamento. Em vez disso, ganham 4 XP para aumentar Perícias (gastos antes de jogar).</p>'
+            h += '<p>Unicórnios não começam com equipamento. Em vez disso, ganham 4 XP para aumentar Perícias (gastos antes de jogar).</p>'
         h += f'<p><strong>Proficiências:</strong> {", ".join(t.get("proficiencias", []))}</p>'
         if t.get('equipamento'):
             h += '<h3>Equipamento</h3><ul>' + ''.join(
@@ -820,9 +844,10 @@ def build_adversarios(P_adv, criacao):
     criacao['adversarios'] = []
     for n, f in enumerate(sorted(glob.glob(str(DADOS / 'adversarios' / '*.yaml')))):
         dados = load(f)
-        fold = P_adv.add(folder('adversarios', dados['pasta'], dados['pasta'], 'Actor', sort=n))
+        fold = P_adv.add(folder('adversarios', NOMES_EN['pastas'].get(dados['pasta'], dados['pasta']), dados['pasta'], 'Actor', sort=n))
         for i, a in enumerate(dados['adversarios']):
-            aid = gid('adversarios', a['nome'])
+            nome_en = a.get('nome_en') or NOMES_EN['adversarios'].get(a['nome'])
+            aid = gid('adversarios', nome_en or a['nome'])
             cls_src = a.get('classes') or []
             cls = ''
             if cls_src:
@@ -880,7 +905,7 @@ def build_adversarios(P_adv, criacao):
                     'ring': {'enabled': False}, 'bar1': {'attribute': 'courage'}, 'displayBars': 20, 'lockRotation': True,
                 },
                 'items': [], 'effects': [], 'sort': i, 'ownership': {'default': 0},
-                'flags': {MOD: {'fonte': dados['fonte'], 'nivel': nivel, 'classes': cls_src,
+                'flags': {MOD: {'fonte': dados['fonte'], **({'nome_en': nome_en} if nome_en else {}), 'nivel': nivel, 'classes': cls_src,
                                 'auto': [{k: v for k, v in hab.items() if k in ('nome', 'teste', 'condicoes', 'rolagem')}
                                          for hab in a.get('habilidades') or [] if any(k in hab for k in ('teste', 'condicoes', 'rolagem'))]}},
                 '_stats': STATS, '_key': f'!actors!{aid}',
@@ -906,13 +931,14 @@ def build_diarios_md(P_jr, P_tab, criacao):
 
         def tabela(nome, formula, rows, _b=base.name, _f=tfold['_id']):
             cont[0] += 1
-            key = f'md/{_b}/{nome}'
+            chave = NOMES_EN['tabelas'].get(f'{_b}/{nome}', nome)  # a chave interna não muda com a tradução
+            key = f'md/{_b}/{chave}'
             linhas = [{'faixa': [lo, hi], 'texto': t} for lo, hi, t in rows]
             tb = rolltable('tabelas', key, nome, linhas, _f, formula=formula, sort=cont[0])
             for r, (_, _, t) in zip(tb['results'], rows):
                 r['description'] = inline(t)
             P_tab.add(tb)
-            criacao['tabelas'][f'{_b}/{nome}'] = uuid('tabelas', 'RollTable', tb['_id'])
+            criacao['tabelas'][f'{_b}/{chave}'] = uuid('tabelas', 'RollTable', tb['_id'])
             return uuid('tabelas', 'RollTable', tb['_id'])
         r = Md(tabela)
         pages = []
@@ -926,19 +952,19 @@ def build_diarios_md(P_jr, P_tab, criacao):
         criacao['diarios'].append({'nome': meta['nome'], 'uuid': uuid('diarios', 'JournalEntry', jid)})
     criacao['ferramentas'] = [
         {'acao': 'gerarCovil', 'nome': 'Gerar Covil', 'icone': 'fa-dungeon'},
-        {'acao': 'pungeonSala', 'nome': 'Pungeon: Nova Sala', 'icone': 'fa-door-open'},
-        {'acao': 'pungeonChave', 'nome': 'Pungeon: Chaves', 'icone': 'fa-key'},
+        {'acao': 'pungeonSala', 'nome': 'Trocadilmorra: Nova Sala', 'icone': 'fa-door-open'},
+        {'acao': 'pungeonChave', 'nome': 'Trocadilmorra: Chaves', 'icone': 'fa-key'},
         {'acao': 'itensMagicos', 'nome': 'Sortear Item Mágico', 'icone': 'fa-gem'},
     ] + [{'acao': 'abrirDiario', 'nome': d['nome'], 'icone': 'fa-book-open', 'uuid': d['uuid']}
-         for d in criacao['diarios'] if d['nome'] in ('Pungeon Quest', 'Gerador de Covis')]
+         for d in criacao['diarios'] if d['nome'] in ('A Busca da Trocadilmorra', 'Gerador de Covis')]
 
 
 CENAS = [
-    ('underlands', 'Underlands: mapa hexagonal', 'underlands.webp', 3000, 2588),
-    ('underlands-sem-fungal', 'Underlands: mapa hexagonal (versão sem a Fungal Jungle)', 'underlands-sem-fungal.webp', 3000, 2588),
-    ('peregrine-shipwreck', 'The Peregrine Shipwreck', 'peregrine-shipwreck.webp', 3300, 2550),
-    ('raldars-reliquary', "Raldar's Reliquary", 'raldars-reliquary.webp', 2550, 3300),
-    ('undertower-fallen-fang', 'Undertower of the Fallen Fang', 'undertower-fallen-fang.webp', 2550, 3300),
+    ('underlands', 'Subterras: mapa hexagonal', 'underlands.webp', 3000, 2588),
+    ('underlands-sem-fungal', 'Subterras: mapa hexagonal (versão sem a Selva Fungal)', 'underlands-sem-fungal.webp', 3000, 2588),
+    ('peregrine-shipwreck', 'O Naufrágio do Peregrino', 'peregrine-shipwreck.webp', 3300, 2550),
+    ('raldars-reliquary', 'Relicário de Raldar', 'raldars-reliquary.webp', 2550, 3300),
+    ('undertower-fallen-fang', 'Subtorre da Presa Caída', 'undertower-fallen-fang.webp', 2550, 3300),
 ]
 
 
@@ -1043,12 +1069,12 @@ def build_itens_magicos(P_im, P_tab, criacao):
         meta = (f'<p class="eem-im-meta"><strong>Item Mágico</strong> · {tipo_txt}'
                 + (' · <strong>Amaldiçoado</strong>' if o['amaldicoado'] else '') + '</p>')
         desc = meta + cond_links(para(prop)) + f'<blockquote class="eem-im-historia"><p><em>{html.escape(o["historia"])}</em></p></blockquote>'
-        mi, src = motivo_icone([o['nome']], '')
+        mi, src = motivo_icone([o['nome_en']], '')
         if src != 'nome' or (GRUPO_ARMA.get(k) and mi not in ICONES_EQUIP):
             mi = ic
         img = f'modules/{MOD}/assets/icones/{mi}.svg'
         auto = inferir(prop, novo=False) or None
-        flags = {'nome_en': o['nome'], 'magico': True, 'im': {'n': o['n'], 'tipo': k, 'dx': o['dx'], 'amaldicoado': o['amaldicoado']}}
+        flags = {'nome_en': o['nome_en'], 'magico': True, 'im': {'n': o['n'], 'tipo': k, 'dx': o['dx'], 'amaldicoado': o['amaldicoado']}}
         doc = P_im.add(make_item('itens-magicos', f'im/{o["n"]}', 'gear', o['nome'], desc,
                                  {'slots': esp, 'usage': usage, 'traitType': trait, 'worn': False, 'cost': ''},
                                  pastas[k]['_id'], flags, auto, img=img, sort=o['n']))
@@ -1101,7 +1127,7 @@ def dev_bundle(packs):
 
 
 def main():
-    criacao = {'classes': [], 'povos': [], 'terras': [], 'profissoes': [], 'tabelas': {}}
+    criacao = {'classes': [], 'classes_duplas': [], 'povos': [], 'terras': [], 'profissoes': [], 'tabelas': {}}
     P = {n: Pack(n) for n in ('classes', 'povos', 'profissoes', 'tabelas', 'diarios', 'macros', 'adversarios', 'cenas', 'itens-magicos')}
     load(DADOS / 'terras-natais-basico.yaml')  # preenche TERRA_PT antes dos povos
     build_macros(P['macros'])
@@ -1120,7 +1146,7 @@ def main():
     (ROOT / 'data').mkdir(exist_ok=True)
     dev_bundle(P)
     (ROOT / 'data' / 'criacao.json').write_text(json.dumps(criacao, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
-    print('criacao.json', len(criacao['classes']), 'classes', len(criacao['povos']), 'povos',
+    print('criacao.json', len(criacao['classes']), 'classes +', len(criacao['classes_duplas']), 'dupla(s)', len(criacao['povos']), 'povos',
           len(criacao['terras']), 'terras', len(criacao['profissoes']), 'profissões')
 
 

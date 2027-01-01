@@ -5,9 +5,9 @@
  "img": "modules/eem-patreon/assets/icones/sol.svg",
  "folder": "chtIeKLAsfI5UOGu",
  "system": {
-  "description": "<p><em>Escolha uma Cor de Crina</em></p><p>O Unicorn pode gastar 5 de Coragem para fazer uma Ação ou Movimento adicional numa rodada de Conflito (uma vez por rodada).</p>",
+  "description": "<p><em>Escolha uma Cor de Crina</em></p><p>O Unicórnio pode gastar 5 de Coragem para fazer uma Ação ou Movimento adicional numa rodada de Conflito (uma vez por rodada).</p>",
   "collapsed": true,
-  "source": "Unicorn"
+  "source": "Unicórnio"
  },
  "effects": [],
  "flags": {

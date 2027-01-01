@@ -1,0 +1,43 @@
+{
+ "_id": "2dpnZkzwPfs9d4FD",
+ "name": "Coleção de Pergaminhos",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/pergaminho.svg",
+ "folder": "PnvTccfVhJX5q26w",
+ "system": {
+  "description": "<p>Role um pergaminho de Feitiço aleatório no início de cada sessão. Se não for usado durante a sessão, ele se perde.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Mágico (Profissão 3)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "magician",
+   "grau": 3,
+   "nome_en": "Scroll Collection",
+   "auto": {
+    "uso": "inicio_sessao",
+    "tabela": "feiticos"
+   }
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!2dpnZkzwPfs9d4FD"
+}

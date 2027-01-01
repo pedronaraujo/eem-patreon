@@ -1,0 +1,43 @@
+{
+ "_id": "wXnyj03HkwnlLtCr",
+ "name": "Terreno Elevado",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/tatica.svg",
+ "folder": "GEmrg75f6NLaBjkE",
+ "system": {
+  "description": "<p>@SkillCheck[search]{Teste de Busca}: Uma vez por sessão, suba num ponto de observação e invente um local conveniente ao longe. Durante o Combate, sempre que o Montanhista atacar de um ponto elevado, cause +2 de Pavor.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Montanhista (Profissão 3)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "mountaineer",
+   "grau": 3,
+   "nome_en": "High Ground",
+   "auto": {
+    "uso": "sessao",
+    "teste": "search"
+   }
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!wXnyj03HkwnlLtCr"
+}

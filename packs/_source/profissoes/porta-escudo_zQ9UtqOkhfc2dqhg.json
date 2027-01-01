@@ -1,0 +1,47 @@
+{
+ "_id": "zQ9UtqOkhfc2dqhg",
+ "name": "Porta-Escudo",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/escudo.svg",
+ "folder": "ziXkQYLcjS1nqEha",
+ "system": {
+  "description": "<p>O Escudeiro pode usar o escudo para Bloquear Pavor contra aliados em Curta distância (regras normais de escudo). Uma vez por Combate, dê um golpe de escudo num alvo; num 9+, ele fica Atordoado.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Escudeiro (Profissão 2)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "squire",
+   "grau": 2,
+   "nome_en": "Shield Bearer",
+   "auto": {
+    "uso": "combate",
+    "ataque": true,
+    "condicao_alvo": {
+     "9": "stunned",
+     "12": "stunned"
+    }
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!zQ9UtqOkhfc2dqhg"
+}

@@ -1,0 +1,45 @@
+{
+ "_id": "i3fHsdF9ACSpO7sN",
+ "name": "Espadas e Feitiçaria",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/escudo_espada.svg",
+ "folder": "rPb0LcFVEDX50kGs",
+ "system": {
+  "description": "<p>Aumente o dado de Pavor em um passo. Role um pergaminho de Feitiço aleatório no início de cada sessão. Se não for usado durante a sessão, ele se perde.</p>",
+  "collapsed": true,
+  "level": 10,
+  "source": "Estudante da Academia de Masmorreiros",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "dungeoneer-academy-student",
+   "nivel": 10,
+   "nome_pt": null,
+   "nome_en": "Swords and Sorcery",
+   "auto": {
+    "passo_pavor": true,
+    "uso": "inicio_sessao",
+    "tabela": "feiticos"
+   }
+  }
+ },
+ "sort": 200,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!i3fHsdF9ACSpO7sN"
+}

@@ -1,10 +1,11 @@
-// Geradores do Mestre: covil aleatório (Random Lair Generator) e a mecânica de Chaves da Pungeon Quest.
+// Geradores do Mestre: covil aleatório e a mecânica de Chaves de A Busca da Trocadilmorra (Pungeon Quest).
 import { ID, estado, cartaoChat, icone } from './util.mjs'
 
 const { DialogV2 } = foundry.applications.api
 const { TextEditor } = foundry.applications.ux
 
 const COVIL = 'gerador-de-covis/Covil: '
+// chaves internas: não mudam com a tradução dos nomes
 const PUNG = 'pungeon-quest/Pungeon: '
 
 async function rolar(chave) {
@@ -19,6 +20,14 @@ async function rolar(chave) {
 const umaDe = (txt) => {
   const op = txt.split(/\s+\/\s+/)
   return op[Math.floor(Math.random() * op.length)]
+}
+
+/** "O Charco das Sombras", "As Ruínas Uivantes": lugar e qualidade, com o adjetivo no plural quando preciso. */
+async function nomeDoCovil() {
+  const lugar = umaDe((await rolar(COVIL + 'Sufixo do Nome')).texto)
+  let q = umaDe((await rolar(COVIL + 'Prefixo do Nome')).texto)
+  if (/^[AO]s /.test(lugar) && !/^(d[aeo]s?|em) /.test(q)) q = q.replace(/ível$/, 'íveis').replace(/al$/, 'ais').replace(/e$/, 'es')
+  return `${lugar} ${q}`
 }
 
 async function cartao(titulo, img, corpo, sub = 'Só o Mestre vê') {
@@ -41,7 +50,7 @@ export async function gerarCovil({ salas } = {}) {
     if (!salas) return
   }
   try {
-    const nome = `The ${umaDe((await rolar(COVIL + 'Prefixo do Nome')).texto)} ${umaDe((await rolar(COVIL + 'Sufixo do Nome')).texto)}`
+    const nome = await nomeDoCovil()
     const motivo = await rolar(COVIL + 'Motivo para Ir')
     const lista = []
     for (let i = 1; i <= salas; i++) {
@@ -56,7 +65,7 @@ export async function gerarCovil({ salas } = {}) {
     }
     const b = []
     for (const k of ['Início do Nome', 'Fim do Nome', 'Início da Alcunha', 'Fim da Alcunha', 'Criatura']) b.push(await rolar(`${COVIL}Chefe, ${k}`))
-    const chefe = `${b[0].texto}${b[1].texto} the ${b[2].texto}${b[3].texto.toLowerCase()}`
+    const chefe = `${b[0].texto}${b[1].texto} ${b[3].texto} ${b[2].texto}`
     await cartao(nome, 'porta_masmorra', `<p><strong>Motivo:</strong> ${motivo.html}</p>`
       + '<p><strong>Aspectos do Local:</strong> role 4 conforme o terreno (Livro Básico).</p>'
       + `<ol>${lista.join('')}</ol>`
@@ -67,7 +76,7 @@ export async function gerarCovil({ salas } = {}) {
   }
 }
 
-// ------------------------------------------------------------------ Pungeon
+// -------------------------------------------------------------- Trocadilmorra
 const chaves = () => game.settings.get(ID, 'pungeonChaves')
 const meta = () => game.settings.get(ID, 'pungeonMeta')
 const usados = () => game.settings.get(ID, 'pungeonUsados') ?? []
@@ -80,12 +89,12 @@ async function mudarChaves(delta) {
 
 function estadoChaves(n = chaves()) {
   const m = meta()
-  return `<p><i class="fas fa-key"></i> <strong>Chaves: ${n}</strong> (o Punderlord custa ${m}).${n >= m ? ' O grupo já pode enfrentar o Punderlord!' : ''}</p>`
+  return `<p><i class="fas fa-key"></i> <strong>Chaves: ${n}</strong> (o Lorde Trocadilho custa ${m}).${n >= m ? ' O grupo já pode enfrentar o Lorde Trocadilho!' : ''}</p>`
 }
 
-/** Nova sala da Pungeon: rola o d12, ajusta as Chaves e, se houver Encontro, sorteia Criatura ou Enigma sem repetir. */
+/** Nova sala da Trocadilmorra: rola o d12, ajusta as Chaves e, se houver Encontro, sorteia Criatura ou Enigma sem repetir. */
 export async function pungeonSala() {
-  if (!game.user.isGM) return ui.notifications.warn('Só o Mestre rola as salas da Pungeon.')
+  if (!game.user.isGM) return ui.notifications.warn('Só o Mestre rola as salas da Trocadilmorra.')
   try {
     const sala = await rolar(PUNG + 'Nova Sala')
     const t = sala.total
@@ -102,39 +111,39 @@ export async function pungeonSala() {
         if (!vistos.includes(`${tabela}:${enc.total}`)) break
       }
       await game.settings.set(ID, 'pungeonUsados', [...vistos, `${tabela}:${enc.total}`])
-      corpo += `<p><strong>${tabela === 'Criaturas' ? 'Criatura' : 'Enigma'} ${enc.total}:</strong> ${enc.html}</p><p class="eem-sub">Detalhes na página ${tabela} do diário Pungeon Quest.</p>`
+      corpo += `<p><strong>${tabela === 'Criaturas' ? 'Criatura' : 'Enigma'} ${enc.total}:</strong> ${enc.html}</p><p class="eem-sub">Detalhes na página ${tabela} do diário A Busca da Trocadilmorra.</p>`
     }
-    await cartao('Pungeon: Nova Sala', 'portal', corpo + estadoChaves(n))
+    await cartao('Trocadilmorra: Nova Sala', 'portal', corpo + estadoChaves(n))
   } catch (err) {
     ui.notifications.error(err.message)
   }
 }
 
-/** Gastar Chaves: PNJ prisioneiro, item mágico, avançar quando o jogo trava ou abrir o santuário do Punderlord. */
+/** Gastar Chaves: PNJ prisioneiro, item mágico, avançar quando o jogo trava ou abrir o santuário do Lorde Trocadilho. */
 export async function pungeonChave() {
-  if (!game.user.isGM) return ui.notifications.warn('Só o Mestre controla as Chaves da Pungeon.')
+  if (!game.user.isGM) return ui.notifications.warn('Só o Mestre controla as Chaves da Trocadilmorra.')
   const n = chaves()
   const escolha = await DialogV2.wait({
     classes: ['eem-livro'],
-    window: { title: `Chaves da Pungeon: ${n}`, icon: 'fas fa-key' },
+    window: { title: `Chaves da Trocadilmorra: ${n}`, icon: 'fas fa-key' },
     position: { width: 560 },
     content: `<p>O grupo tem <strong>${n}</strong> Chaves. O que elas abrem?</p>`,
     buttons: [
       { action: 'pnj', label: 'PNJ (1)', icon: 'fas fa-user' },
       { action: 'item', label: 'Item Mágico (1)', icon: 'fas fa-gem' },
       { action: 'avancar', label: 'Avançar (1)', icon: 'fas fa-forward' },
-      { action: 'punderlord', label: `Punderlord (${meta()})`, icon: 'fas fa-crown' },
+      { action: 'punderlord', label: `Lorde Trocadilho (${meta()})`, icon: 'fas fa-crown' },
       { action: 'mais', label: '+1', icon: 'fas fa-plus' },
       { action: 'zerar', label: 'Recomeçar', icon: 'fas fa-rotate' },
     ],
     rejectClose: false,
   })
   if (!escolha) return
-  if (escolha === 'mais') return cartao('Pungeon', 'chave', '<p>+1 Chave.</p>' + estadoChaves(await mudarChaves(1)))
+  if (escolha === 'mais') return cartao('Trocadilmorra', 'chave', '<p>+1 Chave.</p>' + estadoChaves(await mudarChaves(1)))
   if (escolha === 'zerar') {
     await game.settings.set(ID, 'pungeonChaves', 0)
     await game.settings.set(ID, 'pungeonUsados', [])
-    return cartao('Pungeon', 'portal', '<p>Chaves zeradas e encontros liberados para uma nova Pungeon.</p>')
+    return cartao('Trocadilmorra', 'portal', '<p>Chaves zeradas e encontros liberados para uma nova Trocadilmorra.</p>')
   }
   const custo = escolha === 'punderlord' ? meta() : 1
   if (n < custo) return ui.notifications.warn(`O grupo precisa de ${custo} Chave(s).`)
@@ -142,14 +151,14 @@ export async function pungeonChave() {
   try {
     if (escolha === 'pnj') {
       const r = await rolar(PUNG + 'PNJs Prisioneiros')
-      return cartao('Pungeon: PNJ libertado', 'mascara', `<p>${r.html}</p>` + estadoChaves(resto))
+      return cartao('Trocadilmorra: PNJ libertado', 'mascara', `<p>${r.html}</p>` + estadoChaves(resto))
     }
     if (escolha === 'item') {
       const r = await rolar(PUNG + 'Itens Mágicos')
-      return cartao('Pungeon: Item Mágico', 'gema', `<p>${r.html}</p>` + estadoChaves(resto))
+      return cartao('Trocadilmorra: Item Mágico', 'gema', `<p>${r.html}</p>` + estadoChaves(resto))
     }
-    if (escolha === 'avancar') return cartao('Pungeon', 'pegadas', '<p>O grupo gasta uma Chave e avança para a próxima sala.</p>' + estadoChaves(resto))
-    return cartao('Pungeon: o Punderlord', 'coroa', '<p>As Chaves destrancam o santuário interno. Abra a página O Confronto Final do diário Pungeon Quest.</p>' + estadoChaves(resto))
+    if (escolha === 'avancar') return cartao('Trocadilmorra', 'pegadas', '<p>O grupo gasta uma Chave e avança para a próxima sala.</p>' + estadoChaves(resto))
+    return cartao('Trocadilmorra: o Lorde Trocadilho', 'coroa', '<p>As Chaves destrancam o santuário interno. Abra a página O Confronto Final do diário A Busca da Trocadilmorra.</p>' + estadoChaves(resto))
   } catch (err) {
     ui.notifications.error(err.message)
   }
@@ -160,7 +169,7 @@ export function registrarConfigGeradores() {
   game.settings.register(ID, 'pungeonChaves', { scope: 'world', config: false, type: Number, default: 0 })
   game.settings.register(ID, 'pungeonUsados', { scope: 'world', config: false, type: Array, default: [] })
   game.settings.register(ID, 'pungeonMeta', {
-    name: 'Pungeon: Nível de Punição', hint: 'Quantas Chaves o grupo precisa gastar para enfrentar o Punderlord.',
+    name: 'Trocadilmorra: Nível de Punição', hint: 'Quantas Chaves o grupo precisa gastar para enfrentar o Lorde Trocadilho.',
     scope: 'world', config: true, type: Number, default: 5,
     choices: { 5: 'Normal (5)', 7: 'Extremo (7)', 10: 'Cruel e Incomum (10)' },
   })

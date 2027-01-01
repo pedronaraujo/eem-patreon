@@ -1,0 +1,41 @@
+{
+ "_id": "0sWOb4qsWoC8OUuV",
+ "name": "Criatura",
+ "type": "perk",
+ "img": "modules/eem-patreon/assets/icones/pata.svg",
+ "folder": "5D6XSIPSxLKX3NZ0",
+ "system": {
+  "description": "<p><em>Escolha um Familiar</em></p><p>(Pequeno/Povo — diabrete, kobold, homúnculo etc.) Uma vez por sessão, rerrole um @SkillCheck[lore]{Teste de Conhecimento}, Busca ou Gambiarra.</p>",
+  "collapsed": true,
+  "source": "Bruxa"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio",
+   "classe": "witch",
+   "grupo": "Escolha um Familiar",
+   "nome_en": "Creature",
+   "auto": {
+    "uso": "sessao",
+    "rerrolar": true
+   }
+  }
+ },
+ "sort": 3,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!0sWOb4qsWoC8OUuV"
+}

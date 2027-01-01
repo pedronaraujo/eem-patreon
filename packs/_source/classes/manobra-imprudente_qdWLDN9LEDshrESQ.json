@@ -1,0 +1,58 @@
+{
+ "_id": "qdWLDN9LEDshrESQ",
+ "name": "Manobra Imprudente",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/explosao.svg",
+ "folder": "a0q1204DmOoOTlQi",
+ "system": {
+  "description": "<p>@SkillCheck[athletics]{Teste de Atletismo} ou Brio: Em um 6+, o Forasteiro pode escolher um benefício quando faz algo imprudente, como correr de cabeça para o perigo, saltar de uma grande altura, pular em cima de um bicho enorme etc.</p><ul><li>Tome o controle de algo disputado.</li><li>Ganhe Vantagem no próximo Ataque ou Teste de Perícia.</li><li>Cause uma distração ou atraia a atenção de um Adversário.</li><li>Ganhe +5 de Bloqueio contra a próxima fonte de Pavor.</li></ul>",
+  "collapsed": true,
+  "level": 5,
+  "source": "Forasteiro",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "outlander",
+   "nivel": 5,
+   "nome_pt": null,
+   "nome_en": "Reckless Maneuver",
+   "auto": {
+    "teste": [
+     "athletics",
+     "mettle"
+    ],
+    "alvo_min": 6,
+    "efeito_proprio": {
+     "rotulo": "+5 Bloqueio contra a próxima fonte de Pavor",
+     "changes": [
+      {
+       "key": "system.block",
+       "type": "add",
+       "value": 5
+      }
+     ],
+     "duracao": "combate"
+    }
+   }
+  }
+ },
+ "sort": 150,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!qdWLDN9LEDshrESQ"
+}

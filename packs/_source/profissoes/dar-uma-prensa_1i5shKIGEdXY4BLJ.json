@@ -1,0 +1,43 @@
+{
+ "_id": "1i5shKIGEdXY4BLJ",
+ "name": "Dar uma Prensa",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/punho.svg",
+ "folder": "cG3FhLaKeMOxKSFT",
+ "system": {
+  "description": "<p>@SkillCheck[intimidate]{Teste de Intimidação}: Uma vez por sessão, convença um Capanga ou Bruto a recuar mesmo que tenha Negociar 0. Num 5 ou menos, cause Pavor ao alvo.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Gângster (Profissão 1)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "gangster",
+   "grau": 1,
+   "nome_en": "Rough Up",
+   "auto": {
+    "uso": "sessao",
+    "teste": "intimidate"
+   }
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!1i5shKIGEdXY4BLJ"
+}

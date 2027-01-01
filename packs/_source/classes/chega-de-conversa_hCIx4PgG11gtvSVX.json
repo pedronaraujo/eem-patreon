@@ -1,0 +1,55 @@
+{
+ "_id": "hCIx4PgG11gtvSVX",
+ "name": "Chega de Conversa!",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/raiva.svg",
+ "folder": "a0q1204DmOoOTlQi",
+ "system": {
+  "description": "<p>O Forasteiro não pode ser ENFEITIÇADO. Quando o Forasteiro interrompe as palavras de um vilão importante, poderoso ou de lábia afiada, ele recupera um Ponto de Missão (uma vez por PNJ). Uma vez por Conflito, depois que o Forasteiro ou um aliado falha em Negociar, o Forasteiro pode atacar imediatamente. Num Acerto, cause +5 de Pavor.</p>",
+  "collapsed": true,
+  "level": 7,
+  "source": "Forasteiro",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "outlander",
+   "nivel": 7,
+   "nome_pt": null,
+   "nome_en": "Enough Talk!",
+   "auto": {
+    "uso": "combate",
+    "ataque": true,
+    "imune": [
+     "ensorcelled"
+    ],
+    "ganhar_pm": 1,
+    "rolar": [
+     {
+      "rotulo": "Pavor extra",
+      "formula": "5",
+      "tipo": "pavor"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 170,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!hCIx4PgG11gtvSVX"
+}

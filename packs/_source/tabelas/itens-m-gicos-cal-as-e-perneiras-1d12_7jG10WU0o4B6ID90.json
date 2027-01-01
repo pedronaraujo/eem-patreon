@@ -7,7 +7,7 @@
   {
    "_id": "lkS2dZ59Gr8uTqMh",
    "type": "document",
-   "name": "Expeditious Pants",
+   "name": "Calças Expeditas",
    "img": "modules/eem-patreon/assets/icones/roupa.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.yTuvrhrVYumkmLro",
@@ -23,7 +23,7 @@
   {
    "_id": "q00C8ZrMplIurD6G",
    "type": "document",
-   "name": "Tornado Trunks",
+   "name": "Calções do Tornado",
    "img": "modules/eem-patreon/assets/icones/roupa.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.lPSZCwt477V0y9eG",
@@ -39,7 +39,7 @@
   {
    "_id": "QbuBhjKfYb2eLMnC",
    "type": "document",
-   "name": "Impervious Pants",
+   "name": "Calças Impenetráveis",
    "img": "modules/eem-patreon/assets/icones/roupa.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.hC7yeA7aFwV76hlJ",
@@ -55,7 +55,7 @@
   {
    "_id": "Rz4oHr2hB9iffEzu",
    "type": "document",
-   "name": "Elsastica’s Leggings",
+   "name": "Leggings de Elsastica",
    "img": "modules/eem-patreon/assets/icones/roupa.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.gcVhrx8UEzejcgRi",
@@ -71,7 +71,7 @@
   {
    "_id": "tHNXhGRa9gOIV2g5",
    "type": "document",
-   "name": "Jorts of Crooning",
+   "name": "Bermuda Jeans do Seresteiro",
    "img": "modules/eem-patreon/assets/icones/roupa.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.H50OmLJ8VS39AcVi",
@@ -87,7 +87,7 @@
   {
    "_id": "uaznFV0AX2d4vMNQ",
    "type": "document",
-   "name": "Perigard’s Trappings",
+   "name": "Arreios de Perigard",
    "img": "modules/eem-patreon/assets/icones/armadilha.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.qn5PhgFa8v9Oht1Y",
@@ -103,7 +103,7 @@
   {
    "_id": "LoYMYuwb85DdKhil",
    "type": "document",
-   "name": "Crab Leggings",
+   "name": "Perneiras de Caranguejo",
    "img": "modules/eem-patreon/assets/icones/pinca.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.VNHH6HP9ZHCh1lHr",
@@ -119,7 +119,7 @@
   {
    "_id": "3x17d6HPc2a9YtTM",
    "type": "document",
-   "name": "Flytrap Trousers",
+   "name": "Calças Papa-Moscas",
    "img": "modules/eem-patreon/assets/icones/roupa.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.VHiyOJovEDv2csaq",
@@ -135,7 +135,7 @@
   {
    "_id": "K5IdbGcZhSgbxBIJ",
    "type": "document",
-   "name": "Immovable Long Johns",
+   "name": "Ceroulas Imóveis",
    "img": "modules/eem-patreon/assets/icones/roupa.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.UlmJWB1Lwkcvph1S",
@@ -151,7 +151,7 @@
   {
    "_id": "yey8qOIg459yVT2T",
    "type": "document",
-   "name": "Gnomish Dingle-Breeches",
+   "name": "Calções-Sininho Gnomos",
    "img": "modules/eem-patreon/assets/icones/roupa.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.KWZSB6OHyQcPTmAR",
@@ -167,7 +167,7 @@
   {
    "_id": "w5ERsJhRKeI6xexD",
    "type": "document",
-   "name": "Pantaloons of the Wandering Monster",
+   "name": "Pantalonas do Monstro Errante",
    "img": "modules/eem-patreon/assets/icones/varinha.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.YzbxIu5p7CjZbTdj",
@@ -183,7 +183,7 @@
   {
    "_id": "uvNKGzMV5Ho4soC1",
    "type": "document",
-   "name": "Kilt of Telekinesis",
+   "name": "Kilt da Telecinese",
    "img": "modules/eem-patreon/assets/icones/roupa.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.54RsGswmkkyvPsqE",

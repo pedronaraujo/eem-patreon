@@ -7,7 +7,7 @@
   {
    "_id": "IqeTvDRe3yICOaeJ",
    "type": "document",
-   "name": "Gong of the Dead",
+   "name": "Gongo dos Mortos",
    "img": "modules/eem-patreon/assets/icones/tambor.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.kmaNfI11SsC1ifkz",
@@ -23,7 +23,7 @@
   {
    "_id": "rBcCyZBFhPPUOCFE",
    "type": "document",
-   "name": "The Silver Sax of Maax",
+   "name": "O Sax de Prata de Maax",
    "img": "modules/eem-patreon/assets/icones/moedas.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.T0QViKaqrGykEtKj",
@@ -39,7 +39,7 @@
   {
    "_id": "GBGmjFYrFqHro7UP",
    "type": "document",
-   "name": "Trumpet of Law",
+   "name": "Trombeta da Lei",
    "img": "modules/eem-patreon/assets/icones/trompete.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.B9EAxYF5dS6t9V0Y",
@@ -55,7 +55,7 @@
   {
    "_id": "2zgn54gJEpyEPR5L",
    "type": "document",
-   "name": "Freeda’s Fiddle",
+   "name": "Rabeca de Freeda",
    "img": "modules/eem-patreon/assets/icones/alaude.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.bMRnHJoyEmNFHy1R",
@@ -71,7 +71,7 @@
   {
    "_id": "XwN98ag1kedC9Vst",
    "type": "document",
-   "name": "Bludgeoning Bagpipes",
+   "name": "Gaita de Foles Espancadora",
    "img": "modules/eem-patreon/assets/icones/flauta.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.UjJKzXGksA4id00R",
@@ -87,7 +87,7 @@
   {
    "_id": "MrzmZnvvTiTOknPa",
    "type": "document",
-   "name": "The Secret Concertina",
+   "name": "A Concertina Secreta",
    "img": "modules/eem-patreon/assets/icones/sussurro.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.e90QR2xfGNbx9De8",
@@ -103,7 +103,7 @@
   {
    "_id": "lfGTMyy5DvsAnBfc",
    "type": "document",
-   "name": "Lute of the Verdant Glade",
+   "name": "Alaúde da Clareira Verdejante",
    "img": "modules/eem-patreon/assets/icones/alaude.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.kxDnPouEZpbu85UY",
@@ -119,7 +119,7 @@
   {
    "_id": "QTECeWGOJDXZB2zH",
    "type": "document",
-   "name": "Swashbuckler's Cowbell",
+   "name": "Cincerro do Espadachim",
    "img": "modules/eem-patreon/assets/icones/espadas_cruzadas.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.pvW5eGNNk22h2mIh",
@@ -135,7 +135,7 @@
   {
    "_id": "CoEASczShy5oaAvK",
    "type": "document",
-   "name": "The Muck Plucker",
+   "name": "O Dedilha-Lama",
    "img": "modules/eem-patreon/assets/icones/brejo.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.pkoSDOAZcBqdhbcz",
@@ -151,7 +151,7 @@
   {
    "_id": "KaAfu7bAc2noKFLc",
    "type": "document",
-   "name": "The Grumbling Mouth Organ",
+   "name": "A Gaita de Boca Resmungona",
    "img": "modules/eem-patreon/assets/icones/boca_faminta.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Iu7JGe1fBw1wj57s",

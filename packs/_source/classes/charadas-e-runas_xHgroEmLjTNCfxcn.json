@@ -1,0 +1,45 @@
+{
+ "_id": "xHgroEmLjTNCfxcn",
+ "name": "Charadas e Runas",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/runa.svg",
+ "folder": "rPb0LcFVEDX50kGs",
+ "system": {
+  "description": "<p>O Estudante da Academia de Masmorreiros consegue ler escritas antigas e runas mágicas. @SkillCheck[lore]{Teste de Conhecimento}: Uma vez por sessão, em um 9+, receba do Mestre uma dica sobre uma charada, um enigma ou outra situação desconcertante.</p>",
+  "collapsed": true,
+  "level": 6,
+  "source": "Estudante da Academia de Masmorreiros",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "dungeoneer-academy-student",
+   "nivel": 6,
+   "nome_pt": null,
+   "nome_en": "Riddles and Runes",
+   "auto": {
+    "uso": "sessao",
+    "teste": "lore",
+    "alvo_min": 9
+   }
+  }
+ },
+ "sort": 160,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!xHgroEmLjTNCfxcn"
+}

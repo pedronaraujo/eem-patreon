@@ -7,7 +7,7 @@
   {
    "_id": "MQDx6kNgRZLoTWG2",
    "type": "document",
-   "name": "Areginord's Glorious Mustache",
+   "name": "O Glorioso Bigode de Areginord",
    "img": "modules/eem-patreon/assets/icones/escudo.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.kfmZcHq1EyYfn7ce",
@@ -23,7 +23,7 @@
   {
    "_id": "XuCSR2O27uj5GQMh",
    "type": "document",
-   "name": "The Wing of Star Spire",
+   "name": "A Asa da Torre da Estrela",
    "img": "modules/eem-patreon/assets/icones/escudo.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.y2Qi2mGoH31E9LRx",
@@ -39,7 +39,7 @@
   {
    "_id": "E022LOKdynIyqqpa",
    "type": "document",
-   "name": "Chromatic Tower Shield",
+   "name": "Escudo de Torre Cromático",
    "img": "modules/eem-patreon/assets/icones/escudo.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.bXdMJInzYysvSihN",
@@ -55,7 +55,7 @@
   {
    "_id": "hujNfe2A8vaE2Pny",
    "type": "document",
-   "name": "The Moon Cheeser",
+   "name": "O Queijeiro da Lua",
    "img": "modules/eem-patreon/assets/icones/escudo.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.nXVOaZGJsyW0BSf7",
@@ -71,7 +71,7 @@
   {
    "_id": "8BP5RhQETJuRoUrR",
    "type": "document",
-   "name": "Red Rondache",
+   "name": "Rodela Vermelha",
    "img": "modules/eem-patreon/assets/icones/escudo.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.KpPaweXGTv9csqIu",
@@ -87,7 +87,7 @@
   {
    "_id": "oUXJJklyMKWHFRdg",
    "type": "document",
-   "name": "Dragon Horn Buckler",
+   "name": "Broquel de Chifre de Dragão",
    "img": "modules/eem-patreon/assets/icones/escudo.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.xl94IPXqYRGv81bO",
@@ -103,7 +103,7 @@
   {
    "_id": "sETQAKu6qG0Y09Z7",
    "type": "document",
-   "name": "The Wizard's Apprentice",
+   "name": "O Aprendiz de Mago",
    "img": "modules/eem-patreon/assets/icones/cajado.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.PIG79uAksAT8GHcZ",
@@ -119,7 +119,7 @@
   {
    "_id": "mbklpy4eM9wkXd5F",
    "type": "document",
-   "name": "The Beetle's Back",
+   "name": "As Costas do Besouro",
    "img": "modules/eem-patreon/assets/icones/escudo.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.1XgIb1EuiZtil9Qj",
@@ -135,7 +135,7 @@
   {
    "_id": "UbTPCFJ9E7zN8yay",
    "type": "document",
-   "name": "Buckler of the Goblin's Grin",
+   "name": "Broquel do Sorriso Goblin",
    "img": "modules/eem-patreon/assets/icones/espadas_cruzadas.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Yve7DraNTjLMWWdT",
@@ -151,7 +151,7 @@
   {
    "_id": "cxhrjxy6j934OdXE",
    "type": "document",
-   "name": "Woebegone",
+   "name": "Macambúzio",
    "img": "modules/eem-patreon/assets/icones/escudo.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.7xa76IuiOWTsDU8p",

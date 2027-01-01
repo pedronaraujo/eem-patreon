@@ -1,0 +1,37 @@
+{
+ "_id": "34GaXZ949aSyxZCe",
+ "name": "Insaciável",
+ "type": "quirk",
+ "img": "modules/eem-patreon/assets/icones/comida.svg",
+ "folder": "BlbDNIgAZPAY6JuL",
+ "system": {
+  "description": "<p>O PJ precisa comer 2 Rações por dia.</p>",
+  "collapsed": true,
+  "source": "Ancestral"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "peculiaridade",
+   "povo": "sharkuni",
+   "nome_pt": null,
+   "nome_en": "Insatiable"
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!34GaXZ949aSyxZCe"
+}

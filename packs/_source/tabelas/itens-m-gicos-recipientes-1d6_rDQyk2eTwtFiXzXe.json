@@ -7,7 +7,7 @@
   {
    "_id": "ZEAlxeqO6rpfAaQ9",
    "type": "document",
-   "name": "Ezrica’s Elastic Strongbox",
+   "name": "Cofre Elástico de Ezrica",
    "img": "modules/eem-patreon/assets/icones/cadeado.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.oi4KPxKWEPVHy0u5",
@@ -23,7 +23,7 @@
   {
    "_id": "Ypf4QBELKRs9lMOr",
    "type": "document",
-   "name": "Burping Backpack",
+   "name": "Mochila Arrotadora",
    "img": "modules/eem-patreon/assets/icones/mochila.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.RP3gXcnlaIyzveVH",
@@ -39,7 +39,7 @@
   {
    "_id": "6zpTMRDGxDfQAL7h",
    "type": "document",
-   "name": "The Buried Chest",
+   "name": "O Baú Enterrado",
    "img": "modules/eem-patreon/assets/icones/bau.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.eHm7CwCms1leAqrv",
@@ -55,7 +55,7 @@
   {
    "_id": "8ZS0igtZj2ywx89w",
    "type": "document",
-   "name": "Hershel’s Useful Satchel",
+   "name": "Bolsa Útil de Hershel",
    "img": "modules/eem-patreon/assets/icones/mochila.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.JMrDWvDTH47FZVUL",
@@ -71,7 +71,7 @@
   {
    "_id": "Yz2YKoySg7hMiaH3",
    "type": "document",
-   "name": "Jar of the Pickle Wizard",
+   "name": "Pote do Mago dos Picles",
    "img": "modules/eem-patreon/assets/icones/cajado.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.iGUlJjrm4nDkTFv8",
@@ -87,7 +87,7 @@
   {
    "_id": "E4xqVc4NnSTkHGF1",
    "type": "document",
-   "name": "The Bat Pack",
+   "name": "A Morcechila",
    "img": "modules/eem-patreon/assets/icones/asa_morcego.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.6r9s4SmNYcyO6SQY",

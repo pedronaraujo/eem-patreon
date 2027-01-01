@@ -7,7 +7,7 @@
   {
    "_id": "QtgK1BeYBSMHYvMn",
    "type": "document",
-   "name": "Cora’s Buckle",
+   "name": "Fivela de Cora",
    "img": "modules/eem-patreon/assets/icones/espadas_cruzadas.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.aJ5nd6aDSfztNPmx",
@@ -23,7 +23,7 @@
   {
    "_id": "ePDYRIPy4qIPKypN",
    "type": "document",
-   "name": "Bullseye Bandolier",
+   "name": "Bandoleira da Mosca",
    "img": "modules/eem-patreon/assets/icones/mochila.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.V1f2vHCkd2mpUP5O",
@@ -39,7 +39,7 @@
   {
    "_id": "izQca9jQ1ZjozwZ9",
    "type": "document",
-   "name": "Glynda’s Glittering Sash",
+   "name": "Faixa Cintilante de Glynda",
    "img": "modules/eem-patreon/assets/icones/roupa.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.yxcMW35g8md85GUo",
@@ -55,7 +55,7 @@
   {
    "_id": "TypfkEJwkhx47j0h",
    "type": "document",
-   "name": "Stouthold Girdle",
+   "name": "Cinta do Forte Robusto",
    "img": "modules/eem-patreon/assets/icones/coracao_bravo.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.YZCjvL48tHD1IR2T",
@@ -71,7 +71,7 @@
   {
    "_id": "HlKast96j1GLxcsi",
    "type": "document",
-   "name": "Griddle Girdle of Gram Bambahoo",
+   "name": "Cinta-Chapa de Gram Bambahoo",
    "img": "modules/eem-patreon/assets/icones/roupa.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.QCtHhpfgH1ZEGMRS",
@@ -87,7 +87,7 @@
   {
    "_id": "hngBWWhdbXxqyFL8",
    "type": "document",
-   "name": "The Cod Piece",
+   "name": "A Braguilha-Bacalhau",
    "img": "modules/eem-patreon/assets/icones/roupa.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.EoRfGjeFdGNeBc3Y",
@@ -103,7 +103,7 @@
   {
    "_id": "aPyLhC7d9QvYYLct",
    "type": "document",
-   "name": "The Eel Wrap",
+   "name": "A Faixa-Enguia",
    "img": "modules/eem-patreon/assets/icones/roupa.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Xx7HHLe9KrxsKNzF",
@@ -119,7 +119,7 @@
   {
    "_id": "rAzRC0Jjrfy3XmB8",
    "type": "document",
-   "name": "Belt of Champions",
+   "name": "Cinturão dos Campeões",
    "img": "modules/eem-patreon/assets/icones/trofeu.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.qDBKW5uQCdvViTIf",
@@ -135,7 +135,7 @@
   {
    "_id": "9km5iGe4GPqxoxRt",
    "type": "document",
-   "name": "Silver Link",
+   "name": "Elo de Prata",
    "img": "modules/eem-patreon/assets/icones/moedas.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.ZDWzzWVC4NT8fQAW",
@@ -151,7 +151,7 @@
   {
    "_id": "in5jD8cI8A0qOpTL",
    "type": "document",
-   "name": "Loro's Loop",
+   "name": "Laço de Loro",
    "img": "modules/eem-patreon/assets/icones/roupa.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.kxregxEnEExVZqDN",
@@ -167,7 +167,7 @@
   {
    "_id": "CC3w3HzcVbcdoSmn",
    "type": "document",
-   "name": "Reflecting Girdle",
+   "name": "Cinta Refletora",
    "img": "modules/eem-patreon/assets/icones/roupa.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.KRL2Vk0TwVyirPe2",
@@ -183,7 +183,7 @@
   {
    "_id": "EFVrT9blzbQ4xJa6",
    "type": "document",
-   "name": "Belt of the Road",
+   "name": "Cinturão da Estrada",
    "img": "modules/eem-patreon/assets/icones/mapa.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.2FCBjhdy4q3TsDWK",

@@ -5,9 +5,9 @@
  "img": "modules/eem-patreon/assets/icones/roupa.svg",
  "folder": "WJTgqMRPiHzl1QVG",
  "system": {
-  "description": "<p><em>Escolha um Guarda-roupa</em></p><p>Capangas atacam outros PJs antes do Tycoon, se possível.</p>",
+  "description": "<p><em>Escolha um Guarda-roupa</em></p><p>Capangas atacam outros PJs antes do Magnata, se possível.</p>",
   "collapsed": true,
-  "source": "Tycoon"
+  "source": "Magnata"
  },
  "effects": [],
  "flags": {

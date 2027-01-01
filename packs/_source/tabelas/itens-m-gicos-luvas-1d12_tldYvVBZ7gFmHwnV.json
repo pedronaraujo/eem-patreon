@@ -7,7 +7,7 @@
   {
    "_id": "BJ16oS5G3xX0oz8F",
    "type": "document",
-   "name": "Cloud Catcher’s Mitt",
+   "name": "Luva do Apanhador de Nuvens",
    "img": "modules/eem-patreon/assets/icones/nuvem_tempo.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.7GfZ9E42rBSg5wuU",
@@ -39,7 +39,7 @@
   {
    "_id": "YkIqjLS8UoZeabQL",
    "type": "document",
-   "name": "Spithra Bracers",
+   "name": "Braçadeiras Spithra",
    "img": "modules/eem-patreon/assets/icones/punho.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.WT97k16ibnOwiQDy",
@@ -55,7 +55,7 @@
   {
    "_id": "Jkz27CVLM20bjWlV",
    "type": "document",
-   "name": "Gargantua Grips",
+   "name": "Garras de Gargântua",
    "img": "modules/eem-patreon/assets/icones/punho.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.23xHrUuZoV9F9llA",
@@ -71,7 +71,7 @@
   {
    "_id": "ILFwUu3rQeRnANlJ",
    "type": "document",
-   "name": "Shalyndria’s Speakers",
+   "name": "Alto-Falantes de Shalyndria",
    "img": "modules/eem-patreon/assets/icones/fala.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.1IJ2wayjE2jNqQVM",
@@ -87,7 +87,7 @@
   {
    "_id": "f6L4IoXlTQP5y0va",
    "type": "document",
-   "name": "Nailbiters",
+   "name": "Rói-Unhas",
    "img": "modules/eem-patreon/assets/icones/punho.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.L2SlUqsQPpVUb8dn",
@@ -103,7 +103,7 @@
   {
    "_id": "8kt9qm14SV9o0NwF",
    "type": "document",
-   "name": "Tenderheart Gloves",
+   "name": "Luvas do Coração Mole",
    "img": "modules/eem-patreon/assets/icones/punho.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.tNPrUOm4Q9ojlxYc",
@@ -119,7 +119,7 @@
   {
    "_id": "3ag1AmeZZB8MGNMF",
    "type": "document",
-   "name": "Gauntlets of the Giant",
+   "name": "Manoplas do Gigante",
    "img": "modules/eem-patreon/assets/icones/armadura.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.KusYQToKSwHASlkA",
@@ -135,7 +135,7 @@
   {
    "_id": "sAXybRQ4OMYshde4",
    "type": "document",
-   "name": "Hands of Sleight",
+   "name": "Mãos da Prestidigitação",
    "img": "modules/eem-patreon/assets/icones/punho.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.sWM19rDzI2s04Ct0",
@@ -151,7 +151,7 @@
   {
    "_id": "NjMd6uM0pTwj0tua",
    "type": "document",
-   "name": "Dazzling Detectors",
+   "name": "Detectores Deslumbrantes",
    "img": "modules/eem-patreon/assets/icones/espiral.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.SRTuUZCKdTUS1eJb",
@@ -167,7 +167,7 @@
   {
    "_id": "Wz8PPgmwzcsOzTAm",
    "type": "document",
-   "name": "Mittens of Obliteration",
+   "name": "Mitenes da Obliteração",
    "img": "modules/eem-patreon/assets/icones/punho.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.tREDpHA0j0YaoRod",
@@ -183,7 +183,7 @@
   {
    "_id": "7VgSMGWpLcgcOoyH",
    "type": "document",
-   "name": "Kobold Gloves of Pickpocketing",
+   "name": "Luvas Kobold de Bater Carteira",
    "img": "modules/eem-patreon/assets/icones/mao_leve.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Bgou3joymsavz6tA",

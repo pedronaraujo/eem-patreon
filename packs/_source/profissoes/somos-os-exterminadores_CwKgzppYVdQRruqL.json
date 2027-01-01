@@ -1,0 +1,43 @@
+{
+ "_id": "CwKgzppYVdQRruqL",
+ "name": "Somos os Exterminadores",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/vassoura_limpeza.svg",
+ "folder": "0eegSlyo4i9XdN8H",
+ "system": {
+  "description": "<p>@SkillCheck[charm]{Teste de Charme}: Uma vez por sessão, convença um PNJ a permitir acesso a uma área.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Exterminador (Profissão 2)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "exterminator",
+   "grau": 2,
+   "nome_en": "We're the Exterminators",
+   "auto": {
+    "uso": "sessao",
+    "teste": "charm"
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!CwKgzppYVdQRruqL"
+}

@@ -1,25 +1,25 @@
-# Adversários do Under Mucklands (Ben Costa & James Parks). Nomes no original; texto em PT-BR.
+# Adversários das Subterras Cacas (Ben Costa & James Parks). Nomes no original; texto em PT-BR.
 # classes: G = Capanga (Cp), B = Brutamontes (B), C = Campeão (Cm)
-fonte: Under Mucklands Adversaries
-pasta: Under Mucklands
+fonte: Adversários das Subterras Cacas
+pasta: Subterras Cacas
 adversarios:
-- nome: Brine Bats
+- nome: Morcegos da Salmoura
   tipo: creeper
   palavras: [Pequeno, Aquático]
   ataque: 0
   pavor: 1d6
   descricao: |
-    Esses morcegos-enguia anfíbios são feras curiosas que vivem nos oceanos e cursos d'água subterrâneos das Subterras. Seus corpos lisos e viscosos e as asas ondulantes, como barbatanas, tornam nadar e voar igualmente fácil. Usando ecolocalização e um olfato sensível, esses predadores quase cegos caçam em bandos chamados mantos. Às vezes chamados de "salgadinhos" pelos habitantes das Subterras, os brine bats são conhecidos por atacar de forma errática.
+    Esses morcegos-enguia anfíbios são feras curiosas que vivem nos oceanos e cursos d'água subterrâneos das Subterras. Seus corpos lisos e viscosos e as asas ondulantes, como barbatanas, tornam nadar e voar igualmente fácil. Usando ecolocalização e um olfato sensível, esses predadores quase cegos caçam em bandos chamados mantos. Às vezes chamados de "salgadinhos" pelos habitantes das Subterras, os morcegos da salmoura são conhecidos por atacar de forma errática.
   habilidades:
-  - nome: Erratic Dive
+  - nome: Mergulho Errático
     texto: |
-      A cada rodada, role 1d6 para determinar o benefício dos brine bats:
+      A cada rodada, role 1d6 para determinar o benefício dos morcegos da salmoura:
       - 1–2: ganham Vantagem no Ataque.
       - 3–4: ganham Vantagem no Pavor.
       - 5–6: Atacam duas vezes.
     rolagem: 1d6
   vulnerabilidades: |
-    Acostumados a uma dieta tão salgada e azeda que faria um kraken franzir a boca, os brine bats têm uma aversão extrema a açúcar. Doces são uma experiência tão estranha que eles muitas vezes entram em crises de arrotos involuntários.
+    Acostumados a uma dieta tão salgada e azeda que faria um kraken franzir a boca, os morcegos da salmoura têm uma aversão extrema a açúcar. Doces são uma experiência tão estranha que eles muitas vezes entram em crises de arrotos involuntários.
 
 - nome: Catacobra
   tipo: critter
@@ -33,12 +33,12 @@ adversarios:
   pavor: 1d10
   acoes: 1
   descricao: |
-    Essas serpentes venenosas vivem na escuridão total e costumam ser encontradas em criptas antigas. Têm desenhos de ossos ao longo de todo o corpo, o que as faz parecer uma pilha de ossos no escuro. Os habitantes das Subterras que lembram as velhas histórias acreditam que essas marcas são obra de um mal antigo, feitas como presente ao Gloom King. O povo comum conta histórias de fantasmas em que as catacobras absorvem os espíritos dos mortos, enquanto os sarpathi consideram as serpentes guias dos que passam para o outro mundo.
-  nomes: Bonewhisper, Rattlefang, Dreadhood, Skullwish
+    Essas serpentes venenosas vivem na escuridão total e costumam ser encontradas em criptas antigas. Têm desenhos de ossos ao longo de todo o corpo, o que as faz parecer uma pilha de ossos no escuro. Os habitantes das Subterras que lembram as velhas histórias acreditam que essas marcas são obra de um mal antigo, feitas como presente ao Rei Sombrio. O povo comum conta histórias de fantasmas em que as catacobras absorvem os espíritos dos mortos, enquanto os sarpathi consideram as serpentes guias dos que passam para o outro mundo.
+  nomes: Sussurrosso, Presa-Chocalho, Capuz-do-Pavor, Desejo-de-Caveira
   habilidades:
-  - nome: Ambush
+  - nome: Emboscada
     texto: Emboscada.
-  - nome: Embalming Venom
+  - nome: Veneno Embalsamador
     texto: Em um Ataque à distância 9+, o alvo fica ENFRAQUECIDO (e também ENVENENADO num Acerto Crítico). Na rodada seguinte, o alvo faz um Teste de Vitalidade. Com 5 ou menos, fica PARALISADO.
     teste: vitality
     condicoes: [weakened, poisoned, paralyzed]
@@ -47,7 +47,7 @@ adversarios:
   combate: |
     Catacobras atacam rápido para envenenar e enfraquecer ameaças. O cuspe de uma catacobra é perigoso: provoca uma reação bioquímica que embalsama a presa viva, aos poucos.
 
-- nome: Catterwompus
+- nome: Gatorrumbo
   tipo: critter
   nivel: 5–10
   classes: [B]
@@ -59,33 +59,33 @@ adversarios:
   pavor: 1d10
   acoes: 1
   descricao: |
-    Também conhecido como wompwalker, o catterwompus é um tardígrado gigante capaz de sobreviver e prosperar em qualquer temperatura ou ambiente do mundo. Eles se reúnem em manadas tanto em climas gelados quanto escaldantes, até na lava e no Underdeep, comendo musgos e presas minúsculas. Comem a qualquer hora do dia para manter o tamanhão bamboleante, mas têm enorme resistência. Por isso os dweorgs usam catterwompuses como bestas de carga há eras, e cada vez mais habitantes das Subterras seguem o exemplo. O único problema é que esses bichos são bem raros e ariscos, e não se reproduzem bem em cativeiro.
-  nomes: Waddles, Rollo, Big Budda, Weird Womp
+    Também conhecido como pisa-charco, o gatorrumbo é um tardígrado gigante capaz de sobreviver e prosperar em qualquer temperatura ou ambiente do mundo. Eles se reúnem em manadas tanto em climas gelados quanto escaldantes, até na lava e nas Subprofundezas, comendo musgos e presas minúsculas. Comem a qualquer hora do dia para manter o tamanhão bamboleante, mas têm enorme resistência. Por isso os dweorgs usam gatorrumbos como bestas de carga há eras, e cada vez mais habitantes das Subterras seguem o exemplo. O único problema é que esses bichos são bem raros e ariscos, e não se reproduzem bem em cativeiro.
+  nomes: Rebolo, Rollo, Budão, Womp Esquisito
   habilidades:
-  - nome: Hardiest of Hardy
+  - nome: O Mais Duro dos Duros
     texto: Imune a fogo, calor, frio, magia, Veneno e doença.
-  - nome: Waddling Stampede
-    texto: Um Grupo ou Horda de catterwompuses pode Atacar todos os alvos em Curta, Média e Longa distância.
+  - nome: Estouro Bamboleante
+    texto: Um Grupo ou Horda de gatorrumbos pode Atacar todos os alvos em Curta, Média e Longa distância.
   combate: |
-    Catterwompuses são muito dóceis, a não ser que alguém chegue perto. Se sentirem que os filhotes estão ameaçados, todos disparam em debandada sem pensar duas vezes. Fora isso, são lutadores desajeitados que dependem só do próprio volume.
+    Gatorrumbos são muito dóceis, a não ser que alguém chegue perto. Se sentirem que os filhotes estão ameaçados, todos disparam em debandada sem pensar duas vezes. Fora isso, são lutadores desajeitados que dependem só do próprio volume.
 
-- nome: Cavemaw
+- nome: Bocarra-da-Caverna
   tipo: creeper
   palavras: [Enorme]
   ataque: 2
   pavor: 1d10
   descricao: |
-    Bocas enormes escancaradas, escondidas nas sombras das cavernas. Esses rastejantes monstruosos ocupam cavernas inteiras com seu corpo cinzento e borrachudo e esperam que a presa entre, sem querer, direto na boca. Como caranguejos-ermitões gigantes, os cavemaws procuram cavernas para proteger o corpo delicado. Mas, diferente dos ermitões, um cavemaw lembra mais um molusco gigante do que um crustáceo. O que os torna especialmente traiçoeiros são os dentes que parecem rochas e as úvulas bioluminescentes que parecem a luz no fim do túnel.
+    Bocas enormes escancaradas, escondidas nas sombras das cavernas. Esses rastejantes monstruosos ocupam cavernas inteiras com seu corpo cinzento e borrachudo e esperam que a presa entre, sem querer, direto na boca. Como caranguejos-ermitões gigantes, as bocarras-da-caverna procuram cavernas para proteger o corpo delicado. Mas, diferente dos ermitões, uma bocarra-da-caverna lembra mais um molusco gigante do que um crustáceo. O que os torna especialmente traiçoeiros são os dentes que parecem rochas e as úvulas bioluminescentes que parecem a luz no fim do túnel.
   habilidades:
-  - nome: Lockjaw
-    texto: Os dentes externos do cavemaw se fecham como uma grade levadiça e bloqueiam a saída (Teste de Potência com Desvantagem para abrir). Dentes grandes e retráteis, como lanças, saltam para fora quando a presa está presa dentro do corpo do cavemaw.
+  - nome: Mandíbula Travada
+    texto: Os dentes externos da bocarra-da-caverna se fecham como uma grade levadiça e bloqueiam a saída (Teste de Potência com Desvantagem para abrir). Dentes grandes e retráteis, como lanças, saltam para fora quando a presa está presa dentro do corpo da bocarra-da-caverna.
     teste: might
-  - nome: Dissolving Bile
+  - nome: Bile Dissolvente
     texto: Em um Acerto 9+, um item Mundano do alvo é destruído.
   vulnerabilidades: |
-    Cavemaws têm a barriga vulnerável. Se ela de algum jeito ficar exposta, o cavemaw foge, se contorcendo para fora da caverna com grande estardalhaço. Além disso, cavemaws já foram vistos engasgando com presas que machucam suas úvulas.
+    Bocarras-da-Caverna têm a barriga vulnerável. Se ela de algum jeito ficar exposta, a bocarra-da-caverna foge, se contorcendo para fora da caverna com grande estardalhaço. Além disso, bocarras-da-caverna já foram vistos engasgando com presas que machucam suas úvulas.
 
-- nome: Crag Oyster
+- nome: Ostra-das-Fragas
   tipo: critter
   nivel: 1–5
   classes: [B]
@@ -97,13 +97,13 @@ adversarios:
   pavor: 1d8
   acoes: 2
   descricao: |
-    Muitas vezes perturbadoras de olhar, as crag oysters são feixes de olhos curiosos que vivem dentro de conchas. Embora consigam se arrastar de qualquer jeito para caçar, algumas não se movem por décadas se estiverem num bom lugar. As ostras de caverna têm um fedor pútrido, um ótimo jeito de afastar predadores. Mesmo assim, os habitantes das Subterras costumam procurar esses bichos por causa das histórias de que, em raras ocasiões, elas criam pérolas mágicas que os magos usavam como pedras de vidência nos velhos tempos.
-  nomes: Blinking Pete, Lookout Lou, Spying Sam, Runkle Snap
+    Muitas vezes perturbadoras de olhar, as ostras-das-fragas são feixes de olhos curiosos que vivem dentro de conchas. Embora consigam se arrastar de qualquer jeito para caçar, algumas não se movem por décadas se estiverem num bom lugar. As ostras de caverna têm um fedor pútrido, um ótimo jeito de afastar predadores. Mesmo assim, os habitantes das Subterras costumam procurar esses bichos por causa das histórias de que, em raras ocasiões, elas criam pérolas mágicas que os magos usavam como pedras de vidência nos velhos tempos.
+  nomes: Pete Pisca-Pisca, Lou Vigia, Sam Espião, Runkle Estalo
   habilidades:
-  - nome: Snap Trap
+  - nome: Armadilha de Estalo
     texto: Em um Acerto 9+, o alvo fica ENREDADO pela concha da ostra.
     condicoes: [entangled]
-  - nome: Putrid Stench
+  - nome: Fedor Pútrido
     texto: |
       Uma vez a cada 2 rodadas, pode soltar um fedor pútrido sem gastar Ação. Todos os personagens em Curta e Média distância fazem um Teste de Vitalidade.
       - 1–2: o alvo fica ENFRAQUECIDO e sofre 1d6 de Pavor enquanto engasga e vomita.
@@ -114,7 +114,7 @@ adversarios:
     teste: vitality
     condicoes: [weakened]
 
-- nome: Dungeonous Crab
+- nome: Caranguejo Masmorroso
   tipo: critter
   nivel: 1–6
   classes: [G, B, C]
@@ -126,18 +126,18 @@ adversarios:
   pavor: 1d6
   acoes: 2
   descricao: |
-    Crustáceos grandes e robustos, esses caranguejos poderosos são famosos pela garra esquerda gigante. Os dungeonous crabs, fiéis ao nome, vivem em masmorras e cavernas, mas não são nativos delas. Há muito tempo, durante a Guerra dos Magos, tiranos trouxeram essas criaturas da Glittering Coast e as encantaram para servir de "caranguejos de guarda" em suas fortalezas. Desde então a população se espalhou e hoje vive como uma nova espécie nas Subterras de Eem.
-  nomes: Tunnel Clacker, Rankleclaw, Cave Pincher, Pit Cruncher
+    Crustáceos grandes e robustos, esses caranguejos poderosos são famosos pela garra esquerda gigante. Os caranguejos masmorrosos, fiéis ao nome, vivem em masmorras e cavernas, mas não são nativos delas. Há muito tempo, durante a Guerra dos Magos, tiranos trouxeram essas criaturas da Costa Cintilante e as encantaram para servir de "caranguejos de guarda" em suas fortalezas. Desde então a população se espalhou e hoje vive como uma nova espécie nas Subterras de Eem.
+  nomes: Estalador do Túnel, Garra-Rancorosa, Beliscão da Caverna, Triturador do Fosso
   habilidades:
-  - nome: Mega Pincer
+  - nome: Megapinça
     texto: Em um Acerto 9–11, o alvo fica ENREDADO, e num Acerto Crítico sua arma ou armadura quebra. Só um personagem pode estar Enredado por vez.
     condicoes: [entangled]
   vulnerabilidades: |
-    Dungeonous crabs que caem de costas ficam perigosamente vulneráveis. Sem conseguir se desvirar com facilidade, ficam praticamente inofensivos quando virados.
+    Caranguejos masmorrosos que caem de costas ficam perigosamente vulneráveis. Sem conseguir se desvirar com facilidade, ficam praticamente inofensivos quando virados.
   combate: |
-    Dungeonous crabs preferem a garra enorme para pegar e esmagar os oponentes. Gostam de lutar em espaços apertados, onde os oponentes não conseguem fugir nem se esquivar com facilidade, e por isso costumam atacar pelas costas depois que a presa já entrou numa sala.
+    Caranguejos masmorrosos preferem a garra enorme para pegar e esmagar os oponentes. Gostam de lutar em espaços apertados, onde os oponentes não conseguem fugir nem se esquivar com facilidade, e por isso costumam atacar pelas costas depois que a presa já entrou numa sala.
 
-- nome: Eyebat
+- nome: Morceg'olho
   tipo: critter
   nivel: 1–7
   classes: [G, B]
@@ -149,29 +149,29 @@ adversarios:
   pavor: 1d8
   acoes: 1
   descricao: |
-    Gorduchos e desajeitados, esses estranhos morcegos de um olho só aterrorizam as Subterras com o olhar perturbador. Eles se alimentam de sangue, e um eyebat drena uma vítima num instante com os dentes finos como agulhas. Histórias exageradas dizem que os eyebats não são naturais, e sim fruto dos experimentos de um mago desequilibrado. Ninguém sabe se é verdade, mas os moledwerps em especial têm medo deles, e feiticeiros às vezes os usam como familiares.
-  nomes: Winky, Brain Drain, Gazerbite, Blinky
+    Gorduchos e desajeitados, esses estranhos morcegos de um olho só aterrorizam as Subterras com o olhar perturbador. Eles se alimentam de sangue, e um morceg'olho drena uma vítima num instante com os dentes finos como agulhas. Histórias exageradas dizem que os morceg'olhos não são naturais, e sim fruto dos experimentos de um mago desequilibrado. Ninguém sabe se é verdade, mas os toupeiros em especial têm medo deles, e feiticeiros às vezes os usam como familiares.
+  nomes: Piscadela, Suga-Cérebro, Olho-Mordida, Pisca
   habilidades:
-  - nome: Death Stare
+  - nome: Olhar Mortal
     texto: |
-      Na primeira vez que um personagem faz contato visual com eyebats num Conflito, ele faz um Teste de Brio.
+      Na primeira vez que um personagem faz contato visual com morceg'olhos num Conflito, ele faz um Teste de Brio.
       - 1–2: o alvo fica ATORDOADO e sofre 1d8 de Pavor.
       - 3–5: o alvo fica ATORDOADO.
       - 6–8: o alvo sofre 1d8 de Pavor.
       - 9–11: sem efeito.
-      - 12+: o alvo fica imune ao Death Stare pelo resto da sessão.
+      - 12+: o alvo fica imune ao Olhar Mortal pelo resto da sessão.
     teste: mettle
     condicoes: [stunned]
-  - nome: Vampiric Bite
-    texto: Quando um eyebat causa Pavor, ele recupera essa mesma quantidade de Coragem. Em um Acerto 9+, o eyebat se gruda no alvo, que sofre PAVOR CONTÍNUO (Teste de Potência para soltar). O eyebat não pode atacar enquanto estiver grudado.
+  - nome: Mordida Vampírica
+    texto: Quando um morceg'olho causa Pavor, ele recupera essa mesma quantidade de Coragem. Em um Acerto 9+, o morceg'olho se gruda no alvo, que sofre PAVOR CONTÍNUO (Teste de Potência para soltar). O morceg'olho não pode atacar enquanto estiver grudado.
     teste: might
     condicoes: [ongoingDread]
   vulnerabilidades: |
-    Como voam mal, os eyebats têm dificuldade para perseguir presas e às vezes ficam desorientados e trombam uns nos outros.
+    Como voam mal, os morceg'olhos têm dificuldade para perseguir presas e às vezes ficam desorientados e trombam uns nos outros.
   combate: |
-    Eyebats preferem ataques diretos, para manter os olhos fixos na presa e soltar o Death Stare perturbador por tempo suficiente para se grudar nela e sugar seu sangue.
+    Morceg'olhos preferem ataques diretos, para manter os olhos fixos na presa e soltar o Olhar Mortal perturbador por tempo suficiente para se grudar nela e sugar seu sangue.
 
-- nome: Fearbolg
+- nome: Pavorbolg
   tipo: creature
   nivel: 4–10
   classes: [B, C]
@@ -183,33 +183,33 @@ adversarios:
   pavor: 1d10
   acoes: 2
   descricao: |
-    Escondido nas sombras, o infame fearbolg aterroriza o povo com a mesma certeza de uma história de fantasma. Esses monstros peludos e sebosos espreitam de longe e emitem uma aura mágica pungente que provoca medo nas vítimas. Vê-lo de perto é encarar um brutamontes enorme, com uma cabeça do tamanho de meio corpo e uma bocarra medonha e sorridente cheia de dentes tortos. Eles sustentam o peso com ancas grossas e musculosas, mas se equilibram com antebraços finíssimos de dedos impossivelmente longos, com garras curvadas em ganchos cruéis.
+    Escondido nas sombras, o infame pavorbolg aterroriza o povo com a mesma certeza de uma história de fantasma. Esses monstros peludos e sebosos espreitam de longe e emitem uma aura mágica pungente que provoca medo nas vítimas. Vê-lo de perto é encarar um brutamontes enorme, com uma cabeça do tamanho de meio corpo e uma bocarra medonha e sorridente cheia de dentes tortos. Eles sustentam o peso com ancas grossas e musculosas, mas se equilibram com antebraços finíssimos de dedos impossivelmente longos, com garras curvadas em ganchos cruéis.
 
-    *Gordo, seboso, medonho, chegando, / resmunga, tropeça, engole o medo. / Olhe bem em cada curva do caminho: / o velho fearbolg marca o seu fim.* (Cantiga de ninar moledwerp)
-  nomes: Growlick, Shreeg, Gasper, Howlrattle
+    *Gordo, seboso, medonho, chegando, / resmunga, tropeça, engole o medo. / Olhe bem em cada curva do caminho: / o velho pavorbolg marca o seu fim.* (Cantiga de ninar toupeiro)
+  nomes: Rosnambo, Shreeg, Arquejo, Uivo-Chocalho
   habilidades:
-  - nome: Shadowy Stalker
-    texto: Antes de um Conflito, o fearbolg conjura vozes perturbadoras na mente dos alvos em Média distância. A primeira fase de um Conflito com um fearbolg é sempre Combate, seguido de Negociar, Improvisar e Fugir.
-  - nome: The Voices In Your Head
+  - nome: Perseguidor das Sombras
+    texto: Antes de um Conflito, o pavorbolg conjura vozes perturbadoras na mente dos alvos em Média distância. A primeira fase de um Conflito com um pavorbolg é sempre Combate, seguido de Negociar, Improvisar e Fugir.
+  - nome: As Vozes na Sua Cabeça
     texto: A cada rodada, todos os alvos em Média distância fazem um Teste de Brio. Com 5 ou menos, ficam APAVORADOS e sofrem 1d4 de Pavor. Com 6 ou mais, sofrem 1 de Pavor.
     teste: mettle
     condicoes: [frightened]
     rolagem: 1d4
-  - nome: Slasher
+  - nome: Retalhador
     texto: Num Acerto Crítico, o alvo fica SANGRANDO.
     condicoes: [bleeding]
   vulnerabilidades: |
-    Quando um fearbolg enfrenta um oponente corajoso o bastante para fazer uma piada ou um insulto, ele sofre –2 de Ataque contra esse oponente.
+    Quando um pavorbolg enfrenta um oponente corajoso o bastante para fazer uma piada ou um insulto, ele sofre –2 de Ataque contra esse oponente.
   social: |
-    Fearbolgs são criaturas totalmente solitárias e não fazem nenhum esforço para interagir com os outros, a não ser para atormentá-los. Eles se deliciam com crueldade, terror e o cheiro doce do medo. Detestam risadas e felicidade, que os enfurecem a ponto da violência. Mas antes de atacar a presa, o fearbolg a persegue e conjura dentro dela uma cacofonia de vozes para provocar medo e pavor.
+    Pavorbolgs são criaturas totalmente solitárias e não fazem nenhum esforço para interagir com os outros, a não ser para atormentá-los. Eles se deliciam com crueldade, terror e o cheiro doce do medo. Detestam risadas e felicidade, que os enfurecem a ponto da violência. Mas antes de atacar a presa, o pavorbolg a persegue e conjura dentro dela uma cacofonia de vozes para provocar medo e pavor.
   combate: |
-    Fearbolgs são ardilosos e cruéis, e brincam com a presa antes de atacar. Quando atacam, concentram-se no indivíduo mais apavorado, chegando a sair da briga para persegui-lo. Raramente enfrentam vários inimigos de frente: preferem recuar para um abrigo e atormentar por telepatia de um esconderijo próximo.
+    Pavorbolgs são ardilosos e cruéis, e brincam com a presa antes de atacar. Quando atacam, concentram-se no indivíduo mais apavorado, chegando a sair da briga para persegui-lo. Raramente enfrentam vários inimigos de frente: preferem recuar para um abrigo e atormentar por telepatia de um esconderijo próximo.
   derrota: |
-    Como todo valentão, o fearbolg foge com o rabo entre as pernas quando encara uma derrota de verdade. Quando um fearbolg morre, seus olhos perdem o brilho e ele implode, com um uivo, numa bola de pelo e sebo, para nunca mais assombrar a Land of Eem.
+    Como todo valentão, o pavorbolg foge com o rabo entre as pernas quando encara uma derrota de verdade. Quando um pavorbolg morre, seus olhos perdem o brilho e ele implode, com um uivo, numa bola de pelo e sebo, para nunca mais assombrar as Terras de Eem.
   vitoria: |
-    Fearbolgs devoram os oponentes, com ossos e tudo.
+    Pavorbolgs devoram os oponentes, com ossos e tudo.
 
-- nome: Glitterfang
+- nome: Presa-Brilhante
   tipo: critter
   nivel: 1–5
   classes: [G, B]
@@ -221,40 +221,40 @@ adversarios:
   pavor: 1d8
   acoes: 2
   descricao: |
-    Glitterfangs são aranhas famosas pelos aglomerados de olhos coloridos que, à primeira vista, parecem pedras preciosas reluzentes. Esses olhos-joia, porém, são totalmente falsos e servem principalmente para atrair presas. Curiosamente, as glitterfangs tecem teias de vidro rígidas que não grudam, mas são terrivelmente frágeis. O menor toque as estilhaça em cacos afiados como navalhas, que ferem a presa antes que a aranha ataque com as famosas presas.
-  nomes: Faker, Old Glass Eyes, Diamond Bite, Ragtooth Ruby
+    Presas-Brilhantes são aranhas famosas pelos aglomerados de olhos coloridos que, à primeira vista, parecem pedras preciosas reluzentes. Esses olhos-joia, porém, são totalmente falsos e servem principalmente para atrair presas. Curiosamente, as presas-brilhantes tecem teias de vidro rígidas que não grudam, mas são terrivelmente frágeis. O menor toque as estilhaça em cacos afiados como navalhas, que ferem a presa antes que a aranha ataque com as famosas presas.
+  nomes: Farsante, Velho Olhos de Vidro, Mordida de Diamante, Rubi Dente-Roto
   habilidades:
-  - nome: Shimmering Death
-    texto: A primeira fase de um Conflito com uma glitterfang é Combate, seguido de Domar, Improvisar e Fugir. A glitterfang ataca primeiro na primeira rodada.
-  - nome: Poison Fangs
+  - nome: Morte Cintilante
+    texto: A primeira fase de um Conflito com uma presa-brilhante é Combate, seguido de Domar, Improvisar e Fugir. A presa-brilhante ataca primeiro na primeira rodada.
+  - nome: Presas Venenosas
     texto: Num Acerto Crítico, o alvo fica ENVENENADO.
     condicoes: [poisoned]
-  - nome: Glassy Web
-    texto: Uma vez por Combate, a glitterfang pode estilhaçar sua teia de vidro e causar Pavor a todos em Curta e Média distância.
-  - nome: Tiny Size (Creeper)
-    texto: Glitterfangs jovens são rastejantes que andam em enxame. Têm +1 de Ataque e 1d8 de Pavor.
+  - nome: Teia Vítrea
+    texto: Uma vez por Combate, a presa-brilhante pode estilhaçar sua teia de vidro e causar Pavor a todos em Curta e Média distância.
+  - nome: Tamanho Minúsculo (Rastejante)
+    texto: Presas-Brilhantes jovens são rastejantes que andam em enxame. Têm +1 de Ataque e 1d8 de Pavor.
   vulnerabilidades: |
-    Glitterfangs estão entre as presas preferidas dos cragnarks e fogem ao menor sinal deles. Além disso, uma glitterfang descuidada pode se ferir na própria teia de vidro.
+    Presas-Brilhantes estão entre as presas preferidas dos cragnarks e fogem ao menor sinal deles. Além disso, uma presa-brilhante descuidada pode se ferir na própria teia de vidro.
   combate: |
-    Glitterfangs atraem a presa para as teias de vidro perigosas com a falsa promessa de pedras preciosas. Não se afastam muito das teias.
+    Presas-Brilhantes atraem a presa para as teias de vidro perigosas com a falsa promessa de pedras preciosas. Não se afastam muito das teias.
   criacao: |
-    **Fool's Jewels.** Componentes: Olhos de Glitterfang + 5 Materiais. Efeito: a joia resultante parece valer uma fortuna, mas perde o brilho bem rápido com o tempo.
+    **Joias de Tolo.** Componentes: Olhos de Presa-Brilhante + 5 Materiais. Efeito: a joia resultante parece valer uma fortuna, mas perde o brilho bem rápido com o tempo.
 
-- nome: Gobblestones
+- nome: Pedras-Paponas
   tipo: creeper
   palavras: [Médio/Grande]
   ataque: 2
   pavor: 1d10
   descricao: |
-    Cuidado onde pisa! O que parece um caminho comum de pedras pode ser um trecho resmungão de gobblestones famintas. Sempre atrás de um pé para mordiscar, esses rastejantes pedregosos parecem rochas, a não ser por um indício de olhos e uma boca carrancuda. Embora fiquem paradas quase sempre, já foram vistas migrando durante terremotos. Dizem até que algumas gobblestones falam, soltando provocações e insultos.
+    Cuidado onde pisa! O que parece um caminho comum de pedras pode ser um trecho resmungão de pedras-paponas famintas. Sempre atrás de um pé para mordiscar, esses rastejantes pedregosos parecem rochas, a não ser por um indício de olhos e uma boca carrancuda. Embora fiquem paradas quase sempre, já foram vistas migrando durante terremotos. Dizem até que algumas pedras-paponas falam, soltando provocações e insultos.
   habilidades:
-  - nome: Pit Mouth
+  - nome: Boca-Fosso
     texto: Em um Acerto 9–11, o alvo fica ENREDADO, e num Acerto Crítico fica ENGOLFADO.
     condicoes: [entangled, engulfed]
   vulnerabilidades: |
-    Gobblestones são bem porosas: líquidos grudentos ou viscosos derramados na boca e nos olhos tendem a confundir seus sentidos, deixando-as confusas ou completamente inertes.
+    Pedras-Paponas são bem porosas: líquidos grudentos ou viscosos derramados na boca e nos olhos tendem a confundir seus sentidos, deixando-as confusas ou completamente inertes.
 
-- nome: Gurblepig
+- nome: Porco-Gorgolejo
   tipo: critter
   nivel: 1–5
   classes: [B]
@@ -266,20 +266,20 @@ adversarios:
   pavor: 1d4
   acoes: 1
   descricao: |
-    Esses porcos fúngicos vêm da Fungal Jungle, fuçando e farejando o chão atrás de cogumelos deliciosos. Muita gente valoriza o faro apurado do gurblepig para caçar fungos raros e saborosos, mas eles também são ótimos substitutos para cães farejadores. Dizem que o nariz de um gurblepig é tão bom que rivaliza com as lendas de dorgons e dragões.
-  nomes: Pigwig, Hogwell, Snufflebug, Snorgletop
+    Esses porcos fúngicos vêm da Selva Fungal, fuçando e farejando o chão atrás de cogumelos deliciosos. Muita gente valoriza o faro apurado do porco-gorgolejo para caçar fungos raros e saborosos, mas eles também são ótimos substitutos para cães farejadores. Dizem que o nariz de um porco-gorgolejo é tão bom que rivaliza com as lendas de dorgons e dragões.
+  nomes: Porcolino, Porcobom, Fungadela, Roncotope
   habilidades:
-  - nome: Squealing Charge
+  - nome: Investida Guinchante
     texto: Pode investir e atacar um alvo em Média ou Longa distância com Vantagem. Num Acerto Crítico, o alvo fica PROSTRADO.
     condicoes: [prone]
-  - nome: Spore Plume
-    texto: Quando é Acertado, uma nuvem de esporos alergênicos sai do corpo do gurblepig e causa Pavor ao atacante.
+  - nome: Nuvem de Esporos
+    texto: Quando é Acertado, uma nuvem de esporos alergênicos sai do corpo do porco-gorgolejo e causa Pavor ao atacante.
   vulnerabilidades: |
-    Como o nariz do gurblepig é muito sensível, seus sentidos podem ficar sobrecarregados. Cheiros horríveis confundem suas faculdades e o fazem girar em círculos erráticos.
+    Como o nariz do porco-gorgolejo é muito sensível, seus sentidos podem ficar sobrecarregados. Cheiros horríveis confundem suas faculdades e o fazem girar em círculos erráticos.
   combate: |
-    Gurblepigs investem contra quem invade seu território ou faz barulho alto e espalhafatoso. Pisoteiam inimigos derrubados e perseguem sem descanso até que os intrusos saiam do território.
+    Porcos-Gorgolejo investem contra quem invade seu território ou faz barulho alto e espalhafatoso. Pisoteiam inimigos derrubados e perseguem sem descanso até que os intrusos saiam do território.
   domesticar: |
-    Gurblepigs podem ser domesticados como bichos de estimação com o esforço certo. Um Teste de Sobrevivência bem-sucedido por 3 dias seguidos conquista o coração da criatura. Um gurblepig concede +1 para Colher Ervas.
+    Porcos-Gorgolejo podem ser domesticados como bichos de estimação com o esforço certo. Um Teste de Sobrevivência bem-sucedido por 3 dias seguidos conquista o coração da criatura. Um porco-gorgolejo concede +1 para Colher Ervas.
 
 - nome: Magmar
   tipo: creature
@@ -293,26 +293,26 @@ adversarios:
   pavor: 1d10
   acoes: 2
   descricao: |
-    Seres de magma vivo que se fundem e comungam na rocha borbulhante e fervente do núcleo de Eem. Os magmar nadam pelas correntes de sistemas de lava ativos e saem do calor derretido só para procurar presas ou defender seus territórios. Conseguem moldar o corpo viscoso em várias formas e, embora raramente deixem os corpos de magma e lava, podem se juntar para formar rios de magmar que atravessam a paisagem. Embora muitas vezes apareçam nos mesmos lugares que os volcanoids, as duas criaturas não são parentes e vivem em conflito.
+    Seres de magma vivo que se fundem e comungam na rocha borbulhante e fervente do núcleo de Eem. O magmar nadam pelas correntes de sistemas de lava ativos e saem do calor derretido só para procurar presas ou defender seus territórios. Conseguem moldar o corpo viscoso em várias formas e, embora raramente deixem os corpos de magma e lava, podem se juntar para formar rios de magmar que atravessam a paisagem. Embora muitas vezes apareçam nos mesmos lugares que os vulcanoides, as duas criaturas não são parentes e vivem em conflito.
   nomes: Maglar, Var, Moltang, Grom
   habilidades:
-  - nome: Hot Viscosity
+  - nome: Viscosidade Quente
     texto: Imune a fogo e calor. Sofre metade do Pavor de armas à distância. Atacantes corpo a corpo sofrem 2 de Pavor contra o magmar.
-  - nome: Maw of Magma
+  - nome: Goela de Magma
     texto: Em um Acerto 9–11, o alvo fica QUEIMANDO, e num Acerto Crítico também fica ENGOLFADO.
     condicoes: [burning, engulfed]
-  - nome: Boiling Point
+  - nome: Ponto de Ebulição
     texto: Ao ser derrotado, o magmar explode numa rajada que causa Pavor a todos os alvos em Curta distância.
   vulnerabilidades: |
     Magmar sofrem o dobro de Pavor de efeitos de frio.
   social: |
-    Os magmar são um só com o magma e protegem muito seus lares vulcânicos. Raramente lidam com o povo, a não ser quando estão com fome de matéria orgânica. Suas vozes são como lava borbulhando, e quando se zangam seus gritos são erupções estrondosas. Aliás, os magmar têm pavio curto. Detestam acordos e preferem atacar a se fazer de bonzinhos.
+    O magmar são um só com o magma e protegem muito seus lares vulcânicos. Raramente lidam com o povo, a não ser quando estão com fome de matéria orgânica. Suas vozes são como lava borbulhando, e quando se zangam seus gritos são erupções estrondosas. Aliás, o magmar têm pavio curto. Detestam acordos e preferem atacar a se fazer de bonzinhos.
   combate: |
-    Os magmar estendem tentáculos de magma e abrem as bocarras para devorar. Preferem ficar no conforto de seus lares de lava, mas se aventuram um pouco para fora. Grupos e hordas de magmar são perigosos porque se coordenam para formar rios de lava que cercam inimigos ou percorrem longas distâncias.
+    O magmar estendem tentáculos de magma e abrem as bocarras para devorar. Preferem ficar no conforto de seus lares de lava, mas se aventuram um pouco para fora. Grupos e hordas de magmar são perigosos porque se coordenam para formar rios de lava que cercam inimigos ou percorrem longas distâncias.
   derrota: |
-    Os magmar esquentam cada vez mais até chegar ao ponto de ebulição e entrar em erupção.
+    O magmar esquentam cada vez mais até chegar ao ponto de ebulição e entrar em erupção.
   vitoria: |
-    Os magmar costumam lutar só para defender sua terra ou se alimentar de matéria orgânica, então um PJ derrotado tem sorte se escapar com vida.
+    O magmar costumam lutar só para defender sua terra ou se alimentar de matéria orgânica, então um PJ derrotado tem sorte se escapar com vida.
 
 - nome: Morglog
   tipo: creature
@@ -329,10 +329,10 @@ adversarios:
     Temidos pelos habitantes das Subterras, os morglogs são povos bestiais de duas cabeças que vivem em cavernas e colecionam ossos. Com os ossos, erguem construções enormes e efígies estranhas de propósito misterioso. Embora tenham duas cabeças, cada uma tem um olho só, no lado de fora do rosto, e muitas vezes falam em uníssono. Estudiosos discutem se as duas cabeças são resultado de uma maldição sarpathi, de uma mutação tóxica ou de algum feitiço de mago que deu errado. Seja como for, apesar das duas cabeças, os morglogs são conhecidos por terem uma ideia fixa: conseguir os ossos de pobres coitados.
   nomes: Gorgadan, Thragkar, Yoorog, Krakmug
   habilidades:
-  - nome: Bone Chuck
-    texto: Pode fazer um Ataque à distância Bone Chuck. Num Acerto Crítico, o alvo fica ATORDOADO.
+  - nome: Arremesso de Osso
+    texto: Pode fazer um Ataque à distância Arremesso de Osso. Num Acerto Crítico, o alvo fica ATORDOADO.
     condicoes: [stunned]
-  - nome: Grab and Gnash
+  - nome: Agarra e Rói
     texto: Usa 2 Ações. Em um Acerto corpo a corpo 9+, o alvo fica ENREDADO e SANGRANDO. Nas rodadas seguintes, o morglog pode fazer ataques normais contra o alvo Enredado.
     condicoes: [entangled, bleeding]
   social: |
@@ -344,7 +344,7 @@ adversarios:
   vitoria: |
     Morglogs levam prisioneiros para suas tocas para prepará-los para uma boa e velha desossada.
 
-- nome: Nether Bharg
+- nome: Bharg Abissal
   tipo: critter
   nivel: 3–8
   classes: [B, C]
@@ -356,21 +356,21 @@ adversarios:
   pavor: 1d10
   acoes: 2
   descricao: |
-    Enormes morcegos-dragão guinchadores de pescoço longo, os nether bhargs vivem em cavernas profundas e sem luz por toda a Land of Eem. Suas escamas escuras brilham sob a pelagem áspera enquanto planam pelo labirinto de cavernas e túneis que formam as Subterras. Apesar do tamanho e da ferocidade, aventureiros corajosos e ousados já domaram nether bhargs como montarias voadoras. Mas isso não é pouca coisa.
-  nomes: Shadowing, Screecher, Leathersnout, Hookwing
+    Enormes morcegos-dragão guinchadores de pescoço longo, os bhargs abissais vivem em cavernas profundas e sem luz por todas as Terras de Eem. Suas escamas escuras brilham sob a pelagem áspera enquanto planam pelo labirinto de cavernas e túneis que formam as Subterras. Apesar do tamanho e da ferocidade, aventureiros corajosos e ousados já domaram bhargs abissais como montarias voadoras. Mas isso não é pouca coisa.
+  nomes: Sombrio, Guinchador, Focinho-de-Couro, Asa-de-Gancho
   habilidades:
-  - nome: Nether Shriek
-    texto: Uma vez a cada 3 rodadas, pode soltar um guincho horrível. Todos em Curta ou Média distância fazem um Teste de Vitalidade. Com 5 ou menos, ficam SURDOS e sofrem Pavor. Também há uma chance de 2 em 6 de o guincho atrair outro nether bharg.
+  - nome: Guincho Abissal
+    texto: Uma vez a cada 3 rodadas, pode soltar um guincho horrível. Todos em Curta ou Média distância fazem um Teste de Vitalidade. Com 5 ou menos, ficam SURDOS e sofrem Pavor. Também há uma chance de 2 em 6 de o guincho atrair outro bharg abissal.
     teste: vitality
     condicoes: [deafened]
-  - nome: Swoop Attack
-    texto: Uma vez a cada 2 rodadas, pode investir pelo ar e atacar um alvo em Curta, Média ou Longa distância, e depois voar de volta para Longa distância. Só armas à distância podem fazer Contra-ataque contra um Swoop Attack.
+  - nome: Ataque Rasante
+    texto: Uma vez a cada 2 rodadas, pode investir pelo ar e atacar um alvo em Curta, Média ou Longa distância, e depois voar de volta para Longa distância. Só armas à distância podem fazer Contra-ataque contra um Ataque Rasante.
   vulnerabilidades: |
-    Nether bhargs odeiam fogo e chegam a recuar de tochas agitadas na cara deles. Mas isso não é infalível: o fogo também os enfurece, ainda mais se forem queimados.
+    Bhargs abissais odeiam fogo e chegam a recuar de tochas agitadas na cara deles. Mas isso não é infalível: o fogo também os enfurece, ainda mais se forem queimados.
   combate: |
-    Nether bhargs não lutam sozinhos se puderem evitar. O famoso guincho não só é poderoso como atrai outros nether bhargs para ajudar. Embora o espaço seja apertado nas Subterras, eles costumam fazer ninhos onde há mais espaço aberto, o que permite fazer Swoop Attacks.
+    Bhargs abissais não lutam sozinhos se puderem evitar. O famoso guincho não só é poderoso como atrai outros bhargs abissais para ajudar. Embora o espaço seja apertado nas Subterras, eles costumam fazer ninhos onde há mais espaço aberto, o que permite fazer Ataques Rasantes.
 
-- nome: Pale Folk
+- nome: Povo Pálido
   tipo: creature
   nivel: 1–5
   classes: [G, B, C]
@@ -382,23 +382,23 @@ adversarios:
   pavor: 1d4
   acoes: 1
   descricao: |
-    De pele pálida, mirrados e sem olhos, os pale folk das Subterras podem ter uma aparência assustadora para quem vem da superfície. Com sorrisos cheios de dentes e uma risadinha esganiçada no lugar de idioma, o povo costuma se assustar com essas criaturas feéricas subterrâneas, quando na verdade elas são bem amigáveis. Vivem em pequenas tocas por toda as Subterras, mas adoram morar perto de cidades que atraem muitos bichos daninhos, sua principal comida.
+    De pele pálida, mirrados e sem olhos, o povo pálido das Subterras podem ter uma aparência assustadora para quem vem da superfície. Com sorrisos cheios de dentes e uma risadinha esganiçada no lugar de idioma, o povo costuma se assustar com essas criaturas feéricas subterrâneas, quando na verdade elas são bem amigáveis. Vivem em pequenas tocas por toda as Subterras, mas adoram morar perto de cidades que atraem muitos bichos daninhos, sua principal comida.
   nomes: Hkak, Ha-ha, Skut, Hee
   habilidades:
-  - nome: Swarmers
-    texto: Três ou mais pale folk podem juntar suas Ações para fazer um único Ataque (+1 de Ataque para cada pale folk além de 3).
-  - nome: Little Grabby Hands
-    texto: Num Acerto Crítico, o pale folk agarra a arma do alvo e a arremessa longe.
+  - nome: Enxameadores
+    texto: Três ou mais povo pálido podem juntar suas Ações para fazer um único Ataque (+1 de Ataque para cada povo pálido além de 3).
+  - nome: Mãozinhas Agarradeiras
+    texto: Num Acerto Crítico, o povo pálido agarra a arma do alvo e a arremessa longe.
   social: |
-    O idioma dos pale folk (o nome deles é impronunciável nas línguas comuns) soa como um conciliábulo das bruxas mais malvadas gargalhando, mas para eles é música. Muitas vezes tentam se aproximar de viajantes e moradores das cidades para trocar histórias e boatos, mas a aparência estranha costuma afugentar as pessoas. Já foram vistos mastigando ratos mortos como petisco e oferecendo saquinhos de insetos se contorcendo, sempre assentindo e sorrindo, esperançosos por novos amigos. Muita apreensão e mal-entendido acontece quando habitantes assustados das Subterras cruzam com pale folk entusiasmados demais.
+    O idioma do povo pálido (o nome deles é impronunciável nas línguas comuns) soa como um conciliábulo das bruxas mais malvadas gargalhando, mas para eles é música. Muitas vezes tentam se aproximar de viajantes e moradores das cidades para trocar histórias e boatos, mas a aparência estranha costuma afugentar as pessoas. Já foram vistos mastigando ratos mortos como petisco e oferecendo saquinhos de insetos se contorcendo, sempre assentindo e sorrindo, esperançosos por novos amigos. Muita apreensão e mal-entendido acontece quando habitantes assustados das Subterras cruzam com povo pálido entusiasmados demais.
   combate: |
-    Pale folk são amigáveis, mas lutam com a tenacidade de gremlins se forem recebidos com hostilidade. Cercam os oponentes e roem o equipamento, porque consideram as armas, e não quem as empunha, a maior ameaça ao seu bem-estar. Uma dupla de pale folk pode arrancar uma lança da mão de um inimigo e roer o cabo de madeira ao meio.
+    Povo pálido são amigáveis, mas lutam com a tenacidade de gremlins se forem recebidos com hostilidade. Cercam os oponentes e roem o equipamento, porque consideram as armas, e não quem as empunha, a maior ameaça ao seu bem-estar. Uma dupla de povo pálido pode arrancar uma lança da mão de um inimigo e roer o cabo de madeira ao meio.
   derrota: |
-    Pale folk fogem para suas tocas escondidas nas rochas, muitas vezes pequenas demais para alguém segui-los. Já foram vistos desmoronando túneis próximos por puro despeito.
+    Povo pálido fogem para suas tocas escondidas nas rochas, muitas vezes pequenas demais para alguém segui-los. Já foram vistos desmoronando túneis próximos por puro despeito.
   vitoria: |
-    Pale folk não se gabam nem comemoram a vitória sobre os inimigos. Em vez disso, quebram ou devoram as armas e enxotam os adversários do território, dando risadinhas, uivando e mostrando os dentes afiados.
+    Povo pálido não se gabam nem comemoram a vitória sobre os inimigos. Em vez disso, quebram ou devoram as armas e enxotam os adversários do território, dando risadinhas, uivando e mostrando os dentes afiados.
 
-- nome: Pitwhistler
+- nome: Assobiador-do-Fosso
   tipo: critter
   nivel: 3–7
   classes: [B]
@@ -411,20 +411,20 @@ adversarios:
   acoes: 1
   descricao: |
     Grandes insetoides das cavernas, com carapaças roxo-escuras e uma estranha concha em forma de elmo na cabeça, que lembra enganosamente o rosto de um dweorg. Os rostos não têm olhos nem articulação, mas são sempre máscaras únicas com bigodes cerrados que, na penumbra, parecem um dweorg. Esses predadores de emboscada adotaram um chamado único para atrair presas, muito parecido com um dweorg gritando ou assobiando.
-  nomes: Hollerhook, Beard Back, Crooked Scowl, Liarface
+  nomes: Berra-Gancho, Costas-Barbadas, Carranca Torta, Cara-de-Mentira
   habilidades:
-  - nome: Pit Whistle
-    texto: O som de um dweorg em apuros ou em festa ecoa de uma caverna. Teste de Percepção para saber se é real ou uma farsa do pitwhistler.
+  - nome: Assobio do Fosso
+    texto: O som de um dweorg em apuros ou em festa ecoa de uma caverna. Teste de Percepção para saber se é real ou uma farsa do assobiador-do-fosso.
     teste: perception
-  - nome: Meat Hooks
-    texto: Em um Acerto 9+, o alvo fica ENREDADO pelas patas dianteiras em gancho do pitwhistler. O alvo sofre PAVOR CONTÍNUO enquanto é arrastado até o fosso do pitwhistler nas 3 rodadas seguintes.
+  - nome: Ganchos de Carne
+    texto: Em um Acerto 9+, o alvo fica ENREDADO pelas patas dianteiras em gancho do assobiador-do-fosso. O alvo sofre PAVOR CONTÍNUO enquanto é arrastado até o fosso do assobiador-do-fosso nas 3 rodadas seguintes.
     condicoes: [entangled, ongoingDread]
   vulnerabilidades: |
-    Pitwhistlers secretam da carapaça um icor único, que endurece como resina em contato com água fria. Isso causa grande desconforto, e todo Pavor causado a eles ganha Vantagem.
+    Assobiadores-do-Fosso secretam da carapaça um icor único, que endurece como resina em contato com água fria. Isso causa grande desconforto, e todo Pavor causado a eles ganha Vantagem.
   combate: |
-    Pitwhistlers atraem a presa para lugares precários, com Aspectos de Local como: escorregadio, instável, desmoronando ou estreito. Isso pode exigir Testes de Agilidade ou Atletismo para se mover. O objetivo é agarrar a presa com as grandes patas em gancho e puxá-la para dentro do fosso.
+    Assobiadores-do-Fosso atraem a presa para lugares precários, com Aspectos de Local como: escorregadio, instável, desmoronando ou estreito. Isso pode exigir Testes de Agilidade ou Atletismo para se mover. O objetivo é agarrar a presa com as grandes patas em gancho e puxá-la para dentro do fosso.
   criacao: |
-    **Pitwhistler Ichor.** Essa substância grudenta pode ser moldada como argila num item (2 Espaços por Componente) e endurece na hora quando tocada por água fria.
+    **Icor de Assobiador-do-Fosso.** Essa substância grudenta pode ser moldada como argila num item (2 Espaços por Componente) e endurece na hora quando tocada por água fria.
 
 - nome: Reegaldeek
   tipo: critter
@@ -439,19 +439,19 @@ adversarios:
   acoes: 1
   descricao: |
     Não confunda com morcegos: esses bichos-toupeira rechonchudos de asas de couro são conhecidos pelos sorrisos largos e pelas redes intrincadas de túneis. Os habitantes das Subterras chamam os reegaldeeks de construtores de labirintos porque, cavando com os dentes afiadíssimos e as asas com garras, eles constroem ninhos subterrâneos enormes que abrigam centenas deles, todos amontoados para se aquecer e se proteger. Muitos viajantes já se perderam nesses ninhos labirínticos e nunca mais foram vistos.
-  nomes: Snarky, Digwing, Smiley Gene, Jagtooth
+  nomes: Sarcástico, Cava-Asa, Gene Sorridente, Dente-Serra
   habilidades:
-  - nome: Sawteeth
+  - nome: Dentes de Serra
     texto: Reegaldeeks roem madeira, pedra e até metal. Num Acerto Crítico, o alvo fica SANGRANDO.
     condicoes: [bleeding]
-  - nome: Maze-Makers
+  - nome: Fazedores de Labirintos
     texto: Os ninhos de reegaldeek são Labirintos Aleatórios. Eles tentam encurralar a presa nos ninhos labirínticos para que ela se perca.
   vulnerabilidades: |
     Reegaldeeks são praticamente cegos e se guiam principalmente por receptores de paladar. Substâncias de sabor azedo ou doce acabam com sua orientação por um tempo, eliminando a visão e o voo.
   combate: |
     Embora não sejam abertamente hostis, os reegaldeeks levam a presa para os labirintos para confundir perseguidores ou, às vezes, amaciá-la antes de um ataque coordenado.
 
-- nome: Sharwhale
+- nome: Tubaleia
   tipo: critter
   nivel: 3–8
   classes: [B, C]
@@ -463,19 +463,19 @@ adversarios:
   pavor: 1d8
   acoes: 1
   descricao: |
-    O sharwhale é um escavador raramente visto que rasga as Subterras sem nenhum cuidado. Armado com um par de chifres de cristal no nariz, ele avança como um touro em disparada, sacudindo a cabeça para cima e para baixo para perfurar a terra. Por isso seus túneis são muito instáveis e desabam logo depois que o bicho passa.
+    A tubaleia é um escavador raramente visto que rasga as Subterras sem nenhum cuidado. Armado com um par de chifres de cristal no nariz, ele avança como um touro em disparada, sacudindo a cabeça para cima e para baixo para perfurar a terra. Por isso seus túneis são muito instáveis e desabam logo depois que o bicho passa.
   habilidades:
-  - nome: Bucking Charge
+  - nome: Investida aos Pinotes
     texto: Pode investir e atacar um alvo em Média ou Longa distância e todos os outros em Curta distância desse alvo.
-  - nome: Horn Gore
+  - nome: Chifrada
     texto: Num Acerto Crítico, o alvo fica SANGRANDO.
     condicoes: [bleeding]
   vulnerabilidades: |
-    Sharwhales são tão imparáveis quanto um sputter-train. Já houve casos em que suas rotas foram desviadas e as feras perfuraram rocha vulcânica sólida direto para dentro de um lago de lava, sendo vaporizadas. Esse comportamento aparece nos provérbios dweorg: "Certeiro como um Sharwhale", para alguém que nunca perde o foco, e o mais crítico "Reto como um Sharwhale, morto como diamante".
+    Tubaleias são tão imparáveis quanto um trem crepitante. Já houve casos em que suas rotas foram desviadas e as feras perfuraram rocha vulcânica sólida direto para dentro de um lago de lava, sendo vaporizadas. Esse comportamento aparece nos provérbios dweorg: "Certeiro como uma Tubaleia", para alguém que nunca perde o foco, e o mais crítico "Reto como uma Tubaleia, morto como diamante".
   combate: |
-    Sharwhales raramente param suas migrações de locomotiva pelas profundezas da terra. Movem-se sem parar, implacáveis como um rio, e atravessam paredes com facilidade. Mas, quando a rota é bloqueada ou são obrigados a parar a investida, tendem a pulverizar os agressores com os chifres de cristal.
+    Tubaleias raramente param suas migrações de locomotiva pelas profundezas da terra. Movem-se sem parar, implacáveis como um rio, e atravessam paredes com facilidade. Mas, quando a rota é bloqueada ou são obrigados a parar a investida, tendem a pulverizar os agressores com os chifres de cristal.
   criacao: |
-    **Sharwhale Pickaxe.** Chifre de Sharwhale + 4 Materiais. Efeito: dobra a eficiência da escavação.
+    **Picareta de Tubaleia.** Chifre de Tubaleia + 4 Materiais. Efeito: dobra a eficiência da escavação.
 
 - nome: Skash
   tipo: creature
@@ -489,7 +489,7 @@ adversarios:
   pavor: 1d6
   acoes: 1
   descricao: |
-    Curiosos e pouco conhecidos, os povos chamados skash vivem nas profundezas mais distantes do Shimmering Shar e do Abyss. Sua civilização fica escondida, em grande parte, em labirintos de rocha vulcânica antiga. Sobreviventes resistentes e reclusos, os skash têm um entendimento magistral do ciclo sísmico de Eem e da natureza vulcânica implacável de seus domínios.
+    Curiosos e pouco conhecidos, os povos chamados skash vivem nas profundezas mais distantes do Shar Cintilante e do Abismo. Sua civilização fica escondida, em grande parte, em labirintos de rocha vulcânica antiga. Sobreviventes resistentes e reclusos, os skash têm um entendimento magistral do ciclo sísmico de Eem e da natureza vulcânica implacável de seus domínios.
   nomes: Skael, Nef, Eya, Octari
   social: |
     Os skash são comunicadores tímidos e cuidadosos, mesmo entre si. Preferem entender por completo uma situação e uma pessoa antes de confiar. Com estranhos, ficam desconfiados, esperando que provem seu valor com atos, e não com palavras, por mais eloquentes que sejam.
@@ -500,15 +500,15 @@ adversarios:
   vitoria: |
     Os skash não são vingativos e geralmente só querem ser deixados em paz. Banem qualquer um que considerem uma ameaça constante.
 
-- nome: Spore Cobra
+- nome: Cobra-Esporo
   tipo: creeper
   palavras: []
   ataque: 2
   pavor: 1d8
   descricao: |
-    Um rastejante cruel da Fungal Jungle e de qualquer lugar onde cogumelos prosperem. A cabeça da spore cobra parece mesmo um cogumelo. As cobras não são peçonhentas, mas cospem um jato de esporos verdes fluorescentes bem venenosos, especialmente para gogomelos e outras criaturas fúngicas.
+    Um rastejante cruel da Selva Fungal e de qualquer lugar onde cogumelos prosperem. A cabeça da cobra-esporo parece mesmo um cogumelo. As cobras não são peçonhentas, mas cospem um jato de esporos verdes fluorescentes bem venenosos, especialmente para gogomelos e outras criaturas fúngicas.
   habilidades:
-  - nome: Spore Spray
+  - nome: Borrifo de Esporos
     texto: |
       Pode atacar todos os alvos em Curta ou Média distância. Em um Acerto 9+, role 1d4:
       - 1: o alvo fica ENVENENADO. Gogomelos também precisam Desafiar a Morte.
@@ -518,25 +518,25 @@ adversarios:
     rolagem: 1d4
     condicoes: [poisoned, weakened, blinded]
   vulnerabilidades: |
-    Spore cobras, como os funghouls, detestam vinagre e fogem tossindo com o cheiro.
+    Cobras-esporo, como os fungouls, detestam vinagre e fogem tossindo com o cheiro.
 
-- nome: Stygobiters
+- nome: Estigomordedores
   tipo: creeper
   palavras: [Pequeno]
   ataque: 1
   pavor: 1d10
   descricao: |
-    Peixes de caverna anfíbios que existem em duas variedades: uma alada, com boca dentuça de ventosa, e outra escaladora de quatro patas, com dentes finos como agulhas. O que têm em comum é um raio luminoso na barbatana dorsal, como o do peixe-diabo, cuja luz atrai presas. Aventureiros às vezes os confundem com lanternas vivas no breu das Subterras. Curiosamente, os stygobiters dormem e põem ovos na água, mas caçam fora dela. São conhecidos pelos enxames enormes e implacáveis, capazes de devorar criaturas muito maiores que eles.
+    Peixes de caverna anfíbios que existem em duas variedades: uma alada, com boca dentuça de ventosa, e outra escaladora de quatro patas, com dentes finos como agulhas. O que têm em comum é um raio luminoso na barbatana dorsal, como o do peixe-diabo, cuja luz atrai presas. Aventureiros às vezes os confundem com lanternas vivas no breu das Subterras. Curiosamente, os estigomordedores dormem e põem ovos na água, mas caçam fora dela. São conhecidos pelos enxames enormes e implacáveis, capazes de devorar criaturas muito maiores que eles.
   habilidades:
-  - nome: Suction-Mouthed Flyers
-    texto: Voador. Em um Acerto 9+, os stygobiters se grudam no alvo e causam PAVOR CONTÍNUO (Teste de Potência para soltar).
+  - nome: Voadores de Boca Sugadora
+    texto: Voador. Em um Acerto 9+, os estigomordedores se grudam no alvo e causam PAVOR CONTÍNUO (Teste de Potência para soltar).
     teste: might
     condicoes: [ongoingDread]
-  - nome: Four-Legged Climbers
+  - nome: Escaladores de Quatro Patas
     texto: Rápido. Num Acerto Crítico, o alvo fica SANGRANDO.
     condicoes: [bleeding]
   vulnerabilidades: |
-    Stygobiters são atraídos pela luz, mas luzes muito fortes, que ofuscam suas próprias barbatanas luminosas, os afugentam.
+    Estigomordedores são atraídos pela luz, mas luzes muito fortes, que ofuscam suas próprias barbatanas luminosas, os afugentam.
 
 - nome: Tarkin
   tipo: creature
@@ -550,16 +550,16 @@ adversarios:
   pavor: 1d8
   acoes: 1
   descricao: |
-    Os tarkin vivem naturalmente em reservatórios profundos de óleo na terra e foram encontrados por acaso pelos goblins há muito tempo, o que os apresentou ao resto das Subterras. Alguns acreditam que os tarkin são resultado de goblins cavando fundo demais e libertando espíritos de mortos inquietos cujos ossos derreteram em piche borbulhante. Seja qual for a verdade, os tarkin estão evoluindo. No começo, sua aparência e comportamento eram como os dos muckmen, cambaleando e pingando por aí, mas sempre perto dos poços e reservatórios. Com o tempo, porém, adotaram trajes feitos de equipamento de mineração descartado ou armaduras recuperadas, que moldam seus corpos viscosos e fumegantes em formas humanoides e permitem que viajem para onde quiserem. Infelizmente para o resto das Subterras, parece que os tarkin só querem se espalhar e saquear, e fazer os goblins pagarem por tê-los perturbado.
+    Os tarkin vivem naturalmente em reservatórios profundos de óleo na terra e foram encontrados por acaso pelos goblins há muito tempo, o que os apresentou ao resto das Subterras. Alguns acreditam que os tarkin são resultado de goblins cavando fundo demais e libertando espíritos de mortos inquietos cujos ossos derreteram em piche borbulhante. Seja qual for a verdade, os tarkin estão evoluindo. No começo, sua aparência e comportamento eram como os dos homens-lodo, cambaleando e pingando por aí, mas sempre perto dos poços e reservatórios. Com o tempo, porém, adotaram trajes feitos de equipamento de mineração descartado ou armaduras recuperadas, que moldam seus corpos viscosos e fumegantes em formas humanoides e permitem que viajem para onde quiserem. Infelizmente para o resto das Subterras, parece que os tarkin só querem se espalhar e saquear, e fazer os goblins pagarem por tê-los perturbado.
   habilidades:
-  - nome: Tarred
+  - nome: Coberto de Piche
     texto: Em um Acerto corpo a corpo ou à distância 9+, o alvo fica ENREDADO e, se escapar, fica LENTO até se limpar por completo.
     condicoes: [entangled, slowed]
-  - nome: Super Sticky
+  - nome: Supergrudento
     texto: Quando um atacante obtém um Acerto com um Contra-ataque, sua arma fica presa no tarkin (Teste de Potência para soltar).
     teste: might
   vulnerabilidades: |
-    Água quente e sabão comuns não funcionam contra os tarkin, mas os goblins desenvolveram um produto químico industrial chamado Tar-Be-Gone, que causa o dobro de Pavor às criaturas. Mas o Tar-Be-Gone é tóxico e causa 1d4 de Pavor ao usuário a cada encontro.
+    Água quente e sabão comuns não funcionam contra os tarkin, mas os goblins desenvolveram um produto químico industrial chamado Xô-Piche, que causa o dobro de Pavor às criaturas. Mas o Xô-Piche é tóxico e causa 1d4 de Pavor ao usuário a cada encontro.
   social: |
     Os tarkin são sinistros e alienígenas, e falam devagar, com vozes grossas e agitadas. Não gostam do povo e acreditam que os goblins, em especial, devem ser punidos por minerar e cavar sem limites. Pegam itens, mas não têm uso para eles além de forjar trajes novos com o material.
   combate: |
@@ -569,24 +569,24 @@ adversarios:
   vitoria: |
     Os tarkin raramente fazem prisioneiros, a não ser para negociar algo importante. Em geral preferem sufocar os inimigos derrotados em piche borbulhante.
 
-- nome: Tocsin Bugs
+- nome: Insetos-Rebate
   tipo: creeper
   palavras: [Minúsculo]
   ataque: 1
   pavor: 1d4
   descricao: |
-    O tocsin bug é um aracnídeo que vive em grandes colônias eussociais escondidas em fendas, rachaduras e cavernas. Milhares de tocsin bugs minúsculos trabalham numa colônia para servir à rainha gigante, que é a única reprodutora e a principal protetora. Os tocsin bugs são levemente venenosos, mas pouca gente sabe que a grafia do nome, criada pelos moledwerps, se refere ao seu alarme único, que soa como um sino: um tilintar agudo que as operárias fazem com a cauda para avisar a rainha de que grandes predadores se aproximam.
+    O inseto-rebate é um aracnídeo que vive em grandes colônias eussociais escondidas em fendas, rachaduras e cavernas. Milhares de insetos-rebate minúsculos trabalham numa colônia para servir à rainha gigante, que é a única reprodutora e a principal protetora. Os insetos-rebate são levemente venenosos, mas pouca gente sabe que a grafia do nome, criada pelos toupeiros, se refere ao seu alarme único, que soa como um sino: um tilintar agudo que as operárias fazem com a cauda para avisar a rainha de que grandes predadores se aproximam.
   habilidades:
-  - nome: Tocsin Toxin
+  - nome: Toxina do Rebate
     texto: Num Acerto Crítico, um alvo Pequeno fica ENVENENADO.
     condicoes: [poisoned]
-  - nome: Warning Bell
-    texto: No começo de um Conflito, os tocsin bugs chacoalham a cauda e, em 1d4 rodadas, a Rainha é convocada (veja Tocsin Bug Queen).
+  - nome: Sino de Alerta
+    texto: No começo de um Conflito, os insetos-rebate chacoalham a cauda e, em 1d4 rodadas, a Rainha é convocada (veja Rainha dos Insetos-Rebate).
     rolagem: 1d4
   vulnerabilidades: |
-    Tocsin bugs são muito sensíveis a sons agudíssimos e luzes ofuscantes, e os dois os fazem se espalhar na hora.
+    Insetos-rebate são muito sensíveis a sons agudíssimos e luzes ofuscantes, e os dois os fazem se espalhar na hora.
 
-- nome: Tocsin Bug Queen
+- nome: Rainha dos Insetos-Rebate
   tipo: critter
   nivel: 3–8
   classes: [B]
@@ -597,13 +597,13 @@ adversarios:
   pavor: 1d10
   acoes: 2
   descricao: |
-    A rainha da colônia de tocsin bugs, convocada pelo Warning Bell das operárias. É a única reprodutora e a principal protetora da colônia.
+    A rainha da colônia de insetos-rebate, convocada pelo Sino de Alerta das operárias. É a única reprodutora e a principal protetora da colônia.
   habilidades:
-  - nome: Pincer Tail
+  - nome: Cauda-Pinça
     texto: Em um Acerto 9+, o alvo fica ENVENENADO pela cauda em pinça da rainha.
     condicoes: [poisoned]
 
-- nome: Tunnel Cat
+- nome: Gato-do-Túnel
   tipo: critter
   nivel: 1–10
   classes: [B]
@@ -615,21 +615,21 @@ adversarios:
   pavor: 1d8
   acoes: 2
   descricao: |
-    Felinos escavadores mortais que rondam o mundo subterrâneo. Os tunnel cats não têm nenhum pelo e têm garras afiadas como as de toupeira. Há quem diga que são mais toupeira do que gato, mas uma coisa é certa: são escavadores incrivelmente eficientes, que usam túneis escondidos para emboscar presas. Curiosamente, esses gatos rosados e enrugados regulam a temperatura do corpo independentemente do ambiente, não podem ser envenenados e têm uma tolerância à dor altíssima.
-  nomes: Clawdigger, Beady Eye Joe, Snaker, Dirt Ghost
+    Felinos escavadores mortais que rondam o mundo subterrâneo. Os gatos-do-túnel não têm nenhum pelo e têm garras afiadas como as de toupeira. Há quem diga que são mais toupeira do que gato, mas uma coisa é certa: são escavadores incrivelmente eficientes, que usam túneis escondidos para emboscar presas. Curiosamente, esses gatos rosados e enrugados regulam a temperatura do corpo independentemente do ambiente, não podem ser envenenados e têm uma tolerância à dor altíssima.
+  nomes: Cava-Garra, Joe Olho-de-Conta, Serpentino, Fantasma da Terra
   habilidades:
-  - nome: Strange Physiology
+  - nome: Fisiologia Estranha
     texto: Imune a Veneno. Efeitos de fogo e frio causam metade do Pavor.
-  - nome: Quick Claw
-    texto: A primeira fase de um Conflito com um tunnel cat é Combate, seguido de Domar, Improvisar e Fugir. O tunnel cat ataca primeiro na primeira rodada.
-  - nome: Scratch and Burrow
-    texto: Uma vez a cada 2 rodadas, quando o tunnel cat é Acertado, pode fazer um Contra-ataque. Depois, pode se enterrar no chão para evitar todos os ataques até a rodada seguinte.
+  - nome: Garra Rápida
+    texto: A primeira fase de um Conflito com um gato-do-túnel é Combate, seguido de Domar, Improvisar e Fugir. O gato-do-túnel ataca primeiro na primeira rodada.
+  - nome: Arranha e Cava
+    texto: Uma vez a cada 2 rodadas, quando o gato-do-túnel é Acertado, pode fazer um Contra-ataque. Depois, pode se enterrar no chão para evitar todos os ataques até a rodada seguinte.
   vulnerabilidades: |
-    Stalagmoss é como erva-de-gato para os tunnel cats: eles ficam completamente distraídos, desde que não estejam numa situação de vida ou morte.
+    Estalamusgo é como erva-de-gato para os gatos-do-túnel: eles ficam completamente distraídos, desde que não estejam numa situação de vida ou morte.
   combate: |
-    Tunnel cats são predadores de emboscada que espreitam a presa dos túneis escondidos. Em geral se concentram em um alvo para dominar e arrastar para as tocas.
+    Gatos-do-túnel são predadores de emboscada que espreitam a presa dos túneis escondidos. Em geral se concentram em um alvo para dominar e arrastar para as tocas.
 
-- nome: Wailing Woe
+- nome: Lamúria Lamuriante
   tipo: creature
   nivel: 1–5
   classes: [G, B]
@@ -641,32 +641,32 @@ adversarios:
   pavor: 1d8
   acoes: 1
   descricao: |
-    Os espíritos de mineiros e exploradores perdidos que não estão mortos, mas se tornaram incorpóreos por causa de um gás roxo raro chamado Woe-Shadow. O woe-shadow é na verdade Gloom amaldiçoado, transformado por um feiticeiro que queria controlar mentes. Uma enorme faixa de Gloom nas Subterras foi alterada, mas o plano do feiticeiro saiu pela culatra e ele mesmo virou um wailing woe.
-  nomes: Purple Man, Gas Groaner, Deathrattler, Wailing Moe
+    Os espíritos de mineiros e exploradores perdidos que não estão mortos, mas se tornaram incorpóreos por causa de um gás roxo raro chamado Sombra-Lamento. A sombra-lamento é na verdade Gloom amaldiçoado, transformado por um feiticeiro que queria controlar mentes. Uma enorme faixa de Gloom nas Subterras foi alterada, mas o plano do feiticeiro saiu pela culatra e ele mesmo virou uma lamúria lamuriante.
+  nomes: Homem Roxo, Geme-Gás, Estertor, Moe Lamuriento
   habilidades:
-  - nome: Woe-Shadow
-    texto: Personagens que andam no meio de wailing woes ficam sujeitos ao gás roxo chamado woe-shadow e fazem um Teste de Vitalidade. Com 2 ou menos, são afligidos pela Maldição e se tornam um wailing woe em 3 dias.
+  - nome: Sombra-Lamento
+    texto: Personagens que andam no meio de lamúrias lamuriantes ficam sujeitos ao gás roxo chamado sombra-lamento e fazem um Teste de Vitalidade. Com 2 ou menos, são afligidos pela Maldição e se tornam uma lamúria lamuriante em 3 dias.
     teste: vitality
-  - nome: Wail of Woe
+  - nome: Lamúria de Angústia
     texto: |
       Uma vez a cada 2 rodadas, todos em Longa distância fazem um Teste de Brio.
       - 1–2: o alvo fica PARALISADO e sofre Pavor.
-      - 3–5: o alvo sofre Pavor e tem –1 em todas as ações contra os wailing woes.
+      - 3–5: o alvo sofre Pavor e tem –1 em todas as ações contra as lamúrias lamuriantes.
       - 6–8: o alvo fica ATORDOADO.
       - 9–11: sem efeito.
-      - 12+: o alvo fica imune ao Wail of Woe durante o encontro.
+      - 12+: o alvo fica imune à Lamúria de Angústia durante o encontro.
     teste: mettle
     condicoes: [paralyzed, stunned]
   social: |
-    Os wailing woes costumam ser confundidos com fantasmas violeta, mas são vítimas profundamente frustradas de uma maldição que perderam qualquer traço de humanidade. São vingativos, raivosos e difíceis de convencer. Mas seu eu perdido pode ser alcançado se forem confrontados com informações muito pessoais.
+    As lamúrias lamuriantes costumam ser confundidos com fantasmas violeta, mas são vítimas profundamente frustradas de uma maldição que perderam qualquer traço de humanidade. São vingativos, raivosos e difíceis de convencer. Mas seu eu perdido pode ser alcançado se forem confrontados com informações muito pessoais.
   combate: |
-    O lamento de um wailing woe é um grito agudo, ensurdecedor e assombroso, de raiva e angústia, que deixa os oponentes tontos ou até paralisados. Os wailing woes cercam os oponentes e tentam impedir que fujam. Quando não estão lamentando, atacam com energia mágica.
+    O lamento de uma lamúria lamuriante é um grito agudo, ensurdecedor e assombroso, de raiva e angústia, que deixa os oponentes tontos ou até paralisados. As lamúrias lamuriantes cercam os oponentes e tentam impedir que fujam. Quando não estão lamentando, atacam com energia mágica.
   derrota: |
-    Ao ser derrotado, o wailing woe volta a ser uma pessoa viva por um breve momento. Sua mente se acalma e ele agradece ao agressor por libertá-lo da maldição.
+    Ao ser derrotado, a lamúria lamuriante volta a ser uma pessoa viva por um breve momento. Sua mente se acalma e ele agradece ao agressor por libertá-lo da maldição.
   vitoria: |
-    Os wailing woes capturam os inimigos derrotados e os arrastam, às vezes por quilômetros, até trechos de woe-shadow. Se isso acontecer, o PJ tem Desvantagem no Teste para resistir à Maldição. Os sábios acreditam que isso é uma espécie de programação mágica que ainda resta da tentativa malfadada do feiticeiro de dominar o poder do Gloom.
+    As lamúrias lamuriantes capturam os inimigos derrotados e os arrastam, às vezes por quilômetros, até trechos de sombra-lamento. Se isso acontecer, o PJ tem Desvantagem no Teste para resistir à Maldição. Os sábios acreditam que isso é uma espécie de programação mágica que ainda resta da tentativa malfadada do feiticeiro de dominar o poder do Gloom.
 
-- nome: Winky Spoiler
+- nome: Piscador Corruptor
   tipo: critter
   nivel: 1–5
   classes: [G]
@@ -678,16 +678,16 @@ adversarios:
   pavor: 1d4
   acoes: 1
   descricao: |
-    Escondidos em cantos sombrios e lambendo veios de minério, esses lagartos de seis patas e quatro olhos são o terror de mineiros e aventureiros por toda parte. Não só comem os filões de metal precioso nas rochas, quebrando-os com a saliva destrutiva, como também comem qualquer item de metal que consigam alcançar com a língua comprida. Há muito tempo foram apelidados de winky spoilers pelos goblins, por causa das piscadas desencontradas e da mania de devorar equipamento de mineração de metal. Por causa das escamas escuras e da capacidade de escalar qualquer superfície, são difíceis de ver e muitas vezes aparecem do nada.
+    Escondidos em cantos sombrios e lambendo veios de minério, esses lagartos de seis patas e quatro olhos são o terror de mineiros e aventureiros por toda parte. Não só comem os filões de metal precioso nas rochas, quebrando-os com a saliva destrutiva, como também comem qualquer item de metal que consigam alcançar com a língua comprida. Há muito tempo foram apelidados de piscadores corruptores pelos goblins, por causa das piscadas desencontradas e da mania de devorar equipamento de mineração de metal. Por causa das escamas escuras e da capacidade de escalar qualquer superfície, são difíceis de ver e muitas vezes aparecem do nada.
   habilidades:
-  - nome: Corrosive Slurp
-    texto: Em um Acerto 9+, o winky spoiler come um item de metal Mundano ou Magnífico do alvo (arma, armadura ou outro item do Inventário).
+  - nome: Sorvida Corrosiva
+    texto: Em um Acerto 9+, o piscador corruptor come um item de metal Mundano ou Magnífico do alvo (arma, armadura ou outro item do Inventário).
   vulnerabilidades: |
-    Armas mágicas causam o dobro de Pavor aos winky spoilers, que acham o gosto de magia repugnante.
+    Armas mágicas causam o dobro de Pavor aos piscadores corruptores, que acham o gosto de magia repugnante.
   combate: |
-    Winky spoilers rondam no escuro mastigando veios de minério, mas se arriscam a atacar pessoas por causa do saboroso equipamento de metal. Só pensam em comer metal e não têm interesse em carne, mas a língua corrosiva machuca. Deixado à vontade, um grupo de winky spoilers devora um arsenal inteiro numa só noite de comilança.
+    Piscadores corruptores rondam no escuro mastigando veios de minério, mas se arriscam a atacar pessoas por causa do saboroso equipamento de metal. Só pensam em comer metal e não têm interesse em carne, mas a língua corrosiva machuca. Deixado à vontade, um grupo de piscadores corruptores devora um arsenal inteiro numa só noite de comilança.
 
-- nome: Yeti
+- nome: Iéti
   tipo: creature
   nivel: 1–10
   classes: [B, C]
@@ -699,35 +699,35 @@ adversarios:
   pavor: 1d12
   acoes: 2
   descricao: |
-    Primo do ettin, o yeti é um brutamontes de pelo branco que vive em climas frios, seja nas Subterras ou no alto dos picos mais altos de Eem. Os yetis têm fama de monstros temíveis que devoram viajantes perdidos, mas esses são só os yetis de que se ouve falar. Escondidas em cavernas aconchegantes vivem famílias de yetis que caçam a fauna local e fazem de tudo para evitar confrontos com o povo.
+    Primo do ettin, o iéti é um brutamontes de pelo branco que vive em climas frios, seja nas Subterras ou no alto dos picos mais altos de Eem. Os iétis têm fama de monstros temíveis que devoram viajantes perdidos, mas esses são só os iétis de que se ouve falar. Escondidas em cavernas aconchegantes vivem famílias de iétis que caçam a fauna local e fazem de tudo para evitar confrontos com o povo.
   nomes: Zeg, Geddi, Porca, Vash
   habilidades:
-  - nome: Snowball
-    texto: Se houver neve, pode fazer um Ataque à distância Snowball. Em um Acerto 9+, o alvo fica ATORDOADO.
+  - nome: Bola de Neve
+    texto: Se houver neve, pode fazer um Ataque à distância Bola de Neve. Em um Acerto 9+, o alvo fica ATORDOADO.
     condicoes: [stunned]
-  - nome: Bone-Chilling Howl
+  - nome: Uivo de Gelar os Ossos
     texto: |
       No começo do Conflito, todos em Longa distância fazem um Teste de Brio.
       - 1–2: o alvo fica APAVORADO e sofre 1d12 de Pavor.
       - 3–5: o alvo sofre 1d12 de Pavor.
       - 6–8: o alvo sofre 1d6 de Pavor.
       - 9–11: o alvo não é afetado.
-      - 12+: o alvo fica imune ao Bone-Chilling Howl pelo resto da sessão.
+      - 12+: o alvo fica imune ao Uivo de Gelar os Ossos pelo resto da sessão.
     teste: mettle
     condicoes: [frightened]
-  - nome: Frosty Breath
+  - nome: Sopro Gélido
     texto: Uma vez a cada 3 rodadas, pode fazer um Ataque corpo a corpo ou à distância soprando um hálito impossivelmente frio. Com 9 ou mais, o alvo fica PARALISADO, congelado.
     condicoes: [paralyzed]
-  - nome: Sweeping Blow
+  - nome: Golpe Varrente
     texto: Uma vez a cada rodada, pode atacar 1d4 alvos em Curta distância.
     rolagem: 1d4
   vulnerabilidades: |
-    Fogo causa o dobro de Pavor a um yeti, e ele usa o hálito gelado para apagá-lo quando pode.
+    Fogo causa o dobro de Pavor a um iéti, e ele usa o hálito gelado para apagá-lo quando pode.
   social: |
-    Muitos yetis são criaturas familiares que ficam na sua, em cavernas de gelo escondidas. Suas preocupações são caçar comida suficiente e manter seus domínios seguros. Mas os mais famosos são os yetis solitários, que assombram a natureza como reis incontestáveis do frio. Esses brutamontes adoram a emoção da caçada e não têm interesse em ficar "em segurança". Muitas vezes são raivosos e vingativos e nem tentam negociar com o povo. Na cultura yeti, acredita-se que quando um yeti dá as costas à família, ele escolheu se tornar uma fera.
+    Muitos iétis são criaturas familiares que ficam na sua, em cavernas de gelo escondidas. Suas preocupações são caçar comida suficiente e manter seus domínios seguros. Mas os mais famosos são os iétis solitários, que assombram a natureza como reis incontestáveis do frio. Esses brutamontes adoram a emoção da caçada e não têm interesse em ficar "em segurança". Muitas vezes são raivosos e vingativos e nem tentam negociar com o povo. Na cultura iéti, acredita-se que quando um iéti dá as costas à família, ele escolheu se tornar uma fera.
   combate: |
-    Yetis são lutadores formidáveis que entram na briga depois de bombardear a presa com bolas de neve compactadas. Usam os uivos e o hálito gelado para controlar o campo de batalha. Um só yeti consegue enfrentar um grupo de aventureiros, fazendo-os fugir de medo, parar congelados ou ficar no caminho das garras em varredura.
+    Iétis são lutadores formidáveis que entram na briga depois de bombardear a presa com bolas de neve compactadas. Usam os uivos e o hálito gelado para controlar o campo de batalha. Um só iéti consegue enfrentar um grupo de aventureiros, fazendo-os fugir de medo, parar congelados ou ficar no caminho das garras em varredura.
   derrota: |
-    Um yeti desprezado é um yeti rancoroso. Por sorte, yetis odeiam sair de seus territórios, então quase nunca perseguem alguém para longe em busca de vingança.
+    Um iéti desprezado é um iéti rancoroso. Por sorte, iétis odeiam sair de seus territórios, então quase nunca perseguem alguém para longe em busca de vingança.
   vitoria: |
-    Yetis brutos arrastam as vítimas para suas cavernas de gelo e guardam as novas refeições no gelo, penduradas ou enterradas na neve para ficarem bem geladinhas e refrescantes. Outros yetis se contentam em expulsar os inimigos de seus territórios.
+    Iétis brutos arrastam as vítimas para suas cavernas de gelo e guardam as novas refeições no gelo, penduradas ou enterradas na neve para ficarem bem geladinhas e refrescantes. Outros iétis se contentam em expulsar os inimigos de seus territórios.

@@ -1,0 +1,42 @@
+{
+ "_id": "NbJXMsPwcQUEnKok",
+ "name": "Golpe Final",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/espada.svg",
+ "folder": "qSfhZyBNAN4SMoJT",
+ "system": {
+  "description": "<p>Uma vez por Combate, Derrote um alvo com 5 ou menos de Coragem com um golpe acrobático espetacular inventado pelo próprio Lutador. Exemplo: O Bote Tríplice Turbinado do Treinador Quag!</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Lutador (Profissão 3)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "wrestler",
+   "grau": 3,
+   "nome_en": "Finishing Move",
+   "auto": {
+    "uso": "combate"
+   }
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!NbJXMsPwcQUEnKok"
+}
