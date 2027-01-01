@@ -249,7 +249,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Uma mesa com quatro cadeiras, um baralho de Rascal Rummy e um ioiô largado. Uma placa na parede diz: \"Sala de Descanso.\"",
+   "description": "Uma mesa com quatro cadeiras, um baralho de Cacheta do Malandro e um ioiô largado. Uma placa na parede diz: \"Sala de Descanso.\"",
    "weight": 1,
    "range": [
     33,
@@ -279,7 +279,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Um depósito cheio de caixas de mantimentos empoeirados, fervilhando de ratos que comem caixas de Nork's Noodles secos.",
+   "description": "Um depósito cheio de caixas de mantimentos empoeirados, fervilhando de ratos que comem caixas de Macarrão do Nork secos.",
    "weight": 1,
    "range": [
     37,
@@ -369,7 +369,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Um esqueleto inerte com um cachimbo repousa numa cadeira de balanço diante de uma lareira apagada. Ele usa tapa-olho e parece ter estado lendo um livro chamado Tall Tales.",
+   "description": "Um esqueleto inerte com um cachimbo repousa numa cadeira de balanço diante de uma lareira apagada. Ele usa tapa-olho e parece ter estado lendo um livro chamado Causos Exagerados.",
    "weight": 1,
    "range": [
     49,
@@ -414,7 +414,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Minhocas se contorcem num chão de terra úmida. Um crânio grande de craglizard tem flores brotando das órbitas. Um bloco de notas em branco largado.",
+   "description": "Minhocas se contorcem num chão de terra úmida. Um crânio grande de lagarto-das-fragas tem flores brotando das órbitas. Um bloco de notas em branco largado.",
    "weight": 1,
    "range": [
     55,
@@ -474,7 +474,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Um labirinto de Dungeoneer Magazines empilhadas até o teto. Embalagens de comida vazias e latas de Fizzy Wiz.",
+   "description": "Um labirinto de Revistas do Masmorreiro empilhadas até o teto. Embalagens de comida vazias e latas de Fizzy Wiz.",
    "weight": 1,
    "range": [
     63,
@@ -534,7 +534,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Pedras escuras e molhadas sob os pés. Guttersnails do tamanho de abóboras se arrastam devagar pelo chão.",
+   "description": "Pedras escuras e molhadas sob os pés. Caracóis-de-sarjeta do tamanho de abóboras se arrastam devagar pelo chão.",
    "weight": 1,
    "range": [
     71,
@@ -624,7 +624,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Sala de jogos abandonada com personagens sputter-bot de bronze enferrujado: um goblin almofadinha, um alígero atleta, um muçaro simpático e um bugbear caipira.",
+   "description": "Sala de jogos abandonada com personagens robô crepitante de bronze enferrujado: um goblin almofadinha, um alígero atleta, um muçaro simpático e um bugbear caipira.",
    "weight": 1,
    "range": [
     83,

@@ -1,0 +1,42 @@
+{
+ "_id": "AZCZ5YXGWAbPVTZ5",
+ "name": "Fogo de Cobertura",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/bacamarte.svg",
+ "folder": "1Qz3cFJmslmYqoDl",
+ "system": {
+  "description": "<p>Uma vez por Combate, escolha um aliado. Cada vez que o aliado for atacado nesta rodada, o Atirador de Elite pode fazer um Contra-ataque à distância contra o atacante.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Atirador de Elite (Profissão 2)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "sharpshooter",
+   "grau": 2,
+   "nome_en": "Cover Fire",
+   "auto": {
+    "uso": "combate"
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!AZCZ5YXGWAbPVTZ5"
+}

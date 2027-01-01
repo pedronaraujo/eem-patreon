@@ -1,0 +1,43 @@
+{
+ "_id": "E8sHKJyNaYNXJh4s",
+ "name": "Vestir Bem e Dar um Corte",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/tesoura.svg",
+ "folder": "kpqCHfUW5U6lOMEC",
+ "system": {
+  "description": "<p>Um bom alfaiate sabe lidar com personalidades difíceis usando tanto elogio quanto desdém. @SkillCheck[charm]{Teste de Charme}: Uma vez por sessão, conquiste ou enfureça um PNJ.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Alfaiate (Profissão 2)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "tailor",
+   "grau": 2,
+   "nome_en": "Dress Them Up and Dress Them Down",
+   "auto": {
+    "uso": "sessao",
+    "teste": "charm"
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!E8sHKJyNaYNXJh4s"
+}

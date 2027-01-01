@@ -1,6 +1,6 @@
 # Como Usar
 
-O Random Lair Generator cria um covil completo em poucos minutos. O botão **Gerar Covil** nas Ferramentas do Mestre faz tudo de uma vez e manda o resultado para o chat (só para o Mestre). As tabelas abaixo servem para rolar ou trocar uma parte de cada vez.
+O Gerador de Covis cria um covil completo em poucos minutos. O botão **Gerar Covil** nas Ferramentas do Mestre faz tudo de uma vez e manda o resultado para o chat (só para o Mestre). As tabelas abaixo servem para rolar ou trocar uma parte de cada vez.
 
 ## Passo a Passo
 
@@ -22,52 +22,52 @@ Os Adversários do Covil e os Perigos de Masmorra vêm do Livro Básico; escolha
 
 ## Nome do Covil
 
-Role um Prefixo e um Sufixo e combine para criar um nome como "The Shadow Fen" ou "The Festering Hollow". Cada resultado traz duas opções: escolha uma (o botão escolhe ao acaso).
+Role um Prefixo e um Sufixo e combine para criar um nome como "O Charco das Sombras" ou "A Baixada da Podridão" (primeiro o Sufixo, depois o Prefixo). Cada resultado traz duas opções: escolha uma (o botão escolhe ao acaso).
 
 ::: tabela Covil: Prefixo do Nome | 1d20
-- Dark / Shadow
-- Harrowing / Forgotten
-- Lonely / Sandy
-- Bubbling / Windy
-- Festering / Blustery
-- Murmuring / Whispering
-- Shuddering / Hexed
-- Slimy / Lost
-- Haunted / Perilous
-- Cursed / Creaking
-- Whimpering / Baleful
-- Ominous / Thorny
-- Dire / Deadly
-- Tricky / Rumbling
-- Bloody / Rotten
-- Treacherous / Howling
-- Black / Fallen
-- Old / Broken
-- Rickety / Wicked
-- White / Blasted
+- das Trevas / das Sombras
+- da Angústia / do Esquecimento
+- da Solidão / das Areias
+- Borbulhante / dos Ventos
+- da Podridão / da Ventania
+- dos Murmúrios / Sussurrante
+- dos Tremores / do Feitiço
+- da Gosma / dos Perdidos
+- dos Fantasmas / do Perigo
+- da Maldição / dos Rangidos
+- dos Lamentos / do Mau Agouro
+- do Presságio / dos Espinhos
+- Terrível / Mortal
+- dos Ardis / Retumbante
+- de Sangue / da Carniça
+- da Traição / Uivante
+- da Noite / da Queda
+- de Outrora / em Pedaços
+- Cambaleante / da Perversidade
+- da Brancura / da Explosão
 :::
 
 ::: tabela Covil: Sufixo do Nome | 1d20
-- Hold / Spire
-- Ruins / Stone
-- Crags / Hollow
-- Gully / Castle
-- Gulch / Graveyard
-- Tor / Barrow
-- Wood / Fissure
-- Fen / Glade
-- Cave / Pit
-- Crater / Mire
-- Gorge / Tower
-- Vale / Well
-- Bluff / Ridge
-- Cliff / Dune
-- Ridge / Pond
-- Falls / Trail
-- Reach / Heights
-- Hill / Junkyard
-- Tomb / Lake
-- Dump / Den
+- A Fortaleza / O Pináculo
+- As Ruínas / A Pedra
+- As Fragas / A Baixada
+- A Vala / O Castelo
+- A Garganta / O Cemitério
+- O Outeiro / O Túmulo
+- O Bosque / A Fissura
+- O Charco / A Clareira
+- A Caverna / O Fosso
+- A Cratera / O Lodaçal
+- O Desfiladeiro / A Torre
+- O Vale / O Poço
+- O Barranco / A Serra
+- O Penhasco / A Duna
+- O Espinhaço / O Lago
+- As Cataratas / A Trilha
+- Os Confins / As Alturas
+- A Colina / O Ferro-Velho
+- A Tumba / A Lagoa
+- O Lixão / O Covil
 :::
 
 ## Motivo para Ir
@@ -75,13 +75,13 @@ Role um Prefixo e um Sufixo e combine para criar um nome como "The Shadow Fen" o
 ::: tabela Covil: Motivo para Ir | 1d100
 - [1-2] Vocês receberam a dica de que uns bandidos esconderam um saque aqui.
 - [3-4] Os Baluartes nomearam vocês delegados para verificar uma perturbação.
-- [5-6] Vocês trocaram fiapos do bolso por um mapa do tesouro com um junkmonger bogrílio.
+- [5-6] Vocês trocaram fiapos do bolso por um mapa do tesouro com um sucateiro bogrílio.
 - [7-8] Fazendeiros da região imploraram por ajuda para achar o gado desaparecido.
-- [9-10] Vocês ouviram o boato de que um tycoon goblin perdeu um carregamento aqui.
+- [9-10] Vocês ouviram o boato de que um magnata goblin perdeu um carregamento aqui.
 - [11-12] Aldeões assustados pediram que vocês investigassem uma possível assombração.
-- [13-14] Um tycoon contratou vocês para recuperar a escritura do lugar.
+- [13-14] Um magnata contratou vocês para recuperar a escritura do lugar.
 - [15-16] As fadas deram um ultimato: achem o tesouro roubado delas ou serão amaldiçoados. Então aqui estão vocês.
-- [17-18] Um Green Gallivanter quer que vocês recuperem uma semente de wurlwood ameaçada de extinção.
+- [17-18] Um Andarilho Verde quer que vocês recuperem uma semente de wurlwood ameaçada de extinção.
 - [19-20] Irmãs bruxas estão preocupadas com o irmão, que veio aqui procurar ervas e sumiu.
 - [21-22] Duas crianças pantaneiro perderam o fiel pantachorro da família e pediram ajuda com toda a educação.
 - [23-24] Um viajante empoeirado avisou que o lugar era perigoso para os moradores.
@@ -93,7 +93,7 @@ Role um Prefixo e um Sufixo e combine para criar um nome como "The Shadow Fen" o
 - [35-36] Contaram a vocês a lenda de que um objeto mágico foi escondido aqui.
 - [37-38] Vocês sonharam com este lugar e se sentiram compelidos a explorá-lo.
 - [39-40] Weorgs rondam a área, e este parecia um bom lugar para se esconder.
-- [41-42] Vocês rastrearam um fugitivo até aqui na esperança de receber uma recompensa da River Watch.
+- [41-42] Vocês rastrearam um fugitivo até aqui na esperança de receber uma recompensa da Patrulha Fluvial.
 - [43-44] Rancheiros reclamaram de um ladrão de pássaros zozo escondido aqui e ofereceram recompensa pela devolução das aves.
 - [45-46] Seja glamour de fada ou mariscos estragados, vocês acordaram aqui meio zonzos.
 - [47-48] Gritos de socorro atraíram vocês até a entrada deste lugar.
@@ -105,7 +105,7 @@ Role um Prefixo e um Sufixo e combine para criar um nome como "The Shadow Fen" o
 - [59-60] Os bolsos andam leves, e boatos locais falam de um tesouro escondido de moedas de prata.
 - [61-62] Um lobisomem perseguiu vocês na neblina, e este era o único lugar para se esconder.
 - [63-64] Um simpático casal gnomo pediu ajuda para explorar a área e torná-la segura para outros viajantes.
-- [65-66] Um ferreiro local contratou vocês para achar um pedaço de minério starfell.
+- [65-66] Um ferreiro local contratou vocês para achar um pedaço de minério estrela-caída.
 - [67-68] Vocês ouviram histórias de fantasmas inquietos e quiseram ver com os próprios olhos se eram verdade.
 - [69-70] Um menino de rua de uma aldeia próxima disse que este lugar era um antro de ladrões. E ladrões têm saque.
 - [71-72] Vocês vieram procurar plantas e ervas viçosas para trocar com um alquimista.
@@ -120,7 +120,7 @@ Role um Prefixo e um Sufixo e combine para criar um nome como "The Shadow Fen" o
 - [89-90] Um inventor muçaro contratou vocês para recolher um experimento que "fugiu" para cá.
 - [91-92] Um bardo viajante cantou uma canção envolvente sobre o misterioso guardião deste lugar e como ele concede desejos.
 - [93-94] Contos populares falam de uma criatura que mora aqui e guarda um segredo estranho.
-- [95-96] Gângsteres da Tricky Toe montaram um antro de apostas aqui e estão extorquindo os moradores.
+- [95-96] Gângsteres do Pé Torto montaram um antro de apostas aqui e estão extorquindo os moradores.
 - [97-98] Um grande amigo desapareceu, e acredita-se que esteja perdido neste lugar.
 - [99-100] Isto já foi o covil de um dragão, muito tempo atrás. E dragões significam pilhas de tesouro.
 :::

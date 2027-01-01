@@ -1,0 +1,44 @@
+{
+ "_id": "8SzD7fBuoayuPDnD",
+ "name": "Supersticioso",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/trevo.svg",
+ "folder": "a0q1204DmOoOTlQi",
+ "system": {
+  "description": "<p>@SkillCheck[lore]{Teste de Conhecimento}: Uma vez por sessão, invente uma superstição sobre uma coisa ou um lugar para convencer, desviar, assustar ou revelar.</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> O grupo tenta convencer um troll a aceitar Moedas de Prata em vez de Moedas Antigas para atravessar a ponte dele.</p><p><strong>Solução do PJ.</strong> “Dá azar aceitar qualquer coisa que não seja Moeda de Prata na última Dois-feira da Lua Crescente! Melhor estar com os bolsos pesados de prata quando os lobisomens vierem!”</p></blockquote>",
+  "collapsed": true,
+  "level": 4,
+  "source": "Forasteiro",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "outlander",
+   "nivel": 4,
+   "nome_pt": null,
+   "nome_en": "Superstitious",
+   "auto": {
+    "uso": "sessao",
+    "teste": "lore"
+   }
+  }
+ },
+ "sort": 140,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!8SzD7fBuoayuPDnD"
+}

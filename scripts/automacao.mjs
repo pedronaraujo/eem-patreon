@@ -1,6 +1,6 @@
 // Automação das Habilidades, Benefícios e Profissões: usos, testes, cartões de chat e botões.
 import { dadosItensMagicos, itemMagicoNoChat } from './itens-magicos.mjs'
-import { ID, SKILLS, CONDICOES, tabelaPorChave, aplicarComoGM, t, tpl, estado, lerFlag, gravarFlag, icone, cartaoChat, comModoDoChat } from './util.mjs'
+import { ID, SKILLS, CONDICOES, dadosItem, tabelaPorChave, aplicarComoGM, t, tpl, estado, lerFlag, gravarFlag, icone, cartaoChat, comModoDoChat } from './util.mjs'
 
 const { DialogV2 } = foundry.applications.api
 const { renderTemplate } = foundry.applications.handlebars
@@ -232,7 +232,11 @@ function botoes(item, a, teste) {
     if (a.coragem_temporaria) add('aplicar', `Ganhar ${a.coragem_temporaria} de Coragem temporária`, { tipo: 'coragem_temp', valor: a.coragem_temporaria, quem: 'proprio' }, 'fa-shield-heart')
     if (a.ganhar_pm) add('aplicar', `Ganhar ${a.ganhar_pm} Ponto de Missão`, { tipo: 'pm', valor: a.ganhar_pm, quem: 'proprio' }, 'fa-star')
     if (a.moedas) add('aplicar', `Ganhar uma bolsa de Moedas (${t(`moeda.${a.moedas}`)})`, { tipo: 'moedas', valor: a.moedas, quem: 'proprio' }, 'fa-coins')
-    if (a.invocar) add('invocar', `Invocar ${a.invocar.nome}`, { invocar: a.invocar }, 'fa-person-circle-plus')
+    if (a.invocar) {
+      const inv = a.invocar.fera ? comTracosDeFera(actor, a.invocar) : a.invocar
+      add('invocar', `${inv.fera ? 'Criar ficha do' : 'Invocar'} ${inv.nome}`, { invocar: inv }, 'fa-person-circle-plus')
+    }
+    if (a.tracos_fera) add('tracosFera', `Escolher ${a.tracos_fera} Traços de Fera`, { n: a.tracos_fera, actor: actor?.uuid }, 'fa-paw')
     if (a.runas) add('runas', 'Rolar Palavras Rúnicas', { runas: a.runas }, 'fa-scroll')
     if (a.dado_2d6) add('rolar', 'Rolar 2d6', { formula: '2d6', tipo: 'generico' })
     if (a.transferir_coragem) add('rolar', a.transferir_coragem === 'cura' ? 'Transferir Coragem' : 'Transferir Pavor', { formula: '1d6', tipo: a.transferir_coragem }, 'fa-right-left')
@@ -342,6 +346,8 @@ export async function aoClicarBotao(ev, msg) {
       return estado.api.pegarItemMagico(d.n)
     case 'invocar':
       return invocar(d.invocar, msg)
+    case 'tracosFera':
+      return escolherTracosDeFera(d)
   }
 }
 
@@ -398,11 +404,48 @@ async function rolarNaTabela(chave, tabela) {
   return ChatMessage.create(comModoDoChat(dados))
 }
 
+/** Soma ao Amigo Fera do Forasteiro os Traços de Fera que estão na ficha. */
+function comTracosDeFera(actor, inv) {
+  const out = { ...inv, nome: `${inv.nome} de ${actor.name}`, tracos: [] }
+  for (const i of actor.items) {
+    const f = autoDe(i)?.fera
+    if (!f) continue
+    for (const k of ['coragem', 'ataque', 'defesa', 'bloqueio']) out[k] += f[k] ?? 0
+    out.tracos.push(f.nota ? `${i.name} (${f.nota})` : i.name)
+  }
+  return out
+}
+
+/** Amigo Fera para Sempre: mais Traços de Fera, com repetição. */
+async function escolherTracosDeFera({ n, actor: uuid }) {
+  const actor = await fromUuid(uuid)
+  if (!actor?.isOwner) return ui.notifications.warn('Só quem controla o personagem escolhe os Traços de Fera.')
+  const tracos = estado.api.dados.classes.find((c) => c.id === 'outlander').beneficios.find((g) => g.escolha === 3).itens
+  const ops = tracos.map((x) => `<option value="${x.uuid}">${x.nome}: ${x.texto}</option>`).join('')
+  const escolha = await DialogV2.prompt({
+    classes: ['eem-livro'], position: { width: 480 },
+    window: { title: 'Traços de Fera', icon: 'fas fa-paw' },
+    content: `<p>Os Traços podem se repetir.</p>${Array.from({ length: n }, (_, i) => `<div class="form-group"><label>Traço ${i + 1}</label><select name="t${i}">${ops}</select></div>`).join('')}`,
+    ok: { label: 'Guardar na ficha', callback: (_e, b) => Array.from({ length: n }, (_, i) => b.form.elements[`t${i}`].value) },
+    rejectClose: false,
+  })
+  if (!escolha) return
+  const docs = []
+  for (const u of escolha) {
+    const d = await dadosItem(u)
+    delete d._id
+    d._stats = { ...(d._stats ?? {}), compendiumSource: u }
+    docs.push(d)
+  }
+  await actor.createEmbeddedDocuments('Item', docs)
+  ui.notifications.info(`${actor.name}: ${docs.map((d) => d.name).join(', ')}.`)
+}
+
 async function invocar(inv, msg) {
   if (!game.user.isGM) return ui.notifications.info('Peça ao Mestre para colocar o aliado na cena.')
   const actor = await Actor.create({
     name: inv.nome, type: 'adversary', img: `systems/land-of-eem-rpg/assets/tokens/ally.webp`,
-    system: { attack: Math.max(0, inv.ataque ?? 0), defense: inv.defesa ?? 0, courage: { max: inv.coragem, value: inv.coragem }, dreadDie: inv.pavor ?? 'd6', dread: `1${inv.pavor ?? 'd6'}`, type: 'hero', actions: 1 },
+    system: { attack: Math.max(0, inv.ataque ?? 0), defense: inv.defesa ?? 0, block: inv.bloqueio ?? 0, description: inv.tracos?.length ? `<p><strong>Traços de Fera:</strong> ${inv.tracos.join(', ')}.</p>` : '', courage: { max: inv.coragem, value: inv.coragem }, dreadDie: inv.pavor ?? 'd6', dread: `1${inv.pavor ?? 'd6'}`, type: inv.fera ? 'critter' : 'hero', actions: 1 },
     prototypeToken: { disposition: CONST.TOKEN_DISPOSITIONS.FRIENDLY, actorLink: true },
   })
   ui.notifications.info(`${actor.name} criado na aba de Atores. Arraste para a cena.`)

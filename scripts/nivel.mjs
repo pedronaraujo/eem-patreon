@@ -8,8 +8,17 @@ export const CUSTO_XP = { 2: 4, 3: 8, 4: 12, 5: 16, 6: 20, 7: 25, 8: 35, 9: 45, 
 export function classeDoAtor(actor) {
   const dados = estado.api.dados
   const id = lerFlag(actor, 'criacao')?.classe
-  const nome = (actor.system.class ?? '').trim().toLowerCase()
+  // fichas com Classe Dupla guardam "Bardo (Estudante da Academia de Masmorreiros)"
+  const nome = (actor.system.class ?? '').replace(/\s*\(.*\)\s*$/, '').trim().toLowerCase()
   return dados.classes.find((c) => c.id === id) ?? dados.classes.find((c) => [c.nome, c.nome_pt, c.nome_en].some((n) => n?.toLowerCase() === nome))
+}
+
+/** Classe Dupla do personagem (ex.: Estudante da Academia de Masmorreiros), se houver. */
+export function classeDuplaDoAtor(actor) {
+  const duplas = estado.api.dados.classes_duplas ?? []
+  const id = lerFlag(actor, 'criacao')?.dupla
+  const nome = (actor.system.class ?? '').toLowerCase()
+  return duplas.find((c) => c.id === id) ?? duplas.find((c) => [c.nome, c.nome_en].some((n) => n && nome.includes(n.toLowerCase())))
 }
 
 const habsDe = (c, lv) => c.habilidades[lv] ?? c.habilidades[String(lv)] ?? []
@@ -18,7 +27,7 @@ export class SubirNivel extends comJanela(HandlebarsApplicationMixin(Application
   constructor({ actor, ...opts } = {}) {
     super({ id: `eem-nivel-${actor.id}`, ...opts })
     this.actor = actor
-    this.s = { aprimorar: '', trocar: '', profissao: '', descontar: true, extra10: '' }
+    this.s = { aprimorar: '', trocar: '', profissao: '', descontar: true, extra10: '', dupla: '' }
   }
 
   static DEFAULT_OPTIONS = {
@@ -29,7 +38,8 @@ export class SubirNivel extends comJanela(HandlebarsApplicationMixin(Application
     actions: {
       confirmar: SubirNivel.#confirmar,
       comprar10: SubirNivel.#comprar10,
-      trocar: function (_e, el) { this.s.trocar = this.s.trocar === el.dataset.id ? '' : el.dataset.id; if (!this.s.trocar) this.s.profissao = ''; this.render() },
+      trocar: function (_e, el) { this.s.trocar = this.s.trocar === el.dataset.id ? '' : el.dataset.id; if (!this.s.trocar) this.s.profissao = ''; if (this.s.dupla === this.s.trocar) this.s.dupla = ''; this.render() },
+      trocarDupla: function (_e, el) { this.s.dupla = this.s.dupla === el.dataset.id ? '' : el.dataset.id; if (this.s.trocar === this.s.dupla) this.s.trocar = this.s.profissao = ''; this.render() },
     },
   }
 
@@ -61,13 +71,17 @@ export class SubirNivel extends comJanela(HandlebarsApplicationMixin(Application
   }
 
   candidatosAprimorar(c, nivel) {
-    const naFicha = new Set(this.actor.items.filter((i) => i.type === 'ability').map((i) => i.name))
-    const aprimoradas = new Set(this.actor.items.filter((i) => i.flags?.[ID]?.aprimorada).map((i) => i.name))
+    // compara pela origem no compêndio; o nome (atual ou em inglês) vale para fichas antigas
+    const chaves = (itens) => new Set(itens.flatMap((i) => [i._stats?.compendiumSource, i.name]).filter(Boolean))
+    const naFicha = chaves(this.actor.items.filter((i) => i.type === 'ability'))
+    const aprimoradas = chaves(this.actor.items.filter((i) => i.flags?.[ID]?.aprimorada))
+    const tem = (lista, h) => [h.uuid, h.nome, h.nome_en].some((k) => k && lista.has(k))
+    const d = classeDuplaDoAtor(this.actor)
     const out = []
     for (let lv = 1; lv <= nivel; lv++) {
-      for (const h of habsDe(c, lv)) {
-        if (aprimoradas.has(h.nome)) continue
-        out.push({ ...h, lv, naFicha: naFicha.has(h.nome), sel: this.s.aprimorar === h.uuid })
+      for (const h of [...habsDe(c, lv), ...(d ? habsDe(d, lv) : [])]) {
+        if (tem(aprimoradas, h)) continue
+        out.push({ ...h, lv, naFicha: tem(naFicha, h), sel: this.s.aprimorar === h.uuid })
       }
     }
     // Habilidades de Profissão já tomadas e não aprimoradas
@@ -96,13 +110,15 @@ export class SubirNivel extends comJanela(HandlebarsApplicationMixin(Application
       ctx.podePagar40 = ctx.xp >= 40
       return ctx
     }
-    ctx.novas = habsDe(c, novo).map((h) => ({ ...h, img: imagemDe(h.uuid), troca: this.s.trocar === h.id }))
+    ctx.novas = habsDe(c, novo).map((h) => ({ ...h, img: imagemDe(h.uuid), troca: this.s.trocar === h.id, duplaTroca: this.s.dupla === h.id, sai: [this.s.trocar, this.s.dupla].includes(h.id) }))
+    const d = classeDuplaDoAtor(actor)
+    if (d) ctx.dupla = { nome: d.nome, hab: habsDe(d, novo).map((h) => ({ ...h, img: imagemDe(h.uuid) }))[0] }
     ctx.candidatos = this.candidatosAprimorar(c, nivel)
     ctx.profs = this.opcoesProfissao()
     ctx.prof = ctx.profs.find((x) => x.sel)
     ctx.podePagar = ctx.xp >= custo
     ctx.nivel5 = novo === 5
-    ctx.ok = !!this.s.aprimorar && (!this.s.trocar || !!this.s.profissao)
+    ctx.ok = !!this.s.aprimorar && (!this.s.trocar || !!this.s.profissao) && (!d || !!this.s.dupla)
     return ctx
   }
 
@@ -121,6 +137,8 @@ export class SubirNivel extends comJanela(HandlebarsApplicationMixin(Application
     const nivel = actor.system.level ?? 1
     const novo = nivel + 1
     if (!this.s.aprimorar) return ui.notifications.warn('Escolha uma Habilidade para Aprimorar.')
+    const dupla = classeDuplaDoAtor(actor)
+    if (dupla && !this.s.dupla) return ui.notifications.warn(`Escolha qual Habilidade a de ${dupla.nome} substitui.`)
     const custo = CUSTO_XP[novo]
     const xp = actor.system.xp ?? 0
     if (this.s.descontar && xp < custo) return ui.notifications.warn(`XP insuficiente: precisa de ${custo}, tem ${xp}.`)
@@ -147,7 +165,8 @@ export class SubirNivel extends comJanela(HandlebarsApplicationMixin(Application
     let profGanha = null
     for (const h of habsDe(c, novo)) {
       let u = h.uuid
-      if (this.s.trocar === h.id && this.s.profissao) {
+      if (dupla && this.s.dupla === h.id) u = habsDe(dupla, novo)[0].uuid
+      else if (this.s.trocar === h.id && this.s.profissao) {
         const p = dados.profissoes.find((x) => x.id === this.s.profissao)
         const g = (this.profissoesDoAtor()[p.id] ?? 0)
         u = p.graus[g].uuid

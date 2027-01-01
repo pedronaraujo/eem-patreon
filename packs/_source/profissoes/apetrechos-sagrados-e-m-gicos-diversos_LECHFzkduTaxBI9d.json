@@ -1,0 +1,39 @@
+{
+ "_id": "LECHFzkduTaxBI9d",
+ "name": "Apetrechos Sagrados e Mágicos Diversos",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/varinha.svg",
+ "folder": "0eegSlyo4i9XdN8H",
+ "system": {
+  "description": "<p>O Exterminador é certificado para combater as forças dos mortos-vivos. Causa o dobro de Pavor em todos os Acertos contra Adversários mortos-vivos, até Liches.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Exterminador (Profissão 3)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "exterminator",
+   "grau": 3,
+   "nome_en": "Various Holy and Magic Implements"
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!LECHFzkduTaxBI9d"
+}

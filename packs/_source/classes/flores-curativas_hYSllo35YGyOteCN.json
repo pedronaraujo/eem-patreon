@@ -1,0 +1,50 @@
+{
+ "_id": "hYSllo35YGyOteCN",
+ "name": "Flores Curativas",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/mao_cura.svg",
+ "folder": "chtIeKLAsfI5UOGu",
+ "system": {
+  "description": "<p>Lindas flores mágicas brotam aos pés do Unicórnio. Uma vez por sessão, fora de Conflito, cure todos os aliados em [[/r 1d6]] de Coragem. Quando o Unicórnio acampa, ele e todos os aliados curam +2 de Coragem após comida e descanso.</p>",
+  "collapsed": true,
+  "level": 1,
+  "source": "Unicórnio",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "unicorn",
+   "nivel": 1,
+   "nome_pt": null,
+   "nome_en": "Healing Flowers",
+   "auto": {
+    "uso": "sessao",
+    "rolar": [
+     {
+      "rotulo": "Curar todos os aliados",
+      "formula": "1d6",
+      "tipo": "cura_grupo"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 111,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!hYSllo35YGyOteCN"
+}

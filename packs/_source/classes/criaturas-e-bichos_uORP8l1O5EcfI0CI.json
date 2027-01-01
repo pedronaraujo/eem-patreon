@@ -1,0 +1,44 @@
+{
+ "_id": "uORP8l1O5EcfI0CI",
+ "name": "Criaturas e Bichos",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/pata.svg",
+ "folder": "rPb0LcFVEDX50kGs",
+ "system": {
+  "description": "<p>@SkillCheck[wilderness]{Teste de Sobrevivência}: Uma vez por sessão, invente os comportamentos sociais de uma criatura ou as vulnerabilidades de uma criatura ou de um rastejante.</p>",
+  "collapsed": true,
+  "level": 2,
+  "source": "Estudante da Academia de Masmorreiros",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "dungeoneer-academy-student",
+   "nivel": 2,
+   "nome_pt": null,
+   "nome_en": "Creatures and Critters",
+   "auto": {
+    "uso": "sessao",
+    "teste": "wilderness"
+   }
+  }
+ },
+ "sort": 120,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!uORP8l1O5EcfI0CI"
+}

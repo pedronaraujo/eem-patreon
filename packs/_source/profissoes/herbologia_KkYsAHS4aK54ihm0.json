@@ -1,0 +1,49 @@
+{
+ "_id": "KkYsAHS4aK54ihm0",
+ "name": "Herbologia",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/folha.svg",
+ "folder": "jms7hBki7X01eP6H",
+ "system": {
+  "description": "<p>Uma vez por sessão, o Herbalista pode curar a si mesmo ou a um aliado em [[/r 1d4]] de Coragem. Quando o Herbalista cura alguém, adicione +2 à rolagem de cura. Além disso, Componentes de Erva não são gastos nos Testes de Alquimia fracassados do Herbalista.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Herbalista (Profissão 2)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "herbalist",
+   "grau": 2,
+   "nome_en": "Herbology",
+   "auto": {
+    "uso": "sessao",
+    "rolar": [
+     {
+      "rotulo": "Cura",
+      "formula": "1d4+2",
+      "tipo": "cura"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!KkYsAHS4aK54ihm0"
+}

@@ -1,0 +1,347 @@
+id: outlander
+nome: Forasteiro
+nome_en: Outlander
+fonte: "Classe Forasteiro, Playtest V1 (Patreon)"
+arte: outlander
+descricao: >-
+  O Forasteiro é um caçador e guerreiro rústico dos ermos, vindo de terras remotas. Acompanhados de uma fera leal, esses
+  andarilhos costumam estranhar os costumes de Eem, mas compensam isso com uma ligação profunda com lendas obscuras,
+  folclore e deuses há muito esquecidos.
+jogue: Jogue de Forasteiro se quiser ser um guerreiro formidável, com perícias dos ermos, uma fera companheira e laços fortes com os deuses.
+coragem: {base: 15, atributo: vim}
+pavor: d10
+
+beneficios:
+  - grupo: 'Escolha um Amigo Fera'
+    escolha: todos
+    intro: >-
+      O Forasteiro tem um companheiro animal que serve de montaria e obedece a comandos. Escolha um Bicho Médio ou Grande,
+      que não voe e não seja aquático, de qualquer Bestiário das Terras de Eem. Depois, escolha 3 Traços de Fera diferentes.
+    itens:
+      - id: beast-friend
+        icone: pata
+        nome: Amigo Fera
+        nome_en: Beast Friend
+        texto: |-
+          Um companheiro animal que serve de montaria e obedece a comandos: um Bicho Médio ou Grande, que não voe e não seja aquático. O Amigo Fera tem, de base, Coragem: 10, Pavor: 1d10, Ataque: +0, Defesa: +0 e Bloqueio: +0. Tem +0 em Atletismo, Charme, Intimidação, Agilidade, Percepção, Furtividade e Busca, e não pode usar outras Perícias. Se o Amigo Fera for reduzido a 0 de Coragem, não pode mais ser usado na sessão (mas continua presente).
+
+          Amigos Fera participam de Conflitos e compartilham a ação e o movimento do Forasteiro. Uma vez por Combate, o Amigo Fera pode usar sua própria ação e seu próprio movimento.
+        auto: {uso: combate, invocar: {nome: Amigo Fera, fera: true, ataque: 0, defesa: 0, bloqueio: 0, coragem: 10, pavor: d10}}
+  - grupo: 'Escolha 3 Traços de Fera'
+    escolha: 3
+    intro: Os Traços valem para o Amigo Fera, não para o Forasteiro.
+    itens:
+      - {id: beast-beefy, icone: coracao, nome: Parrudo, nome_en: Beefy, texto: "O Amigo Fera ganha +3 de Coragem.", auto: {passivo: true, fera: {coragem: 3}}}
+      - {id: beast-fierce, icone: mandibula, nome: Feroz, nome_en: Fierce, texto: "O Amigo Fera ganha +1 de Ataque.", auto: {passivo: true, fera: {ataque: 1}}}
+      - {id: beast-agile, icone: gato, nome: Ágil, nome_en: Agile, texto: "O Amigo Fera ganha –1 de Defesa.", auto: {passivo: true, fera: {defesa: -1}}}
+      - {id: beast-tanky, icone: carapaca, nome: Encouraçado, nome_en: Tanky, texto: "O Amigo Fera ganha +1 de Bloqueio.", auto: {passivo: true, fera: {bloqueio: 1}}}
+      - {id: beast-speedy, icone: bota, nome: Veloz, nome_en: Speedy, texto: "O Amigo Fera tem Velocidade 2.", auto: {passivo: true, fera: {nota: Velocidade 2}}}
+      - {id: beast-stealthy, icone: pegadas, nome: Sorrateiro, nome_en: Stealthy, texto: "O Amigo Fera ganha +1 em Furtividade.", auto: {passivo: true, fera: {nota: +1 em Furtividade}}}
+      - {id: beast-cute, icone: flor, nome: Fofo, nome_en: Cute, texto: "O Amigo Fera ganha +1 em Charme.", auto: {passivo: true, fera: {nota: +1 em Charme}}}
+      - {id: beast-fearsome, icone: boca_faminta, nome: Temível, nome_en: Fearsome, texto: "O Amigo Fera ganha +1 em Intimidação.", auto: {passivo: true, fera: {nota: +1 em Intimidação}}}
+      - {id: beast-vigilant, icone: olho, nome: Vigilante, nome_en: Vigilant, texto: "O Amigo Fera ganha +1 em Percepção ou Busca.", auto: {passivo: true, fera: {nota: +1 em Percepção ou Busca}}}
+      - {id: beast-spry, icone: coruja, nome: Ligeiro, nome_en: Spry, texto: "O Amigo Fera ganha +1 em Agilidade.", auto: {passivo: true, fera: {nota: +1 em Agilidade}}}
+  - grupo: 'Escolha uma Arte Mateira'
+    escolha: 1
+    intro: O Forasteiro se sente em casa ao ar livre.
+    itens:
+      - id: wilderness-prowling
+        icone: pegadas
+        nome: Espreita nos Ermos
+        nome_en: Wilderness Prowling
+        texto: O Forasteiro consegue andar em silêncio nos ermos.
+        auto: {passivo: true}
+      - id: big-game-hunting
+        icone: arco
+        nome: Caça Grossa
+        nome_en: Big Game Hunting
+        texto: Quando o Forasteiro caça, os resultados de comida e de Componentes são dobrados.
+        auto: {passivo: true}
+      - id: herbal-remedies
+        icone: erva
+        nome: Remédios de Ervas
+        nome_en: Herbal Remedies
+        texto: Uma vez por sessão, o Forasteiro pode gastar um Componente de Erva para curar 1d6 de Coragem de si mesmo ou de um aliado.
+        auto: {uso: sessao, rolar: [{rotulo: Cura, formula: 1d6, tipo: cura}]}
+
+habilidades:
+  1:
+    - id: speak-legends
+      icone: fogueira
+      nome: Contar Lendas
+      nome_en: Speak Legends
+      texto: >-
+        Teste de Conhecimento: Uma vez por sessão, conte uma história sobre os feitos de um deus popular ou de uma figura
+        lendária para influenciar um PNJ ou a situação do momento.
+      exemplo:
+        cenario: Uma neblina espessa cobre a paisagem. O grupo pode levar dias para encontrar o templo escondido.
+        solucao: "“Dizem que Eeshi dos Quatro Ventos certa vez navegou às cegas pelos nevoentos Estreitos Abandonados seguindo o canto dos pássaros. Tenho certeza de que consigo nos guiar por esta neblina do mesmo jeito!”"
+      auto: {uso: sessao, teste: lore}
+    - id: weapons-arsenal
+      icone: espadas_cruzadas
+      nome: Arsenal de Armas
+      nome_en: Weapons Arsenal
+      texto: >-
+        Teste de Gambiarra: Uma vez por sessão, o Forasteiro pode dar um nome especial a uma arma à sua escolha e tentar sacá-la
+        do Inventário. A arma tem um benefício mecânico ou narrativo. O Forasteiro se recusa a vender essas armas ou a deixar
+        que outra pessoa as use, e elas só podem ser usadas naquela sessão.
+      exemplo:
+        cenario: O grupo entra em Conflito com um bando de Cavaleiros Felmog de armadura pesada.
+        solucao: "“Saco uma maça chamada Afunda-Peito! A maça perfeita para amassar armaduras! Acho que ela ignora Bloqueio.”"
+      auto: {uso: sessao, teste: tinker}
+  2:
+    - id: master-of-beasts
+      icone: cachorro
+      nome: Mestre das Feras
+      nome_en: Master of Beasts
+      texto: >-
+        Pelo resto da sessão, o Forasteiro atrai um pequeno amigo animal com um dos seguintes Traços de Fera (Fofo, Temível,
+        Ligeiro, Sorrateiro ou Vigilante); o animal obedece a comandos simples. Uma vez por sessão, o Forasteiro pode ganhar
+        +1 para Domar um Bicho.
+      auto: {uso: sessao}
+    - id: beseech-the-gods
+      icone: oracao
+      nome: Suplicar aos Deuses
+      nome_en: Beseech the Gods
+      texto: >-
+        Teste de Inspirar: Uma vez por sessão, peça ajuda ou orientação aos deuses e proponha como o Forasteiro percebe a
+        resposta. Essa ajuda e orientação nunca é revelada diretamente, mas na forma de fenômenos do ambiente, animais
+        prestativos, PNJs estranhos etc.
+      exemplo:
+        cenario: Os PJs estão presos numa masmorra qualquer e não conseguem achar a saída.
+        solucao: "“Eu digo: ‘Grum, o Três-Olhos, aponte a direção certa, eu suplico!’ Então, à nossa frente, aparece um vaga-lumezinho falante, rastejando pela parede. Ele revela que há um caminho secreto bem na nossa frente, escondido por uma ilusão de ótica.”"
+      auto: {uso: sessao, teste: inspire}
+  3:
+    - id: savage-strike
+      icone: machado
+      nome: Golpe Selvagem
+      nome_en: Savage Strike
+      texto: >-
+        Uma vez por Combate, ataque todos os Capangas em Curta distância (uma rolagem de Ataque contra várias Defesas, e os
+        alvos ainda podem Contra-atacar); ou ataque um único alvo e cause +1d8 de Pavor.
+      auto: {uso: combate, ataque: true, alvo_min: 6, rolar: [{rotulo: Pavor extra, formula: 1d8, tipo: pavor}]}
+    - id: bestial-endurance
+      icone: punho
+      nome: Resistência Bestial
+      nome_en: Bestial Endurance
+      texto: >-
+        Teste de Vitalidade ou Brio: Uma vez por sessão, realize uma proeza espetacular de resistência ou força de vontade,
+        além do que um aventureiro comum é capaz.
+      exemplo:
+        cenario: Quando o grupo corre para recuperar um ganso mágico roubado por um gigante, é atingido pela onda de choque da nuvem de pum do gigante e cai de joelhos, engasgando.
+        solucao: "“Mesmo com meu corpo gritando para eu me dobrar e vomitar, continuo avançando para pegar o ganso! Além do mais, já senti cheiros piores!”"
+      auto: {uso: sessao, teste: [vitality, mettle]}
+  4:
+    - id: superstitious
+      icone: trevo
+      nome: Supersticioso
+      nome_en: Superstitious
+      texto: "Teste de Conhecimento: Uma vez por sessão, invente uma superstição sobre uma coisa ou um lugar para convencer, desviar, assustar ou revelar."
+      exemplo:
+        cenario: O grupo tenta convencer um troll a aceitar Moedas de Prata em vez de Moedas Antigas para atravessar a ponte dele.
+        solucao: "“Dá azar aceitar qualquer coisa que não seja Moeda de Prata na última Dois-feira da Lua Crescente! Melhor estar com os bolsos pesados de prata quando os lobisomens vierem!”"
+      auto: {uso: sessao, teste: lore}
+    - id: feral-senses
+      icone: nariz
+      nome: Sentidos Ferais
+      nome_en: Feral Senses
+      texto: >-
+        Teste de Percepção: Uma vez por sessão, invente uma visão, um som ou um cheiro que o Forasteiro percebe nos ermos; ao
+        rastrear algo ou alguém, ele consegue captar o cheiro de um objeto, de uma pessoa ou até de uma emoção vaga (mas um
+        Sucesso não significa necessariamente que o alvo esteja por perto).
+      exemplo:
+        cenario: Um aldeão desapareceu sem deixar rastro numa floresta sombria.
+        solucao: "“Não há pegadas, mas tenho certeza de que sinto o cheiro inconfundível da Loção Pós-Barba e Bálsamo para Bumbum com Desconto do Urny Maluco. Sei disso porque peguei a do bardo emprestada na semana passada. Para fazer a barba, é claro… não para a parte do bumbum.”"
+      auto: {uso: sessao, teste: perception}
+  5:
+    - id: reckless-maneuver
+      icone: explosao
+      nome: Manobra Imprudente
+      nome_en: Reckless Maneuver
+      texto: >-
+        Teste de Atletismo ou Brio: Em um 6+, o Forasteiro pode escolher um benefício quando faz algo imprudente, como correr de
+        cabeça para o perigo, saltar de uma grande altura, pular em cima de um bicho enorme etc.
+      opcoes:
+        - Tome o controle de algo disputado.
+        - Ganhe Vantagem no próximo Ataque ou Teste de Perícia.
+        - Cause uma distração ou atraia a atenção de um Adversário.
+        - Ganhe +5 de Bloqueio contra a próxima fonte de Pavor.
+      auto: {teste: [athletics, mettle], alvo_min: 6, efeito_proprio: {rotulo: "+5 Bloqueio contra a próxima fonte de Pavor", changes: [{key: system.block, type: add, value: 5}], duracao: combate}}
+    - id: beast-friend-forever
+      icone: coracao_bravo
+      nome: Amigo Fera para Sempre
+      nome_en: Beast Friend Forever
+      texto: >-
+        Escolha mais 3 Traços de Fera para o Amigo Fera do Forasteiro (pode repetir Traços já escolhidos). O Amigo Fera pode
+        usar sua própria ação e seu próprio movimento duas vezes por Combate.
+      auto: {uso: combate, tracos_fera: 3}
+  6:
+    - id: rugged-survivalist
+      icone: pinheiros
+      nome: Sobrevivente Calejado
+      nome_en: Rugged Survivalist
+      texto: >-
+        O Forasteiro não sofre Pavor por viajar, e pode Caçar ou Colher Ervas sempre que faz um Teste de Viagem (não só numa
+        Jornada Tranquila). Uma vez por sessão, ao viajar por terra, o Forasteiro pode forçar o grupo a avançar um Hexágono
+        adicional num Turno de Viagem.
+      auto: {uso: sessao}
+    - id: forager
+      icone: folha
+      nome: Coletor
+      nome_en: Forager
+      texto: >-
+        Teste de Sobrevivência: Uma vez por sessão, invente a propriedade de uma planta ao ser comida. Falhar no Teste pode
+        provocar efeitos colaterais indesejados.
+      exemplo:
+        cenario: A masmorra está um breu e o grupo ficou sem tochas.
+        solucao: "“Estamos com sorte! Se mastigarmos estes cardamomos das cavernas, vamos enxergar melhor no escuro!”"
+      auto: {uso: sessao, teste: wilderness}
+  7:
+    - id: enough-talk
+      icone: raiva
+      nome: Chega de Conversa!
+      nome_en: Enough Talk!
+      texto: >-
+        O Forasteiro não pode ser ENFEITIÇADO. Quando o Forasteiro interrompe as palavras de um vilão importante, poderoso ou de
+        lábia afiada, ele recupera um Ponto de Missão (uma vez por PNJ). Uma vez por Conflito, depois que o Forasteiro ou um
+        aliado falha em Negociar, o Forasteiro pode atacar imediatamente. Num Acerto, cause +5 de Pavor.
+      auto: {uso: combate, ataque: true, imune: [ensorcelled], ganhar_pm: 1, rolar: [{rotulo: Pavor extra, formula: "5", tipo: pavor}]}
+    - id: sic-em
+      icone: mandibula
+      nome: Pega!
+      nome_en: "Sic 'Em!"
+      texto: >-
+        O Amigo Fera do Forasteiro ganha um ataque livre adicional durante o Combate. Teste de Sobrevivência: Uma vez por sessão,
+        em um 9+, o Amigo Fera do Forasteiro pode investir contra um PNJ ou Adversário e deixá-lo ENREDADO, mantendo-o distraído.
+      auto: {uso: sessao, teste: wilderness, alvo_min: 9, condicao_alvo: {9: entangled}}
+  8:
+    - id: laugh-it-off
+      icone: gargalhada
+      nome: Rir do Perigo
+      nome_en: Laugh It Off
+      texto: >-
+        Capangas rolam Pavor com Desvantagem contra o Forasteiro. Teste de Vitalidade: Uma vez por Combate, em um 9+, cure 1d6 de
+        Coragem depois de sofrer Pavor, ou adie os efeitos de estar FERIDO ou ENVENENADO até o fim do Conflito.
+      auto: {uso: combate, teste: vitality, alvo_min: 9, rolar: [{rotulo: Cura, formula: 1d6, tipo: cura_propria}]}
+    - id: omens
+      icone: lua_estrelas
+      nome: Presságios
+      nome_en: Omens
+      texto: >-
+        Teste de Conhecimento: Uma vez por sessão, invente um acontecimento ou declare que um evento é um bom ou mau presságio.
+        Bons presságios são golpes de sorte que dão um benefício narrativo ao Forasteiro e seus aliados. Maus presságios criam
+        perigos e complicações que afetam todos, amigos e inimigos.
+      exemplo:
+        cenario: Os PJs resgataram um prisioneiro da fortaleza dos bandidos e fogem numa noite de tempestade, mas os bandidos logo vão descobrir.
+        solucao: "(Bom presságio) “Vejam, uma lua gibosa se revela no céu! Com certeza teremos tempo de nos preparar para a batalha antes que os bandidos ataquem!” (Mau presságio) “Nuvens sinistras ameaçam a todos nós. Os bandidos vão sofrer para nos perseguir na lama, mas sem dúvida será difícil seguir viagem.”"
+      auto: {uso: sessao, teste: lore}
+  9:
+    - id: curse-the-gods
+      icone: maldicao
+      nome: Amaldiçoar os Deuses
+      nome_en: Curse the Gods
+      texto: >-
+        Deuses esquecidos podem ser bem temperamentais. Teste de Intimidação: Uma vez por sessão, o Forasteiro pode repreender os
+        deuses por não o ajudarem. Para adoçar esse pedido rabugento, ele pode oferecer uma promessa desesperada, um bem precioso,
+        um item raro etc. e ganhar Vantagem no Teste de Intimidação. Cada uso seguinte de Amaldiçoar os Deuses na mesma sessão dá
+        –2 no Teste. Em 1–2, ou se o Forasteiro não cumprir a promessa, ele sofre uma MALDIÇÃO aleatória. Em 6–8, escolha 1 opção;
+        em 9–11, escolha até 2; em 12+, escolha até 3:
+      opcoes:
+        - Ganhe +10 de Coragem Temporária.
+        - De agora até o fim do encontro ou Conflito, o grupo ganha 2 Pontos de Missão compartilhados.
+        - Assuma a Condição ou MALDIÇÃO de outra pessoa.
+        - Remova uma Condição de si mesmo.
+      exemplo:
+        cenario: O grupo encara a morte certa nas mãos de um lich, e fugir não é uma opção.
+        solucao: "“Maldito seja, Poderoso Mordan! Guie minha mão para derrubar este vilão e eu lhe entregarei minhas meias Mágicas na próxima lua nova! Aquelas vermelhas e felpudas que ganhei de um gnomo moribundo. Você sabe quais são!”"
+      auto:
+        uso: sessao
+        teste: intimidate
+        tabela: maldicoes
+        coragem_temporaria: 10
+        resultados:
+          1: "Os deuses se ofendem: o Forasteiro sofre uma MALDIÇÃO aleatória."
+          3: Nada acontece.
+          6: "Escolha 1 opção."
+          9: "Escolha até 2 opções."
+          12: "Escolha até 3 opções."
+    - id: beserker
+      icone: machado
+      nome: Berserker
+      nome_en: Beserker
+      texto: >-
+        Os Acertos Críticos do Forasteiro são triplicados em vez de dobrados. Contra Adversários com modificador de Defesa
+        negativo, o Forasteiro pode escolher sofrer uma penalidade na Defesa para aumentar seu Ataque no mesmo valor (uma
+        penalidade de +2 na Defesa daria +2 de Ataque, e assim por diante) pelo resto do Combate.
+      auto:
+        efeito_proprio:
+          - {rotulo: "+1 Ataque, +1 Defesa (penalidade)", changes: [{key: system.attack, type: add, value: 1}, {key: system.defense, type: add, value: 1}], duracao: combate}
+          - {rotulo: "+2 Ataque, +2 Defesa (penalidade)", changes: [{key: system.attack, type: add, value: 2}, {key: system.defense, type: add, value: 2}], duracao: combate}
+  10:
+    - id: slayer
+      icone: espada
+      nome: Matador
+      nome_en: Slayer
+      texto: >-
+        Quando o Forasteiro é Acertado por um ataque, ele ganha +1 de Ataque e causa 1d12 de Pavor no próximo ataque. Além disso,
+        quando o Forasteiro rola um Acerto Crítico, rola o Pavor máximo ou derrota um Adversário, ele pode atacar de novo (se
+        várias dessas coisas acontecerem ao mesmo tempo, isso resulta em apenas um ataque extra).
+      auto: {ataque: true, alvo_min: 6, bonus_ataque: 1, rolar: [{rotulo: Pavor do Matador, formula: 1d12, tipo: pavor}]}
+    - id: living-legend
+      icone: trofeu
+      nome: Lenda Viva
+      nome_en: Living Legend
+      texto: >-
+        A reputação do Forasteiro o precede, e muitos já ouviram falar de suas façanhas grandiosas. Teste de Intimidação: Uma vez
+        por sessão, invente uma lenda sobre as aventuras do Forasteiro para impressionar ou convencer alguém; ou, em um 6+,
+        escolha uma das opções:
+      opcoes:
+        - Espante 2d4 Capangas.
+        - Faça um Bruto ou Campeão atacar o Forasteiro.
+        - Consiga uma audiência com qualquer figura poderosa, de alto escalão ou clandestina das redondezas.
+      exemplo:
+        cenario: Os PJs estão cercados pelos guerreiros desconfiados de uma aldeia, que não confiam neles.
+        solucao: "“Não temam, boa gente! Talvez já tenham ouvido a história do domador de dragões que está diante de vocês! É verdade, fui eu quem deu um nó na língua mentirosa do velho Drakodar por quebrar sua promessa de paz à Rainha de Galadornia!”"
+      auto: {uso: sessao, teste: intimidate, alvo_min: 6, rolar: [{rotulo: Capangas espantados, formula: 2d4, tipo: generico}]}
+
+historia:
+  biografia_pergunta: Como você foi parar em terras distantes? Crie, role ou escolha uma resposta.
+  biografia:
+    - Cansei dos lugares e rostos conhecidos da minha terra remota. Sonhando desde sempre, saí para ver o mundo com pouco mais que uma capa esfarrapada e um coração corajoso.
+    - Minha aldeia foi incendiada por salteadores, e fugi em busca de uma vida nova entre gente nova.
+    - Durante anos ganhei a vida na guarda de caravanas, só para viajar tão longe de casa que acabei esquecendo o caminho de volta.
+    - Cresci dando valor à liberdade dos ermos e à honestidade das feras, mas, quando os magnatas vieram e passaram o trator no campo, tudo mudou.
+    - Meu navio naufragou na costa, e agora me aventuro pelo desconhecido, sem conhecer ninguém nesta terra.
+    - Um tirano brutal domina minha terra natal, então parti em busca de pastos mais verdes.
+  aliado: Talvez uma pessoa sábia da aldeia, um bicho errante ou alguém que também vive na estrada.
+  rival: Talvez um chefe de bandidos, um caçador implacável ou um espírito furioso.
+  ideais:
+    - Dividir a fogueira com um estranho.
+    - Colocar um valentão no lugar dele.
+    - Aprender uma lenda.
+    - Guiar alguém pelos ermos.
+    - Confiar mais num animal do que numa pessoa.
+    - Gastar todo o meu dinheiro de uma vez.
+  defeitos:
+    - Provar que alguém da cidade grande está errado.
+    - Recusar ajuda mesmo quando preciso.
+    - Ceder à minha raiva.
+    - Seguir em frente quando preciso descansar.
+    - Aceitar uma aposta que eu deveria recusar.
+    - Não engolir um insulto.
+  missoes:
+    - Fazer justiça contra ___, que saqueou minha aldeia e fugiu para ___.
+    - Encontrar o covil escondido de ___, que me expulsou da minha terra natal.
+    - Localizar ___, que salvou minha vida, para que eu possa pagar a dívida.
+    - Caçar o lendário ___ e voltar à minha terra natal com a prova.
+    - Descobrir a tumba perdida de ___ e prestar homenagem aos deuses.
+    - Proteger ___ de qualquer mal causado por ___.
+  relacionamentos:
+    - ___ foi a primeira pessoa a dividir comigo uma fogueira e uma refeição quente quando saí dos ermos.
+    - Meu amigo fera não confia em ___, então eu também não.
+    - Uma vez guiei ___ por um sertão perigoso, e agora confia em mim de olhos fechados.
+    - ___ pode rir dos meus modos estranhos, mas sempre me dá cobertura na hora do aperto.
+    - Estou ensinando ___ a sobreviver na natureza, enquanto me mostra os costumes locais.
+    - ___ tem bom coração, mas precisa endurecer se quisermos vencer.
+    - ___ faz piadas às minhas custas, mas quem vai rir por último sou eu.
+    - Meus segredos estão seguros com ___, que sabe ouvir muito bem.

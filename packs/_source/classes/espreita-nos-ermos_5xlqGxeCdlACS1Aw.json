@@ -1,0 +1,40 @@
+{
+ "_id": "5xlqGxeCdlACS1Aw",
+ "name": "Espreita nos Ermos",
+ "type": "perk",
+ "img": "modules/eem-patreon/assets/icones/pegadas.svg",
+ "folder": "a0q1204DmOoOTlQi",
+ "system": {
+  "description": "<p><em>Escolha uma Arte Mateira</em></p><p>O Forasteiro consegue andar em silêncio nos ermos.</p>",
+  "collapsed": true,
+  "source": "Forasteiro"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio",
+   "classe": "outlander",
+   "grupo": "Escolha uma Arte Mateira",
+   "nome_en": "Wilderness Prowling",
+   "auto": {
+    "passivo": true
+   }
+  }
+ },
+ "sort": 11,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!5xlqGxeCdlACS1Aw"
+}

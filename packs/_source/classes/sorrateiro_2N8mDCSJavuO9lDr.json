@@ -1,0 +1,43 @@
+{
+ "_id": "2N8mDCSJavuO9lDr",
+ "name": "Sorrateiro",
+ "type": "perk",
+ "img": "modules/eem-patreon/assets/icones/pegadas.svg",
+ "folder": "a0q1204DmOoOTlQi",
+ "system": {
+  "description": "<p><em>Escolha 3 Traços de Fera</em></p><p>O Amigo Fera ganha +1 em Furtividade.</p>",
+  "collapsed": true,
+  "source": "Forasteiro"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio",
+   "classe": "outlander",
+   "grupo": "Escolha 3 Traços de Fera",
+   "nome_en": "Stealthy",
+   "auto": {
+    "passivo": true,
+    "fera": {
+     "nota": "+1 em Furtividade"
+    }
+   }
+  }
+ },
+ "sort": 6,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!2N8mDCSJavuO9lDr"
+}

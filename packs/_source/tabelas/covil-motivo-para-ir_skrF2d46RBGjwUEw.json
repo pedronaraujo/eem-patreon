@@ -39,7 +39,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Vocês trocaram fiapos do bolso por um mapa do tesouro com um junkmonger bogrílio.",
+   "description": "Vocês trocaram fiapos do bolso por um mapa do tesouro com um sucateiro bogrílio.",
    "weight": 1,
    "range": [
     5,
@@ -69,7 +69,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Vocês ouviram o boato de que um tycoon goblin perdeu um carregamento aqui.",
+   "description": "Vocês ouviram o boato de que um magnata goblin perdeu um carregamento aqui.",
    "weight": 1,
    "range": [
     9,
@@ -99,7 +99,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Um tycoon contratou vocês para recuperar a escritura do lugar.",
+   "description": "Um magnata contratou vocês para recuperar a escritura do lugar.",
    "weight": 1,
    "range": [
     13,
@@ -129,7 +129,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Um Green Gallivanter quer que vocês recuperem uma semente de wurlwood ameaçada de extinção.",
+   "description": "Um Andarilho Verde quer que vocês recuperem uma semente de wurlwood ameaçada de extinção.",
    "weight": 1,
    "range": [
     17,
@@ -309,7 +309,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Vocês rastrearam um fugitivo até aqui na esperança de receber uma recompensa da River Watch.",
+   "description": "Vocês rastrearam um fugitivo até aqui na esperança de receber uma recompensa da Patrulha Fluvial.",
    "weight": 1,
    "range": [
     41,
@@ -489,7 +489,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Um ferreiro local contratou vocês para achar um pedaço de minério starfell.",
+   "description": "Um ferreiro local contratou vocês para achar um pedaço de minério estrela-caída.",
    "weight": 1,
    "range": [
     65,
@@ -714,7 +714,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Gângsteres da Tricky Toe montaram um antro de apostas aqui e estão extorquindo os moradores.",
+   "description": "Gângsteres do Pé Torto montaram um antro de apostas aqui e estão extorquindo os moradores.",
    "weight": 1,
    "range": [
     95,

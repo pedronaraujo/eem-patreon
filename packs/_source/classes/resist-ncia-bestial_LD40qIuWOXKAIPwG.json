@@ -1,0 +1,47 @@
+{
+ "_id": "LD40qIuWOXKAIPwG",
+ "name": "Resistência Bestial",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/punho.svg",
+ "folder": "a0q1204DmOoOTlQi",
+ "system": {
+  "description": "<p>@SkillCheck[vitality]{Teste de Vitalidade} ou Brio: Uma vez por sessão, realize uma proeza espetacular de resistência ou força de vontade, além do que um aventureiro comum é capaz.</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> Quando o grupo corre para recuperar um ganso mágico roubado por um gigante, é atingido pela onda de choque da nuvem de pum do gigante e cai de joelhos, engasgando.</p><p><strong>Solução do PJ.</strong> “Mesmo com meu corpo gritando para eu me dobrar e vomitar, continuo avançando para pegar o ganso! Além do mais, já senti cheiros piores!”</p></blockquote>",
+  "collapsed": true,
+  "level": 3,
+  "source": "Forasteiro",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "outlander",
+   "nivel": 3,
+   "nome_pt": null,
+   "nome_en": "Bestial Endurance",
+   "auto": {
+    "uso": "sessao",
+    "teste": [
+     "vitality",
+     "mettle"
+    ]
+   }
+  }
+ },
+ "sort": 131,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!LD40qIuWOXKAIPwG"
+}

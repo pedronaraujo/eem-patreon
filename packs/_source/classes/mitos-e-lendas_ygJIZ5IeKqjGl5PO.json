@@ -1,0 +1,44 @@
+{
+ "_id": "ygJIZ5IeKqjGl5PO",
+ "name": "Mitos e Lendas",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/livro_aberto.svg",
+ "folder": "rPb0LcFVEDX50kGs",
+ "system": {
+  "description": "<p>@SkillCheck[lore]{Teste de Conhecimento}: Uma vez por sessão, invente uma lenda ou história antiga sobre algo nas Terras de Eem.</p>",
+  "collapsed": true,
+  "level": 3,
+  "source": "Estudante da Academia de Masmorreiros",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "dungeoneer-academy-student",
+   "nivel": 3,
+   "nome_pt": null,
+   "nome_en": "Myths and Legends",
+   "auto": {
+    "uso": "sessao",
+    "teste": "lore"
+   }
+  }
+ },
+ "sort": 130,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!ygJIZ5IeKqjGl5PO"
+}

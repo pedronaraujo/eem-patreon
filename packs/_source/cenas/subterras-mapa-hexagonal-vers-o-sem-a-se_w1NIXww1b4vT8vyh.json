@@ -1,0 +1,81 @@
+{
+ "_id": "w1NIXww1b4vT8vyh",
+ "name": "Subterras: mapa hexagonal (versão sem a Selva Fungal)",
+ "active": false,
+ "navigation": false,
+ "navOrder": 1,
+ "levels": [
+  {
+   "_id": "defaultLevel0000",
+   "name": "Subterras: mapa hexagonal (versão sem a Selva Fungal)",
+   "background": {
+    "color": "#999999",
+    "src": "modules/eem-patreon/assets/mapas/underlands-sem-fungal.webp",
+    "tint": "#ffffff",
+    "alphaThreshold": 0.75
+   },
+   "elevation": {
+    "top": 4,
+    "bottom": 0
+   },
+   "foreground": {
+    "src": null,
+    "tint": "#ffffff",
+    "alphaThreshold": 0.75
+   },
+   "fog": {
+    "src": null,
+    "tint": "#ffffff"
+   },
+   "textures": {
+    "anchorX": 0.5,
+    "anchorY": 0.5,
+    "offsetX": 0,
+    "offsetY": 0,
+    "fit": "fill",
+    "scaleX": 1,
+    "scaleY": 1,
+    "rotation": 0
+   },
+   "visibility": {
+    "levels": []
+   },
+   "sort": 0,
+   "flags": {}
+  }
+ ],
+ "initialLevel": "defaultLevel0000",
+ "background": {
+  "src": "modules/eem-patreon/assets/mapas/underlands-sem-fungal.webp"
+ },
+ "width": 3000,
+ "height": 2588,
+ "padding": 0.05,
+ "grid": {
+  "type": 0,
+  "size": 100
+ },
+ "tokenVision": false,
+ "fog": {
+  "exploration": false
+ },
+ "thumb": "modules/eem-patreon/assets/mapas/underlands-sem-fungal.webp",
+ "folder": null,
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!scenes!w1NIXww1b4vT8vyh"
+}

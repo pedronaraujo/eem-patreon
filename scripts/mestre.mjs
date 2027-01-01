@@ -1,4 +1,4 @@
-// Ferramentas do Mestre: nova sessão, tabelas rápidas, palavras rúnicas do Wizard.
+// Ferramentas do Mestre: nova sessão, tabelas rápidas, palavras rúnicas do Mago.
 import { ID, tpl, estado, tabelaPorChave, lerFlag, gravarFlag, icone, cartaoChat } from './util.mjs'
 import { comJanela } from './janela.mjs'
 import { zerarUsos, autoDe, usarItem, rolarTabela } from './automacao.mjs'
@@ -84,9 +84,9 @@ export class PainelMestre extends comJanela(HandlebarsApplicationMixin(Applicati
       grupos: [
         grupo('Abrir', 2, abrir),
         grupo('Rolar no chat', 3, RAPIDAS.map(([chave, nome, ic]) => ({ acao: 'rolarRapida', chave, nome, icone: ic }))),
-        grupo('Pungeon Quest', 3, [
+        grupo('A Busca da Trocadilmorra', 3, [
           { acao: 'pungeonSala', nome: 'Nova Sala', icone: 'portal' }, { acao: 'pungeonChave', nome: 'Chaves', icone: 'chave' },
-          { acao: 'abrirDiario', nome: 'Regras', icone: 'livro_aberto', uuid: diario('Pungeon Quest') },
+          { acao: 'abrirDiario', nome: 'Regras', icone: 'livro_aberto', uuid: diario('A Busca da Trocadilmorra') },
         ]),
       ],
       pjs: game.actors.filter((a) => a.type === 'player').map((a) => ({ id: a.id, nome: a.name, nivel: a.system.level ?? 1 })),
@@ -94,7 +94,7 @@ export class PainelMestre extends comJanela(HandlebarsApplicationMixin(Applicati
   }
 }
 
-/** Palavras rúnicas do Wizard: rolar 4, escolher 2 ou escolher 1 e rolar 2. */
+/** Palavras rúnicas do Mago: rolar 4, escolher 2 ou escolher 1 e rolar 2. */
 export async function rolarRunas(chave, msg) {
   const item = await fromUuid(lerFlag(msg, 'item') ?? '')
   const tabs = estado.api.dados?.classes.find((c) => c.id === 'wizard')?.tabelas ?? {}

@@ -1,0 +1,154 @@
+id: dungeoneer-academy-student
+nome: Estudante da Academia de Masmorreiros
+nome_en: Dungeoneer Academy Student
+fonte: "Classe Dupla Estudante da Academia de Masmorreiros (Patreon, Ben Costa & James Parks)"
+arte: dungeoneer-academy-student
+# Classe Dupla: acompanha uma Classe principal (usa a Coragem, o Pavor e um conjunto de Benefícios dela).
+dupla: true
+descricao: >-
+  Estudantes da Academia de Masmorreiros não são masmorreiros comuns: treinam com rigor durante anos para se tornarem
+  exploradores excepcionais e versáteis. Um Estudante precisa ser combinado com outra Classe principal (usando a Coragem e o
+  Pavor dela), mas usa a lista de Habilidades alternativas abaixo.
+jogue: Em cada Nível, escolha qual das duas Habilidades da Classe principal é substituída pela Habilidade do Estudante.
+
+beneficios:
+  - grupo: 'Escolha o seu Círculo'
+    escolha: 1
+    intro: Que tipo de estudante você é?
+    itens:
+      - id: circle-athlete
+        icone: bota
+        nome: Atleta
+        nome_en: Athlete
+        texto: Uma vez por sessão, rerrole um Teste Físico ou de Movimento.
+        auto: {uso: sessao, rerrolar: true}
+      - id: circle-academic
+        icone: livro
+        nome: Acadêmico
+        nome_en: Academic
+        texto: Uma vez por sessão, ganhe Vantagem em um Teste Mental.
+        auto: {uso: sessao}
+      - id: circle-social-butterfly
+        icone: conversa
+        nome: Borboleta Social
+        nome_en: Social Butterfly
+        texto: Duas vezes por sessão, anule a Desvantagem em um Teste Social.
+        auto: {uso: sessao2}
+
+habilidades:
+  1:
+    - id: dungeoneering-101
+      icone: porta_masmorra
+      nome: Introdução à Masmorraria
+      nome_en: Dungeoneering 101
+      texto: >-
+        Teste de Conhecimento: Uma vez por sessão, recorra a um preceito do Código do Masmorreiro para um propósito narrativo. Na
+        prática, os preceitos são quase como feitiços que criam vantagens conforme a situação do momento. O Código tem 11 preceitos.
+      opcoes:
+        - "1. Descubra novas formas de vida e civilizações perdidas."
+        - "2. Explore lugares desconhecidos."
+        - "3. Desenterre e preserve nossa história coletiva."
+        - "4. Espere o inesperado."
+        - "5. Nunca separe o grupo."
+        - "6. Sempre procure armadilhas."
+        - "7. Todo problema tem solução."
+        - "8. Toda masmorra tem uma porta secreta."
+        - "9. Cabeça fria sempre vence."
+        - "10. A sorte favorece os audazes."
+        - "11. Sempre faça o que é certo, mesmo que outras opções sejam mais fáceis."
+      texto_extra: |-
+        1–2: O preceito acaba atrapalhando a situação atual.
+
+        3–5: O preceito não é relevante, mas o PJ ganha outro pequeno benefício na situação.
+
+        6–8: O preceito dá uma percepção ou ajuda a evitar um obstáculo menor.
+
+        9–11: O preceito influencia a situação de modo significativo e dá uma vantagem clara, como revelar um detalhe escondido, evitar uma armadilha ou conquistar a simpatia de um PNJ.
+
+        12+: O preceito é a solução perfeita e traz percepções reveladoras, segredos ou muda o rumo de qualquer ação a favor do grupo.
+      auto:
+        uso: sessao
+        teste: lore
+        resultados:
+          1: O preceito acaba atrapalhando a situação atual.
+          3: O preceito não é relevante, mas o PJ ganha outro pequeno benefício na situação.
+          6: O preceito dá uma percepção ou ajuda a evitar um obstáculo menor.
+          9: "O preceito influencia a situação de modo significativo e dá uma vantagem clara, como revelar um detalhe escondido, evitar uma armadilha ou conquistar a simpatia de um PNJ."
+          12: O preceito é a solução perfeita e traz percepções reveladoras, segredos ou muda o rumo de qualquer ação a favor do grupo.
+  2:
+    - id: creatures-and-critters
+      icone: pata
+      nome: Criaturas e Bichos
+      nome_en: Creatures and Critters
+      texto: "Teste de Sobrevivência: Uma vez por sessão, invente os comportamentos sociais de uma criatura ou as vulnerabilidades de uma criatura ou de um rastejante."
+      auto: {uso: sessao, teste: wilderness}
+  3:
+    - id: myths-and-legends
+      icone: livro_aberto
+      nome: Mitos e Lendas
+      nome_en: Myths and Legends
+      texto: "Teste de Conhecimento: Uma vez por sessão, invente uma lenda ou história antiga sobre algo nas Terras de Eem."
+      auto: {uso: sessao, teste: lore}
+  4:
+    - id: combat-and-tactics
+      icone: tatica
+      nome: Combate e Táticas
+      nome_en: Combat and Tactics
+      texto: >-
+        Uma vez por sessão, o Estudante da Academia de Masmorreiros pode mover o grupo inteiro para uma área à vista, em vez de
+        cada um usar ações ou fazer Testes. Uma vez por Combate, todos no grupo ganham 2 de Bloqueio por uma rodada. Ação Instantânea.
+      auto: {uso: combate, instantanea: true, efeito_grupo: {rotulo: "+2 Bloqueio (1 rodada)", changes: [{key: system.block, type: add, value: 2}], duracao: {rounds: 1}}}
+  5:
+    - id: alchemy
+      icone: pocao
+      nome: Alquimia
+      nome_en: Alchemy
+      texto: >-
+        Teste de Gambiarra: Uma vez por sessão, crie uma poção personalizada, de uso único, com um efeito desejado. Poções mais
+        poderosas são difíceis de fazer: sofra Desvantagem no Teste.
+      auto: {uso: sessao, teste: tinker}
+  6:
+    - id: riddles-and-runes
+      icone: runa
+      nome: Charadas e Runas
+      nome_en: Riddles and Runes
+      texto: >-
+        O Estudante da Academia de Masmorreiros consegue ler escritas antigas e runas mágicas. Teste de Conhecimento: Uma vez por
+        sessão, em um 9+, receba do Mestre uma dica sobre uma charada, um enigma ou outra situação desconcertante.
+      auto: {uso: sessao, teste: lore, alvo_min: 9}
+  7:
+    - id: mazes-and-monsters
+      icone: caverna
+      nome: Labirintos e Monstros
+      nome_en: Mazes and Monsters
+      texto: >-
+        O Estudante da Academia de Masmorreiros consegue se comunicar com qualquer criatura (exceto mortos-vivos). Teste de
+        Percepção: Uma vez por sessão, receba do Mestre uma dica sobre o jeito “ideal” de prosseguir ao explorar uma masmorra ou viajar.
+      auto: {uso: sessao, teste: perception}
+  8:
+    - id: artifacts-and-relics
+      icone: gema
+      nome: Artefatos e Relíquias
+      nome_en: Artifacts and Relics
+      texto: >-
+        Ganhe +1 em Caça ao Tesouro. O Estudante da Academia de Masmorreiros identifica por completo qualquer item sem fazer um
+        Teste e não precisa gastar XP para melhorar as próprias Relíquias.
+      auto: {efeitos: [{key: system.treasureHunting, type: add, value: 1}]}
+  9:
+    - id: sputter-and-spark
+      icone: raios_mecanicos
+      nome: Crepitação e Faísca
+      nome_en: Sputter and Spark
+      texto: >-
+        Teste de Gambiarra: Uma vez por sessão, manufature um item de crepitação e faísca, dando a ele funções mecânicas e/ou
+        elétricas (pense em tecnologia steampunk). Siga as regras normais de Manufatura.
+      auto: {uso: sessao, teste: tinker}
+  10:
+    - id: swords-and-sorcery
+      icone: escudo_espada
+      nome: Espadas e Feitiçaria
+      nome_en: Swords and Sorcery
+      texto: >-
+        Aumente o dado de Pavor em um passo. Role um pergaminho de Feitiço aleatório no início de cada sessão. Se não for usado
+        durante a sessão, ele se perde.
+      auto: {passo_pavor: true, uso: inicio_sessao, tabela: feiticos}

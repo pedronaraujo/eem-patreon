@@ -1,0 +1,49 @@
+{
+ "_id": "MsMX08S3FSZNBZer",
+ "name": "Torre do Mago",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/torre.svg",
+ "folder": "ThPTuahMUQwRm3VR",
+ "system": {
+  "description": "<p>O Mago possui uma torre num Hexágono escolhido. A torre é administrada por uma equipe de sparrow-sprites leais. Escolha 3 opções:</p><ul><li>Laboratório: No início da sessão, ganhe um item de Alquimia aleatório.</li><li>Biblioteca: Uma vez por sessão, pegue um livro sobre qualquer assunto e ganhe ou conceda Vantagem em um Teste relacionado a esse assunto.</li><li>Planetário: No início da sessão, role [[/r 2d12]] e anote os dois números. Para cada número do Planetário, o Mago pode substituir o resultado do próprio dado, ou do Mestre, por um número anotado.</li><li>Câmara de Vidência: @SkillCheck[search]{Teste de Busca}: Uma vez por sessão, descubra um rumor sobre uma pessoa ou lugar.</li><li>Correio Pardal-Duende: @SkillCheck[realms]{Teste de Terras}: Uma vez por sessão, envie uma mensagem a um contato conhecido, mesmo entre regiões e reinos.</li><li>Círculo de Invocação: A cada sessão, rerrole um resultado de entidade do Invocador. Três vezes por campanha, o Mago pode se teletransportar, junto com aliados em Média distância, para a Torre do Mago.</li></ul>",
+  "collapsed": true,
+  "level": 10,
+  "source": "Mago",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "wizard",
+   "nivel": 10,
+   "nome_pt": null,
+   "nome_en": "Wizard Tower",
+   "auto": {
+    "rolar": [
+     {
+      "rotulo": "Planetário (2d12)",
+      "formula": "2d12",
+      "tipo": "generico"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 201,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!MsMX08S3FSZNBZer"
+}

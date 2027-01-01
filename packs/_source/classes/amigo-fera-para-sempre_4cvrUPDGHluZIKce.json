@@ -1,0 +1,44 @@
+{
+ "_id": "4cvrUPDGHluZIKce",
+ "name": "Amigo Fera para Sempre",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/coracao_bravo.svg",
+ "folder": "a0q1204DmOoOTlQi",
+ "system": {
+  "description": "<p>Escolha mais 3 Traços de Fera para o Amigo Fera do Forasteiro (pode repetir Traços já escolhidos). O Amigo Fera pode usar sua própria ação e seu próprio movimento duas vezes por Combate.</p>",
+  "collapsed": true,
+  "level": 5,
+  "source": "Forasteiro",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "outlander",
+   "nivel": 5,
+   "nome_pt": null,
+   "nome_en": "Beast Friend Forever",
+   "auto": {
+    "uso": "combate",
+    "tracos_fera": 3
+   }
+  }
+ },
+ "sort": 151,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!4cvrUPDGHluZIKce"
+}

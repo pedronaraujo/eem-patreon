@@ -1,0 +1,119 @@
+{
+ "_id": "B2ERdTLyI3kOB1Fn",
+ "name": "Forasteiro: Biografia",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Como você foi parar em terras distantes? Crie, role ou escolha uma resposta.</p>",
+ "results": [
+  {
+   "_id": "N9tZd1F0Nb4y3Sra",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Cansei dos lugares e rostos conhecidos da minha terra remota. Sonhando desde sempre, saí para ver o mundo com pouco mais que uma capa esfarrapada e um coração corajoso.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!B2ERdTLyI3kOB1Fn.N9tZd1F0Nb4y3Sra"
+  },
+  {
+   "_id": "V7bsCEwC3Kc0ZoyB",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Minha aldeia foi incendiada por salteadores, e fugi em busca de uma vida nova entre gente nova.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!B2ERdTLyI3kOB1Fn.V7bsCEwC3Kc0ZoyB"
+  },
+  {
+   "_id": "MbsBhQTbcKKn1dKP",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Durante anos ganhei a vida na guarda de caravanas, só para viajar tão longe de casa que acabei esquecendo o caminho de volta.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!B2ERdTLyI3kOB1Fn.MbsBhQTbcKKn1dKP"
+  },
+  {
+   "_id": "U8BSTEstnS68wdwu",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Cresci dando valor à liberdade dos ermos e à honestidade das feras, mas, quando os magnatas vieram e passaram o trator no campo, tudo mudou.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!B2ERdTLyI3kOB1Fn.U8BSTEstnS68wdwu"
+  },
+  {
+   "_id": "q5SI0KI8DHEE7Sv3",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Meu navio naufragou na costa, e agora me aventuro pelo desconhecido, sem conhecer ninguém nesta terra.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!B2ERdTLyI3kOB1Fn.q5SI0KI8DHEE7Sv3"
+  },
+  {
+   "_id": "kMZsl2VAIQ1R0DQG",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Um tirano brutal domina minha terra natal, então parti em busca de pastos mais verdes.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!B2ERdTLyI3kOB1Fn.kMZsl2VAIQ1R0DQG"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "QWYIbSsAEHlz8LHw",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!B2ERdTLyI3kOB1Fn"
+}

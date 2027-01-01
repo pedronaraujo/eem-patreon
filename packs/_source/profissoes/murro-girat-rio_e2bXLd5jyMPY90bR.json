@@ -1,0 +1,53 @@
+{
+ "_id": "e2bXLd5jyMPY90bR",
+ "name": "Murro Giratório",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/punho.svg",
+ "folder": "agqTkixz91ubDKrG",
+ "system": {
+  "description": "<p>Ataque: Uma vez por sessão, fora de Combate, solte um Murro Giratório. Em um 6+, um PNJ Capanga ou Bruto é nocauteado. Ataque: Uma vez por Combate, solte um Murro Giratório e use a tabela:</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Brigão (Profissão 1)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "brawler",
+   "grau": 1,
+   "nome_en": "Haymaker",
+   "auto": {
+    "uso": "combate",
+    "ataque": true,
+    "resultados": {
+     "1": "O PJ tropeça e cai Prostrado.",
+     "3": "Acerto com um Contra-ataque.",
+     "6": "Acerto.",
+     "9": "Pavor x2.",
+     "12": "Pavor x2 ou nocauteie um Capanga ou Bruto."
+    },
+    "condicao_propria": {
+     "1": "prone"
+    }
+   }
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!e2bXLd5jyMPY90bR"
+}

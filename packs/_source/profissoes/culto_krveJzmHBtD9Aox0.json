@@ -1,0 +1,42 @@
+{
+ "_id": "krveJzmHBtD9Aox0",
+ "name": "Culto",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/livro_aberto.svg",
+ "folder": "S2uLOPoQboi2lI0Y",
+ "system": {
+  "description": "<p>No início de cada sessão, role um Livro aleatório (veja o Livro Básico); rerrole repetidos. Sempre que o Erudito precisar vasculhar material escrito em busca de respostas, faz isso de forma rápida e precisa.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Erudito (Profissão 1)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "scholar",
+   "grau": 1,
+   "nome_en": "Well-Read",
+   "auto": {
+    "uso": "inicio_sessao"
+   }
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!krveJzmHBtD9Aox0"
+}

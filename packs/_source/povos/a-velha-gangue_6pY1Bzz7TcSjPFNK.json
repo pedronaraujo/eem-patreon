@@ -1,0 +1,37 @@
+{
+ "_id": "6pY1Bzz7TcSjPFNK",
+ "name": "A Velha Gangue",
+ "type": "quirk",
+ "img": "modules/eem-patreon/assets/icones/aperto_mao.svg",
+ "folder": "R8DyKcOyV8oWZH8f",
+ "system": {
+  "description": "<p>O PJ tem laços com uma antiga gangue que espera comida e dinheiro.</p>",
+  "collapsed": true,
+  "source": "Cultural"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "peculiaridade",
+   "povo": "yowljack",
+   "nome_pt": null,
+   "nome_en": "The Old Gang"
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!6pY1Bzz7TcSjPFNK"
+}

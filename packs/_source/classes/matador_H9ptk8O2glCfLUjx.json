@@ -1,0 +1,52 @@
+{
+ "_id": "H9ptk8O2glCfLUjx",
+ "name": "Matador",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/espada.svg",
+ "folder": "a0q1204DmOoOTlQi",
+ "system": {
+  "description": "<p>Quando o Forasteiro é Acertado por um ataque, ele ganha +1 de Ataque e causa [[/r 1d12]] de Pavor no próximo ataque. Além disso, quando o Forasteiro rola um Acerto Crítico, rola o Pavor máximo ou derrota um Adversário, ele pode atacar de novo (se várias dessas coisas acontecerem ao mesmo tempo, isso resulta em apenas um ataque extra).</p>",
+  "collapsed": true,
+  "level": 10,
+  "source": "Forasteiro",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "outlander",
+   "nivel": 10,
+   "nome_pt": null,
+   "nome_en": "Slayer",
+   "auto": {
+    "ataque": true,
+    "alvo_min": 6,
+    "bonus_ataque": 1,
+    "rolar": [
+     {
+      "rotulo": "Pavor do Matador",
+      "formula": "1d12",
+      "tipo": "pavor"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 200,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!H9ptk8O2glCfLUjx"
+}

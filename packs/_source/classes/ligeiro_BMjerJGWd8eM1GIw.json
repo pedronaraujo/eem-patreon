@@ -1,0 +1,43 @@
+{
+ "_id": "BMjerJGWd8eM1GIw",
+ "name": "Ligeiro",
+ "type": "perk",
+ "img": "modules/eem-patreon/assets/icones/coruja.svg",
+ "folder": "a0q1204DmOoOTlQi",
+ "system": {
+  "description": "<p><em>Escolha 3 Traços de Fera</em></p><p>O Amigo Fera ganha +1 em Agilidade.</p>",
+  "collapsed": true,
+  "source": "Forasteiro"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio",
+   "classe": "outlander",
+   "grupo": "Escolha 3 Traços de Fera",
+   "nome_en": "Spry",
+   "auto": {
+    "passivo": true,
+    "fera": {
+     "nota": "+1 em Agilidade"
+    }
+   }
+  }
+ },
+ "sort": 10,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!BMjerJGWd8eM1GIw"
+}

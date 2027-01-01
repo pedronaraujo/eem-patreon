@@ -9,7 +9,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "<strong>Bone Armor:</strong> ossos cruzados.",
+   "description": "<strong>Armadura de Ossos:</strong> ossos cruzados.",
    "weight": 1,
    "range": [
     1,
@@ -24,7 +24,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "<strong>Curse:</strong> caveira com uma cobra na boca.",
+   "description": "<strong>Maldição:</strong> caveira com uma cobra na boca.",
    "weight": 1,
    "range": [
     2,
@@ -39,7 +39,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "<strong>Dazzle:</strong> estrelas cintilantes.",
+   "description": "<strong>Deslumbre:</strong> estrelas cintilantes.",
    "weight": 1,
    "range": [
     3,
@@ -54,7 +54,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "<strong>Dragon's Greed:</strong> um dragão enrolado.",
+   "description": "<strong>Ganância do Dragão:</strong> um dragão enrolado.",
    "weight": 1,
    "range": [
     4,
@@ -69,7 +69,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "<strong>Embiggen:</strong> um gigante desajeitado.",
+   "description": "<strong>Agigantar:</strong> um gigante desajeitado.",
    "weight": 1,
    "range": [
     5,
@@ -84,7 +84,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "<strong>Fish Walk:</strong> peixes vermelhos e dourados.",
+   "description": "<strong>Passo do Peixe:</strong> peixes vermelhos e dourados.",
    "weight": 1,
    "range": [
     6,
@@ -99,7 +99,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "<strong>Flabisham's Armored Squire:</strong> uma armadura completa.",
+   "description": "<strong>Escudeiro Blindado de Flabisham:</strong> uma armadura completa.",
    "weight": 1,
    "range": [
     7,
@@ -114,7 +114,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "<strong>Fright:</strong> um fantasma macabro.",
+   "description": "<strong>Susto:</strong> um fantasma macabro.",
    "weight": 1,
    "range": [
     8,
@@ -129,7 +129,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "<strong>Grasping Hand:</strong> uma mão aberta com um olho na palma.",
+   "description": "<strong>Mão Agarradora:</strong> uma mão aberta com um olho na palma.",
    "weight": 1,
    "range": [
     9,
@@ -144,7 +144,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "<strong>Melt:</strong> um rosto derretendo.",
+   "description": "<strong>Derreter:</strong> um rosto derretendo.",
    "weight": 1,
    "range": [
     10,
@@ -159,7 +159,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "<strong>Orlin's Gambit:</strong> um par de dados.",
+   "description": "<strong>Gambito de Orlin:</strong> um par de dados.",
    "weight": 1,
    "range": [
     11,
@@ -174,7 +174,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "<strong>Rune Tongue:</strong> uma boca sorridente com a língua de fora.",
+   "description": "<strong>Língua Rúnica:</strong> uma boca sorridente com a língua de fora.",
    "weight": 1,
    "range": [
     12,
@@ -189,7 +189,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "<strong>Shrinkage:</strong> uma fadinha minúscula.",
+   "description": "<strong>Encolhimento:</strong> uma fadinha minúscula.",
    "weight": 1,
    "range": [
     13,

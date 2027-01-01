@@ -1,0 +1,52 @@
+{
+ "_id": "XQ5qu8XDgSwEZbGM",
+ "name": "Rir do Perigo",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/gargalhada.svg",
+ "folder": "a0q1204DmOoOTlQi",
+ "system": {
+  "description": "<p>Capangas rolam Pavor com Desvantagem contra o Forasteiro. @SkillCheck[vitality]{Teste de Vitalidade}: Uma vez por Combate, em um 9+, cure [[/r 1d6]] de Coragem depois de sofrer Pavor, ou adie os efeitos de estar FERIDO ou ENVENENADO até o fim do Conflito.</p>",
+  "collapsed": true,
+  "level": 8,
+  "source": "Forasteiro",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "outlander",
+   "nivel": 8,
+   "nome_pt": null,
+   "nome_en": "Laugh It Off",
+   "auto": {
+    "uso": "combate",
+    "teste": "vitality",
+    "alvo_min": 9,
+    "rolar": [
+     {
+      "rotulo": "Cura",
+      "formula": "1d6",
+      "tipo": "cura_propria"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 180,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!XQ5qu8XDgSwEZbGM"
+}

@@ -1,0 +1,149 @@
+{
+ "_id": "Rp2fiTTBeyw6UAhU",
+ "name": "Forasteiro: Relacionamentos",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "4ZXabGwqBVL5oYXP",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "___ foi a primeira pessoa a dividir comigo uma fogueira e uma refeição quente quando saí dos ermos.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Rp2fiTTBeyw6UAhU.4ZXabGwqBVL5oYXP"
+  },
+  {
+   "_id": "H4MOIachLDP9cA91",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Meu amigo fera não confia em ___, então eu também não.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Rp2fiTTBeyw6UAhU.H4MOIachLDP9cA91"
+  },
+  {
+   "_id": "UQ4ykVQy4BUWkSv0",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Uma vez guiei ___ por um sertão perigoso, e agora confia em mim de olhos fechados.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Rp2fiTTBeyw6UAhU.UQ4ykVQy4BUWkSv0"
+  },
+  {
+   "_id": "feY7ItxAzVSKMNw2",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "___ pode rir dos meus modos estranhos, mas sempre me dá cobertura na hora do aperto.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Rp2fiTTBeyw6UAhU.feY7ItxAzVSKMNw2"
+  },
+  {
+   "_id": "DvORw0mIQtjNs8jS",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Estou ensinando ___ a sobreviver na natureza, enquanto me mostra os costumes locais.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Rp2fiTTBeyw6UAhU.DvORw0mIQtjNs8jS"
+  },
+  {
+   "_id": "5uC0ukOy3dRrXU6J",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "___ tem bom coração, mas precisa endurecer se quisermos vencer.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Rp2fiTTBeyw6UAhU.5uC0ukOy3dRrXU6J"
+  },
+  {
+   "_id": "3nhZRR0A3mI1Po7C",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "___ faz piadas às minhas custas, mas quem vai rir por último sou eu.",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Rp2fiTTBeyw6UAhU.3nhZRR0A3mI1Po7C"
+  },
+  {
+   "_id": "CesGKjSOGhGg1kDB",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Meus segredos estão seguros com ___, que sabe ouvir muito bem.",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!Rp2fiTTBeyw6UAhU.CesGKjSOGhGg1kDB"
+  }
+ ],
+ "formula": "1d8",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "QWYIbSsAEHlz8LHw",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!Rp2fiTTBeyw6UAhU"
+}

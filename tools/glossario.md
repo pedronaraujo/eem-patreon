@@ -1,6 +1,9 @@
 # Glossário EN → PT-BR (termos de regra do Livro Básico PT-BR)
 
-Nomes próprios (classes, povos, habilidades, benefícios, lugares, criaturas, PNJs) ficam em inglês, como o usuário pediu.
+Nomes de classes, povos, habilidades, benefícios, lugares, criaturas e itens também são traduzidos (v1.1.0). Termos do Livro Básico usam a tradução
+oficial. Nomes de pessoas ficam como no original, com o apelido traduzido. Os nomes em inglês estão em `dados/nomes-en.json` e no campo
+`nome_en` de `dados/itens-magicos.json`: eles mantêm estáveis os IDs, os ícones e o reconhecimento de fichas antigas. Ao renomear algo,
+atualize a chave correspondente nesse arquivo.
 
 | EN | PT |
 |---|---|

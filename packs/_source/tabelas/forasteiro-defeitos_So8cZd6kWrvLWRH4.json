@@ -1,0 +1,119 @@
+{
+ "_id": "So8cZd6kWrvLWRH4",
+ "name": "Forasteiro: Defeitos",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "5LQK3APoo1QLDMNm",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Provar que alguém da cidade grande está errado.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!So8cZd6kWrvLWRH4.5LQK3APoo1QLDMNm"
+  },
+  {
+   "_id": "7znJq68ZnJQodn05",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Recusar ajuda mesmo quando preciso.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!So8cZd6kWrvLWRH4.7znJq68ZnJQodn05"
+  },
+  {
+   "_id": "gTDcJ41gweM6wSpC",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Ceder à minha raiva.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!So8cZd6kWrvLWRH4.gTDcJ41gweM6wSpC"
+  },
+  {
+   "_id": "tO95YJrD0aRASqNU",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Seguir em frente quando preciso descansar.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!So8cZd6kWrvLWRH4.tO95YJrD0aRASqNU"
+  },
+  {
+   "_id": "TDpYgmtRxzheC6kF",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Aceitar uma aposta que eu deveria recusar.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!So8cZd6kWrvLWRH4.TDpYgmtRxzheC6kF"
+  },
+  {
+   "_id": "dN3Pt30vN2yTccI4",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Não engolir um insulto.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!So8cZd6kWrvLWRH4.dN3Pt30vN2yTccI4"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "QWYIbSsAEHlz8LHw",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!So8cZd6kWrvLWRH4"
+}

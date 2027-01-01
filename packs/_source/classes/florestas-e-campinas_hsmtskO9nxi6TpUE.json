@@ -1,0 +1,40 @@
+{
+ "_id": "hsmtskO9nxi6TpUE",
+ "name": "Florestas e Campinas",
+ "type": "perk",
+ "img": "modules/eem-patreon/assets/icones/flor_jardim.svg",
+ "folder": "chtIeKLAsfI5UOGu",
+ "system": {
+  "description": "<p><em>Escolha um Terreno Favorito</em></p><p>Ganhe +3 de Coragem Temporária em florestas e campinas. O grupo do Unicórnio viaja normalmente em florestas.</p>",
+  "collapsed": true,
+  "source": "Unicórnio"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio",
+   "classe": "unicorn",
+   "grupo": "Escolha um Terreno Favorito",
+   "nome_en": "Forests & Meadows",
+   "auto": {
+    "coragem_temporaria": 3
+   }
+  }
+ },
+ "sort": 6,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!hsmtskO9nxi6TpUE"
+}

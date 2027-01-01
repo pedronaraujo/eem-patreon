@@ -1,0 +1,42 @@
+{
+ "_id": "q4yERJffkFjz9RnX",
+ "name": "Imitações",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/teatro.svg",
+ "folder": "8EfZ3EKVkFDL9UL1",
+ "system": {
+  "description": "<p>O Ator imita com perfeição a voz de qualquer pessoa que já ouviu. Um @SkillCheck[trickery]{Teste de Trapaça} pode ser necessário dependendo da situação ou do que o Ator diz durante a imitação.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Ator (Profissão 1)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "actor",
+   "grau": 1,
+   "nome_en": "Impersonations",
+   "auto": {
+    "teste": "trickery"
+   }
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!q4yERJffkFjz9RnX"
+}

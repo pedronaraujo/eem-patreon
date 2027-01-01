@@ -1,0 +1,40 @@
+{
+ "_id": "w2AewW8F2I3P21Ql",
+ "name": "Palavras Rúnicas Iniciais",
+ "type": "perk",
+ "img": "modules/eem-patreon/assets/icones/runa.svg",
+ "folder": "ThPTuahMUQwRm3VR",
+ "system": {
+  "description": "<p><em>Magia de Mago</em></p><p>Role 4, escolha 2, ou escolha 1 e role 2 palavras rúnicas da lista Inicial. Essas palavras rúnicas são Aprimoradas.</p>",
+  "collapsed": true,
+  "source": "Mago"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio",
+   "classe": "wizard",
+   "grupo": "Magia de Mago",
+   "nome_en": "Starting Rune Words",
+   "auto": {
+    "runas": "inicial"
+   }
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!w2AewW8F2I3P21Ql"
+}

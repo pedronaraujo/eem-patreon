@@ -9,7 +9,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Bandit",
+   "description": "Bandido",
    "weight": 1,
    "range": [
     1,
@@ -24,7 +24,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Chimera",
+   "description": "Quimera",
    "weight": 1,
    "range": [
     3,
@@ -39,7 +39,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Clunch Dragon",
+   "description": "Dragão Clunch",
    "weight": 1,
    "range": [
     5,
@@ -54,7 +54,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Crawlbad",
+   "description": "Rastejão",
    "weight": 1,
    "range": [
     7,
@@ -69,7 +69,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Cultist",
+   "description": "Cultista",
    "weight": 1,
    "range": [
     9,
@@ -84,7 +84,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Dragon",
+   "description": "Dragão",
    "weight": 1,
    "range": [
     11,
@@ -99,7 +99,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Drake",
+   "description": "Draco",
    "weight": 1,
    "range": [
     13,
@@ -159,7 +159,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Felmog Knight",
+   "description": "Cavaleiro Felmog",
    "weight": 1,
    "range": [
     21,
@@ -174,7 +174,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Gangster",
+   "description": "Gângster",
    "weight": 1,
    "range": [
     23,
@@ -189,7 +189,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Gator",
+   "description": "Jacaré",
    "weight": 1,
    "range": [
     25,
@@ -204,7 +204,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Giant",
+   "description": "Gigante",
    "weight": 1,
    "range": [
     27,
@@ -234,7 +234,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Gwarglebeast",
+   "description": "Gargalobesta",
    "weight": 1,
    "range": [
     31,
@@ -249,7 +249,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Humongoose",
+   "description": "Humonganso",
    "weight": 1,
    "range": [
     33,
@@ -264,7 +264,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Hydreel",
+   "description": "Hidrenguia",
    "weight": 1,
    "range": [
     35,
@@ -339,7 +339,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Mercenary",
+   "description": "Mercenário",
    "weight": 1,
    "range": [
     45,
@@ -384,7 +384,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Phantasm",
+   "description": "Fantasmagoria",
    "weight": 1,
    "range": [
     51,
@@ -399,7 +399,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Pirate",
+   "description": "Pirata",
    "weight": 1,
    "range": [
     53,
@@ -414,7 +414,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Punkin",
+   "description": "Abobrete",
    "weight": 1,
    "range": [
     55,
@@ -429,7 +429,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Reef Nyad",
+   "description": "Náiade dos Recifes",
    "weight": 1,
    "range": [
     57,
@@ -459,7 +459,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Riversaur",
+   "description": "Riossauro",
    "weight": 1,
    "range": [
     61,
@@ -489,7 +489,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Sarpathi Hierophant",
+   "description": "Hierofante Sarpathi",
    "weight": 1,
    "range": [
     65,
@@ -504,7 +504,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Sarpathi Reaver",
+   "description": "Saqueador Sarpathi",
    "weight": 1,
    "range": [
     67,
@@ -519,7 +519,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Scumseer",
+   "description": "Vidente-da-Escuma",
    "weight": 1,
    "range": [
     69,
@@ -534,7 +534,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Sharkuni",
+   "description": "Tubarúni",
    "weight": 1,
    "range": [
     71,
@@ -549,7 +549,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Skrokwing",
+   "description": "Asagrasna",
    "weight": 1,
    "range": [
     73,
@@ -564,7 +564,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Sorcerer",
+   "description": "Feiticeiro",
    "weight": 1,
    "range": [
     75,
@@ -579,7 +579,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Terrorsaur",
+   "description": "Terrorssauro",
    "weight": 1,
    "range": [
     77,
@@ -609,7 +609,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Tommyknacker",
+   "description": "Batedor-de-Mina",
    "weight": 1,
    "range": [
     81,
@@ -654,7 +654,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Vampire",
+   "description": "Vampiro",
    "weight": 1,
    "range": [
     87,
@@ -669,7 +669,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Warrior",
+   "description": "Guerreiro",
    "weight": 1,
    "range": [
     89,
@@ -684,7 +684,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Warsp",
+   "description": "Vespério",
    "weight": 1,
    "range": [
     91,
@@ -714,7 +714,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Werewolf",
+   "description": "Lobisomem",
    "weight": 1,
    "range": [
     95,
@@ -729,7 +729,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Witch",
+   "description": "Bruxa",
    "weight": 1,
    "range": [
     97,
@@ -744,7 +744,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Yowljack",
+   "description": "Uivachal",
    "weight": 1,
    "range": [
     99,

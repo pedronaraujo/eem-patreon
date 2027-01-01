@@ -21,10 +21,15 @@
     <select data-campo="profissao"><option value="">Escolha a Profissão</option>{{#each profs}}<option value="{{id}}" {{#if sel}}selected{{/if}}>{{nome}}, Grau {{grau}}: {{hab.nome}}</option>{{/each}}</select>
   {{else}}
     <h2>Ganha agora</h2>
+    {{#if dupla}}
+    <p class="eem-aviso">Escolha qual das duas sai para entrar <b>{{dupla.hab.nome}}</b>, de {{dupla.nome}}.</p>
+    <article class="eem-carta">{{#if dupla.hab.img}}<img class="eem-med" src="{{dupla.hab.img}}" alt="">{{/if}}<div class="eem-esp"><h3>{{dupla.hab.nome}}</h3><p>{{dupla.hab.texto}}</p></div></article>
+    {{/if}}
     <div class="eem-par">
       {{#each novas}}
-      <article class="eem-carta {{#if troca}}saiu{{/if}}">{{#if img}}<img class="eem-med" src="{{img}}" alt="">{{/if}}<div class="eem-esp"><h3>{{nome}}{{#if nome_pt}} <small>({{nome_pt}})</small>{{/if}}</h3><p>{{texto}}</p>
-        <button type="button" class="eem-bt mini" data-action="trocar" data-id="{{id}}">{{#if troca}}<i class="fas fa-rotate-left"></i> Ficar com ela{{else}}<i class="fas fa-right-left"></i> Trocar por Profissão{{/if}}</button></div></article>
+      <article class="eem-carta {{#if sai}}saiu{{/if}}">{{#if img}}<img class="eem-med" src="{{img}}" alt="">{{/if}}<div class="eem-esp"><h3>{{nome}}{{#if nome_pt}} <small>({{nome_pt}})</small>{{/if}}</h3><p>{{texto}}</p>
+        <button type="button" class="eem-bt mini" data-action="trocar" data-id="{{id}}">{{#if troca}}<i class="fas fa-rotate-left"></i> Ficar com ela{{else}}<i class="fas fa-right-left"></i> Trocar por Profissão{{/if}}</button>{{#if ../dupla}}
+        <button type="button" class="eem-bt mini" data-action="trocarDupla" data-id="{{id}}">{{#if duplaTroca}}<i class="fas fa-rotate-left"></i> Ficar com ela{{else}}<i class="fas fa-right-left"></i> Trocar por {{../dupla.hab.nome}}{{/if}}</button>{{/if}}</div></article>
       {{/each}}
     </div>
     {{#if s.trocar}}
@@ -44,7 +49,7 @@
   {{#if max}}
     <span class="eem-esp eem-pe-meio"></span><button type="button" class="eem-bt g gr" data-action="comprar10" {{#unless podePagar40}}disabled{{/unless}}><i class="fas fa-star"></i> Gastar 40 XP</button>
   {{else}}
-    <span class="eem-esp eem-pe-meio">{{#unless ok}}Escolha qual Habilidade guardar{{#if s.trocar}} e a Profissão{{/if}}.{{else}}{{#if nivel5}}No Nível 5, escolha também um Ideal e um Defeito novos.{{/if}}{{/unless}}</span>
+    <span class="eem-esp eem-pe-meio">{{#unless ok}}Escolha qual Habilidade guardar{{#if s.trocar}} e a Profissão{{/if}}{{#if dupla}}{{#unless s.dupla}} e qual sai para a Classe Dupla{{/unless}}{{/if}}.{{else}}{{#if nivel5}}No Nível 5, escolha também um Ideal e um Defeito novos.{{/if}}{{/unless}}</span>
     <button type="button" class="eem-bt g gr" data-action="confirmar" {{#unless ok}}disabled{{/unless}}><i class="fas fa-arrow-up"></i> Subir para o Nível {{novo}}</button>
   {{/if}}
   </footer>

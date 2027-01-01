@@ -1,0 +1,119 @@
+{
+ "_id": "CKiYW9hLYvIUXlE3",
+ "name": "Forasteiro: Ideais",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "",
+ "results": [
+  {
+   "_id": "GLdK71WAz0p4Qs03",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Dividir a fogueira com um estranho.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!CKiYW9hLYvIUXlE3.GLdK71WAz0p4Qs03"
+  },
+  {
+   "_id": "iLto3ed1lofxrdIs",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Colocar um valentão no lugar dele.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!CKiYW9hLYvIUXlE3.iLto3ed1lofxrdIs"
+  },
+  {
+   "_id": "WhGHpKSxiwH1io19",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Aprender uma lenda.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!CKiYW9hLYvIUXlE3.WhGHpKSxiwH1io19"
+  },
+  {
+   "_id": "ArlDbRF9V58NgX7X",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Guiar alguém pelos ermos.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!CKiYW9hLYvIUXlE3.ArlDbRF9V58NgX7X"
+  },
+  {
+   "_id": "EfmD1FkPJECAUSUW",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Confiar mais num animal do que numa pessoa.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!CKiYW9hLYvIUXlE3.EfmD1FkPJECAUSUW"
+  },
+  {
+   "_id": "BIUuS7JHFpUoGhW3",
+   "type": "text",
+   "name": "",
+   "img": "icons/svg/d20-black.svg",
+   "description": "Gastar todo o meu dinheiro de uma vez.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_key": "!tables.results!CKiYW9hLYvIUXlE3.BIUuS7JHFpUoGhW3"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "QWYIbSsAEHlz8LHw",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!CKiYW9hLYvIUXlE3"
+}

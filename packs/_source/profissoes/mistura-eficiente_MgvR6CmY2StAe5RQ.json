@@ -1,0 +1,39 @@
+{
+ "_id": "MgvR6CmY2StAe5RQ",
+ "name": "Mistura Eficiente",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/pocao.svg",
+ "folder": "kVBvXadNWeTygrsN",
+ "system": {
+  "description": "<p>O Alquimista cria 2 consumíveis em vez de 1 ao fabricar uma receita de Alquimia.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Alquimista (Profissão 1)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "alchemist",
+   "grau": 1,
+   "nome_en": "Efficient Mixture"
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!MgvR6CmY2StAe5RQ"
+}

@@ -1,0 +1,92 @@
+{
+ "_id": "QECgtZnYNUOlBX8a",
+ "name": "Relíquia",
+ "type": "perk",
+ "img": "modules/eem-patreon/assets/icones/gema.svg",
+ "folder": "ThPTuahMUQwRm3VR",
+ "system": {
+  "description": "<p><em>Escolha uma Origem</em></p><p>O Mago tem uma Relíquia que despertou seu poder mágico. Escolha uma palavra rúnica Inicial e torne-a Duas vezes por sessão. Ganhe +1 de Pavor.</p>",
+  "collapsed": true,
+  "source": "Mago"
+ },
+ "effects": [
+  {
+   "_id": "zeUeII25mwSpSDRR",
+   "name": "Relíquia",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.dreadMod",
+      "type": "add",
+      "value": "1",
+      "priority": null,
+      "phase": "initial"
+     }
+    ]
+   },
+   "disabled": false,
+   "start": null,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "tint": "#ffffff",
+   "transfer": true,
+   "statuses": [],
+   "showIcon": 1,
+   "folder": null,
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!items.effects!QECgtZnYNUOlBX8a.zeUeII25mwSpSDRR"
+  }
+ ],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio",
+   "classe": "wizard",
+   "grupo": "Escolha uma Origem",
+   "nome_en": "Relic",
+   "auto": {
+    "efeitos": [
+     {
+      "key": "system.dreadMod",
+      "type": "add",
+      "value": 1
+     }
+    ]
+   }
+  }
+ },
+ "sort": 4,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!QECgtZnYNUOlBX8a"
+}

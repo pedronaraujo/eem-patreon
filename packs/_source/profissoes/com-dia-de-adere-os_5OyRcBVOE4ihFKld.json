@@ -1,0 +1,44 @@
+{
+ "_id": "5OyRcBVOE4ihFKld",
+ "name": "Comédia de Adereços",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/teatro.svg",
+ "folder": "B8etKHTnkoBOMDtk",
+ "system": {
+  "description": "<p>@SkillCheck[charm]{Teste de Charme}: Uma vez por sessão, o Bobo da Corte pode tirar do inventário um item personalizado e excêntrico para efeito cômico e/ou utilidade. Num 12+, primeiro tira dois itens Mundanos aleatórios.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Bobo da Corte (Profissão 3)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "jester",
+   "grau": 3,
+   "nome_en": "Prop Comedy",
+   "auto": {
+    "uso": "sessao",
+    "teste": "charm",
+    "tabela": "mundano"
+   }
+  }
+ },
+ "sort": 2,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!5OyRcBVOE4ihFKld"
+}

@@ -7,7 +7,7 @@
   {
    "_id": "haBVoCj9TcBBGtPD",
    "type": "document",
-   "name": "Amulet of Amplification",
+   "name": "Amuleto da Amplificação",
    "img": "modules/eem-patreon/assets/icones/amuleto.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.z592NUqvDxRk3JmF",
@@ -23,7 +23,7 @@
   {
    "_id": "17hPolmIec6OGbzC",
    "type": "document",
-   "name": "Ring of Reclamation",
+   "name": "Anel da Recuperação",
    "img": "modules/eem-patreon/assets/icones/joia.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.ER8su0gTsmQG615k",
@@ -39,7 +39,7 @@
   {
    "_id": "Jf1OKJre0yVYrdPW",
    "type": "document",
-   "name": "Pixie Shield",
+   "name": "Escudo Pixie",
    "img": "modules/eem-patreon/assets/icones/escudo.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.VQjcPihTacK4yBsG",
@@ -55,7 +55,7 @@
   {
    "_id": "714vNnlmtrqNSnvz",
    "type": "document",
-   "name": "Rasheeda’s Rowdy Ring",
+   "name": "Anel Arruaceiro de Rasheeda",
    "img": "modules/eem-patreon/assets/icones/joia.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.jGuEXLWSJl09NZtL",
@@ -71,7 +71,7 @@
   {
    "_id": "vR2nut2Y4j0cZcMs",
    "type": "document",
-   "name": "Pendant of Power",
+   "name": "Pingente do Poder",
    "img": "modules/eem-patreon/assets/icones/raios_mecanicos.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.iyDv4zyQrAGq9JKh",
@@ -87,7 +87,7 @@
   {
    "_id": "BoAm7ZcOlPlMjTJI",
    "type": "document",
-   "name": "Wilderheart",
+   "name": "Coração Selvagem",
    "img": "modules/eem-patreon/assets/icones/pata.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.j3iaHwNVPkCQTwrk",
@@ -103,7 +103,7 @@
   {
    "_id": "DNh7K6FOXgmzKEeN",
    "type": "document",
-   "name": "Thumb Prickle",
+   "name": "Espinho de Polegar",
    "img": "modules/eem-patreon/assets/icones/joia.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.7oZIXZHm4KAsaeeZ",
@@ -119,7 +119,7 @@
   {
    "_id": "AubpjKn72bNCNCPE",
    "type": "document",
-   "name": "Warwolf’s Collar",
+   "name": "Coleira do Lobo-de-Guerra",
    "img": "modules/eem-patreon/assets/icones/joia.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Yj8bQ9xZPTyj4cMp",
@@ -135,7 +135,7 @@
   {
    "_id": "NRZl2JwTLFiJgb81",
    "type": "document",
-   "name": "Fireheart",
+   "name": "Coração de Fogo",
    "img": "modules/eem-patreon/assets/icones/fogo.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.GPtYCGMBJKOSmdoa",
@@ -151,7 +151,7 @@
   {
    "_id": "2eM3AFfYWLdLKn40",
    "type": "document",
-   "name": "Bone-Hand Brooch",
+   "name": "Broche da Mão de Osso",
    "img": "modules/eem-patreon/assets/icones/chapeu.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.swLvMVyJyNsL3DIU",
@@ -167,7 +167,7 @@
   {
    "_id": "MjcDXROcNj3alWtT",
    "type": "document",
-   "name": "Landlubber’s Amulet",
+   "name": "Amuleto do Marinheiro de Água Doce",
    "img": "modules/eem-patreon/assets/icones/amuleto.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.LflVtAI7AW8ri4sT",
@@ -183,7 +183,7 @@
   {
    "_id": "SnTZQgi7un9b1aka",
    "type": "document",
-   "name": "Jewel of Schlemrick",
+   "name": "Joia de Schlemrick",
    "img": "modules/eem-patreon/assets/icones/gema.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.t1Rx5SE2uyHHv3ZV",
@@ -199,7 +199,7 @@
   {
    "_id": "MtYlfLgneiHHuQ7I",
    "type": "document",
-   "name": "Korvack's Pinky Ring",
+   "name": "Anel de Mindinho de Korvack",
    "img": "modules/eem-patreon/assets/icones/joia.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.B94bY32wPpeOQ817",
@@ -215,7 +215,7 @@
   {
    "_id": "tPjIgi1VXlcbIMFb",
    "type": "document",
-   "name": "The Amber Cage",
+   "name": "A Gaiola de Âmbar",
    "img": "modules/eem-patreon/assets/icones/joia.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.s03wuhlhTp58uw8x",
@@ -231,7 +231,7 @@
   {
    "_id": "q55zUBvsA4le6CXf",
    "type": "document",
-   "name": "Ring of Rage",
+   "name": "Anel da Fúria",
    "img": "modules/eem-patreon/assets/icones/joia.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.dR4Kl9GwZ95j6i3Q",
@@ -247,7 +247,7 @@
   {
    "_id": "4i0reWZzkHrmwA1a",
    "type": "document",
-   "name": "Cloven Tongue Anklet of the Vulture",
+   "name": "Tornozeleira Língua-Fendida do Abutre",
    "img": "modules/eem-patreon/assets/icones/fala.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.upbE83rWTFRLuh72",
@@ -263,7 +263,7 @@
   {
    "_id": "qGSgCfjspdIb0qHV",
    "type": "document",
-   "name": "Brooch of the Sailing Star",
+   "name": "Broche da Estrela Navegante",
    "img": "modules/eem-patreon/assets/icones/lua_estrelas.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.KkYDUyqttoVx9pzg",
@@ -279,7 +279,7 @@
   {
    "_id": "lkgVcXXcfoaMkR1Y",
    "type": "document",
-   "name": "Wandran's Jewel of Treasure Finding",
+   "name": "Joia Acha-Tesouros de Wandran",
    "img": "modules/eem-patreon/assets/icones/varinha.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.5PjaXaGfhBqf4Eiy",
@@ -295,7 +295,7 @@
   {
    "_id": "YzQdAuGULEfdTEqC",
    "type": "document",
-   "name": "The Gnome Ring",
+   "name": "O Anel do Gnomo",
    "img": "modules/eem-patreon/assets/icones/joia.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.2UzSLT0YFbCrHtE0",
@@ -311,7 +311,7 @@
   {
    "_id": "vsYQYg04MbgXRbC9",
    "type": "document",
-   "name": "Finger of Shadow-Walking",
+   "name": "Dedo do Andar nas Sombras",
    "img": "modules/eem-patreon/assets/icones/capuz.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.6teMx0hxs9M3nR05",

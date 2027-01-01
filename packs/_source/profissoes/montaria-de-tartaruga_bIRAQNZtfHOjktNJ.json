@@ -1,0 +1,39 @@
+{
+ "_id": "bIRAQNZtfHOjktNJ",
+ "name": "Montaria de Tartaruga",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/tartaruga.svg",
+ "folder": "HTNzZ7RFAZF8siAj",
+ "system": {
+  "description": "<p>Ganhe uma montaria Tartaruga Bogrília. Se o Baluarte for um Cavaleiro Errante, ganhe a Habilidade de Montaria de Nível 5.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Baluarte (Profissão 2)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "bulwark",
+   "grau": 2,
+   "nome_en": "Tortoise Mount"
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!bIRAQNZtfHOjktNJ"
+}

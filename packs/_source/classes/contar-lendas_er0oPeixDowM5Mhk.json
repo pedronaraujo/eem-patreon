@@ -1,0 +1,44 @@
+{
+ "_id": "er0oPeixDowM5Mhk",
+ "name": "Contar Lendas",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/fogueira.svg",
+ "folder": "a0q1204DmOoOTlQi",
+ "system": {
+  "description": "<p>@SkillCheck[lore]{Teste de Conhecimento}: Uma vez por sessão, conte uma história sobre os feitos de um deus popular ou de uma figura lendária para influenciar um PNJ ou a situação do momento.</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> Uma neblina espessa cobre a paisagem. O grupo pode levar dias para encontrar o templo escondido.</p><p><strong>Solução do PJ.</strong> “Dizem que Eeshi dos Quatro Ventos certa vez navegou às cegas pelos nevoentos Estreitos Abandonados seguindo o canto dos pássaros. Tenho certeza de que consigo nos guiar por esta neblina do mesmo jeito!”</p></blockquote>",
+  "collapsed": true,
+  "level": 1,
+  "source": "Forasteiro",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "outlander",
+   "nivel": 1,
+   "nome_pt": null,
+   "nome_en": "Speak Legends",
+   "auto": {
+    "uso": "sessao",
+    "teste": "lore"
+   }
+  }
+ },
+ "sort": 110,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!er0oPeixDowM5Mhk"
+}

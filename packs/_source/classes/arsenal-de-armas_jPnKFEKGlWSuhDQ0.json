@@ -1,0 +1,44 @@
+{
+ "_id": "jPnKFEKGlWSuhDQ0",
+ "name": "Arsenal de Armas",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/espadas_cruzadas.svg",
+ "folder": "a0q1204DmOoOTlQi",
+ "system": {
+  "description": "<p>@SkillCheck[tinker]{Teste de Gambiarra}: Uma vez por sessão, o Forasteiro pode dar um nome especial a uma arma à sua escolha e tentar sacá-la do Inventário. A arma tem um benefício mecânico ou narrativo. O Forasteiro se recusa a vender essas armas ou a deixar que outra pessoa as use, e elas só podem ser usadas naquela sessão.</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> O grupo entra em Conflito com um bando de Cavaleiros Felmog de armadura pesada.</p><p><strong>Solução do PJ.</strong> “Saco uma maça chamada Afunda-Peito! A maça perfeita para amassar armaduras! Acho que ela ignora Bloqueio.”</p></blockquote>",
+  "collapsed": true,
+  "level": 1,
+  "source": "Forasteiro",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "outlander",
+   "nivel": 1,
+   "nome_pt": null,
+   "nome_en": "Weapons Arsenal",
+   "auto": {
+    "uso": "sessao",
+    "teste": "tinker"
+   }
+  }
+ },
+ "sort": 111,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!jPnKFEKGlWSuhDQ0"
+}

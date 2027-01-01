@@ -1,0 +1,177 @@
+{
+ "_id": "BLsxyFJ4p30VnnCr",
+ "name": "Bruxa",
+ "pages": [
+  {
+   "_id": "x0FJhSrxiHnFcZ7W",
+   "name": "Visão geral",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<img src=\"modules/eem-patreon/assets/art/classe-witch.webp\" style=\"float:right;max-width:40%;border:none\"><p>A Bruxa é uma praticante misteriosa, muitas vezes incompreendida, de artes ancestrais como alquimia, transmogrificação e magia de feitiço. Acompanhadas de familiares leais, vivem às margens da sociedade, mas consideram sua afinidade com encantamentos, maldições e trapaças vital para equilibrar a balança entre o certo e o errado.</p><p>Jogue de Bruxa se quiser ser uma alquimista mágica que transforma e engana.</p><p><strong>Coragem:</strong> 12+Tino &nbsp; <strong>Pavor:</strong> 1d8</p><p><em>Fonte: Classe Bruxa, Playtest V1 (Patreon)</em></p>"
+   },
+   "sort": 0,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!BLsxyFJ4p30VnnCr.x0FJhSrxiHnFcZ7W",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "t1IIyJt57I4CzIqT",
+   "name": "Benefícios",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Magia de Bruxa</h2><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.okYavMO8mxOwZeTc]{Sortilegista}</p><h2>Escolha um Familiar</h2><p>O Familiar da Bruxa é um ajudante mágico e falante que acompanha a Bruxa aonde ela for. Ele compartilha Habilidades e Coragem com a Bruxa e tem as mesmas Estatísticas e Perícias. Em Combate, o Familiar pode atacar no lugar da Bruxa. Escolha um Rastejante, Bicho ou Criatura de tamanho apropriado de um Bestiário de Land of Eem.</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.oEs21O2q42ibH404]{Rastejante}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.NytleHty15D3fxvD]{Bicho}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.0sWOb4qsWoC8OUuV]{Criatura}</p><h2>Escolha um Ofício</h2><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.YocbNwJe7cPRlUyO]{Alquimia}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.TfhpBOBaR6PM2B0h]{Encantamentos}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.15Q8QKaTr1f4AGrJ]{Magia da Morte}</p>"
+   },
+   "sort": 100000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!BLsxyFJ4p30VnnCr.t1IIyJt57I4CzIqT",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "4YTunx9E0tFuHzVb",
+   "name": "Habilidades",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Nível 1</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.lkfAXV7iOQBeZpxV]{Magia de Feitiço}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.fdAZQcUiG616Lkyn]{Barganha da Bruxa}</p><h2>Nível 2</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.ZLsezixtxPB17yNg]{Enfraquecimento}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.zRq9doTB3lMG4UD2]{Cataplasmas Curativos}</p><h2>Nível 3</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.oCVGD9k8KQuKQHiZ]{Componentes Esquisitos}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.owawu5KpACIhhLV2]{Mudar de Forma}</p><h2>Nível 4</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.2OUrfYitzXPvWf8c]{Gargalhada}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.kJWzsesiiZq9FTaU]{Caldeirandante}</p><h2>Nível 5</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.9lc6WIDqhmL1Un9J]{Feitiços e Talismãs}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.SGg6LSgPbxqGBJ4w]{Magia de Maldição}</p><h2>Nível 6</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.m82eUnxiQCVe66EP]{Transmogrificar}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.Vg2ie3416Rnabccb]{Vassoura Voadora}</p><h2>Nível 7</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.SIwksZB1YCSkvzgs]{Conciliábulo}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.IkwBlesZ8142azgM]{Disfarce Mágico}</p><h2>Nível 8</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.ZiwRtj198c2tvxzs]{Vidência}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.0NqU5C61WldD1Mzv]{Zap!}</p><h2>Nível 9</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.XqmA41Q6I58vgffP]{Magia Ritual}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.SQVGZi1SZAG94iqQ]{Familiar Monstruoso}</p><h2>Nível 10</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.HEErL6DoHCzfrixV]{Lenda do Folclore}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.YfnqvneGv5JP1nzL]{Mudar de Forma Maior}</p>"
+   },
+   "sort": 200000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!BLsxyFJ4p30VnnCr.4YTunx9E0tFuHzVb",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "bGTdyf3fuodSjxeA",
+   "name": "História",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Biografia</h2><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.6Wrubtoe85vLpJml]</p><h2>Ideais</h2><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.uxE81sevBtLSC2l4]</p><h2>Defeitos</h2><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.RBXfEzxRTBeQjV5Q]</p><h2>Missão Pessoal</h2><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.ANRe19zUacv981ah]</p><h2>Relacionamentos</h2><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.wWb44WcrHuHXvZVx]</p><p><strong>Aliado:</strong> Talvez um alquimista astuto, um mago andarilho ou uma criatura sortilegista.</p><p><strong>Rival:</strong> Talvez uma bruxa invejosa, um caçador de recompensas equivocado ou alguém vingativo que recebeu uma maldição.</p>"
+   },
+   "sort": 400000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!BLsxyFJ4p30VnnCr.bGTdyf3fuodSjxeA",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  }
+ ],
+ "folder": "H2ByY0k3WKsQJKep",
+ "sort": 10,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!journal!BLsxyFJ4p30VnnCr",
+ "categories": []
+}

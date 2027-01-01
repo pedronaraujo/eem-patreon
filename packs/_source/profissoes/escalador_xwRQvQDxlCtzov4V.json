@@ -1,0 +1,39 @@
+{
+ "_id": "xwRQvQDxlCtzov4V",
+ "name": "Escalador",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/montanha.svg",
+ "folder": "GEmrg75f6NLaBjkE",
+ "system": {
+  "description": "<p>O Montanhista escala qualquer coisa sem fazer Teste. Aliados ganham Vantagem ao escalar se o Montanhista tiver tempo suficiente para montar o equipamento.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Montanhista (Profissão 1)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "mountaineer",
+   "grau": 1,
+   "nome_en": "Climber"
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!xwRQvQDxlCtzov4V"
+}

@@ -16,8 +16,22 @@
         </button>
         {{/each}}
       </div>
+      {{#if duplas.length}}
+      <h3>Classe Dupla <small>(opcional, soma-se à Classe principal)</small></h3>
+      <div class="eem-retratos grandes">
+        {{#each duplas}}
+        <button type="button" class="eem-retrato {{#if sel}}sel{{/if}}" data-action="alternarDupla" data-id="{{id}}" aria-pressed="{{#if sel}}true{{else}}false{{/if}}">
+          <img src="{{arte}}" alt=""><b>{{nome}}</b><span>{{#if sel}}Clique para tirar{{else}}Troca uma Habilidade por Nível{{/if}}</span>
+        </button>
+        {{/each}}
+      </div>
+      {{/if}}
     </div>
     <div class="eem-lado escolhido eem-rola">
+      {{#if dupla}}
+        <article class="eem-carta"><img class="eem-med" src="{{dupla.arte}}" alt=""><div><h4>{{dupla.nome}}</h4><p>{{dupla.descricao}}</p><p>{{dupla.jogue}}</p>
+          {{#if dupla.diario}}<p><a class="eem-ligar" data-action="abrirDiario" data-uuid="{{dupla.diario}}"><i class="fas fa-book"></i> Ver a Classe Dupla completa</a></p>{{/if}}</div></article>
+      {{/if}}
       {{#if classe}}
         <img class="eem-arte" src="{{classe.arte}}" alt="">
         <h1>{{classe.nome}}</h1>
@@ -27,7 +41,7 @@
         <h3>Você começa com</h3>
         {{#each nv1}}<article class="eem-carta">{{#if img}}<img class="eem-med" src="{{img}}" alt="">{{/if}}<div><h4>{{nome}}{{#if nome_pt}} <small>({{nome_pt}})</small>{{/if}}</h4><p>{{texto}}</p></div></article>{{/each}}
         {{#each classe.beneficios}}
-          <h3>{{grupo}}{{#unless (eq escolha 'todos')}} <small>(você escolhe 1)</small>{{/unless}}</h3>
+          <h3>{{grupo}}{{#unless (eq escolha 'todos')}} <small>(você escolhe {{escolha}})</small>{{/unless}}</h3>
           <ul class="eem-lista">{{#each itens}}<li><b>{{nome}}.</b> {{texto}}</li>{{/each}}</ul>
         {{/each}}
         {{#if classe.diario}}<p><a class="eem-ligar" data-action="abrirDiario" data-uuid="{{classe.diario}}"><i class="fas fa-book"></i> Ver a classe completa, do Nível 1 ao 10</a></p>{{/if}}
@@ -154,13 +168,18 @@
     <div class="eem-lado eem-rola">
       <h2 class="eem-topo">Benefícios de {{classe.nome}}</h2>
       {{#each grupos}}
-        <h3>{{grupo}}</h3>
+        <h3>{{grupo}}{{#if varios}} <small>({{marcados}} de {{escolha}})</small>{{/if}}</h3>
         {{#if intro}}<p>{{intro}}</p>{{/if}}
         {{#each itens}}
           {{#if ../todos}}<article class="eem-carta">{{#if img}}<img class="eem-med m" src="{{img}}" alt="">{{/if}}<div><h4>{{nome}}</h4><p>{{texto}}</p></div></article>
-          {{else}}<label class="eem-op"><input type="radio" name="escolha{{../i}}" data-campo="escolha.{{../i}}" value="{{id}}" {{#if sel}}checked{{/if}}><span><b>{{nome}}.</b> {{texto}}</span></label>{{/if}}
+          {{else}}<label class="eem-op"><input type="{{#if ../varios}}checkbox{{else}}radio{{/if}}" name="escolha{{../i}}{{#if ../varios}}-{{id}}{{/if}}" data-campo="escolha.{{../i}}" value="{{id}}" {{#if sel}}checked{{/if}}><span><b>{{nome}}.</b> {{texto}}</span></label>{{/if}}
         {{/each}}
       {{/each}}
+      {{#if dupla}}
+        <h3>{{dupla.nome}}: {{dupla.circulo.grupo}}</h3>
+        <p>{{dupla.circulo.intro}}</p>
+        {{#each dupla.circulo.itens}}<label class="eem-op"><input type="radio" name="circulo" data-campo="circulo" value="{{id}}" {{#if sel}}checked{{/if}}><span><b>{{nome}}.</b> {{texto}}</span></label>{{/each}}
+      {{/if}}
       {{#each escolhasProf}}
         <h3>{{fonte}}: escolha {{n}} Proficiências</h3>
         <div class="eem-tres">{{#each opcoes}}<label class="eem-op"><input type="checkbox" data-campo="profEscolha.{{../chave}}" value="{{o}}" {{#if sel}}checked{{/if}}><b>{{o}}</b></label>{{/each}}</div>
@@ -169,9 +188,14 @@
     <div class="eem-lado escolhido eem-rola">
       <h2>Habilidades de Nível 1</h2>
       <p>Você começa com as duas. Se quiser, troque uma pelo primeiro Grau de uma Profissão.</p>
+      {{#if dupla}}
+        <p class="eem-aviso">Escolha qual das duas sai para entrar <b>{{dupla.hab.nome}}</b>.</p>
+        <article class="eem-carta">{{#if dupla.hab.img}}<img class="eem-med" src="{{dupla.hab.img}}" alt="">{{/if}}<div class="eem-esp"><h4>{{dupla.hab.nome}}</h4><p>{{dupla.hab.texto}}</p><p class="eem-sub eem-peq">{{dupla.nome}}</p></div></article>
+      {{/if}}
       {{#each nv1}}
-        <article class="eem-carta {{#if troca}}saiu{{/if}}">{{#if img}}<img class="eem-med" src="{{img}}" alt="">{{/if}}<div class="eem-esp"><h4>{{nome}}{{#if nome_pt}} <small>({{nome_pt}})</small>{{/if}}</h4><p>{{texto}}</p>
-          <button type="button" class="eem-bt mini" data-action="trocarHab" data-id="{{id}}">{{#if troca}}<i class="fas fa-rotate-left"></i> Ficar com ela{{else}}<i class="fas fa-right-left"></i> Trocar por Profissão{{/if}}</button></div></article>
+        <article class="eem-carta {{#if sai}}saiu{{/if}}">{{#if img}}<img class="eem-med" src="{{img}}" alt="">{{/if}}<div class="eem-esp"><h4>{{nome}}{{#if nome_pt}} <small>({{nome_pt}})</small>{{/if}}</h4><p>{{texto}}</p>
+          <button type="button" class="eem-bt mini" data-action="trocarHab" data-id="{{id}}">{{#if troca}}<i class="fas fa-rotate-left"></i> Ficar com ela{{else}}<i class="fas fa-right-left"></i> Trocar por Profissão{{/if}}</button>{{#if ../dupla}}
+          <button type="button" class="eem-bt mini" data-action="trocarDupla" data-id="{{id}}">{{#if duplaTroca}}<i class="fas fa-rotate-left"></i> Ficar com ela{{else}}<i class="fas fa-right-left"></i> Trocar por {{../dupla.hab.nome}}{{/if}}</button>{{/if}}</div></article>
       {{/each}}
       {{#if s.trocarHab}}
       <label class="eem-campo"><span class="eem-rot">Profissão</span><select data-campo="profissao"><option value="">Escolha a Profissão</option>{{#each profissoes}}<option value="{{id}}" {{#if sel}}selected{{/if}}>{{nome}}: {{grau1.nome}}</option>{{/each}}</select></label>

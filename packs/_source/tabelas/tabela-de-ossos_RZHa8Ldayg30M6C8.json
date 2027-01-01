@@ -9,7 +9,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Raro: Gargantua",
+   "description": "Raro: Gargântua",
    "weight": 1,
    "range": [
     1,
@@ -54,7 +54,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Pale folk",
+   "description": "Povo pálido",
    "weight": 1,
    "range": [
     4,
@@ -69,7 +69,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Leadralpher",
+   "description": "Vomita-Chumbo",
    "weight": 1,
    "range": [
     5,
@@ -114,7 +114,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Brine bat",
+   "description": "Morcego da salmoura",
    "weight": 1,
    "range": [
     8,
@@ -129,7 +129,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Pitwhistler",
+   "description": "Assobiador-do-Fosso",
    "weight": 1,
    "range": [
     9,
@@ -144,7 +144,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Raro: King delver",
+   "description": "Raro: Rei dos escavadores",
    "weight": 1,
    "range": [
     10,
@@ -174,7 +174,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Raro: Sharwale",
+   "description": "Raro: Tubaleia",
    "weight": 1,
    "range": [
     12,

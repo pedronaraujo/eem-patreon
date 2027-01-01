@@ -1,31 +1,31 @@
-# The Under Mucklands
+# As Subterras Cacas
 
 *As Subterras, por Ben Costa & James Parks.*
 
-A terra ancestral dos goblins, as Under Mucklands, fica logo abaixo da superfície do reino das Terras Cacas. Esse mundo subterrâneo é marcado por cavernas escavadas enormes e sistemas de túneis intrincados, que formam uma rede subterrânea gigantesca. No coração desse labirinto fica New Delve City, a maior cidade subterrânea do mundo. A metrópole agitada é prova da engenhosidade e da resiliência dos goblins, escavada ao longo de milhares de anos, desde que os primeiros pantaneiros migraram da superfície para as Subterras.
+A terra ancestral dos goblins, as Subterras Cacas, fica logo abaixo da superfície do reino das Terras Cacas. Esse mundo subterrâneo é marcado por cavernas escavadas enormes e sistemas de túneis intrincados, que formam uma rede subterrânea gigantesca. No coração desse labirinto fica Nova Cava, a maior cidade subterrânea do mundo. A metrópole agitada é prova da engenhosidade e da resiliência dos goblins, escavada ao longo de milhares de anos, desde que os primeiros pantaneiros migraram da superfície para as Subterras.
 
-Embora seja verdade que os goblins chamam as Under Mucklands de lar há eras, sempre expandindo e refinando seu domínio subterrâneo, os esforços de escavação se multiplicaram por cem durante a Era das Masmorras, transformando as Under Mucklands num mundo ainda mais complexo e navegável. Essa era de escavação intensa trouxe avanços importantes e fez das Under Mucklands a região subterrânea mais desenvolvida de toda Eem.
+Embora seja verdade que os goblins chamam as Subterras Cacas de lar há eras, sempre expandindo e refinando seu domínio subterrâneo, os esforços de escavação se multiplicaram por cem durante a Era das Masmorras, transformando as Subterras Cacas num mundo ainda mais complexo e navegável. Essa era de escavação intensa trouxe avanços importantes e fez das Subterras Cacas a região subterrânea mais desenvolvida de toda Eem.
 
-Hoje, as Under Mucklands têm vários sistemas de transporte: redes oficiais de túneis, hidrovias e linhas de sputter-train cruzam a região, facilitando viagens e comércio. Esse desenvolvimento torna ainda mais gritante a diferença entre as Under Mucklands e as outras regiões, mais traiçoeiras, das Subterras. E nas últimas décadas floresceu uma comunidade próspera e interligada, que mistura as culturas ricas de muitos povos diferentes com a sociedade subterrânea vibrante dos goblins.
+Hoje, as Subterras Cacas têm vários sistemas de transporte: redes oficiais de túneis, hidrovias e linhas de trem crepitante cruzam a região, facilitando viagens e comércio. Esse desenvolvimento torna ainda mais gritante a diferença entre as Subterras Cacas e as outras regiões, mais traiçoeiras, das Subterras. E nas últimas décadas floresceu uma comunidade próspera e interligada, que mistura as culturas ricas de muitos povos diferentes com a sociedade subterrânea vibrante dos goblins.
 
 ## Conflitos Centrais
 
-- Com tantas novas espécies de povos migrando para as Under Mucklands, vindas da superfície e das Subterras mais profundas, os goblins enfrentam um choque cultural.
-- Corporações, magnatas e masmorreiros brigam por recursos limitados, e o Free Delver's Union luta para regular qualquer coisa.
+- Com tantas novas espécies de povos migrando para as Subterras Cacas, vindas da superfície e das Subterras mais profundas, os goblins enfrentam um choque cultural.
+- Corporações, magnatas e masmorreiros brigam por recursos limitados, e o Sindicato dos Exploradores Livres luta para regular qualquer coisa.
 - Os projetos de expansão acelerada da Era das Masmorras deixaram muita gente comum desalojada e obrigada a viver nas cidades grandes.
-- Muitas autoridades de New Delve City são corruptas até o osso, o que tem um efeito cascata em toda a região e convida banditismo e roubo.
+- Muitas autoridades de Nova Cava são corruptas até o osso, o que tem um efeito cascata em toda a região e convida banditismo e roubo.
 
-## Viajando das Terras Cacas para as Under Mucklands
+## Viajando das Terras Cacas para as Subterras Cacas
 
 Há vários pontos de entrada conhecidos das Sobreterras para as Subterras.
 
-- Embaixo de Thurf fica a Thurf Station.
-- The Drain, em Thurf, leva ao Under River no Hexágono 32.3.
-- The Crack leva à Lightshaft Mine.
-- Hexágono 17.21: um braço do Wildrun River leva à Breaching Cave (Hexágono 18.9), uma rota de navios de carga entre Port Lagoonie e Muckland Harbor.
-- Hexágono 27.15: há uma entrada de superfície de alta segurança para a Dungeoneer Academy.
+- Embaixo de Thurf fica a Estação Thurf.
+- O Dreno, em Thurf, leva ao Sub-Rio no Hexágono 32.3.
+- A Fenda leva à Mina do Poço de Luz.
+- Hexágono 17.21: um braço do Rio Selvagem leva à Caverna da Brecha (Hexágono 18.9), uma rota de navios de carga entre Porto Laguna e Porto da Terra Caca.
+- Hexágono 27.15: há uma entrada de superfície de alta segurança para a Academia de Masmorreiros.
 - Uma passagem secreta dweorg perto de Yrr'ghgrg leva ao Hexágono 7.3.
-- A Starfell Mine leva a um Hexágono do Abyss (não informado no original).
+- A Mina Estrela-Caída leva a um Hexágono do Abismo (não informado no original).
 
 ## Viajando nas Subterras
 
@@ -33,47 +33,47 @@ O terreno das Subterras é terreno difícil, e os PJs só viajam 1 Hexágono por
 
 ### Viagem Mais Rápida
 
-É possível viajar mais rápido usando o sputter-tram e túneis especiais, como a SPL Tunnel Matrix e a Great Goblin Turnpike.
+É possível viajar mais rápido usando o bonde crepitante e túneis especiais, como a Matriz de Túneis da FCS e a Grande Via Expressa Goblin.
 
-- **Sputter-Tram:** 1 Turno de Viagem sem Teste de Viagem.
-- **Great Goblin Turnpike:** viaje 1 Hexágono adicional por dia.
-- **SPL Tunnel Matrix:** viaje 2 Hexágonos por Turno de Viagem.
+- **Bonde Crepitante:** 1 Turno de Viagem sem Teste de Viagem.
+- **Grande Via Expressa Goblin:** viaje 1 Hexágono adicional por dia.
+- **Matriz de Túneis da FCS:** viaje 2 Hexágonos por Turno de Viagem.
 
 ## Mapa da Região
 
 ### Assentamentos
 
-- Hexágono 47.12. Bartley's Barter Post
-- Hexágono 33.9. New Delve City
-- Hexágono 21.9. Port Lagoonie
+- Hexágono 47.12. Posto de Trocas do Bartley
+- Hexágono 33.9. Nova Cava
+- Hexágono 21.9. Porto Laguna
 - Hexágono 19.3. Zrr'ghgrg
 
 ### Locais
 
-- Hexágono 27.6. Dungeoneer Academy
-- Hexágono 24.5. Lightbeam Shaft
-- Hexágono 24.1. Point Matrix
-- Hexágono 32.2. Thurf Station
+- Hexágono 27.6. Academia de Masmorreiros
+- Hexágono 24.5. Poço de Luz
+- Hexágono 24.1. Matriz de Pontos
+- Hexágono 32.2. Estação Thurf
 
 ### Pontos de Interesse
 
-- Hexágono 4.2. Goldglitter Falls
-- Hexágono 51.2. The Lost Reliquary
-- Hexágono 2.1. Nulcrak Mine
+- Hexágono 4.2. Cataratas Brilho-Dourado
+- Hexágono 51.2. O Relicário Perdido
+- Hexágono 2.1. Mina Nulcrak
 
 ### Zonas
 
-- Coalvein
-- Copperdust Mines
-- Fangrise Peaks
-- The Great Goblin Turnpike
-- Greyglitter Valley
-- The Hollow Mountain
-- Silverspan
-- The SPL Tunnel Matrix
-- The Under River
+- Veio de Carvão
+- Minas de Pó de Cobre
+- Picos Presa-Erguida
+- A Grande Via Expressa Goblin
+- Vale Brilho-Cinza
+- A Montanha Oca
+- Vão de Prata
+- A Matriz de Túneis da FCS
+- O Sub-Rio
 
 ### Covis
 
-- Hexágono 38.14. Castle Exile
-- Hexágono 50.4. Gordak Chasm
+- Hexágono 38.14. Castelo Exílio
+- Hexágono 50.4. Abismo de Gordak

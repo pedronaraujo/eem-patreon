@@ -1,0 +1,42 @@
+{
+ "_id": "567H2sLcK6hxEEab",
+ "name": "Drone Crepitante",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/robo.svg",
+ "folder": "Ga7gQwAbVXbwwfv7",
+ "system": {
+  "description": "<p>O Mecânico tem um assistente drone crepitante, um robô de um olho só, cabeça em forma de cúpula e membros mecânicos; não tem personalidade de verdade, mas é obediente e capaz. O drone crepitante faz tarefas simples, ergue cargas pesadas e fabrica itens Mundanos se tiver ferramentas e tempo. Uma vez por sessão, concede Vantagem num @SkillCheck[tinker]{Teste de Gambiarra} ou Potência.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Mecânico (Profissão 2)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "mechanic",
+   "grau": 2,
+   "nome_en": "Sputter-Drone",
+   "auto": {
+    "uso": "sessao"
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!567H2sLcK6hxEEab"
+}

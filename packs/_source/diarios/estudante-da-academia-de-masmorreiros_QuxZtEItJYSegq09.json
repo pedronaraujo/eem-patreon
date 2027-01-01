@@ -1,0 +1,139 @@
+{
+ "_id": "QuxZtEItJYSegq09",
+ "name": "Estudante da Academia de Masmorreiros",
+ "pages": [
+  {
+   "_id": "7WyNVoPKZodzbY3z",
+   "name": "Visão geral",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<img src=\"modules/eem-patreon/assets/art/classe-dungeoneer-academy-student.webp\" style=\"float:right;max-width:40%;border:none\"><p>Estudantes da Academia de Masmorreiros não são masmorreiros comuns: treinam com rigor durante anos para se tornarem exploradores excepcionais e versáteis. Um Estudante precisa ser combinado com outra Classe principal (usando a Coragem e o Pavor dela), mas usa a lista de Habilidades alternativas abaixo.</p><p>Em cada Nível, escolha qual das duas Habilidades da Classe principal é substituída pela Habilidade do Estudante.</p><p><strong>Classe Dupla.</strong> Combine com outra Classe, a principal: o PJ usa a Coragem, o Pavor e um conjunto de Benefícios dela. Em cada Nível, a Habilidade daqui substitui uma das duas Habilidades da Classe principal.</p><p><em>Fonte: Classe Dupla Estudante da Academia de Masmorreiros (Patreon, Ben Costa &amp; James Parks)</em></p>"
+   },
+   "sort": 0,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!QuxZtEItJYSegq09.7WyNVoPKZodzbY3z",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "cK95lyP0b6YpcBa2",
+   "name": "Benefícios",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Escolha o seu Círculo</h2><p>Que tipo de estudante você é?</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.zWKdoraRneSYqACW]{Atleta}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.cR7JcPNnlY1EX3UG]{Acadêmico}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.Bq7soTTTCLY1qXvX]{Borboleta Social}</p>"
+   },
+   "sort": 100000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!QuxZtEItJYSegq09.cK95lyP0b6YpcBa2",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "cAzRnZGhd141H88n",
+   "name": "Habilidades",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Nível 1</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.omONLyhNKXgZh8ie]{Introdução à Masmorraria}</p><h2>Nível 2</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.uORP8l1O5EcfI0CI]{Criaturas e Bichos}</p><h2>Nível 3</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.ygJIZ5IeKqjGl5PO]{Mitos e Lendas}</p><h2>Nível 4</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.jzelGKVaozEjj44s]{Combate e Táticas}</p><h2>Nível 5</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.4EGfQNY18PCuXFiQ]{Alquimia}</p><h2>Nível 6</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.xHgroEmLjTNCfxcn]{Charadas e Runas}</p><h2>Nível 7</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.fusYXDlCWqSgRUAv]{Labirintos e Monstros}</p><h2>Nível 8</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.QEU52ZJIIqIRC4ik]{Artefatos e Relíquias}</p><h2>Nível 9</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.rnMmRZ9AI2bhEqr3]{Crepitação e Faísca}</p><h2>Nível 10</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.i3fHsdF9ACSpO7sN]{Espadas e Feitiçaria}</p>"
+   },
+   "sort": 200000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!QuxZtEItJYSegq09.cAzRnZGhd141H88n",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  }
+ ],
+ "folder": "H2ByY0k3WKsQJKep",
+ "sort": 6,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!journal!QuxZtEItJYSegq09",
+ "categories": []
+}

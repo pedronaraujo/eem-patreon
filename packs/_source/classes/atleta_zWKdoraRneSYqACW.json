@@ -1,0 +1,41 @@
+{
+ "_id": "zWKdoraRneSYqACW",
+ "name": "Atleta",
+ "type": "perk",
+ "img": "modules/eem-patreon/assets/icones/bota.svg",
+ "folder": "rPb0LcFVEDX50kGs",
+ "system": {
+  "description": "<p><em>Escolha o seu Círculo</em></p><p>Uma vez por sessão, rerrole um Teste Físico ou de Movimento.</p>",
+  "collapsed": true,
+  "source": "Estudante da Academia de Masmorreiros"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio",
+   "classe": "dungeoneer-academy-student",
+   "grupo": "Escolha o seu Círculo",
+   "nome_en": "Athlete",
+   "auto": {
+    "uso": "sessao",
+    "rerrolar": true
+   }
+  }
+ },
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!zWKdoraRneSYqACW"
+}

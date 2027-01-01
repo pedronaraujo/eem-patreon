@@ -1,0 +1,44 @@
+{
+ "_id": "KK4rXmvMyVBfwHP8",
+ "name": "Voo",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/asas.svg",
+ "folder": "ThPTuahMUQwRm3VR",
+ "system": {
+  "description": "<p>Uma vez por sessão, o Mago ou um alvo escolhido pode voar por [Nível] minutos. Ação Instantânea.</p>",
+  "collapsed": true,
+  "level": 6,
+  "source": "Mago",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "wizard",
+   "nivel": 6,
+   "nome_pt": null,
+   "nome_en": "Flight",
+   "auto": {
+    "uso": "sessao",
+    "instantanea": true
+   }
+  }
+ },
+ "sort": 161,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!KK4rXmvMyVBfwHP8"
+}

@@ -1,0 +1,44 @@
+{
+ "_id": "XVWvDShGmop0vBkH",
+ "name": "Suplicar aos Deuses",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/oracao.svg",
+ "folder": "a0q1204DmOoOTlQi",
+ "system": {
+  "description": "<p>@SkillCheck[inspire]{Teste de Inspirar}: Uma vez por sessão, peça ajuda ou orientação aos deuses e proponha como o Forasteiro percebe a resposta. Essa ajuda e orientação nunca é revelada diretamente, mas na forma de fenômenos do ambiente, animais prestativos, PNJs estranhos etc.</p><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> Os PJs estão presos numa masmorra qualquer e não conseguem achar a saída.</p><p><strong>Solução do PJ.</strong> “Eu digo: ‘Grum, o Três-Olhos, aponte a direção certa, eu suplico!’ Então, à nossa frente, aparece um vaga-lumezinho falante, rastejando pela parede. Ele revela que há um caminho secreto bem na nossa frente, escondido por uma ilusão de ótica.”</p></blockquote>",
+  "collapsed": true,
+  "level": 2,
+  "source": "Forasteiro",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "outlander",
+   "nivel": 2,
+   "nome_pt": null,
+   "nome_en": "Beseech the Gods",
+   "auto": {
+    "uso": "sessao",
+    "teste": "inspire"
+   }
+  }
+ },
+ "sort": 121,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!XVWvDShGmop0vBkH"
+}

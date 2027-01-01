@@ -9,7 +9,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Dark / Shadow",
+   "description": "das Trevas / das Sombras",
    "weight": 1,
    "range": [
     1,
@@ -24,7 +24,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Harrowing / Forgotten",
+   "description": "da Angústia / do Esquecimento",
    "weight": 1,
    "range": [
     2,
@@ -39,7 +39,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Lonely / Sandy",
+   "description": "da Solidão / das Areias",
    "weight": 1,
    "range": [
     3,
@@ -54,7 +54,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Bubbling / Windy",
+   "description": "Borbulhante / dos Ventos",
    "weight": 1,
    "range": [
     4,
@@ -69,7 +69,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Festering / Blustery",
+   "description": "da Podridão / da Ventania",
    "weight": 1,
    "range": [
     5,
@@ -84,7 +84,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Murmuring / Whispering",
+   "description": "dos Murmúrios / Sussurrante",
    "weight": 1,
    "range": [
     6,
@@ -99,7 +99,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Shuddering / Hexed",
+   "description": "dos Tremores / do Feitiço",
    "weight": 1,
    "range": [
     7,
@@ -114,7 +114,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Slimy / Lost",
+   "description": "da Gosma / dos Perdidos",
    "weight": 1,
    "range": [
     8,
@@ -129,7 +129,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Haunted / Perilous",
+   "description": "dos Fantasmas / do Perigo",
    "weight": 1,
    "range": [
     9,
@@ -144,7 +144,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Cursed / Creaking",
+   "description": "da Maldição / dos Rangidos",
    "weight": 1,
    "range": [
     10,
@@ -159,7 +159,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Whimpering / Baleful",
+   "description": "dos Lamentos / do Mau Agouro",
    "weight": 1,
    "range": [
     11,
@@ -174,7 +174,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Ominous / Thorny",
+   "description": "do Presságio / dos Espinhos",
    "weight": 1,
    "range": [
     12,
@@ -189,7 +189,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Dire / Deadly",
+   "description": "Terrível / Mortal",
    "weight": 1,
    "range": [
     13,
@@ -204,7 +204,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Tricky / Rumbling",
+   "description": "dos Ardis / Retumbante",
    "weight": 1,
    "range": [
     14,
@@ -219,7 +219,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Bloody / Rotten",
+   "description": "de Sangue / da Carniça",
    "weight": 1,
    "range": [
     15,
@@ -234,7 +234,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Treacherous / Howling",
+   "description": "da Traição / Uivante",
    "weight": 1,
    "range": [
     16,
@@ -249,7 +249,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Black / Fallen",
+   "description": "da Noite / da Queda",
    "weight": 1,
    "range": [
     17,
@@ -264,7 +264,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Old / Broken",
+   "description": "de Outrora / em Pedaços",
    "weight": 1,
    "range": [
     18,
@@ -279,7 +279,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "Rickety / Wicked",
+   "description": "Cambaleante / da Perversidade",
    "weight": 1,
    "range": [
     19,
@@ -294,7 +294,7 @@
    "type": "text",
    "name": "",
    "img": "icons/svg/d20-black.svg",
-   "description": "White / Blasted",
+   "description": "da Brancura / da Explosão",
    "weight": 1,
    "range": [
     20,

@@ -1,0 +1,177 @@
+{
+ "_id": "ercE7WV1c5Dd4iVU",
+ "name": "Forasteiro",
+ "pages": [
+  {
+   "_id": "WjYcOQAN9mIpt3nG",
+   "name": "Visão geral",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<img src=\"modules/eem-patreon/assets/art/classe-outlander.webp\" style=\"float:right;max-width:40%;border:none\"><p>O Forasteiro é um caçador e guerreiro rústico dos ermos, vindo de terras remotas. Acompanhados de uma fera leal, esses andarilhos costumam estranhar os costumes de Eem, mas compensam isso com uma ligação profunda com lendas obscuras, folclore e deuses há muito esquecidos.</p><p>Jogue de Forasteiro se quiser ser um guerreiro formidável, com perícias dos ermos, uma fera companheira e laços fortes com os deuses.</p><p><strong>Coragem:</strong> 15+Tino &nbsp; <strong>Pavor:</strong> 1d10</p><p><em>Fonte: Classe Forasteiro, Playtest V1 (Patreon)</em></p>"
+   },
+   "sort": 0,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!ercE7WV1c5Dd4iVU.WjYcOQAN9mIpt3nG",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "8tnfjnsLOEegpqbz",
+   "name": "Benefícios",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Escolha um Amigo Fera</h2><p>O Forasteiro tem um companheiro animal que serve de montaria e obedece a comandos. Escolha um Bicho Médio ou Grande, que não voe e não seja aquático, de qualquer Bestiário das Terras de Eem. Depois, escolha 3 Traços de Fera diferentes.</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.16Bn0axjyAXmZGec]{Amigo Fera}</p><h2>Escolha 3 Traços de Fera</h2><p>Os Traços valem para o Amigo Fera, não para o Forasteiro.</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.vcN6J4i1Wm9kwXTJ]{Parrudo}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.YTcblT5bOhliI81D]{Feroz}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.eaXA0stQtGsFTvPZ]{Ágil}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.eUIyZHGp6wFstCLK]{Encouraçado}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.5yzOoePHkNaASJuh]{Veloz}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.2N8mDCSJavuO9lDr]{Sorrateiro}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.3RC2LhoZJjuWDw4m]{Fofo}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.VhUJznoQxf0kHqFp]{Temível}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.6AVhXitNUKyAhFZX]{Vigilante}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.BMjerJGWd8eM1GIw]{Ligeiro}</p><h2>Escolha uma Arte Mateira</h2><p>O Forasteiro se sente em casa ao ar livre.</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.5xlqGxeCdlACS1Aw]{Espreita nos Ermos}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.uuJwbIblZT6FHr7G]{Caça Grossa}</p><p>@DisplayPerk[Compendium.eem-patreon.classes.Item.3HW3AY6L2wfCMFGR]{Remédios de Ervas}</p>"
+   },
+   "sort": 100000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!ercE7WV1c5Dd4iVU.8tnfjnsLOEegpqbz",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "gImIHvEIaMIeQgUM",
+   "name": "Habilidades",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Nível 1</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.er0oPeixDowM5Mhk]{Contar Lendas}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.jPnKFEKGlWSuhDQ0]{Arsenal de Armas}</p><h2>Nível 2</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.eq59dg9wsTp8a7Un]{Mestre das Feras}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.XVWvDShGmop0vBkH]{Suplicar aos Deuses}</p><h2>Nível 3</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.cKQoaRiZ7ultFo2g]{Golpe Selvagem}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.LD40qIuWOXKAIPwG]{Resistência Bestial}</p><h2>Nível 4</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.8SzD7fBuoayuPDnD]{Supersticioso}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.YKI0dTJYEE7qeCNR]{Sentidos Ferais}</p><h2>Nível 5</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.qdWLDN9LEDshrESQ]{Manobra Imprudente}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.4cvrUPDGHluZIKce]{Amigo Fera para Sempre}</p><h2>Nível 6</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.nFdpiA7mOJJJXVYu]{Sobrevivente Calejado}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.cgdraoe5Ccb5DxZc]{Coletor}</p><h2>Nível 7</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.hCIx4PgG11gtvSVX]{Chega de Conversa!}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.3TbgWTfSHrNg7YiT]{Pega!}</p><h2>Nível 8</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.XQ5qu8XDgSwEZbGM]{Rir do Perigo}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.tMEPpMEYaRHFmmNE]{Presságios}</p><h2>Nível 9</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.bUNr0QMXiEhudGdQ]{Amaldiçoar os Deuses}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.WYl4bbXLjbKlvuk6]{Berserker}</p><h2>Nível 10</h2><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.H9ptk8O2glCfLUjx]{Matador}</p><p>@DisplayAbility[Compendium.eem-patreon.classes.Item.yDH0qcRcgBXUtdTs]{Lenda Viva}</p>"
+   },
+   "sort": 200000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!ercE7WV1c5Dd4iVU.gImIHvEIaMIeQgUM",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  },
+  {
+   "_id": "YdkA5opsMS1Cg8p6",
+   "name": "História",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Biografia</h2><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.B2ERdTLyI3kOB1Fn]</p><h2>Ideais</h2><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.CKiYW9hLYvIUXlE3]</p><h2>Defeitos</h2><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.So8cZd6kWrvLWRH4]</p><h2>Missão Pessoal</h2><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.P8zUtxUepycCMCVS]</p><h2>Relacionamentos</h2><p>@DisplayTable[Compendium.eem-patreon.tabelas.RollTable.Rp2fiTTBeyw6UAhU]</p><p><strong>Aliado:</strong> Talvez uma pessoa sábia da aldeia, um bicho errante ou alguém que também vive na estrada.</p><p><strong>Rival:</strong> Talvez um chefe de bandidos, um caçador implacável ou um espírito furioso.</p>"
+   },
+   "sort": 400000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795900000000,
+    "modifiedTime": 1795900000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!journal.pages!ercE7WV1c5Dd4iVU.YdkA5opsMS1Cg8p6",
+   "system": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "category": null
+  }
+ ],
+ "folder": "H2ByY0k3WKsQJKep",
+ "sort": 7,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!journal!ercE7WV1c5Dd4iVU",
+ "categories": []
+}

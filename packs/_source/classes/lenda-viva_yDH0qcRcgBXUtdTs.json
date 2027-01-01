@@ -1,0 +1,52 @@
+{
+ "_id": "yDH0qcRcgBXUtdTs",
+ "name": "Lenda Viva",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/trofeu.svg",
+ "folder": "a0q1204DmOoOTlQi",
+ "system": {
+  "description": "<p>A reputação do Forasteiro o precede, e muitos já ouviram falar de suas façanhas grandiosas. @SkillCheck[intimidate]{Teste de Intimidação}: Uma vez por sessão, invente uma lenda sobre as aventuras do Forasteiro para impressionar ou convencer alguém; ou, em um 6+, escolha uma das opções:</p><ul><li>Espante [[/r 2d4]] Capangas.</li><li>Faça um Bruto ou Campeão atacar o Forasteiro.</li><li>Consiga uma audiência com qualquer figura poderosa, de alto escalão ou clandestina das redondezas.</li></ul><blockquote class=\"eem-exemplo\"><p><strong>Exemplo de Situação.</strong> Os PJs estão cercados pelos guerreiros desconfiados de uma aldeia, que não confiam neles.</p><p><strong>Solução do PJ.</strong> “Não temam, boa gente! Talvez já tenham ouvido a história do domador de dragões que está diante de vocês! É verdade, fui eu quem deu um nó na língua mentirosa do velho Drakodar por quebrar sua promessa de paz à Rainha de Galadornia!”</p></blockquote>",
+  "collapsed": true,
+  "level": 10,
+  "source": "Forasteiro",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "outlander",
+   "nivel": 10,
+   "nome_pt": null,
+   "nome_en": "Living Legend",
+   "auto": {
+    "uso": "sessao",
+    "teste": "intimidate",
+    "alvo_min": 6,
+    "rolar": [
+     {
+      "rotulo": "Capangas espantados",
+      "formula": "2d4",
+      "tipo": "generico"
+     }
+    ]
+   }
+  }
+ },
+ "sort": 201,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!yDH0qcRcgBXUtdTs"
+}

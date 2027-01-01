@@ -1,6 +1,6 @@
 # Chefe do Covil
 
-Role em cada coluna para criar um chefe, como uma Mantícora chamada Pelgar the Boneclaw: o primeiro nome junta Início e Fim, e a alcunha junta Início e Fim depois de "the".
+Role em cada coluna para criar um chefe, como uma Mantícora chamada Pelgar Garra de Osso: o primeiro nome junta Início e Fim; na alcunha, leia primeiro o Fim ("Garra") e depois o Início ("de Osso").
 
 
 ::: tabela Covil: Chefe, Início do Nome | 1d100
@@ -110,162 +110,162 @@ Role em cada coluna para criar um chefe, como uma Mantícora chamada Pelgar the 
 :::
 
 ::: tabela Covil: Chefe, Início da Alcunha | 1d100
-- [1-2] Gunk
-- [3-4] Gutter
-- [5-6] Slime
-- [7-8] Rot
-- [9-10] Death
-- [11-12] Thunder
-- [13-14] Flame
-- [15-16] Ice
-- [17-18] Pitch
-- [19-20] Bone
-- [21-22] Canker
-- [23-24] Warp
-- [25-26] Wither
+- [1-2] de Imundície
+- [3-4] de Sarjeta
+- [5-6] de Gosma
+- [7-8] de Podridão
+- [9-10] da Morte
+- [11-12] de Trovão
+- [13-14] de Chamas
+- [15-16] de Gelo
+- [17-18] de Piche
+- [19-20] de Osso
+- [21-22] de Cancro
+- [23-24] de Distorção
+- [25-26] de Ruína
 - [27-28] Vorpal
-- [29-30] Blood
-- [31-32] Ooze
-- [33-34] Scratch
-- [35-36] Rag
-- [37-38] Nag
-- [39-40] Hag
-- [41-42] Slag
-- [43-44] Gnash
-- [45-46] Dread
-- [47-48] Skitter
-- [49-50] Chitter
-- [51-52] Whistle
-- [53-54] Scramble
-- [55-56] Quiver
-- [57-58] Wriggle
-- [59-60] Wiggle
-- [61-62] Howl
-- [63-64] Snag
-- [65-66] Crag
-- [67-68] Rumble
-- [69-70] Crumble
-- [71-72] Bite
-- [73-74] Stink
-- [75-76] Blight
-- [77-78] Gut
-- [79-80] Venom
-- [81-82] Crud
-- [83-84] Man
-- [85-86] King
-- [87-88] Snaggle
-- [89-90] Grave
-- [91-92] Tomb
-- [93-94] Mean
-- [95-96] Vile
-- [97-98] Sour
-- [99-100] Murk
+- [29-30] de Sangue
+- [31-32] de Limo
+- [33-34] de Arranhão
+- [35-36] de Trapo
+- [37-38] de Resmungo
+- [39-40] de Megera
+- [41-42] de Escória
+- [43-44] de Rangido
+- [45-46] do Pavor
+- [47-48] de Inseto
+- [49-50] de Chiado
+- [51-52] de Assobio
+- [53-54] de Balbúrdia
+- [55-56] de Tremedeira
+- [57-58] de Minhoca
+- [59-60] de Gelatina
+- [61-62] de Uivo
+- [63-64] de Gancho
+- [65-66] de Fraga
+- [67-68] de Estrondo
+- [69-70] de Farelo
+- [71-72] de Mordida
+- [73-74] de Fedor
+- [75-76] de Praga
+- [77-78] de Bucho
+- [79-80] de Veneno
+- [81-82] de Crosta
+- [83-84] de Gente
+- [85-86] de Rei
+- [87-88] de Dente Torto
+- [89-90] de Cova
+- [91-92] de Tumba
+- [93-94] da Maldade
+- [95-96] da Vileza
+- [97-98] de Azedume
+- [99-100] da Escuridão
 :::
 
 ::: tabela Covil: Chefe, Fim da Alcunha | 1d100
-- [1-2] rot
-- [3-4] gut
-- [5-6] foot
-- [7-8] tooth
-- [9-10] finger
-- [11-12] toes
-- [13-14] maw
-- [15-16] eyes
-- [17-18] tongue
-- [19-20] mouth
-- [21-22] claw
-- [23-24] belly
-- [25-26] rattle
-- [27-28] thumper
-- [29-30] blight
-- [31-32] gnasher
-- [33-34] render
-- [35-36] bite
-- [37-38] muncher
-- [39-40] bones
-- [41-42] stepper
-- [43-44] bad
-- [45-46] talon
-- [47-48] fang
-- [49-50] hook
-- [51-52] barb
-- [53-54] whip
-- [55-56] stain
-- [57-58] reaver
-- [59-60] weaver
-- [61-62] breath
-- [63-64] kill
-- [65-66] pincher
-- [67-68] maker
-- [69-70] shaker
-- [71-72] paw
-- [73-74] ripper
-- [75-76] killer
-- [77-78] lurker
-- [79-80] face
-- [81-82] slayer
-- [83-84] screamer
-- [85-86] yowler
-- [87-88] runner
-- [89-90] blade
-- [91-92] scrapper
-- [93-94] mugger
-- [95-96] horn
-- [97-98] skin
-- [99-100] dagger
+- [1-2] Podridão
+- [3-4] Tripas
+- [5-6] Pé
+- [7-8] Dente
+- [9-10] Dedo
+- [11-12] Dedões
+- [13-14] Bocarra
+- [15-16] Olhos
+- [17-18] Língua
+- [19-20] Boca
+- [21-22] Garra
+- [23-24] Barriga
+- [25-26] Chocalho
+- [27-28] Marreta
+- [29-30] Praga
+- [31-32] Queixada
+- [33-34] Retalho
+- [35-36] Mordida
+- [37-38] Mastigação
+- [39-40] Ossos
+- [41-42] Pisada
+- [43-44] Terror
+- [45-46] Unha
+- [47-48] Presa
+- [49-50] Gancho
+- [51-52] Farpa
+- [53-54] Chicote
+- [55-56] Mancha
+- [57-58] Saque
+- [59-60] Teia
+- [61-62] Bafo
+- [63-64] Matança
+- [65-66] Pinça
+- [67-68] Forja
+- [69-70] Tremor
+- [71-72] Pata
+- [73-74] Rasgo
+- [75-76] Carrasco
+- [77-78] Espreita
+- [79-80] Cara
+- [81-82] Algoz
+- [83-84] Grito
+- [85-86] Berro
+- [87-88] Corrida
+- [89-90] Lâmina
+- [91-92] Briga
+- [93-94] Assalto
+- [95-96] Chifre
+- [97-98] Pele
+- [99-100] Adaga
 :::
 
 ::: tabela Covil: Chefe, Criatura | 1d100
-- [1-2] Bandit
-- [3-4] Chimera
-- [5-6] Clunch Dragon
-- [7-8] Crawlbad
-- [9-10] Cultist
-- [11-12] Dragon
-- [13-14] Drake
+- [1-2] Bandido
+- [3-4] Quimera
+- [5-6] Dragão Clunch
+- [7-8] Rastejão
+- [9-10] Cultista
+- [11-12] Dragão
+- [13-14] Draco
 - [15-16] Dratch
 - [17-18] Dweorg
 - [19-20] Ettin
-- [21-22] Felmog Knight
-- [23-24] Gangster
-- [25-26] Gator
-- [27-28] Giant
+- [21-22] Cavaleiro Felmog
+- [23-24] Gângster
+- [25-26] Jacaré
+- [27-28] Gigante
 - [29-30] Aranha Tinteira
-- [31-32] Gwarglebeast
-- [33-34] Humongoose
-- [35-36] Hydreel
+- [31-32] Gargalobesta
+- [33-34] Humonganso
+- [35-36] Hidrenguia
 - [37-38] Kobold
 - [39-40] Krabrak
 - [41-42] Kraken
 - [43-44] Mantícora
-- [45-46] Mercenary
+- [45-46] Mercenário
 - [47-48] Mung
 - [49-50] Orque
-- [51-52] Phantasm
-- [53-54] Pirate
-- [55-56] Punkin
-- [57-58] Reef Nyad
+- [51-52] Fantasmagoria
+- [53-54] Pirata
+- [55-56] Abobrete
+- [57-58] Náiade dos Recifes
 - [59-60] Masmorreiro Rival
-- [61-62] Riversaur
+- [61-62] Riossauro
 - [63-64] Sargog
-- [65-66] Sarpathi Hierophant
-- [67-68] Sarpathi Reaver
-- [69-70] Scumseer
-- [71-72] Sharkuni
-- [73-74] Skrokwing
-- [75-76] Sorcerer
-- [77-78] Terrorsaur
+- [65-66] Hierofante Sarpathi
+- [67-68] Saqueador Sarpathi
+- [69-70] Vidente-da-Escuma
+- [71-72] Tubarúni
+- [73-74] Asagrasna
+- [75-76] Feiticeiro
+- [77-78] Terrorssauro
 - [79-80] Thoad
-- [81-82] Tommyknacker
+- [81-82] Batedor-de-Mina
 - [83-84] Troggle
 - [85-86] Troll
-- [87-88] Vampire
-- [89-90] Warrior
-- [91-92] Warsp
+- [87-88] Vampiro
+- [89-90] Guerreiro
+- [91-92] Vespério
 - [93-94] Weorg
-- [95-96] Werewolf
-- [97-98] Witch
-- [99-100] Yowljack
+- [95-96] Lobisomem
+- [97-98] Bruxa
+- [99-100] Uivachal
 :::
 
 A criatura indica o tipo de adversário; use as estatísticas do Livro Básico, do Bestiário ou dos adversários do Patreon e ajuste o Nível ao grupo.

@@ -1,0 +1,42 @@
+{
+ "_id": "gzDoTSMRwA2kQloY",
+ "name": "Coletor de Ervas",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/erva.svg",
+ "folder": "kVBvXadNWeTygrsN",
+ "system": {
+  "description": "<p>A cada sessão, escolha um Componente de Erva de qualquer região.</p>",
+  "collapsed": true,
+  "level": null,
+  "source": "Alquimista (Profissão 2)",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "profissao",
+   "profissao": "alchemist",
+   "grau": 2,
+   "nome_en": "Herbs Collector",
+   "auto": {
+    "uso": "cada_sessao"
+   }
+  }
+ },
+ "sort": 1,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!gzDoTSMRwA2kQloY"
+}

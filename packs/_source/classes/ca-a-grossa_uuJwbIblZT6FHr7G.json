@@ -1,0 +1,40 @@
+{
+ "_id": "uuJwbIblZT6FHr7G",
+ "name": "Caça Grossa",
+ "type": "perk",
+ "img": "modules/eem-patreon/assets/icones/arco.svg",
+ "folder": "a0q1204DmOoOTlQi",
+ "system": {
+  "description": "<p><em>Escolha uma Arte Mateira</em></p><p>Quando o Forasteiro caça, os resultados de comida e de Componentes são dobrados.</p>",
+  "collapsed": true,
+  "source": "Forasteiro"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio",
+   "classe": "outlander",
+   "grupo": "Escolha uma Arte Mateira",
+   "nome_en": "Big Game Hunting",
+   "auto": {
+    "passivo": true
+   }
+  }
+ },
+ "sort": 12,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!uuJwbIblZT6FHr7G"
+}

@@ -1,0 +1,91 @@
+{
+ "_id": "ipJe4XYGvytnTz9S",
+ "name": "Insetos-Rebate",
+ "type": "adversary",
+ "img": "systems/land-of-eem-rpg/assets/tokens/adversary.webp",
+ "folder": "JY7t69dAkVhMb2qf",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 0,
+  "class": "",
+  "courage": {
+   "max": 0,
+   "value": 0
+  },
+  "defense": 0,
+  "description": "<p class=\"eem-fonte\"><em>Adversários das Subterras Cacas</em> · Rastejante</p><p>O inseto-rebate é um aracnídeo que vive em grandes colônias eussociais escondidas em fendas, rachaduras e cavernas. Milhares de insetos-rebate minúsculos trabalham numa colônia para servir à rainha gigante, que é a única reprodutora e a principal protetora. Os insetos-rebate são levemente venenosos, mas pouca gente sabe que a grafia do nome, criada pelos toupeiros, se refere ao seu alarme único, que soa como um sino: um tilintar agudo que as operárias fazem com a cauda para avisar a rainha de que grandes predadores se aproximam.</p><h3>Habilidades</h3><p><strong class=\"ability\">Toxina do Rebate</strong> Num Acerto Crítico, um alvo Pequeno fica <a class=\"eem-cond\" data-eem-condicao=\"poisoned\" data-tooltip=\"Aplicar nos alvos (Shift: remover)\"><i class=\"fas fa-bolt\"></i> ENVENENADO</a>.</p><p><strong class=\"ability\">Sino de Alerta</strong> No começo de um Conflito, os insetos-rebate chacoalham a cauda e, em [[/r 1d4]] rodadas, a Rainha é convocada (veja Rainha dos Insetos-Rebate).</p><h3>Vulnerabilidades</h3><p>Insetos-rebate são muito sensíveis a sons agudíssimos e luzes ofuscantes, e os dois os fazem se espalhar na hora.</p>",
+  "dread": "1d4",
+  "dreadDie": "d4",
+  "dreadMod": 0,
+  "keywords": [
+   "Minúsculo"
+  ],
+  "level": 1,
+  "parley": "",
+  "type": "creeper",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Insetos-Rebate",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 0.5,
+  "height": 0.5,
+  "texture": {
+   "src": "systems/land-of-eem-rpg/assets/tokens/adversary.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 22,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-patreon": {
+   "fonte": "Adversários das Subterras Cacas",
+   "nome_en": "Tocsin Bugs",
+   "nivel": "",
+   "classes": [],
+   "auto": [
+    {
+     "nome": "Toxina do Rebate",
+     "condicoes": [
+      "poisoned"
+     ]
+    },
+    {
+     "nome": "Sino de Alerta",
+     "rolagem": "1d4"
+    }
+   ]
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!ipJe4XYGvytnTz9S"
+}

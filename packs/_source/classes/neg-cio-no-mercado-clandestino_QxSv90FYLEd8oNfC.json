@@ -1,0 +1,44 @@
+{
+ "_id": "QxSv90FYLEd8oNfC",
+ "name": "Negócio no Mercado Clandestino",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/balanca.svg",
+ "folder": "WJTgqMRPiHzl1QVG",
+ "system": {
+  "description": "<p>@SkillCheck[lore]{Teste de Conhecimento}: Uma vez por sessão, consiga algo raro ou um item personalizado de um vendedor. Pode ser Mágico, mas é um item de uso único.</p>",
+  "collapsed": true,
+  "level": 8,
+  "source": "Magnata",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "tycoon",
+   "nivel": 8,
+   "nome_pt": null,
+   "nome_en": "Black Market Deal",
+   "auto": {
+    "uso": "sessao",
+    "teste": "lore"
+   }
+  }
+ },
+ "sort": 180,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!QxSv90FYLEd8oNfC"
+}

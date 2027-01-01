@@ -1,0 +1,40 @@
+{
+ "_id": "FZn1DJ2YShUoQplm",
+ "name": "Montanhas e Colinas",
+ "type": "perk",
+ "img": "modules/eem-patreon/assets/icones/montanha.svg",
+ "folder": "chtIeKLAsfI5UOGu",
+ "system": {
+  "description": "<p><em>Escolha um Terreno Favorito</em></p><p>Ganhe +3 de Coragem Temporária em montanhas e colinas. O grupo do Unicórnio viaja normalmente por montanhas.</p>",
+  "collapsed": true,
+  "source": "Unicórnio"
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "beneficio",
+   "classe": "unicorn",
+   "grupo": "Escolha um Terreno Favorito",
+   "nome_en": "Mountains & Hills",
+   "auto": {
+    "coragem_temporaria": 3
+   }
+  }
+ },
+ "sort": 7,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!FZn1DJ2YShUoQplm"
+}

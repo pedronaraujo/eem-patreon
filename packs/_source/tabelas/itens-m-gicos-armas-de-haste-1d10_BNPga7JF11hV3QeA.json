@@ -7,7 +7,7 @@
   {
    "_id": "ZAT3zW33iK7kVCPG",
    "type": "document",
-   "name": "Larbie’s Projectile Ranseur",
+   "name": "Ranseur Projétil de Larbie",
    "img": "modules/eem-patreon/assets/icones/lanca.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.91C2JsHbun9x862k",
@@ -23,7 +23,7 @@
   {
    "_id": "dN6VtiOoxVpvPL4N",
    "type": "document",
-   "name": "Crescent Spade of Ogo",
+   "name": "Pá Crescente de Ogo",
    "img": "modules/eem-patreon/assets/icones/lanca.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Gb38tmKBKkSxvwjN",
@@ -39,7 +39,7 @@
   {
    "_id": "EafvIqcP0HpmykS9",
    "type": "document",
-   "name": "Timbersong",
+   "name": "Canção da Madeira",
    "img": "modules/eem-patreon/assets/icones/lanca.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.r2n8XnzkdZos7bEO",
@@ -55,7 +55,7 @@
   {
    "_id": "IOhz6V1HrVmedRBV",
    "type": "document",
-   "name": "Spetum of the Tower Guard",
+   "name": "Espeto da Guarda da Torre",
    "img": "modules/eem-patreon/assets/icones/lanca.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.v6NRitTNf3B0BrtC",
@@ -71,7 +71,7 @@
   {
    "_id": "h6BvCFwMdyKBo407",
    "type": "document",
-   "name": "Farmer's Fork",
+   "name": "Forcado do Fazendeiro",
    "img": "modules/eem-patreon/assets/icones/lanca.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.vPcVScomelMG1v6l",
@@ -87,7 +87,7 @@
   {
    "_id": "6BhEyyEEYVEFfIhT",
    "type": "document",
-   "name": "Spear of Balar",
+   "name": "Lança de Balar",
    "img": "modules/eem-patreon/assets/icones/lanca.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.lmgMAOPn9QzekWuS",
@@ -103,7 +103,7 @@
   {
    "_id": "AiIH8qA9cTLt3hNF",
    "type": "document",
-   "name": "Wing Clipper",
+   "name": "Corta-Asas",
    "img": "modules/eem-patreon/assets/icones/lanca.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.IBknQ5JlqiZJBmag",
@@ -119,7 +119,7 @@
   {
    "_id": "b0mcMZ8mKek80i2m",
    "type": "document",
-   "name": "Marsh Devil's Pike",
+   "name": "Pique do Diabo do Brejo",
    "img": "modules/eem-patreon/assets/icones/lanca.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.jErsstLDuapWp8lA",
@@ -135,7 +135,7 @@
   {
    "_id": "Jx9QFpCxmjkkMtdQ",
    "type": "document",
-   "name": "Monster's Call",
+   "name": "Chamado do Monstro",
    "img": "modules/eem-patreon/assets/icones/lanca.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.vmjzFHSa7pDd5jjI",
@@ -151,7 +151,7 @@
   {
    "_id": "Bfgxd0DmzZaHYZ07",
    "type": "document",
-   "name": "Dungeoneer's Expanding Trident",
+   "name": "Tridente Extensível do Masmorreiro",
    "img": "modules/eem-patreon/assets/icones/lanca.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.TDfAv5WhC9AKQ3s1",

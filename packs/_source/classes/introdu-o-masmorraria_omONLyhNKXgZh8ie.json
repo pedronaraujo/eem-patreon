@@ -1,0 +1,51 @@
+{
+ "_id": "omONLyhNKXgZh8ie",
+ "name": "Introdução à Masmorraria",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/porta_masmorra.svg",
+ "folder": "rPb0LcFVEDX50kGs",
+ "system": {
+  "description": "<p>@SkillCheck[lore]{Teste de Conhecimento}: Uma vez por sessão, recorra a um preceito do Código do Masmorreiro para um propósito narrativo. Na prática, os preceitos são quase como feitiços que criam vantagens conforme a situação do momento. O Código tem 11 preceitos.</p><ul><li>1. Descubra novas formas de vida e civilizações perdidas.</li><li>2. Explore lugares desconhecidos.</li><li>3. Desenterre e preserve nossa história coletiva.</li><li>4. Espere o inesperado.</li><li>5. Nunca separe o grupo.</li><li>6. Sempre procure armadilhas.</li><li>7. Todo problema tem solução.</li><li>8. Toda masmorra tem uma porta secreta.</li><li>9. Cabeça fria sempre vence.</li><li>10. A sorte favorece os audazes.</li><li>11. Sempre faça o que é certo, mesmo que outras opções sejam mais fáceis.</li></ul><p>1–2: O preceito acaba atrapalhando a situação atual.</p><p>3–5: O preceito não é relevante, mas o PJ ganha outro pequeno benefício na situação.</p><p>6–8: O preceito dá uma percepção ou ajuda a evitar um obstáculo menor.</p><p>9–11: O preceito influencia a situação de modo significativo e dá uma vantagem clara, como revelar um detalhe escondido, evitar uma armadilha ou conquistar a simpatia de um PNJ.</p><p>12+: O preceito é a solução perfeita e traz percepções reveladoras, segredos ou muda o rumo de qualquer ação a favor do grupo.</p>",
+  "collapsed": true,
+  "level": 1,
+  "source": "Estudante da Academia de Masmorreiros",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "dungeoneer-academy-student",
+   "nivel": 1,
+   "nome_pt": null,
+   "nome_en": "Dungeoneering 101",
+   "auto": {
+    "uso": "sessao",
+    "teste": "lore",
+    "resultados": {
+     "1": "O preceito acaba atrapalhando a situação atual.",
+     "3": "O preceito não é relevante, mas o PJ ganha outro pequeno benefício na situação.",
+     "6": "O preceito dá uma percepção ou ajuda a evitar um obstáculo menor.",
+     "9": "O preceito influencia a situação de modo significativo e dá uma vantagem clara, como revelar um detalhe escondido, evitar uma armadilha ou conquistar a simpatia de um PNJ.",
+     "12": "O preceito é a solução perfeita e traz percepções reveladoras, segredos ou muda o rumo de qualquer ação a favor do grupo."
+    }
+   }
+  }
+ },
+ "sort": 110,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!omONLyhNKXgZh8ie"
+}

@@ -187,7 +187,7 @@ function decorarFicha(app, element) {
     const item = actor.items.get(el.dataset.itemId)
     const a = autoDe(item)
     if (!a || a.passivo) return
-    const temAcao = a.uso || a.teste || a.ataque || a.rolar || a.tabela || a.condicao_alvo || a.efeito_proprio || a.efeitos_alvo || a.runas || a.cura_resultado || a.coragem_temporaria || a.condicao_propria_botao || a.invocar
+    const temAcao = a.uso || a.teste || a.ataque || a.rolar || a.tabela || a.condicao_alvo || a.efeito_proprio || a.efeitos_alvo || a.runas || a.cura_resultado || a.coragem_temporaria || a.condicao_propria_botao || a.invocar || a.tracos_fera
     if (!temAcao) return
     const h4 = el.querySelector('h4')
     if (!h4 || h4.querySelector('.eem-usar')) return

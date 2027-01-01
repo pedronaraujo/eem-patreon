@@ -1,0 +1,44 @@
+{
+ "_id": "fusYXDlCWqSgRUAv",
+ "name": "Labirintos e Monstros",
+ "type": "ability",
+ "img": "modules/eem-patreon/assets/icones/caverna.svg",
+ "folder": "rPb0LcFVEDX50kGs",
+ "system": {
+  "description": "<p>O Estudante da Academia de Masmorreiros consegue se comunicar com qualquer criatura (exceto mortos-vivos). @SkillCheck[perception]{Teste de Percepção}: Uma vez por sessão, receba do Mestre uma dica sobre o jeito “ideal” de prosseguir ao explorar uma masmorra ou viajar.</p>",
+  "collapsed": true,
+  "level": 7,
+  "source": "Estudante da Academia de Masmorreiros",
+  "class": ""
+ },
+ "effects": [],
+ "flags": {
+  "eem-patreon": {
+   "tipo": "habilidade",
+   "classe": "dungeoneer-academy-student",
+   "nivel": 7,
+   "nome_pt": null,
+   "nome_en": "Mazes and Monsters",
+   "auto": {
+    "uso": "sessao",
+    "teste": "perception"
+   }
+  }
+ },
+ "sort": 170,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795900000000,
+  "modifiedTime": 1795900000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!items!fusYXDlCWqSgRUAv"
+}

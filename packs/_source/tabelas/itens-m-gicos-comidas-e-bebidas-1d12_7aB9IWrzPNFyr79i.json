@@ -7,7 +7,7 @@
   {
    "_id": "pJuP0we2U9EurExW",
    "type": "document",
-   "name": "Miracle Mab’s 100% Goodly Wellness Solution",
+   "name": "Solução de Bem-Estar 100% Bondosa da Miraculosa Mab",
    "img": "modules/eem-patreon/assets/icones/alvo.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.Vobbr0NtTiSXIfCb",
@@ -23,7 +23,7 @@
   {
    "_id": "ZXFD2TrqgZ7yFbvb",
    "type": "document",
-   "name": "Dirty Bill’s Getup Swill",
+   "name": "Beberagem Levanta-Defunto do Dirty Bill",
    "img": "modules/eem-patreon/assets/icones/lama.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.JXE2fRHxMiDLItBb",
@@ -39,7 +39,7 @@
   {
    "_id": "6WqJ6lmNfbRFZuk7",
    "type": "document",
-   "name": "Rummy Tum Yums",
+   "name": "Gominhas Barriguda Feliz",
    "img": "modules/eem-patreon/assets/icones/comida.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.4bLD1ivPlN2RKH9Y",
@@ -55,7 +55,7 @@
   {
    "_id": "ySM7IGwIqPpKYOUW",
    "type": "document",
-   "name": "Homunculus Cookies",
+   "name": "Biscoitos de Homúnculo",
    "img": "modules/eem-patreon/assets/icones/panela.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.hXzrsOHOr5jpNOCT",
@@ -71,7 +71,7 @@
   {
    "_id": "mxD3l1rXdDIY88U8",
    "type": "document",
-   "name": "Bogril Glowing Cheese",
+   "name": "Queijo Brilhante Bogrílio",
    "img": "modules/eem-patreon/assets/icones/sol.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.MKQ14pw3BFdqQsoy",
@@ -87,7 +87,7 @@
   {
    "_id": "b1IZMs0ETXZzT6P3",
    "type": "document",
-   "name": "Draught of the Campfire",
+   "name": "Trago da Fogueira",
    "img": "modules/eem-patreon/assets/icones/tenda.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.MYUhyhePVQBqBIpv",
@@ -103,7 +103,7 @@
   {
    "_id": "bUvcNodhKHjavC7Q",
    "type": "document",
-   "name": "Hasted Pastry of the Tycoon",
+   "name": "Quitute Acelerado do Magnata",
    "img": "modules/eem-patreon/assets/icones/cartola.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.cocrcd1cRj06QNAG",
@@ -119,7 +119,7 @@
   {
    "_id": "R1zbDTtAh7MUbtY8",
    "type": "document",
-   "name": "Friendship Breath Mints",
+   "name": "Balinhas de Menta da Amizade",
    "img": "modules/eem-patreon/assets/icones/aperto_mao.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.ylL0cEZ72e5JrNQ8",
@@ -135,7 +135,7 @@
   {
    "_id": "C7FanUAHNgOZ0tsy",
    "type": "document",
-   "name": "Sizeable Mushroom",
+   "name": "Cogumelo Considerável",
    "img": "modules/eem-patreon/assets/icones/cogumelo.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.5rn8ORpArwQZ9qoN",
@@ -151,7 +151,7 @@
   {
    "_id": "vhSA6R9EiH7Glw4h",
    "type": "document",
-   "name": "Radish of Truth",
+   "name": "Rabanete da Verdade",
    "img": "modules/eem-patreon/assets/icones/comida.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.H4KhKxwg0JlzcicM",
@@ -167,7 +167,7 @@
   {
    "_id": "QYKCm45jZxwZcoNo",
    "type": "document",
-   "name": "Frying Pan of the Fortress",
+   "name": "Frigideira da Fortaleza",
    "img": "modules/eem-patreon/assets/icones/castelo.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.fWKiDqF2zvoOvErg",
@@ -183,7 +183,7 @@
   {
    "_id": "McZidFB0hoiqJopn",
    "type": "document",
-   "name": "The Everlasting Boghopper",
+   "name": "O Salta-Brejo Sem-Fim",
    "img": "modules/eem-patreon/assets/icones/comida.svg",
    "description": "",
    "documentUuid": "Compendium.eem-patreon.itens-magicos.Item.GAUFvTL8rJ8uZzkT",
