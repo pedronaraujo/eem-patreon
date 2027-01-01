@@ -10,11 +10,11 @@
   pericias: {bonus: [perception, vitality, athletics], penalidade: [realms, charm, lore]}
   terras_natais: [Costa dos Velhacos, Terras Fluviais, O Lamaçal]
   beneficios:
-    - {id: swim-like-a-fish-barbatânio, nome: Nadar Como Um Peixe, tipo: Ancestral, texto: O PJ tem Proficiência em Nadar e Velocidade 2 na água., auto: {proficiencia: Nadar}}
+    - {id: swim-like-a-fish-finfolk, nome: Nadar Como Um Peixe, tipo: Ancestral, texto: O PJ tem Proficiência em Nadar e Velocidade 2 na água., auto: {proficiencia: Nadar}}
     - {id: slippery-scales, nome: Escamas Escorregadias, tipo: Ancestral, texto: O PJ ganha Vantagem para escapar de amarras e de ficar Enredado.}
     - {id: school, nome: Cardume, tipo: Cultural, texto: O PJ pode escolher uma Proficiência adicional da sua Terra Natal., auto: {proficiencia_extra: 1}}
   peculiaridades:
-    - {id: stay-hydrated-barbatânio, nome: Manter-se Hidratado, tipo: Ancestral, texto: "Viver fora d'água o tempo todo dá sede. O PJ precisa molhar a pele todo dia (pode usar uma Ração para isso). Se não fizer, fica Cansado até conseguir.", auto: {condicao_propria_botao: tired}}
+    - {id: stay-hydrated-finfolk, nome: Manter-se Hidratado, tipo: Ancestral, texto: "Viver fora d'água o tempo todo dá sede. O PJ precisa molhar a pele todo dia (pode usar uma Ração para isso). Se não fizer, fica Cansado até conseguir.", auto: {condicao_propria_botao: tired}}
     - {id: stinky, nome: Fedorento, tipo: Ancestral, texto: "Povos que não vivem perto da água não gostam do cheiro. O PJ sofre –1 de Charme ao interagir com povos que não vivem perto da água."}
   extra: {respira_agua: true}
 

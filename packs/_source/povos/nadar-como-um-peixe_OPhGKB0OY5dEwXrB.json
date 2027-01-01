@@ -1,5 +1,5 @@
 {
- "_id": "m8LABNvPSzjSclkU",
+ "_id": "OPhGKB0OY5dEwXrB",
  "name": "Nadar Como Um Peixe",
  "type": "perk",
  "img": "modules/eem-patreon/assets/icones/peixe.svg",
@@ -11,7 +11,7 @@
  },
  "effects": [
   {
-   "_id": "wVR5OJZZnarqdn9M",
+   "_id": "ryPLkPAWJSb1mToZ",
    "name": "Nadar Como Um Peixe: Proficiência",
    "img": "icons/svg/aura.svg",
    "type": "base",
@@ -53,7 +53,7 @@
     "duplicateSource": null,
     "exportSource": null
    },
-   "_key": "!items.effects!m8LABNvPSzjSclkU.wVR5OJZZnarqdn9M"
+   "_key": "!items.effects!OPhGKB0OY5dEwXrB.ryPLkPAWJSb1mToZ"
   }
  ],
  "flags": {
@@ -61,6 +61,7 @@
    "tipo": "beneficio_povo",
    "povo": "finfolk",
    "nome_pt": null,
+   "nome_en": "Swim Like A Fish",
    "auto": {
     "proficiencia": "Nadar"
    }
@@ -81,5 +82,5 @@
   "duplicateSource": null,
   "exportSource": null
  },
- "_key": "!items!m8LABNvPSzjSclkU"
+ "_key": "!items!OPhGKB0OY5dEwXrB"
 }
